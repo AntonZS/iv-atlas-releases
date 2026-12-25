@@ -1,0 +1,75 @@
+{
+  "id": "T-20",
+  "osmWay": "https://www.openstreetmap.org/way/120596473/history",
+  "osmVersion": "4",
+  "osmDate": "2019-05-11T22:26:50Z",
+  "osmPolygonLonLat": [
+    [
+      40.9760118,
+      56.97882
+    ],
+    [
+      40.9763543,
+      56.9787832
+    ],
+    [
+      40.9762881,
+      56.9786002
+    ],
+    [
+      40.9759457,
+      56.9786369
+    ]
+  ],
+  "rectangleSidesM": [
+    21.22093064133699,
+    20.767919242089683,
+    21.2129183817704,
+    20.777663231402567
+  ],
+  "areaM2": 440.734619140625,
+  "osmCenterLonLat": [
+    40.976149975,
+    56.978710075
+  ],
+  "legacyCenter": [
+    -816.9762557958938,
+    -2653.848964162029
+  ],
+  "full1915CenterPx": [
+    2224.79711032316,
+    3924.2521870784717
+  ],
+  "full1920CenterPx": [
+    2752.433435789968,
+    4464.624520837675
+  ],
+  "full1915ChurchGlyphPx": [
+    2144,
+    3773
+  ],
+  "full1915ParcelPx": [
+    [
+      2014,
+      3753
+    ],
+    [
+      2187,
+      3443
+    ],
+    [
+      2369,
+      3540
+    ],
+    [
+      2176,
+      3883
+    ]
+  ],
+  "glyphToOSMCenterGlobalM": 126.91742863453806,
+  "glyphLegacy": [
+    -924.2833929949079,
+    -2711.1711541428795
+  ],
+  "notes": "Modern simplified rectangular OSM footprint misses three apses and west lower volume shape per official description. 1915 glyph in labelled female community lot, not historical survey. 1920 grey lot west of Lezhnevo road; no individual temple glyph securely distinguished."
+}

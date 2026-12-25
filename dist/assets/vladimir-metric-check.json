@@ -1,0 +1,217 @@
+{
+  "id": "T-20",
+  "status": "modern geometry discrepancy; research only, no placement/model",
+  "method": "OSM rectangular work polygon vs Microsoft Global ML Building Footprints feature polygons on satellite imagery. Transform lon/lat to EPSG:32637, local origin OSM centroid. Compare areas and overlap. Both modern sources approximate; neither a historic wall survey.",
+  "originUTM": [
+    620105.7977124245,
+    6316752.976881528
+  ],
+  "sourceGeoJSON": {
+    "index": "https://bfppub.blob.core.windows.net/%24web/2026-11-12/dataset-links.csv",
+    "tile": "https://bfppub.z5.web.core.windows.net/2026-11-12/global-buildings.geojsonl/RegionName=Russia/quadkey=120133210/part-00047-4b4e6876-7466-49a9-940f-834dab87ccde.c000.csv.gz",
+    "release": "2026-11-12",
+    "license": "CDLA Permissive 2.0",
+    "metadata": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+    "dates": "Underlying image source date unknown for this feature; global dataset draws from 2014–24 imagery. Height and confidence absent."
+  },
+  "sourceOSM": "https://www.openstreetmap.org/way/120596473/history",
+  "localPolygons": {
+    "osm": [
+      [
+        -8.75049629015848,
+        11.990433670580387
+      ],
+      [
+        12.18093997030519,
+        8.497172535397112
+      ],
+      [
+        8.747345671756193,
+        -11.984939168207347
+      ],
+      [
+        -12.177790124551393,
+        -8.50261262152344
+      ]
+    ],
+    "mlLarge": [
+      [
+        -10.306283050682396,
+        7.376940535381436
+      ],
+      [
+        -16.45970314112492,
+        8.16073506232351
+      ],
+      [
+        -17.214937744429335,
+        2.2604528926312923
+      ],
+      [
+        -21.0497404106427,
+        2.7489181188866496
+      ],
+      [
+        -21.98869078140706,
+        -4.586577141657472
+      ],
+      [
+        -19.64921396772843,
+        -4.884573549032211
+      ],
+      [
+        -18.81005138659384,
+        -10.14663595892489
+      ],
+      [
+        -19.484303417615592,
+        -10.253809069283307
+      ],
+      [
+        -9.781957354862243,
+        -11.48965432588011
+      ],
+      [
+        -8.231951817520894,
+        -11.24327536020428
+      ],
+      [
+        -7.7378194343764335,
+        -14.34310920163989
+      ],
+      [
+        -0.2505370390135795,
+        -15.296789498999715
+      ],
+      [
+        3.179595662630163,
+        -14.751790412701666
+      ],
+      [
+        3.832287929719314,
+        -9.65243073925376
+      ],
+      [
+        6.152949091978371,
+        -9.283545226790011
+      ],
+      [
+        6.642033318756148,
+        -5.462401248514652
+      ],
+      [
+        5.872905485681258,
+        -0.6396910548210144
+      ],
+      [
+        6.509490352356806,
+        4.336559780873358
+      ],
+      [
+        3.781016903463751,
+        3.902849136851728
+      ],
+      [
+        3.3418282829225063,
+        0.47154824528843164
+      ],
+      [
+        1.2635389132192358,
+        0.14133699517697096
+      ],
+      [
+        0.23928217950742692,
+        -7.865298668853939
+      ],
+      [
+        -2.987311216071248,
+        -8.377956237643957
+      ],
+      [
+        -3.222860244452022,
+        -10.218232850544155
+      ],
+      [
+        -7.588952114456333,
+        -9.662107772193849
+      ],
+      [
+        -10.306283050682396,
+        7.376940535381436
+      ]
+    ],
+    "mlSmall": [
+      [
+        -0.1608889236813411,
+        6.158462875522673
+      ],
+      [
+        -5.531398045131937,
+        6.3037091782316566
+      ],
+      [
+        -5.693771141697653,
+        0.36462193820625544
+      ],
+      [
+        -0.32326459093019366,
+        0.21900095511227846
+      ],
+      [
+        -0.1608889236813411,
+        6.158462875522673
+      ]
+    ]
+  },
+  "measurements": {
+    "OSM_area_m2": 440.73459498294227,
+    "OSM_rectangle_spans_m": [
+      21.228028364302254,
+      20.777662019098948
+    ],
+    "ML_area_large_m2": 326.9091991106033,
+    "ML_area_small_m2": 31.920535371738026,
+    "ML_union_m2": 358.8297344823414,
+    "ML_union_convex_hull_extent_only_m": [
+      28.511923004329375,
+      21.29462447074211
+    ],
+    "ML_union_convex_hull_area_m2": 540.6782991460192,
+    "intersection_m2": 140.3032348834554,
+    "IoU": 0.2128189211172096,
+    "centroid_difference_m": 8.708507458089695
+  },
+  "aerialReview": {
+    "link": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "observed": "Level 18 modern imagery available; 19/20 no data. Visual overlay confirms fragmented ML detection follows several light roof sections amid dark shadows; OSM red rectangle excludes western wing and some southern roof extent. Orthorectification roof shift due elevated domes, shadow, and different imagery dates prevents assigning measured wall outline. No image published."
+  },
+  "historicalEvidence": [
+    {
+      "url": "https://pastvu.com/p/986271",
+      "note": "1909 historical photo confirms lower east apses, taller central cubic volume, distinct drum silhouettes, probable separate belfry."
+    },
+    {
+      "url": "https://russian-church.ru/viewpage.php?page=815",
+      "note": "Tikhomirov explicitly identifies a wooden bell tower built beside church. Photo identification supported but exact location and dimensions remain unknown."
+    },
+    {
+      "url": "https://culture37.ru/object/czerkov-vladimirskaya/",
+      "note": "Official description confirms three apses and lower west narthex; no metric plan. Modern restored roof is not historic dimensions."
+    }
+  ],
+  "archiveResearch": [
+    {
+      "url": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-15.pdf#page=93",
+      "note": "GA Vladimir oblast F.40 Op.1 volume 15, 1897–1903, visually reviewed construction dept pp93–100 (1903), no T20 project title found."
+    },
+    {
+      "url": "https://vlarhiv.ru/view/media/files/Spisok__13.11.2026.pdf#page=8",
+      "note": "F.40 Op.1 D.19754 construction dept journals and protocols for 1902, 777 sheets. Remote reading-room list, contents not examined. Potential lead, not confirmation of T20."
+    },
+    {
+      "url": "https://history.pravorg.ru/2015/01/06/iz-istorii-vladimirskoj-zhenskoj-obshhiny-g-ivanovo-voznesenska/",
+      "note": "Published historical archive references F.556 Op.1 D.4222 (charter and 1905 report), D.4700 (1908 list). Seek original diagrams if present; not verified."
+    }
+  ],
+  "conclusion": "Modern candidate envelope is roughly 29×21m, but it is generated by a fragmented roof detection, NOT wall measurements. Do not replace earlier T20 OSM rectangle with convex hull or its 28.5m dimensions. Wait for restoration survey, approved 1903 project or explicit scaled cadastral building contour. Do not use as GLB."
+}

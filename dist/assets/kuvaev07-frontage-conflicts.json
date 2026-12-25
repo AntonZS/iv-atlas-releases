@@ -1,0 +1,31 @@
+{
+  "removed": [
+    {
+      "kind": "houses",
+      "overlapM2": 2.8095054512478335,
+      "mass": {
+        "c": [
+          -153.77,
+          -142.55
+        ],
+        "a": 1.8767,
+        "w": 11.73,
+        "d": 10.63,
+        "h": 5.73,
+        "roof": 2.99,
+        "style": "suburb",
+        "block": "Q136",
+        "color": 1
+      }
+    }
+  ],
+  "waterOverlapM2": 0.0,
+  "waterClearanceM": 3.5434156181719136,
+  "noEarlierModelIntersections": true,
+  "internalIntersectionsM2": 0,
+  "units": {
+    "CT-21": 11298.30234215053,
+    "CT-22": 485.3825817675176,
+    "CT-23": 3004.367893883173
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "scope": "Независимая привязка схемы охраны к современной картографии; исторические карты оставлены неизменными. Исходные PDF и фото не размещены. CT192 и CT194 остаются исследовательскими моделями без посадки.",
+  "records": {
+    "CT194": {
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/805/r9z1hq9mpz2s8yx7mosgee13ufxqmn5n/%D0%AF%D0%A1%D0%9B%D0%98_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=43",
+      "modernOSM": 591569896,
+      "currentGrossM2": 194.449606,
+      "controlBuildings": [
+        "NW-591569899",
+        "SW-1533540818"
+      ],
+      "heldoutBuildings": [
+        "NE-119787018",
+        "SE-119566709"
+      ],
+      "fits": {
+        "rigid": {
+          "scaleSingular": [
+            1.0000000000000002,
+            1.0
+          ],
+          "trainRmsM": 0.5063697803177147,
+          "holdRmsM": 1.0677939272724382,
+          "leaveBuildingOut": {
+            "NW-591569899": 0.8919473927510294,
+            "SW-1533540818": 0.7040083827308494
+          },
+          "target": {
+            "floorM2": 172.682268,
+            "fullM2": 180.796591,
+            "floorOverlapOSMM2": 159.870872,
+            "floorOutsideOSMM2": 12.811396,
+            "centroidDistanceOSMM": 1.143699,
+            "historicDirectAxes": {
+              "15": {
+                "B": {
+                  "distanceM": 0.0,
+                  "crossM": 10.504395,
+                  "ribbonM2": 31.513186
+                },
+                "Novodmitrievskaya": {
+                  "distanceM": 15.882416,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "C": {
+                  "distanceM": 55.125268,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "A": {
+                  "distanceM": 66.598022,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              },
+              "20": {
+                "A": {
+                  "distanceM": 16.963885,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "B": {
+                  "distanceM": 61.847557,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              }
+            },
+            "historicDirectPlots": {
+              "15": {
+                "central": 61.932912
+              },
+              "20": {
+                "northwest": 173.097269
+              }
+            },
+            "oldPrimaryAxes": {
+              "S032 Ярославская": {
+                "distanceM": 0.0,
+                "crossM": 10.289564,
+                "ribbonM2": 23.789311
+              },
+              "S035 2-я Ново-Дмитриевская": {
+                "distanceM": 89.510817,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S044 Павловская": {
+                "distanceM": 250.150518,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S007 Пятницкая": {
+                "distanceM": 256.593767,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S051 1-я Ильинская": {
+                "distanceM": 265.997444,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              }
+            },
+            "proxyOverlap": {
+              "houses:207": 18.928876
+            },
+            "detailOverlap": {},
+            "waterM2": 0.0,
+            "railM2": 0.0
+          }
+        },
+        "similarity": {
+          "scaleSingular": [
+            1.0123872875981632,
+            1.0123872875981632
+          ],
+          "trainRmsM": 0.4047300775786345,
+          "holdRmsM": 1.0755417471197737,
+          "leaveBuildingOut": {
+            "NW-591569899": 0.996610950280324,
+            "SW-1533540818": 1.628255772871143
+          },
+          "target": {
+            "floorM2": 176.986895,
+            "fullM2": 185.303492,
+            "floorOverlapOSMM2": 157.659706,
+            "floorOutsideOSMM2": 19.327189,
+            "centroidDistanceOSMM": 1.329143,
+            "historicDirectAxes": {
+              "15": {
+                "B": {
+                  "distanceM": 0.0,
+                  "crossM": 10.659646,
+                  "ribbonM2": 31.979189
+                },
+                "Novodmitrievskaya": {
+                  "distanceM": 15.498091,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "C": {
+                  "distanceM": 55.359972,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "A": {
+                  "distanceM": 66.064811,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              },
+              "20": {
+                "A": {
+                  "distanceM": 16.619487,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "B": {
+                  "distanceM": 61.352502,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              }
+            },
+            "historicDirectPlots": {
+              "15": {
+                "central": 59.587825
+              },
+              "20": {
+                "northwest": 171.419116
+              }
+            },
+            "oldPrimaryAxes": {
+              "S032 Ярославская": {
+                "distanceM": 0.0,
+                "crossM": 10.444309,
+                "ribbonM2": 28.864985
+              },
+              "S035 2-я Ново-Дмитриевская": {
+                "distanceM": 89.862553,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S044 Павловская": {
+                "distanceM": 249.615584,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S007 Пятницкая": {
+                "distanceM": 256.012776,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S051 1-я Ильинская": {
+                "distanceM": 265.553354,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              }
+            },
+            "proxyOverlap": {
+              "houses:207": 17.109243
+            },
+            "detailOverlap": {},
+            "waterM2": 0.0,
+            "railM2": 0.0
+          }
+        }
+      },
+      "decision": "HOLD: локальная современная привязка проходит контроль, но исходная историческая трасса 1915 и основная S032 пересекают корпус; перекрытие условного дома не скрывается автоматически."
+    },
+    "CT192": {
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/250/xbzpblxemwft38lkp3b1o11k48udrh5r/%D0%94%D0%9E%D0%9C%20%D0%90%D0%A3%D0%AD%D0%A0%D0%90.pdf#page=47",
+      "modernOSM": 309338551,
+      "currentGrossM2": 267.095692,
+      "controlBuildings": [
+        "NW-553800048"
+      ],
+      "heldoutBuildings": [],
+      "fits": {
+        "rigid": {
+          "scaleSingular": [
+            1.0,
+            0.9999999999999999
+          ],
+          "trainRmsM": 0.6776277191059062,
+          "holdRmsM": null,
+          "leaveBuildingOut": {},
+          "target": {
+            "floorM2": 305.090598,
+            "fullM2": 314.051609,
+            "floorOverlapOSMM2": 210.05868,
+            "floorOutsideOSMM2": 95.031918,
+            "centroidDistanceOSMM": 3.575213,
+            "historicDirectAxes": {
+              "15": {
+                "B": {
+                  "distanceM": 12.943137,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "C": {
+                  "distanceM": 83.795343,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "A": {
+                  "distanceM": 104.322525,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "D": {
+                  "distanceM": 105.973339,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              },
+              "20": {
+                "A": {
+                  "distanceM": 0.0,
+                  "crossM": 11.123633,
+                  "ribbonM2": 34.484052
+                },
+                "C": {
+                  "distanceM": 43.327865,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "B": {
+                  "distanceM": 122.12038,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              }
+            },
+            "historicDirectPlots": {
+              "15": {
+                "central": 295.069003
+              },
+              "20": {}
+            },
+            "oldPrimaryAxes": {
+              "S051 1-я Ильинская": {
+                "distanceM": 15.25412,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S060 Воробьевская": {
+                "distanceM": 81.802073,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S052 2-я Ильинская": {
+                "distanceM": 90.403344,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S044 Павловская": {
+                "distanceM": 99.762815,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S007 Пятницкая": {
+                "distanceM": 167.474784,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              }
+            },
+            "proxyOverlap": {},
+            "detailOverlap": {},
+            "waterM2": 0.0,
+            "railM2": 0.0
+          }
+        },
+        "similarity": {
+          "scaleSingular": [
+            1.0442864268464345,
+            1.0442864268464342
+          ],
+          "trainRmsM": 0.43835916114671675,
+          "holdRmsM": null,
+          "leaveBuildingOut": {},
+          "target": {
+            "floorM2": 332.711713,
+            "fullM2": 342.484002,
+            "floorOverlapOSMM2": 247.409771,
+            "floorOutsideOSMM2": 85.301942,
+            "centroidDistanceOSMM": 2.599084,
+            "historicDirectAxes": {
+              "15": {
+                "B": {
+                  "distanceM": 12.002224,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "C": {
+                  "distanceM": 82.381171,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "A": {
+                  "distanceM": 104.018836,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "D": {
+                  "distanceM": 106.739997,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              },
+              "20": {
+                "A": {
+                  "distanceM": 0.0,
+                  "crossM": 11.615407,
+                  "ribbonM2": 36.213118
+                },
+                "C": {
+                  "distanceM": 41.84756,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                },
+                "B": {
+                  "distanceM": 122.881865,
+                  "crossM": 0.0,
+                  "ribbonM2": 0.0
+                }
+              }
+            },
+            "historicDirectPlots": {
+              "15": {
+                "central": 313.40994
+              },
+              "20": {}
+            },
+            "oldPrimaryAxes": {
+              "S051 1-я Ильинская": {
+                "distanceM": 14.247453,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S060 Воробьевская": {
+                "distanceM": 80.387289,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S052 2-я Ильинская": {
+                "distanceM": 90.096222,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S044 Павловская": {
+                "distanceM": 100.524972,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              },
+              "S007 Пятницкая": {
+                "distanceM": 166.441498,
+                "crossM": 0.0,
+                "ribbonM2": 0.0
+              }
+            },
+            "proxyOverlap": {},
+            "detailOverlap": {},
+            "waterM2": 0.0,
+            "railM2": 0.0
+          }
+        }
+      },
+      "decision": "HOLD: недостаток второй независимой опоры; прямой коридор плана1920 пересекает модель."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "CT-148",
+  "name": "Коровник усадьбы А. И. Гарелина",
+  "address": "Володиной, 4 стр.7",
+  "historicalUse": "Коровник",
+  "phase": "вторая половина XIX — нач. XX; документирован к 1906, позднее назван конюшней, отличать от утраченной конюшни",
+  "geometry": {
+    "asset": "garelina-cowbarn-ct148",
+    "name": "Коровник усадьбы А. И. Гарелина",
+    "anchor": [
+      -2187.93869,
+      -1056.212758
+    ],
+    "plan": [
+      [
+        -2189.110582,
+        -1046.255943
+      ],
+      [
+        -2196.15381,
+        -1050.437514
+      ],
+      [
+        -2186.76966,
+        -1066.171748
+      ],
+      [
+        -2179.722944,
+        -1061.980071
+      ]
+    ],
+    "modernWay": 480646487,
+    "historicName": "Коровник",
+    "address": "Володиной, 4 стр.7",
+    "phase": "вторая половина XIX — нач. XX; документирован к 1906, позднее назван конюшней, отличать от утраченной конюшни",
+    "modernDSMSpanM": 0.603
+  },
+  "actualGroundQA": {
+    "name": "Коровник усадьбы А. И. Гарелина",
+    "phase": "вторая половина XIX — нач. XX; документирован к 1906, позднее назван конюшней, отличать от утраченной конюшни",
+    "anchorLegacy": [
+      -2187.93869,
+      -1056.212758
+    ],
+    "fullM2": 170.5579,
+    "groundM2": 163.641,
+    "modernSourceM2": 163.3662,
+    "floorIoU": 0.99817,
+    "floorSymDifferenceM2": 0.2987,
+    "actualBoundsMetric": [
+      [
+        -8.679742813110352,
+        0.0,
+        -10.496870994567871
+      ],
+      [
+        8.680479049682617,
+        5.0,
+        10.49910831451416
+      ]
+    ],
+    "exactTIN": {
+      "min": 29.34083,
+      "max": 29.94375,
+      "span": 0.60292,
+      "technicalLevel": 30.04375,
+      "support": 0.70292
+    },
+    "sourceGraphicOverlapM2": {},
+    "draftGraphicOverlapM2": {
+      "W-G167": 170.5579
+    },
+    "new1915Axes": {
+      "IL-X04": {
+        "distanceM": 74.967,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL-X08": {
+        "distanceM": 83.944,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL-X07": {
+        "distanceM": 350.055,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL-X03": {
+        "distanceM": 350.324,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "new1920Axes": {
+      "IL20-B": {
+        "distanceM": 61.879,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL20-A": {
+        "distanceM": 62.759,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL20-C": {
+        "distanceM": 62.759,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL20-D": {
+        "distanceM": 316.002,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "previousSourceRoutes": {
+      "WV-T01": {
+        "distanceM": 83.957,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T04": {
+        "distanceM": 83.957,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T02": {
+        "distanceM": 173.981,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T03": {
+        "distanceM": 243.045,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "roughArchiveRoutes": {
+      "Дорога к Воробьево": {
+        "distanceM": 76.88,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Воробьевская": {
+        "distanceM": 78.244,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Боголюбовская": {
+        "distanceM": 78.244,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+        "distanceM": 78.244,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "otherActualModelOverlapsM2": {},
+    "otherModernBuildingOverlapM2": {},
+    "currentRoads": {
+      "480646488 ": {
+        "distanceM": 18.116,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "88134201 Яковлевская улица": {
+        "distanceM": 53.785,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "88134222 Луговая улица": {
+        "distanceM": 59.185,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1223737815 улица Неверова": {
+        "distanceM": 68.613,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "directSourceObservation": "Full geometry inside yellow W-G167 printed graphic in 1915 and within yellow cell in 1920. No white-space road crosses. Documented 1906 outbuilding, proxy modern geometry not historic survey.",
+    "recommended": "Optional experimental placement, documented phase and current control, no source road conflict.",
+    "GLBSha256": "65b7a39928c7d7650f79dbcc824f68f35c5f8a8492cca0ae4afb786f9713b65e"
+  },
+  "structuralFloorQA": {
+    "sourcePlanM2": 163.36615859877776,
+    "physicalStructuralFloorM2": 163.36689380170913,
+    "symmetricDifferenceM2": 0.0014874540402400646,
+    "allFinite": true,
+    "triangles": 452,
+    "bboxMetric": [
+      [
+        -8.679742813110352,
+        0.0,
+        -10.496870994567871
+      ],
+      [
+        8.680479049682617,
+        5.0,
+        10.49910831451416
+      ]
+    ]
+  },
+  "status": "confirmed_historical_function",
+  "modelState": "experimental",
+  "note": "Коровник, документированный к 1906; позднее назван конюшней, тогда как самостоятельная историческая конюшня утрачена. Краснокирпичный одноэтажный корпус, двускатная крыша, фронтон и декоративные углубления. В 1915 и 1920 объём внутри жёлтой графики. Точная дата (вторая половина XIX или начало XX) не установлена, его существование в 1906 доказано. Современный контур как опора; высота, конкретные детали и уровень земли 1915 не обмерены. Только отключённый пробный слой.",
+  "sources": [
+    {
+      "title": "ГИКЭ 2023, с.37–38 и 53: статистическое описание 1906, тип и конфигурация",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=37"
+    },
+    {
+      "title": "ГИКЭ 2026, с.108: архивный чертёж ГАИО Ф.1157 Оп.2 Д.7384 Л.1",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=108"
+    },
+    {
+      "title": "ГИКЭ 2026, фото современного корпуса",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=128"
+    },
+    {
+      "title": "Современный контур OSM",
+      "url": "https://www.openstreetmap.org/way/480646487"
+    }
+  ]
+}

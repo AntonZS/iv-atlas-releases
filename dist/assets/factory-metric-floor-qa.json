@@ -1,0 +1,116 @@
+{
+  "164": {
+    "sourcePlanM2": 2660.9700000000003,
+    "physicalStructuralFloorM2": 2660.9700074005123,
+    "symmetricDifferenceM2": 5.500984197749736e-05,
+    "allFinite": true,
+    "triangles": 8404,
+    "bboxMetric": [
+      [
+        0.0,
+        0.0,
+        -39.14250183105469
+      ],
+      [
+        78.0,
+        19.5,
+        22.142499923706055
+      ]
+    ]
+  },
+  "169": {
+    "sourcePlanM2": 1992.0,
+    "physicalStructuralFloorM2": 1992.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 4590,
+    "bboxMetric": [
+      [
+        -41.505001068115234,
+        0.0,
+        -12.0
+      ],
+      [
+        41.5,
+        18.68000030517578,
+        12.3149995803833
+      ]
+    ]
+  },
+  "170": {
+    "sourcePlanM2": 404.01000000000005,
+    "physicalStructuralFloorM2": 404.01001533508315,
+    "symmetricDifferenceM2": 1.533508310558318e-05,
+    "allFinite": true,
+    "triangles": 1554,
+    "bboxMetric": [
+      [
+        -10.260000228881836,
+        0.0,
+        -10.050000190734863
+      ],
+      [
+        10.050000190734863,
+        12.0,
+        10.207499504089355
+      ]
+    ]
+  },
+  "171": {
+    "sourcePlanM2": 1184.0,
+    "physicalStructuralFloorM2": 1184.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 1142,
+    "bboxMetric": [
+      [
+        -18.5,
+        0.0,
+        -16.0
+      ],
+      [
+        18.5,
+        13.890000343322754,
+        16.157499313354492
+      ]
+    ]
+  },
+  "172": {
+    "sourcePlanM2": 316.03000000000003,
+    "physicalStructuralFloorM2": 316.03000967025764,
+    "symmetricDifferenceM2": 9.670257611560373e-06,
+    "allFinite": true,
+    "triangles": 806,
+    "bboxMetric": [
+      [
+        -11.050000190734863,
+        0.0,
+        -7.150000095367432
+      ],
+      [
+        11.050000190734863,
+        9.079999923706055,
+        7.619999885559082
+      ]
+    ]
+  },
+  "173": {
+    "sourcePlanM2": 357.5,
+    "physicalStructuralFloorM2": 357.5000047683716,
+    "symmetricDifferenceM2": 4.768371564267682e-06,
+    "allFinite": true,
+    "triangles": 1106,
+    "bboxMetric": [
+      [
+        -12.5,
+        0.0,
+        -7.150000095367432
+      ],
+      [
+        12.5,
+        17.229999542236328,
+        7.322499752044678
+      ]
+    ]
+  }
+}

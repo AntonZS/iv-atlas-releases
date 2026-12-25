@@ -1,0 +1,293 @@
+{
+  "baseVersion": "0.7.41",
+  "method": "Metric standalone GLB XZ / F once, then anchor translation (z opposite N), projected indexed triangles full and y<0.5m ground proxy. Source paths are comparison geometry, including 1899 extrapolated beyond control hull.",
+  "objects": {
+    "CT79": {
+      "anchorLegacy": [
+        391.9168,
+        -958.5487
+      ],
+      "modelBoundsMetric": [
+        [
+          -12.157718658447266,
+          0.0,
+          -12.370802879333496
+        ],
+        [
+          12.076757431030273,
+          8.699999809265137,
+          12.365645408630371
+        ]
+      ],
+      "proxyM2": 314.587,
+      "allProjectionM2": 332.182,
+      "groundProjectionM2": 323.226,
+      "projectionIoU": 0.947,
+      "groundIoU": 0.973,
+      "allProjectionAxes": {
+        "1915": {
+          "NIK": {
+            "distanceM": 0.0,
+            "centerCrossM": 17.7,
+            "ribbonOverlapM2": 44.734
+          },
+          "MIH": {
+            "distanceM": 15.999,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920": {
+          "NIK": {
+            "distanceM": 11.232,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 11.921,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1899": {
+          "NIK": {
+            "distanceM": 0.0,
+            "centerCrossM": 17.939,
+            "ribbonOverlapM2": 53.815
+          },
+          "MIH": {
+            "distanceM": 67.298,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "existing": {
+          "S012": {
+            "distanceM": 10.177,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern": {
+          "119505372 улица Поэта Ноздрина": {
+            "distanceM": 8.019,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "1217299415 улица Пушкина": {
+            "distanceM": 14.771,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "groundProjectionAxes": {
+        "1915": {
+          "NIK": {
+            "distanceM": 0.0,
+            "centerCrossM": 17.501,
+            "ribbonOverlapM2": 42.742
+          },
+          "MIH": {
+            "distanceM": 16.139,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920": {
+          "NIK": {
+            "distanceM": 11.372,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 12.061,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1899": {
+          "NIK": {
+            "distanceM": 0.0,
+            "centerCrossM": 17.655,
+            "ribbonOverlapM2": 52.964
+          },
+          "MIH": {
+            "distanceM": 67.434,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "existing": {
+          "S012": {
+            "distanceM": 10.316,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern": {
+          "119505372 улица Поэта Ноздрина": {
+            "distanceM": 8.159,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "1217299415 улица Пушкина": {
+            "distanceM": 14.911,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "conditionalMasses": {
+        "houses:2528": 3.876
+      },
+      "historicGraphicBlocks": {
+        "Q226": 140.933
+      }
+    },
+    "CT80": {
+      "anchorLegacy": [
+        419.0209,
+        -938.4732
+      ],
+      "modelBoundsMetric": [
+        [
+          -11.435721397399902,
+          0.0,
+          -7.585906982421875
+        ],
+        [
+          11.435721397399902,
+          7.699999809265137,
+          7.585843563079834
+        ]
+      ],
+      "proxyM2": 153.01,
+      "allProjectionM2": 163.865,
+      "groundProjectionM2": 158.266,
+      "projectionIoU": 0.934,
+      "groundIoU": 0.967,
+      "allProjectionAxes": {
+        "1915": {
+          "NIK": {
+            "distanceM": 12.573,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 48.981,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920": {
+          "NIK": {
+            "distanceM": 11.814,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 44.436,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1899": {
+          "NIK": {
+            "distanceM": 5.649,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 99.56,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "existing": {
+          "S012": {
+            "distanceM": 43.081,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern": {
+          "119505372 улица Поэта Ноздрина": {
+            "distanceM": 7.151,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "1217299415 улица Пушкина": {
+            "distanceM": 47.324,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "groundProjectionAxes": {
+        "1915": {
+          "NIK": {
+            "distanceM": 12.674,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 49.069,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920": {
+          "NIK": {
+            "distanceM": 11.903,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 44.519,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1899": {
+          "NIK": {
+            "distanceM": 5.738,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "MIH": {
+            "distanceM": 99.649,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "existing": {
+          "S012": {
+            "distanceM": 43.155,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern": {
+          "119505372 улица Поэта Ноздрина": {
+            "distanceM": 7.241,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "1217299415 улица Пушкина": {
+            "distanceM": 47.41,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "conditionalMasses": {
+        "houses:2518": 64.405,
+        "houses:2528": 31.697
+      },
+      "historicGraphicBlocks": {
+        "Q226": 163.865
+      }
+    }
+  }
+}

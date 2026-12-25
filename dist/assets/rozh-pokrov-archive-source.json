@@ -1,0 +1,90 @@
+{
+  "status": "SOURCE_ONLY; no measurement substitution, no live scene",
+  "items": [
+    {
+      "id": "CT208-A",
+      "object": "Магазин М.А. Кошелева, 1915",
+      "source": "https://upload.wikimedia.org/wikivoyage/ru/6/6f/Passport_3700001405.pdf#page=3",
+      "pages": "p3, visually re-read at 2400px",
+      "fund": "ГАИО Ф.2 Оп.1 Д.5212",
+      "leaves": {
+        "37": "прошение М.А. Кошелева",
+        "41": "план и фасад"
+      },
+      "certainty": "High for exact reference, original sheet not viewed",
+      "decision": "Supersedes incorrect reading D5812. Catalogue PDFs unavailable 503. Do not impose proposed vs built geometry until original drawings compared with physical evidence."
+    },
+    {
+      "id": "CT208-B",
+      "object": "Магазин М.А. Кошелева, 1915",
+      "source": "https://elib.ionb.ru/docs/71130e62-ef7c-4035-9add-5b3fdc78f0a1.pdf/info",
+      "pages": "Красный Манчестер, 1925, part 1, printed p234; cited passport p3",
+      "certainty": "Official library catalog indexed, page not read",
+      "decision": "IO CUNB reading advertised free; direct catalog 503. LJ Humus sections 8265037/8266897 public HTML available but embedded original Radikal image resolves HTML, Flickr album direct403. No photo inspected; no claimed dimensions."
+    },
+    {
+      "id": "CT208-C",
+      "object": "First archival repository use",
+      "source": "https://ivarh.ru/v-gaio-otkrylas-istoriko-dokumentalnaya-vystavka-posvyaschennaya-100-letiyu-arhiva-1175",
+      "pages": "paragraph on 1888 plot plan Krasilnikova; GAIO exhibit text",
+      "certainty": "Official historical summary, not primary drawing of shop",
+      "decision": "Former shop housed the earliest archive; archive relocated to Vlasov house summer 1920. If reconstructing 1917 not necessary to depict archive function."
+    },
+    {
+      "id": "CT209-A",
+      "object": "Соединённый банк, 1883/1904/1914",
+      "source": "https://upload.wikimedia.org/wikivoyage/ru/4/44/Passport_3700001406.pdf#page=3",
+      "pages": "p3 visually re-read 2200px; p6 pre-addition postcard",
+      "funds": [
+        {
+          "reference": "ГАИО Ф.2 Оп.1 Д.5009",
+          "description": "Первоначальный проект и поэтажные планы"
+        },
+        {
+          "reference": "ГАИО Ф.2 Оп.1 Д.5231",
+          "description": "Дело о переоценке недвижимых имуществ"
+        }
+      ],
+      "certainty": "High exact files, original sheets not viewed; museum postcard middle inventory digits overwritten, no guess",
+      "decision": "1913 approved asymmetric project not built literally; source drawings are project only until phase checked."
+    },
+    {
+      "id": "CT209-B",
+      "object": "Соединённый банк",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e11/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%91%D0%B0%D0%BD%D0%BA%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9.pdf#page=4",
+      "pages": "p4, p7–8; actual 21p PDF downloaded read",
+      "certainty": "Catalogue of material supplied by client, attachments not included",
+      "decision": "1957 plot measured drawing, 1976 basement/first/second plan, technical passports dated 23.11.1971 and 13.01.2003; exact archive number/holding not stated. Need these before claiming measured dimensions; 1914 as-built central fronton rather than originally proposed side placement."
+    },
+    {
+      "id": "PH1",
+      "object": "Pokrovskaya Gora historic views",
+      "source": "https://ivarh.ru/virtualnye-vystavki/maket-vystavki-%C2%ABdvorec-na-pokrovskoy-gore%C2%BB-1136",
+      "images": [
+        {
+          "url": "https://ivarh.ru/files/file/886-f3ccdd27d2000e3f9255a7e3e2c48800.jpg",
+          "date": "early XX, 1171×771",
+          "note": "Same Pokrovskaya street postcard independently obtained, CT206 roof risalits support."
+        },
+        {
+          "url": "https://ivarh.ru/files/file/85-156005c5baf40ff51a327f1c34f2975b.jpg",
+          "date": "early XX, 1024×753",
+          "note": "Cathedrals, paved/rough foreground, enclosure and one pole, no quantitative geometry."
+        },
+        {
+          "url": "https://ivarh.ru/files/file/127-9679ccb5a92f650b83fcf29e0a6a6775.jpeg",
+          "date": "late 1920s, 1090×808",
+          "note": "Troitsky above grass slope, light lower wall band and top enclosure; late paths not necessarily 1917."
+        },
+        {
+          "url": "https://ivarh.ru/files/file/330-18e2999891374a475d0687ca9f989d83.jpg",
+          "date": "[1932], 809×582",
+          "note": "Earth cut and working area, NOT pristine 1917 slope."
+        }
+      ],
+      "certainty": "Actual 8 source images visually reviewed; qualitative only",
+      "decision": "Archive exhibit confirms hill was excavated and slopes to Uvod/Krutitskaya moderated; 1932 sketches show prospective theatre, no topographic leveling."
+    }
+  ],
+  "hold": "No original measured plans or 1915 relief heights retrieved; no numerical contour/scale adjustment."
+}

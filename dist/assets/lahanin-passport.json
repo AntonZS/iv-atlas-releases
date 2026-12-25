@@ -1,0 +1,545 @@
+{
+  "group": "lahanin108-111",
+  "name": "Усадьба В.С. Лаханина",
+  "modernAddress": "Дзержинского, 8, 8А",
+  "sources": [
+    {
+      "title": "ГИКЭ 03.12.2026 — фото, описание фасадов",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=8"
+    },
+    {
+      "title": "Исторический план 1856",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=15"
+    },
+    {
+      "title": "Векторный план исходных объемов, с.22, координаты с.23",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=22"
+    },
+    {
+      "title": "Обмерные планы магазина",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=40"
+    },
+    {
+      "title": "Обмеры жилого дома",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=46"
+    },
+    {
+      "title": "Схема и размеры жилого дома",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=49"
+    }
+  ],
+  "CT108": {
+    "geometry": {
+      "metrics": "GLB coordinates already metres; do not apply F twice",
+      "anchorLegacy": [
+        -54.1013,
+        1277.9679
+      ],
+      "structuralPlanLegacy": [
+        [
+          -65.435,
+          1276.7084
+        ],
+        [
+          -54.079,
+          1266.6916
+        ],
+        [
+          -42.9184,
+          1279.4006
+        ],
+        [
+          -53.9726,
+          1289.0712
+        ]
+      ],
+      "floorAreaM2": 280.13892467738,
+      "structuralPlanM2": 274.0562939643751,
+      "structuralFloorAreaM2": 274.05524833813365,
+      "floorPlanSymDiffM2": 0.0013855774221945495,
+      "fullProjectionM2": 292.4336446678612,
+      "bboxGLTFMeter": [
+        [
+          -12.030693054199219,
+          0.0,
+          -11.795574188232422
+        ],
+        [
+          11.878397941589355,
+          10.399999618530273,
+          11.975388526916504
+        ]
+      ],
+      "nodesWithGeometry": 334,
+      "vertices": 8240,
+      "triangles": 4158,
+      "allFinite": true,
+      "researchOnly": true
+    },
+    "date": "1913, А.Ф. Снурилов",
+    "measuredFacadeM": 15.7,
+    "registeredFacadeM": 15.797,
+    "sideM": 17.6,
+    "measuredRoomHeightM": [
+      4.31,
+      3.32
+    ],
+    "note": "Историческое ядро без позднего трёхэтажного крыла и дополнительного пролёта. Высоты кровли и аттика оценочны, современный цвет не установлен; проёмы и наружная пластика по фото.",
+    "modernOSMClearanceM": 19.82,
+    "existingS029ClearanceM": 38.43,
+    "conditionalMassOverlapM2": 11.54
+  },
+  "CT109": {
+    "geometry": {
+      "metrics": "GLB coordinates already metres; do not apply F twice",
+      "anchorLegacy": [
+        -72.0727,
+        1296.9656
+      ],
+      "structuralPlanLegacy": [
+        [
+          -82.3851,
+          1291.0856
+        ],
+        [
+          -76.5884,
+          1285.9843
+        ],
+        [
+          -61.7588,
+          1302.8504
+        ],
+        [
+          -67.5587,
+          1307.9421
+        ]
+      ],
+      "floorAreaM2": 194.42496867027546,
+      "structuralPlanM2": 188.64913307964082,
+      "structuralFloorAreaM2": 188.65023679732076,
+      "floorPlanSymDiffM2": 0.0011859686709212724,
+      "fullProjectionM2": 201.98202947595354,
+      "bboxGLTFMeter": [
+        [
+          -10.925065040588379,
+          0.0,
+          -11.618051528930664
+        ],
+        [
+          10.926656723022461,
+          6.019999980926514,
+          11.62289047241211
+        ]
+      ],
+      "nodesWithGeometry": 89,
+      "vertices": 2126,
+      "triangles": 1062,
+      "allFinite": true,
+      "researchOnly": true
+    },
+    "date": "XIX век, перестройка 1913",
+    "measuredCoreM": [
+      8.05,
+      23.42
+    ],
+    "measuredRoomHeightM": 2.8,
+    "measuredBasementHeightM": 2.25,
+    "note": "Исторический прямоугольник без поздней боковой пристройки. Видимая высота цоколя оценочная, подвал не полностью открыт; высота кровли и окраска не установлены.",
+    "modernOSMClearanceM": 19.66,
+    "existingS029ClearanceM": 39.48,
+    "conditionalMassOverlapM2": 0,
+    "experimentalPlacement": {
+      "sceneAsset": "lahanin109-scene.glb",
+      "transform": "standalone metric GLB /F horizontally, parent F once",
+      "technicalSupport": {
+        "prefix": "CT-109",
+        "group": "CT-109",
+        "level": 23.811,
+        "gradeMin": 22.845,
+        "gradeMax": 23.711,
+        "gradeSpan": 0.867,
+        "maxSupport": 2.107,
+        "minClearance": 0.101,
+        "floorArea": 195.83,
+        "layers": [
+          {
+            "localTop": 0.0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    10.379,
+                    -5.955
+                  ],
+                  [
+                    4.575,
+                    -11.05
+                  ],
+                  [
+                    4.517,
+                    -10.984
+                  ],
+                  [
+                    10.321,
+                    -5.889
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    4.51,
+                    -10.984
+                  ],
+                  [
+                    4.444,
+                    -11.042
+                  ],
+                  [
+                    -10.386,
+                    5.818
+                  ],
+                  [
+                    -10.32,
+                    5.876
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -10.312,
+                    5.88
+                  ],
+                  [
+                    -4.516,
+                    10.981
+                  ],
+                  [
+                    10.314,
+                    -5.885
+                  ],
+                  [
+                    4.514,
+                    -10.977
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    10.321,
+                    -5.881
+                  ],
+                  [
+                    -4.511,
+                    10.988
+                  ],
+                  [
+                    -4.445,
+                    11.046
+                  ],
+                  [
+                    10.387,
+                    -5.823
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -4.577,
+                    11.055
+                  ],
+                  [
+                    -4.519,
+                    10.989
+                  ],
+                  [
+                    -10.319,
+                    5.884
+                  ],
+                  [
+                    -10.378,
+                    5.95
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 0.04,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -9.638,
+                    6.601
+                  ],
+                  [
+                    -9.689,
+                    6.659
+                  ],
+                  [
+                    -9.077,
+                    7.197
+                  ],
+                  [
+                    -9.026,
+                    7.139
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -7.222,
+                    8.829
+                  ],
+                  [
+                    -7.172,
+                    8.772
+                  ],
+                  [
+                    -7.783,
+                    8.233
+                  ],
+                  [
+                    -7.834,
+                    8.291
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -5.317,
+                    10.404
+                  ],
+                  [
+                    -5.928,
+                    9.866
+                  ],
+                  [
+                    -5.979,
+                    9.923
+                  ],
+                  [
+                    -5.367,
+                    10.462
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 1.14,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    10.321,
+                    -5.889
+                  ],
+                  [
+                    10.392,
+                    -5.97
+                  ],
+                  [
+                    4.588,
+                    -11.065
+                  ],
+                  [
+                    4.575,
+                    -11.05
+                  ],
+                  [
+                    10.379,
+                    -5.955
+                  ]
+                ],
+                "holes": [
+                  [
+                    [
+                      9.34,
+                      -6.868
+                    ],
+                    [
+                      9.34,
+                      -6.868
+                    ],
+                    [
+                      10.392,
+                      -5.97
+                    ]
+                  ]
+                ]
+              },
+              {
+                "outer": [
+                  [
+                    4.429,
+                    -11.054
+                  ],
+                  [
+                    -10.4,
+                    5.806
+                  ],
+                  [
+                    -10.32,
+                    5.876
+                  ],
+                  [
+                    -10.386,
+                    5.818
+                  ],
+                  [
+                    4.444,
+                    -11.042
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -4.431,
+                    11.059
+                  ],
+                  [
+                    10.402,
+                    -5.811
+                  ],
+                  [
+                    10.321,
+                    -5.881
+                  ],
+                  [
+                    10.387,
+                    -5.823
+                  ],
+                  [
+                    -4.445,
+                    11.046
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -10.39,
+                    5.965
+                  ],
+                  [
+                    -9.651,
+                    6.615
+                  ],
+                  [
+                    -9.638,
+                    6.601
+                  ],
+                  [
+                    -10.378,
+                    5.95
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -5.713,
+                    10.055
+                  ],
+                  [
+                    -9.026,
+                    7.139
+                  ],
+                  [
+                    -9.039,
+                    7.154
+                  ],
+                  [
+                    -7.796,
+                    8.248
+                  ],
+                  [
+                    -7.783,
+                    8.233
+                  ],
+                  [
+                    -7.172,
+                    8.772
+                  ],
+                  [
+                    -7.184,
+                    8.786
+                  ],
+                  [
+                    -5.941,
+                    9.88
+                  ],
+                  [
+                    -5.928,
+                    9.866
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -4.519,
+                    10.989
+                  ],
+                  [
+                    -4.577,
+                    11.055
+                  ],
+                  [
+                    -5.317,
+                    10.404
+                  ],
+                  [
+                    -5.329,
+                    10.419
+                  ],
+                  [
+                    -4.59,
+                    11.069
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ]
+      },
+      "limitations": "Modern DSM only. Floor support main max .965 m; full display support to ornamental bands can reach 2.107 m. Not historic plinth."
+    }
+  },
+  "CT111": {
+    "status": "не смоделирована",
+    "note": "Оригинальная железная ограда упомянута, на векторном плане полоса обозначена схематично. Точные размеры столбов и ворот не установлены."
+  },
+  "registration": {
+    "mapPdfToMSKRmsM": 0.00443,
+    "holdoutOSMCornerM": 0.659,
+    "limitations": "Внутренняя точность чтения современной охранной схемы, не абсолютная точность плана 1915. Ось Сретенской имеет значительное несовпадение с современной Дзержинского. Не перемещаем дома и ось."
+  },
+  "scale": "Горизонталь самостоятельного GLB в метрических единицах; не применять F повторно. Фасадные детали без реконструкции интерьеров. Исследовательские модели, не размещены.",
+  "independentQA": {
+    "report": "lahanin-direct-geo-qa.json",
+    "CT108": "Actual full overlap 14.209 m² with conditional house 1323; no automatic removal. Direct 1915 axis clearance 32.598 m; direct 1920 24.890 m; present OSM 19.539 m. HOLD.",
+    "CT109": "No conflict with existing houses, detailed buildings, water, railway; clearances direct 1915 34.051 m, direct 1920 24.501 m, OSM19.439 m. 1920 graphic frontage approximately 1.063 m from present-derived facade, within tracing precision; only relative support. Optional scene."
+  }
+}

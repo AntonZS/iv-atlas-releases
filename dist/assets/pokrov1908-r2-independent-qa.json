@@ -1,0 +1,91 @@
+{
+  "sha256": "815fde4d67dc9581fd2274e9d38d7ca8a01b80a906dc4acd33d8c4542bb4dacc",
+  "nodes": 671,
+  "allBoundsXYZ": [
+    [
+      -16.928341507911682,
+      0.0,
+      -12.190908625721931
+    ],
+    [
+      32.561251521110535,
+      40.409998655319214,
+      12.383276179432869
+    ]
+  ],
+  "groups": 1,
+  "groundedNodes": 671,
+  "detachedNodes": 0,
+  "detachedComponents": [],
+  "groundedSeparate": [],
+  "PK-01": {
+    "groundM2": 839.353508,
+    "groundBoundsXN": [
+      -16.928341507911682,
+      -12.258275747299194,
+      32.06125295162201,
+      12.065909061210919
+    ],
+    "groundDimsM": [
+      48.98959445953369,
+      24.32418480851011
+    ],
+    "fullM2": 856.076891,
+    "fullBoundsXN": [
+      -16.928341507911682,
+      -12.383276179432869,
+      32.561251521110535,
+      12.190908625721931
+    ],
+    "maxY": 30.009199619293213
+  },
+  "PK-02": {
+    "groundM2": 63.012823,
+    "groundBoundsXN": [
+      -9.4009428024292,
+      -4.71999979019165,
+      0.03905677795410156,
+      4.71999979019165
+    ],
+    "groundDimsM": [
+      9.4399995803833,
+      9.4399995803833
+    ],
+    "fullM2": 64.085373,
+    "fullBoundsXN": [
+      -9.440943241119385,
+      -4.760000228881836,
+      0.07905721664428711,
+      4.760000228881836
+    ],
+    "maxY": 40.409998655319214
+  },
+  "combinedGround": {
+    "areaM2": 895.544704,
+    "boundsXN": [
+      -16.928341507911682,
+      -12.258275747299194,
+      32.06125295162201,
+      12.065909061210919
+    ],
+    "dimsM": [
+      48.98959445953369,
+      24.32418480851011
+    ]
+  },
+  "disclaimer": "Actual conservative AABB contact: positive gaps establish disconnected geometry; AABB connection alone does not prove mesh collision. Open balconies/porches must not be sealed or inferred roof/geometry certifying exact historical detail.",
+  "sourcePlanComparison": {
+    "areaM2": 895.544704,
+    "sourceAreaM2": 910.676139,
+    "overlapM2": 891.343607,
+    "outsideM2": 4.201096,
+    "missingM2": 19.332532,
+    "IoU": 0.974277,
+    "groundAddedM2": 4.486132,
+    "groundRemovedM2": 0.0,
+    "fullAddedM2": 4.511822,
+    "fullRemovedM2": 0.161616,
+    "additionOutsideSourceM2": 2e-06,
+    "caveat": "Inherited trace outer envelope, not historical surveyed floor; separate inner connector within original envelope. AABB broad phase."
+  }
+}

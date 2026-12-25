@@ -1,0 +1,24 @@
+{
+  "id": "CT119",
+  "baseVersion": "0.7.45",
+  "anchorLegacy": [
+    -864.70245,
+    984.54202
+  ],
+  "actualFullM2": 2040.7194,
+  "actualGroundM2": 1991.7557,
+  "bodyFootprintM2": 1989.318,
+  "osmProxyM2": 1989.3205,
+  "groundIoU": 0.9988,
+  "fullIoU": 0.9748,
+  "fullOutside2024LegalApproxM2": 0.0,
+  "fullInsideCurrentGraphicBlocksM2": 0.0,
+  "exactTIN": {
+    "min": 19.6008,
+    "max": 27.23891,
+    "span": 7.63811,
+    "technicalLevel": 27.33891,
+    "support": 7.73811
+  },
+  "warning": "HOLD; model metric XZ/F exactly once, no historic height/grade inference from contemporary DSM. Large support likely from modern surface or building and not historic terrain. Official current protection polygon projected with approximate datum."
+}

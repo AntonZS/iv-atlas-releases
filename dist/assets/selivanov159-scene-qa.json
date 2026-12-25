@@ -1,0 +1,83 @@
+{
+  "version": "0.7.57",
+  "anchorLegacy": [
+    326.752818,
+    -1529.894676
+  ],
+  "F": 1.043231746605853,
+  "wrapperScale": [
+    0.9585597862157597,
+    1,
+    0.9585597862157597
+  ],
+  "expectedScale": [
+    0.9585597862157597,
+    1,
+    0.9585597862157597
+  ],
+  "sceneFullM2": 260.636613,
+  "standaloneFullM2": 260.636613,
+  "sceneGroundM2": 251.709907,
+  "standaloneGroundM2": 251.709907,
+  "fullSymDifferenceM2": 0.0,
+  "groundSymDifferenceM2": 0.0,
+  "YBoundsM": [
+    0.0,
+    8.5
+  ],
+  "standaloneSHA256": "197df4d1e4ab508f29e88c4bbac7efbc14fcf9f3b30f59cfd436d4090a5b4967",
+  "sceneSHA256": "1c563ddad30be690b62068577321a295fe96ef3203310a0ed42ee71028d21a0b",
+  "previousFoundationLayoutChangedTopKeys": [
+    "layouts"
+  ],
+  "newFoundationLayoutTopKeys": [],
+  "priorFoundationLayoutEntriesChanged": [],
+  "newFoundationLayoutEntries": [
+    "selivanov159-scene"
+  ],
+  "newFoundationActualEntry": {
+    "units": [
+      {
+        "prefix": "CT-159",
+        "group": "CT-159",
+        "level": 20.173,
+        "gradeMin": 19.628,
+        "gradeMax": 20.073,
+        "gradeSpan": 0.445,
+        "maxSupport": 0.545,
+        "minClearance": 0.1,
+        "floorArea": 251.71,
+        "layers": [
+          {
+            "localTop": 0.0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -11.49,
+                    0.066
+                  ],
+                  [
+                    -5.461,
+                    10.094
+                  ],
+                  [
+                    11.491,
+                    -0.064
+                  ],
+                  [
+                    5.457,
+                    -10.095
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "drape": {},
+    "notes": "Technical terrain interface. No historic elevation source; no claim of historic plinth height."
+  }
+}

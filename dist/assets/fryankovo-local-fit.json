@@ -1,0 +1,540 @@
+{
+  "scope": "Comparative local GIS research only; candidate name/axis correspondence from a 1915 direct trace, grouped published nomenclature and spatial order. Current roads are not assumed unchanged. No placement or map warp approved.",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "sourceNames": "https://www.ivanovonews.ru/news/1287760/",
+  "sourceNameNikolskaya": "https://history.pravorg.ru/2016/07/22/igumen-vitalij-utkin-zagadka-feodorovskoj-ikony/",
+  "osmSource": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.981,57.016,41.006,57.030",
+    "sha256": "ebdea54836803931633a23cb4ececc42d57b0fad8adc44bc2a5dbbce2b4cf636",
+    "license": "ODbL 1.0; OpenStreetMap contributors"
+  },
+  "candidates": [
+    {
+      "id": "F001",
+      "historical": "Яковлевская",
+      "currentCandidate": "4-я Завокзальная улица",
+      "meanNearestDistanceM": 6.523656023008743,
+      "nextCandidate": "5-я Завокзальная улица",
+      "nextDistanceM": 82.7759590459403
+    },
+    {
+      "id": "F002",
+      "historical": "Сергиевская",
+      "currentCandidate": "5-я Завокзальная улица",
+      "meanNearestDistanceM": 7.233348347413072,
+      "nextCandidate": "улица Носова",
+      "nextDistanceM": 87.49342422289699
+    },
+    {
+      "id": "F003",
+      "historical": "Владимирская",
+      "currentCandidate": "улица Носова",
+      "meanNearestDistanceM": 9.293335269336906,
+      "nextCandidate": "7-я Завокзальная улица",
+      "nextDistanceM": 97.0006603811331
+    },
+    {
+      "id": "F004",
+      "historical": "Никольская (Фряньково)",
+      "currentCandidate": "7-я Завокзальная улица",
+      "meanNearestDistanceM": 13.243692859753196,
+      "nextCandidate": "8-я Завокзальная улица",
+      "nextDistanceM": 100.24772940452984
+    },
+    {
+      "id": "F005",
+      "historical": "Михайловская",
+      "currentCandidate": "8-я Завокзальная улица",
+      "meanNearestDistanceM": 15.123038979637174,
+      "nextCandidate": "7-я Завокзальная улица",
+      "nextDistanceM": 121.1204172885262
+    },
+    {
+      "id": "F006",
+      "historical": "Пушкинская",
+      "currentCandidate": "9-я Завокзальная улица",
+      "meanNearestDistanceM": 19.380362259131104,
+      "nextCandidate": "8-я Завокзальная улица",
+      "nextDistanceM": 89.88946362204453
+    },
+    {
+      "id": "F007",
+      "historical": "Петропавловская",
+      "currentCandidate": "10-я Завокзальная улица",
+      "meanNearestDistanceM": 28.956823798212152,
+      "nextCandidate": "11-я Завокзальная улица",
+      "nextDistanceM": 91.49481686039138
+    },
+    {
+      "id": "F008",
+      "historical": "Большая Афанасовская",
+      "currentCandidate": "11-я Завокзальная улица",
+      "meanNearestDistanceM": 27.73682507355566,
+      "nextCandidate": "10-я Завокзальная улица",
+      "nextDistanceM": 133.1413975820144
+    }
+  ],
+  "controls": [
+    {
+      "ids": [
+        "F010",
+        "F002"
+      ],
+      "historic": [
+        1204.107,
+        1461.136
+      ],
+      "modern": [
+        1220.9325174999517,
+        1425.3317804914373
+      ],
+      "heldout": false
+    },
+    {
+      "ids": [
+        "F010",
+        "F005"
+      ],
+      "historic": [
+        1440.473,
+        1662.6
+      ],
+      "modern": [
+        1465.7721962669077,
+        1617.6985600245885
+      ],
+      "heldout": false
+    },
+    {
+      "ids": [
+        "F011",
+        "F002"
+      ],
+      "historic": [
+        1328.201,
+        1319.696
+      ],
+      "modern": [
+        1335.2004977030927,
+        1283.8836982844155
+      ],
+      "heldout": false
+    },
+    {
+      "ids": [
+        "F011",
+        "F003"
+      ],
+      "historic": [
+        1398.213,
+        1385.588
+      ],
+      "modern": [
+        1412.265258346039,
+        1346.5587801712495
+      ],
+      "heldout": false
+    },
+    {
+      "ids": [
+        "F011",
+        "F005"
+      ],
+      "historic": [
+        1550.822,
+        1518.099
+      ],
+      "modern": [
+        1570.2884866890447,
+        1483.6072681547187
+      ],
+      "heldout": false
+    },
+    {
+      "ids": [
+        "F011",
+        "F006"
+      ],
+      "historic": [
+        1615.0239119016453,
+        1568.3376630526275
+      ],
+      "modern": [
+        1626.847709747447,
+        1524.98882639098
+      ],
+      "heldout": false
+    }
+  ],
+  "heldout": [
+    {
+      "ids": [
+        "F010",
+        "F004"
+      ],
+      "historic": [
+        1358.807,
+        1596.682
+      ],
+      "modern": [
+        1382.3069281563276,
+        1554.0602356912136
+      ],
+      "heldout": true
+    },
+    {
+      "ids": [
+        "F011",
+        "F004"
+      ],
+      "historic": [
+        1469.398,
+        1447.986
+      ],
+      "modern": [
+        1480.9050858231917,
+        1429.2228410782207
+      ],
+      "heldout": true
+    }
+  ],
+  "ambiguousOrMissing": [
+    {
+      "oldIDs": [
+        "F010",
+        "F003"
+      ],
+      "historic": "POINT (1292.315 1520.309)",
+      "modern": "MULTIPOINT ((1300.744803596926 1488.343558684945), (1306.2558529243165 1492.786560728563))",
+      "reason": "Not a unique observed pair; do not snap or choose arbitrarily."
+    },
+    {
+      "oldIDs": [
+        "F010",
+        "F006"
+      ],
+      "historic": "LINESTRING EMPTY",
+      "modern": "POINT (1518.8777468964058 1664.752316507755)",
+      "reason": "Not a unique observed pair; do not snap or choose arbitrarily."
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "A": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0
+      ],
+      "trainRMSM": 44.38546767128865,
+      "trainErrorsM": [
+        41.27086198650069,
+        53.76631255928222,
+        38.06743812427301,
+        43.27520905396072,
+        41.31808422622268,
+        46.87494404186797
+      ],
+      "heldRMSM": 39.40413893607464,
+      "heldErrorsM": [
+        50.77508063020095,
+        22.962219352308676
+      ],
+      "looRMSM": 44.38546767128865,
+      "looErrorsM": [
+        41.27086198650069,
+        53.76631255928222,
+        38.06743812427301,
+        43.27520905396072,
+        41.31808422622267,
+        46.87494404186797
+      ],
+      "school": {
+        "overlapM2": 558.974,
+        "outsideM2": 175.763,
+        "directRoads": {
+          "F004": {
+            "distanceM": 12.547,
+            "crossM": 0.0
+          },
+          "F011": {
+            "distanceM": 34.955,
+            "crossM": 0.0
+          }
+        },
+        "plot": [
+          [
+            1591.578,
+            1328.453
+          ],
+          [
+            1500.18,
+            1441.995
+          ],
+          [
+            1563.703,
+            1491.322
+          ],
+          [
+            1653.468,
+            1378.009
+          ],
+          [
+            1591.578,
+            1328.453
+          ]
+        ]
+      },
+      "scaleSingularValues": [
+        1.0,
+        1.0
+      ]
+    },
+    "translation": {
+      "A": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        15.744459058472936,
+        -38.89795825587297
+      ],
+      "trainRMSM": 7.320005185132528,
+      "trainErrorsM": [
+        3.4188579030740005,
+        11.772110848248552,
+        9.674287157439423,
+        1.7706605133969466,
+        6.0172247802369085,
+        6.187859691617305
+      ],
+      "heldRMSM": 16.45166059511742,
+      "heldErrorsM": [
+        8.975069652971204,
+        21.465376712235773
+      ],
+      "looRMSM": 8.784006222159057,
+      "looErrorsM": [
+        4.102629483688801,
+        14.126533017898309,
+        11.609144588927293,
+        2.1247926160761903,
+        7.22066973628443,
+        7.425431629940766
+      ],
+      "school": {
+        "overlapM2": 0.0,
+        "outsideM2": 734.737,
+        "directRoads": {
+          "F004": {
+            "distanceM": 26.5,
+            "crossM": 0.0
+          },
+          "F011": {
+            "distanceM": 0.0,
+            "crossM": 26.756
+          }
+        },
+        "plot": [
+          [
+            1607.322,
+            1289.555
+          ],
+          [
+            1515.924,
+            1403.097
+          ],
+          [
+            1579.447,
+            1452.424
+          ],
+          [
+            1669.212,
+            1339.111
+          ],
+          [
+            1607.322,
+            1289.555
+          ]
+        ]
+      },
+      "scaleSingularValues": [
+        1.0,
+        1.0
+      ]
+    },
+    "similarity": {
+      "A": [
+        [
+          0.9928976860909821,
+          -0.023590788296195084
+        ],
+        [
+          0.02359078829619502,
+          0.9928976860909821
+        ]
+      ],
+      "translation": [
+        -9.204096584296394,
+        5.2205675680315835
+      ],
+      "trainRMSM": 5.730756127218569,
+      "trainErrorsM": [
+        2.341339694473736,
+        7.313495732546437,
+        5.743485322704064,
+        1.5743643806424112,
+        8.949182530609155,
+        4.746176200028091
+      ],
+      "heldRMSM": 16.334724505554075,
+      "heldErrorsM": [
+        6.740703239380214,
+        22.095460375002524
+      ],
+      "looRMSM": 8.467817582018617,
+      "looErrorsM": [
+        4.063512779050049,
+        10.981940969767235,
+        8.985792401651386,
+        2.0269949375545426,
+        12.079737030956522,
+        7.895265907212797
+      ],
+      "school": {
+        "overlapM2": 0.0,
+        "outsideM2": 734.737,
+        "directRoads": {
+          "F004": {
+            "distanceM": 28.526,
+            "crossM": 0.0
+          },
+          "F011": {
+            "distanceM": 0.0,
+            "crossM": 26.733
+          }
+        },
+        "plot": [
+          [
+            1602.409,
+            1286.692
+          ],
+          [
+            1514.339,
+            1401.584
+          ],
+          [
+            1578.574,
+            1449.062
+          ],
+          [
+            1665.029,
+            1334.436
+          ],
+          [
+            1602.409,
+            1286.692
+          ]
+        ]
+      },
+      "scaleSingularValues": [
+        0.9931778996419838,
+        0.9931778996419837
+      ]
+    },
+    "affine": {
+      "A": [
+        [
+          0.9838738780093956,
+          -0.0028814925804841306
+        ],
+        [
+          0.04956892691430325,
+          0.9776666627682858
+        ]
+      ],
+      "translation": [
+        -34.966123925678126,
+        -1.6128347396039746
+      ],
+      "trainRMSM": 4.376566828365124,
+      "trainErrorsM": [
+        2.3633377910831377,
+        2.37781864734118,
+        2.3176498810323567,
+        3.942821981512302,
+        7.208648629736483,
+        5.550195939651411
+      ],
+      "heldRMSM": 14.443656003670347,
+      "heldErrorsM": [
+        1.9728768565878994,
+        20.330916221692142
+      ],
+      "looRMSM": 8.129004124586151,
+      "looErrorsM": [
+        7.287289665847384,
+        7.116172185059127,
+        4.871129179966667,
+        5.734078326875697,
+        10.638243947541081,
+        11.088731355290106
+      ],
+      "school": {
+        "overlapM2": 0.0,
+        "outsideM2": 734.737,
+        "directRoads": {
+          "F004": {
+            "distanceM": 28.736,
+            "crossM": 0.0
+          },
+          "F011": {
+            "distanceM": 0.0,
+            "crossM": 26.731
+          }
+        },
+        "plot": [
+          [
+            1596.796,
+            1292.585
+          ],
+          [
+            1512.5,
+            1403.855
+          ],
+          [
+            1577.444,
+            1451.897
+          ],
+          [
+            1660.144,
+            1340.856
+          ],
+          [
+            1596.796,
+            1292.585
+          ]
+        ]
+      },
+      "scaleSingularValues": [
+        1.0046699606785485,
+        0.9575717012019596
+      ]
+    }
+  },
+  "decision": "HOLD. Affine lowers street residuals, but one held-out intersection still deviates >20m; all fitted transforms move the source graphic parcel completely away from independently verified modern school gross rectangle and create crossing of F011. Do not transform the local plan or move historic school. The data may reflect real changes and source graph schematic, not only registration error. Need independent historical corner anchors / parcel plan and reliable modern monument footprint."
+}

@@ -1,0 +1,209 @@
+{
+  "status": "Evidence and data only, no completed GLB. Preserve source after cloud reset; do not automatically add to scene.",
+  "id": "CT-97",
+  "name": "Дом Ивана Поликарповича Головина",
+  "address": "Садовая, 46/37 (угол Бубнова)",
+  "date": "23 августа 1910; 1909 проект отличается от реализации",
+  "originalUse": "Кондитерская оптовая торговля; мастерская и склады внизу, жильё на втором этаже.",
+  "officialOrder": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ac6/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2021.02.2023%20%E2%84%96%2029-%D0%BE%20h%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80a.pdf",
+  "heritageExpert": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e55/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BE%D1%82%2024.12.2022.pdf",
+  "coordinateWarning": "GIKЭ proposal table 2022 wrong by ~850 m; use adopted order 21 Feb 2023 №29-o plus fixed-scale legal map p3/p4 registration.",
+  "outlineLegacy": [
+    [
+      779.2664,
+      -1180.7604
+    ],
+    [
+      782.4099,
+      -1185.3358
+    ],
+    [
+      782.8702,
+      -1184.8561
+    ],
+    [
+      786.2358,
+      -1189.3834
+    ],
+    [
+      786.5258,
+      -1189.702
+    ],
+    [
+      791.5001,
+      -1195.8958
+    ],
+    [
+      791.2594,
+      -1199.0411
+    ],
+    [
+      779.4285,
+      -1208.9542
+    ],
+    [
+      775.0281,
+      -1203.7186
+    ],
+    [
+      783.5726,
+      -1196.827
+    ],
+    [
+      773.3805,
+      -1186.8586
+    ]
+  ],
+  "anchorLegacy": [
+    782.8616,
+    -1192.8484
+  ],
+  "localGLB_XZ": [
+    [
+      -3.5952,
+      -12.0881
+    ],
+    [
+      -0.4517,
+      -7.5127
+    ],
+    [
+      0.0087,
+      -7.9923
+    ],
+    [
+      3.3742,
+      -3.465
+    ],
+    [
+      3.6642,
+      -3.1464
+    ],
+    [
+      8.6385,
+      3.0473
+    ],
+    [
+      8.3978,
+      6.1926
+    ],
+    [
+      -3.4331,
+      16.1058
+    ],
+    [
+      -7.8335,
+      10.8701
+    ],
+    [
+      0.7111,
+      3.9785
+    ],
+    [
+      -9.481,
+      -5.9899
+    ]
+  ],
+  "legalEN": [
+    [
+      2216302.74,
+      305027.99
+    ],
+    [
+      2216307.17,
+      305024.26
+    ],
+    [
+      2216307.5,
+      305024.87
+    ],
+    [
+      2216312.14,
+      305021.25
+    ],
+    [
+      2216312.52,
+      305021.01
+    ],
+    [
+      2216319.24,
+      305016.16
+    ],
+    [
+      2216319.87,
+      305012.93
+    ],
+    [
+      2216310.72,
+      304999.68
+    ],
+    [
+      2216304.842835,
+      305003.725489
+    ],
+    [
+      2216311.525434,
+      305013.025514
+    ],
+    [
+      2216298.511271,
+      305020.225018
+    ]
+  ],
+  "utmRowRotation": [
+    [
+      0.99573382,
+      0.09227219
+    ],
+    [
+      -0.09227219,
+      0.99573382
+    ]
+  ],
+  "utmTranslation": [
+    -1557581.90973908,
+    5810549.5069993
+  ],
+  "fixedScaleRMSM": 0.6,
+  "osmWay": "588712959",
+  "footprintM2": 246.77,
+  "dsmAbsRangeM": [
+    127.083,
+    127.549
+  ],
+  "axisS014ClearanceM": 1.589,
+  "oneConditionalCollisionM2": 16.21,
+  "candidateHouseExact": {
+    "c": [
+      772.88,
+      -1201.38
+    ],
+    "a": 1.2341,
+    "w": 18.86,
+    "d": 12.86,
+    "h": 7.74,
+    "roof": 1.87,
+    "style": "city",
+    "block": "Q285",
+    "color": 0
+  },
+  "modelLimitations": "L-shaped shell 22m by ~17m; h~7.38m confirmed official description, low historic roof and chamfered corner attic estimate +1.6–2m. Unplastered brick. Exclude later stairs, modern raised roof/attic windows, Soviet wing and unrealized extension 1912. Current GIKЭ pp45–46 actual facade: along Bubnova from corner broad 1-axis risalit, four narrow axes, far broad risalit, six axes; Sadovaya broad corner axis, two narrow axes, middle broad risalit with two-tier/triple upper and arch drive below, two narrow axes. Corner entrance paired tall upper window, small segmental pair, trapezoid attic 3 slit decor. 1909 plan did not match as built. No exact deletion candidate (6.1% overlap).",
+  "modelStatus": "research_not_placed",
+  "GLB_QA": {
+    "triangles": 3492,
+    "vertices": 6030,
+    "bboxLocalM": [
+      [
+        -9.6256,
+        0,
+        -12.2281
+      ],
+      [
+        8.8304,
+        9.35,
+        16.2589
+      ]
+    ],
+    "note": "Finite GLTFLoader geometry; corner attic and facade openings are interpretive, no interior."
+  }
+}

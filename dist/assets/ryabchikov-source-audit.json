@@ -1,0 +1,165 @@
+{
+  "status": "REVIEW/HOLD; independent source audit only, no change to production geometry",
+  "source": {
+    "title": "N.V. Savelyeva, historical-architectural analysis of Ryabchikov industrial estate, 2021",
+    "doi": "10.34031/2071-7318-2021-6-11-89-96",
+    "pdf": "https://naukaru.ru/ru/nauka/publications/article/6a9c14ac32807fdbab86114a/istoriko-arhitekturnyy-analiz-kompleksa-dorevolyucionnoy-promyshlennoy-usad-by-ryabchikovyh-v-g-ivanovo/pdf",
+    "sourceType": "independent historical/architectural research including field observations, archival comparisons and author-drawn plans; not original construction survey",
+    "archiveRefs": [
+      {
+        "ref": "GAIO F.1157 op.2 d.7427",
+        "evidence": "Fig.1a p91 published late 19th-century fragment of quarter 49; visual identification and plan structure; no reliably legible metric scale in figure, not 1900 plan."
+      },
+      {
+        "ref": "GAIO F.1157 op.2 d.7408 l.1",
+        "evidence": "Late 19th-century blocks 49–50, listed bibliography."
+      },
+      {
+        "ref": "GAIO F.2 op.1 d.3590 ll.2–3",
+        "evidence": "1900 general plan of A.A. Ryabchikov estate at 1st Ilyinskaya, referenced by Savelyeva; binary/plan not publicly retrieved/inspected, no metric georeference possible."
+      },
+      {
+        "ref": "GAIO F.2 op.1 d.1928 ll.14–15",
+        "evidence": "1885 building extension and second-storey project; bibliographic lead only."
+      },
+      {
+        "ref": "GAIO F.2 op.1 d.1940 l.22; d.2029 l.7",
+        "evidence": "1885 estate plan, 1886 estate plot; bibliography only."
+      }
+    ]
+  },
+  "modelComparison": {
+    "release": "0.7.36",
+    "package": "ivanovo-city-0.7.36.tar.gz",
+    "anchors": "dist/assets/ryabchikov07-anchors.json",
+    "model": "dist/assets/ryabchikov07.glb",
+    "publicCard": "https://ivanovo-voznesensk-1917-1920.anton-finishing.chatgpt.site/assets/ryabchikov07.html",
+    "modelSource": "https://nasledie.ivanovoobl.ru/upload/medialibrary/08e/go73bo2h102pmcrmbvlabhonujvxhrr3/%D0%A0%D0%AF%D0%91%D0%A7%D0%98%D0%9A%D0%9E%D0%92%20_merged_2_merged_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf",
+    "currentFitRmsM": 0.23821935664888502,
+    "method": "Calculate closed legacy polygon perimeter edge Euclidean lengths and compare source rounded body width/depth and inferred rectangular area. Working frame not equal to actual edge lengths. GLB nodes verified containing material groups for CT31–33, not independent footprint measurements; values are anchor polygons."
+  },
+  "objects": {
+    "CT-31": {
+      "sourceDimensionsM": [
+        15,
+        20
+      ],
+      "sourcePages": "printed 91 (PDF page 3), fig.1b #1; printed 92 fig.2a",
+      "identity": "main house facing Bagaeva; seven window axes; brick lower floor and timber upper floor; three-slope roof",
+      "uncertainty": "Dimensions rounded, not labelled surveyed values. Actual traced area near source rectangular area, but shape/edges differ from source. No geometry change proposed.",
+      "sourceRectangularAreaM2": 300,
+      "modelAnchorAreaM2": 298.13,
+      "modelAnchorEdgeLengthsM": [
+        16.71,
+        17.68,
+        15.67,
+        16.36
+      ],
+      "modelAnchorWorkingFrameM": [
+        19.94,
+        17.36
+      ],
+      "modelAnchorAreaRelativeDifferencePct": -0.62,
+      "modelOutlineLegacy": [
+        [
+          -477.38178161199386,
+          -1118.0816003957882
+        ],
+        [
+          -461.77074921132714,
+          -1112.120405669305
+        ],
+        [
+          -455.14155572813536,
+          -1128.5109352695188
+        ],
+        [
+          -470.21631848790287,
+          -1132.7941023068577
+        ]
+      ]
+    },
+    "CT-32": {
+      "sourceDimensionsM": [
+        6,
+        30
+      ],
+      "sourcePages": "printed 93 (PDF page 5), Fig.1b #5, Fig.2c",
+      "identity": "opposite #4, along boundary with adjacent holding; production+residence; early 6 by 19.5 m 6-axis phase before 1885; later 2-storey dwelling addition in late 19th century per archive",
+      "uncertainty": "Rounded dimensions. Article dates addition broadly late 19th century; current site says 1901. Do not resolve without original documents.",
+      "sourceRectangularAreaM2": 180,
+      "modelAnchorAreaM2": 198.68,
+      "modelAnchorEdgeLengthsM": [
+        28.02,
+        6.52,
+        29.35,
+        6.3
+      ],
+      "modelAnchorWorkingFrameM": [
+        30.62,
+        6.79
+      ],
+      "modelAnchorAreaRelativeDifferencePct": 10.38,
+      "modelOutlineLegacy": [
+        [
+          -442.7087431709382,
+          -1099.0219330589375
+        ],
+        [
+          -415.7237125873701,
+          -1091.4663551522106
+        ],
+        [
+          -413.6909118458333,
+          -1097.6578304459276
+        ],
+        [
+          -442.03606767400004,
+          -1105.2852548592493
+        ]
+      ]
+    },
+    "CT-33": {
+      "sourceDimensionsM": [
+        6.5,
+        17.5
+      ],
+      "sourcePages": "printed 93 (PDF page 5), Fig.1b #4 (printed 91/PDF3), Fig.2b (printed 92/PDF4)",
+      "identity": "two-storey rectangular brick production body beside the former shop/services link to main residence; narrow end abuts modern office; long ten-axis facade on yard from Krasnoy Armii (historical Rozhdestvenskaya); opposite long facade on manufacturing yard; narrow blind end to lane. This identifies same south factory CT-33 in published site card.",
+      "historicalAnnex": "Separate one-storey masonry dwelling attached at courtyard side, built 1900, visible as small lateral attachment by #4 in Fig1b; therefore compare 6.5×17.5 only to 2-storey body, not combined annex footprint. Current review does not establish exact extent, materials/height of annex beyond one-storey masonry residential.",
+      "uncertainty": "Source dimensions approximate and method not stated, figure 1b author-drawn modern plan with scale not historical survey. Existing official protected shape has metric tracing but not historic as-built body and may simplify phase boundary; hold, verify original 1900 site plan or further graphic. No model correction authorised by evidence alone.",
+      "sourceRectangularAreaM2": 113.75,
+      "modelAnchorAreaM2": 177.64,
+      "modelAnchorEdgeLengthsM": [
+        19.62,
+        8.43,
+        19.66,
+        8.21
+      ],
+      "modelAnchorWorkingFrameM": [
+        20.81,
+        8.79
+      ],
+      "modelAnchorAreaRelativeDifferencePct": 56.17,
+      "modelOutlineLegacy": [
+        [
+          -433.2240006030148,
+          -1113.7993885477904
+        ],
+        [
+          -414.48626829325406,
+          -1107.9917228075994
+        ],
+        [
+          -411.67836373393027,
+          -1115.9419272556788
+        ],
+        [
+          -430.5190779941839,
+          -1121.5488203480663
+        ]
+      ]
+    }
+  },
+  "next": "Prioritize CT33 actual historical phase extents, seek original 1900 plan, identify 1900 one-storey wing separately, georeference via historical parcel edges and independent controls; no force-fitting from area ratio."
+}

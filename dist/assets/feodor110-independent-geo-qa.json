@@ -1,0 +1,206 @@
+{
+  "baseVersion": "0.7.41",
+  "id": "CT-110",
+  "status": "research optional pose candidate only; source gate symbol and exact building base distinguished",
+  "anchorLegacy": [
+    22.843593581237688,
+    -1146.1058864372783
+  ],
+  "angleDeg": 25.508486497883307,
+  "horizontalMetricFootprintFullM2": 28.399,
+  "horizontalGroundProxyM2": 23.46,
+  "glbBoundsMetric": [
+    [
+      -2.7149999141693115,
+      0.0,
+      -2.615000009536743
+    ],
+    [
+      2.7149999141693115,
+      10.550000190734863,
+      2.615000009536743
+    ]
+  ],
+  "experimentalPassportBodyAreaM2": 23.416,
+  "groundIoUWithExperimentalBody": 0.998,
+  "graphicGlyphAreaM2": 304.024,
+  "actualFullOutsideGraphicGlyphM2": 0.0,
+  "actualGroundOutsideGraphicGlyphM2": 0.0,
+  "graphFenceRawSegments1915": {
+    "outerEastNorth": [
+      [
+        4401,
+        5088
+      ],
+      [
+        4363,
+        5103
+      ]
+    ],
+    "outerEastSouth": [
+      [
+        4342,
+        5119
+      ],
+      [
+        4302.5,
+        5135
+      ]
+    ],
+    "innerEdge": [
+      [
+        4382,
+        5079
+      ],
+      [
+        4324,
+        5101
+      ]
+    ],
+    "outerVirtualClosed": [
+      [
+        4401,
+        5088
+      ],
+      [
+        4302.5,
+        5135
+      ]
+    ]
+  },
+  "graphFenceMetricDiagnostics": {
+    "outerEastNorth": {
+      "distanceM": 7.662,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "outerEastSouth": {
+      "distanceM": 6.574,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "innerEdge": {
+      "distanceM": 8.747,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "outerVirtualClosed": {
+      "distanceM": 0.181,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 6.9
+    }
+  },
+  "georgActualProjectionComponents": {
+    "GP-01": {
+      "distanceM": 31.575,
+      "overlapM2": 0.0
+    },
+    "GP-02": {
+      "distanceM": 47.876,
+      "overlapM2": 0.0
+    },
+    "GP-03": {
+      "distanceM": 85.981,
+      "overlapM2": 0.0
+    },
+    "GP-04": {
+      "distanceM": 71.096,
+      "overlapM2": 0.0
+    },
+    "GP-05": {
+      "distanceM": 95.656,
+      "overlapM2": 0.0
+    },
+    "GP-06-R01": {
+      "distanceM": 106.863,
+      "overlapM2": 0.0
+    },
+    "GP-06-R02": {
+      "distanceM": 113.364,
+      "overlapM2": 0.0
+    },
+    "GP-06-R03": {
+      "distanceM": 149.583,
+      "overlapM2": 0.0
+    }
+  },
+  "allPublishedFoundationOverlap": {},
+  "syntheticConflicts": {},
+  "nearestPublishedAxes": {
+    "S015 Федоровская": {
+      "distanceM": 62.504,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S016 Часовенная": {
+      "distanceM": 97.835,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S013 Московская": {
+      "distanceM": 157.705,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S009 Шереметевская": {
+      "distanceM": 158.687,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "nearestModernOSM": {
+    "119505368 площадь Революции": {
+      "distanceM": 10.885,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "688503397 площадь Революции": {
+      "distanceM": 51.002,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "556828702 площадь Революции": {
+      "distanceM": 51.932,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "88106605 Красногвардейская улица": {
+      "distanceM": 71.144,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "local1899LOO": [
+    {
+      "omitted": 1,
+      "holdoutErrorM": 7.591,
+      "glyphDistanceTo1915M": 6.111
+    },
+    {
+      "omitted": 2,
+      "holdoutErrorM": 9.009,
+      "glyphDistanceTo1915M": 1.738
+    },
+    {
+      "omitted": 3,
+      "holdoutErrorM": 10.196,
+      "glyphDistanceTo1915M": 2.701
+    },
+    {
+      "omitted": 4,
+      "holdoutErrorM": 8.417,
+      "glyphDistanceTo1915M": 2.208
+    }
+  ],
+  "local1899LOORmsM": 8.854,
+  "warning": "Projected actual standalone metric glTF XZ/F, +X façade normal rotated in legacy plane. Historical fence and glyph are graphic, not legal survey. Existing georg GLB nodes do not include separately named fence/gate. Outer virtual line is diagnostic only; visible east boundary has opening at glyph. No reconstruction of missing gates/fence. Optional pose only if terrain support and full scene QA pass; no moving source objects.",
+  "exactTerrainGroundProjection": {
+    "gradeMin": 17.3461,
+    "gradeMax": 17.59527,
+    "gradeSpan": 0.24917,
+    "suggestedTechnicalLevel": 17.69527,
+    "maxSupportAtPointM": 0.34917,
+    "samples": 24,
+    "warning": "Piecewise-linear modern DSM; not historic elevation. For metric standalone asset converted to local scene coordinates, ensure viewer vertical transform and technical level follow existing foundation system."
+  }
+}

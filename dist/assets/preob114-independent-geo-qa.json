@@ -1,0 +1,247 @@
+{
+  "id": "CT-114",
+  "baseVersion": "0.7.42",
+  "anchorLegacy": [
+    1099.0602298951749,
+    -1382.5920133188783
+  ],
+  "fullProjectionM2": 272.596,
+  "groundProjectionM2": 262.498,
+  "groundIoU": 0.9991,
+  "fullIoU": 0.963,
+  "historicRaw1915Approach": [
+    [
+      3820,
+      6582
+    ],
+    [
+      3870,
+      6599
+    ],
+    [
+      3920,
+      6622
+    ],
+    [
+      3960,
+      6640
+    ],
+    [
+      3980,
+      6646
+    ]
+  ],
+  "historicRaw1920Approach": [
+    [
+      3301,
+      3454
+    ],
+    [
+      3313,
+      3437
+    ],
+    [
+      3327,
+      3422
+    ],
+    [
+      3340,
+      3410
+    ],
+    [
+      3355,
+      3399
+    ]
+  ],
+  "historicLegacyApproach": {
+    "1915-Garelinsky-approach": [
+      [
+        1068.5853001080084,
+        -1522.1188474000926
+      ],
+      [
+        1080.6460931954948,
+        -1486.6459265545438
+      ],
+      [
+        1096.9636367844466,
+        -1451.1730057089953
+      ],
+      [
+        1109.7338882888441,
+        -1422.7946690325566
+      ],
+      [
+        1113.9906387903106,
+        -1408.605500694337
+      ]
+    ],
+    "1920-direct-approach": [
+      [
+        997.2878043062677,
+        -1401.512542126455
+      ],
+      [
+        1032.5821372407981,
+        -1382.8511010558882
+      ],
+      [
+        1069.6017164238144,
+        -1369.3440908557543
+      ],
+      [
+        1102.3182786287712,
+        -1360.099592983331
+      ],
+      [
+        1137.6201855457862,
+        -1354.2995940402952
+      ]
+    ]
+  },
+  "historicGraphicHachureApproxRaw1915": [
+    [
+      3986,
+      6568
+    ],
+    [
+      4005,
+      6560
+    ],
+    [
+      4022,
+      6574
+    ],
+    [
+      4049,
+      6604
+    ],
+    [
+      4068,
+      6632
+    ],
+    [
+      4048,
+      6641
+    ],
+    [
+      4023,
+      6646
+    ],
+    [
+      4008,
+      6640
+    ],
+    [
+      3998,
+      6612
+    ],
+    [
+      3990,
+      6586
+    ]
+  ],
+  "hachureGraphicApproxFullOverlapM2": 272.596,
+  "hachureGraphicApproxGroundOverlapM2": 262.498,
+  "historicApproachAxes": {
+    "1915-Garelinsky-approach": {
+      "actualFull": {
+        "distanceM": 21.498,
+        "centerCrossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "actualGround": {
+        "distanceM": 21.661,
+        "centerCrossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      }
+    },
+    "1920-direct-approach": {
+      "actualFull": {
+        "distanceM": 12.8,
+        "centerCrossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "actualGround": {
+        "distanceM": 12.965,
+        "centerCrossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      }
+    }
+  },
+  "nearestPublishedAxes": {
+    "S042 1-я Борисовская": {
+      "distanceM": 66.133,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S043 2-я Борисовская": {
+      "distanceM": 93.569,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S014 Садовая": {
+      "distanceM": 187.945,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S045 Воскресенская": {
+      "distanceM": 253.72,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "nearestModernOSM": {
+    "492181284 Пролетарская улица": {
+      "distanceM": 18.069,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "82632269 улица Колотилова": {
+      "distanceM": 32.146,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "111622023 улица Третьего Интернационала": {
+      "distanceM": 50.53,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "82582324 улица Сакко": {
+      "distanceM": 54.644,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "warning": "1915 modern proxy CT114 lies on clearly drawn hachures near Гарелинский переулок; these are graphic slope marks, not building outline or legal exclusion. 1915 temple symbol disagrees with present anchor by ~65m. 1920 temple near current surviving site but house not distinguishable. 1899 separate adjacent yard with two small unlabeled buildings; not sufficient proof of identity. Maintain historic location ambiguity; no move of temple/house based on source graph.",
+  "conditionalMasses": {},
+  "graphicBlocks": {},
+  "detailedNear": {
+    "preob07": {
+      "distanceM": 56.266,
+      "overlapM2": 0.0
+    },
+    "fokin07": {
+      "distanceM": 843.66,
+      "overlapM2": 0.0
+    },
+    "nevsky07": {
+      "distanceM": 918.654,
+      "overlapM2": 0.0
+    },
+    "civic07": {
+      "distanceM": 918.972,
+      "overlapM2": 0.0
+    }
+  },
+  "waterM2": 0.0,
+  "railM2": 0.0,
+  "exactTIN": {
+    "min": 21.22992,
+    "max": 22.09227,
+    "span": 0.86235,
+    "candidateLevel": 22.19227,
+    "candidateSupport": 0.96235,
+    "note": "modern DSM only, HOLD research"
+  }
+}

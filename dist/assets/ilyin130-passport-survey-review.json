@@ -1,0 +1,291 @@
+{
+  "id": "T-21 / CT130",
+  "title": "Ильинская церковь",
+  "status": "recovered source documentation / HOLD geometry and placement",
+  "sourceCard": "https://web.archive.org/web/20240320222345id_/http://nasledie-archive.ru/objs/3700001408.html",
+  "passportDate": "учётная карточка Ф.В. Левичев, 28 июня 1974; основной паспорт Л.А. Шлычков, 18 декабря 198[последняя цифра неразборчива]",
+  "addressThen": "Кольцова ул., 19а",
+  "archiveContext": "Archived mirror of former Ministry cultural heritage catalogue, actual scans retrieved and visually reviewed in previous environment before reset. No raw scans published. Current hashes included only for files recovered again, not invented. Date-only links use nearest Wayback capture until timestamp receipt available.",
+  "inventory": "Титульный лист фиксирует один генеральный план, учётная карточка 1974 года подтверждает наличие обмеров. Среди 21 восстановленного листа нет генерального плана или архитектурного чертежа.",
+  "findings": "Подтверждены строительство в 1838–1842 на средства А.А. Лепетова, два четырёхколонных дорических портика, цилиндрическая ротонда с чередующимися настоящими и ложными окнами, четыре стрельчатые арки звона, белокаменный цоколь и крыльца. Верхняя глава колокольни утрачена после молнии в 1971; довосстановительные виды показывают сохранившийся купол и цилиндр, а не полное венчание 1917. Основные формы уже учтены в CT130, масштаб и посадку не менять.",
+  "archiveLead": "ГАИО ф. 205 оп. 1 д. 269 (ссылка в листе 3), штрихкод D000026934. Генплан и отмеченные обмеры — предмет дальнейшего поиска.",
+  "scans": [
+    {
+      "leaf": 1,
+      "captureTimestamp": "20240321052758",
+      "url": "https://web.archive.org/web/20240321052758id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_001.jpg",
+      "observation": "Титульный лист: 1838–1842, Кольцова 19а, один генплан.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "42eb97250db8f7aa02044c3ac71ef038cd036612a19892b7584987d760bd4b90",
+      "pixels": [
+        542,
+        800
+      ]
+    },
+    {
+      "leaf": 2,
+      "captureTimestamp": "20240321052757",
+      "url": "https://web.archive.org/web/20240321052757id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_002.jpg",
+      "observation": "Историческая справка: Лепетов, утрата верхней части колокольни после молнии 1971.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "f876400009b252f42214405e47cb1f26241bc1cbd9d316474df748828cc7822a",
+      "pixels": [
+        536,
+        800
+      ]
+    },
+    {
+      "leaf": 3,
+      "captureTimestamp": "20240321052756",
+      "url": "https://web.archive.org/web/20240321052756id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_003.jpg",
+      "observation": "Архитектурное описание: ротонда, 2 портика, четыре стрельчатых арки, чередование окон.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "6ceb654df612cec5e93feb0cf7aac38d4d0d666050929f0af5ee9cbe46c10f3b",
+      "pixels": [
+        546,
+        800
+      ]
+    },
+    {
+      "leaf": 4,
+      "captureTimestamp": "20240321052756",
+      "url": "https://web.archive.org/web/20240321052756id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_004.jpg",
+      "observation": "Подпись Л.А. Шлычкова, 18 декабря 198[?], D000026934.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "390b34a7f1901b562d36132a03bb6e950b221827e946646a4c1028f50422fdcd",
+      "pixels": [
+        533,
+        800
+      ]
+    },
+    {
+      "leaf": 5,
+      "captureTimestamp": "20240321052758",
+      "url": "https://web.archive.org/web/20240321052758id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_005.jpg",
+      "observation": "Вкладыш: белокаменные цоколь и крыльца, ложные окна с имитацией переплётов.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "a9a0bec1d2f9d5d245865a38f79d9685ae69320f181fa3da9bd56312ef865f98",
+      "pixels": [
+        800,
+        257
+      ]
+    },
+    {
+      "leaf": 6,
+      "captureTimestamp": "20240321052757",
+      "url": "https://web.archive.org/web/20240321052757id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_006.jpg",
+      "observation": "Фото бокового вида с портиком и повреждённой колокольней.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "e2b25bb0e2eb0ab3b77c7d4922c398a74e453c80d10a87d0a9dfff13a41bfe75",
+      "pixels": [
+        587,
+        800
+      ]
+    },
+    {
+      "leaf": 7,
+      "captureTimestamp": "20240321052755",
+      "url": "https://web.archive.org/web/20240321052755id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_007.jpg",
+      "observation": "Фото восточного фасада; ложные окна.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "ac192e2ae866983e490eb987c2f742d37b8e837ab19234be1207dfc264351aa3",
+      "pixels": [
+        700,
+        800
+      ]
+    },
+    {
+      "leaf": 8,
+      "captureTimestamp": "20240321052757",
+      "url": "https://web.archive.org/web/20240321052757id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_008.jpg",
+      "observation": "Фото бокового портика и ротонды.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "23505335e4425b9a59ab9acb1343a6c4ab2ffc96ed18f25a0374c7a1bf7e226a",
+      "pixels": [
+        580,
+        800
+      ]
+    },
+    {
+      "leaf": 9,
+      "captureTimestamp": "20240321052757",
+      "url": "https://web.archive.org/web/20240321052757id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_009.jpg",
+      "observation": "Фото западного вида колокольни после утраты главы.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "6403909b6c8ddc5023090818ab5da7b4bfd36b13bfabf9c60489cb63a4a385a1",
+      "pixels": [
+        575,
+        800
+      ]
+    },
+    {
+      "leaf": 10,
+      "captureTimestamp": "20240321052756",
+      "url": "https://web.archive.org/web/20240321052756id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_010.jpg",
+      "observation": "Фото восточного фасада с ложными окнами.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "1da41de918739ee3f21c39b51cbcdb06f2ac6db7d0c494c0dddcb8ad9b3de14d",
+      "pixels": [
+        590,
+        800
+      ]
+    },
+    {
+      "leaf": 11,
+      "captureTimestamp": "20240321052754",
+      "url": "https://web.archive.org/web/20240321052754id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_011.jpg",
+      "observation": "Фото четырёхколонного портика.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "cc12b39b7f030313a41ea54bc86363c913fbc7267a0c1ab65fa3dab750ca17af",
+      "pixels": [
+        588,
+        800
+      ]
+    },
+    {
+      "leaf": 12,
+      "captureTimestamp": "20240321052755",
+      "url": "https://web.archive.org/web/20240321052755id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_012.jpg",
+      "observation": "Фото колокольни сбоку и бокового фасада.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "607c52441ca930cf29c4b44dda75c876ca98989a097b6097e7cae803af42593e",
+      "pixels": [
+        800,
+        595
+      ]
+    },
+    {
+      "leaf": 13,
+      "captureTimestamp": "20240321052755",
+      "url": "https://web.archive.org/web/20240321052755id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_013.jpg",
+      "observation": "Фото внутренней части ротонды.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "0f2b91e519f6481d20625ad48e9d9b0957e6b930e4deff74b2a9a4ee206b762b",
+      "pixels": [
+        800,
+        566
+      ]
+    },
+    {
+      "leaf": 14,
+      "captureTimestamp": "20240321052755",
+      "url": "https://web.archive.org/web/20240321052755id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_014.jpg",
+      "observation": "Фото остекления ротонды.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "d2352e529b75bad8a40d13924f76496bd2ff9bf618a1f74e7180a09757391372",
+      "pixels": [
+        800,
+        567
+      ]
+    },
+    {
+      "leaf": 15,
+      "captureTimestamp": "20240321052754",
+      "url": "https://web.archive.org/web/20240321052754id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_015.jpg",
+      "observation": "Фото остатков росписи.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "f21cb2bdcdd576c3fb6db7e32d41b47299d2dc34d1b058146aa1b4803adbafb8",
+      "pixels": [
+        800,
+        560
+      ]
+    },
+    {
+      "leaf": 16,
+      "captureTimestamp": "20240321052754",
+      "url": "https://web.archive.org/web/20240321052754id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_016.jpg",
+      "observation": "Фото внутреннего остекления.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "c39f73d7cdd1284c5644b3562ef1136b974f27253e7e62116ea723ce0ef4664a",
+      "pixels": [
+        800,
+        578
+      ]
+    },
+    {
+      "leaf": 17,
+      "captureTimestamp": "20240321052758",
+      "url": "https://web.archive.org/web/20240321052758id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_017.jpg",
+      "observation": "Фото остатков росписи.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "1573e9ff8c6d18fb0ce367f0767a73fa38dfc58ed73f47b033c213651d51061f",
+      "pixels": [
+        592,
+        800
+      ]
+    },
+    {
+      "leaf": 18,
+      "captureTimestamp": "20240321052755",
+      "url": "https://web.archive.org/web/20240321052755id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_018.jpg",
+      "observation": "Фото остатков росписи.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "73a137896df419c91a9a36459cb34bb3831bb64c4ce074c700ef05ecdabe1f12",
+      "pixels": [
+        800,
+        592
+      ]
+    },
+    {
+      "leaf": 19,
+      "captureTimestamp": "20240321052755",
+      "url": "https://web.archive.org/web/20240321052755id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_019.jpg",
+      "observation": "Фото остатков росписи и крестового дверного элемента.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "ebae6f045ce2f0895e8d1586cf597412dde8c9779cb7cb2bf5f8269a7f160ff8",
+      "pixels": [
+        589,
+        800
+      ]
+    },
+    {
+      "leaf": 20,
+      "captureTimestamp": "20240321052756",
+      "url": "https://web.archive.org/web/20240321052756id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_020.jpg",
+      "observation": "Учётная карточка 28.06.1974, составитель Ф.В. Левичев, отметка обмеров.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "9d3c6d28db2a8bc1293de4e573e1adec2785e2042c988b32a74b67f1ade8a76f",
+      "pixels": [
+        800,
+        572
+      ]
+    },
+    {
+      "leaf": 21,
+      "captureTimestamp": "20240321052758",
+      "url": "https://web.archive.org/web/20240321052758id_/http://nasledie-archive.ru/upload/pas/3700001408/imgpas_021.jpg",
+      "observation": "Оборот карточки с фото и описанием.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "069813b929670207412dd70cc5678ebbf9e3a36fca6746138106fdfa8bf1413b",
+      "pixels": [
+        800,
+        557
+      ]
+    }
+  ],
+  "confirmedPriorScanCount": 21,
+  "currentHashCount": 21,
+  "noMeasuredPlansRecovered": true,
+  "noNewGeometry": true
+}

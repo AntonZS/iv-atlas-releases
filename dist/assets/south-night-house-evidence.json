@@ -1,0 +1,297 @@
+{
+  "object": "CT153, городской ночлежный дом, Плетневая 1а",
+  "source2019": "https://nasledie.ivanovoobl.ru/upload/medialibrary/f44/01_%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B.pdf",
+  "order2019": "https://nasledie.ivanovoobl.ru/upload/medialibrary/cf4/11_%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%BE%D1%82%2006.06.2019%20%E2%84%96%2021-%D0%BE%20t%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80e.PDF",
+  "primaryPlan1909": "NOT FOUND, no actual plan or dimensioned elevation accessed",
+  "archiveLead": "Библиография, ГАИО Ф.1157 Оп.2 Д.7223; Ф.2 Оп.1 Д.1874,4545; Ф.2 Оп.2 Д.646; Ф.205 Оп.1 Д.273; отчеты Шуйской уездной земской управы 1911, журналы собрания 1910. Архивные дела не просмотрены.",
+  "archiveHistoricalPublication": {
+    "url": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/dumskie-zaboty-fevral-1892-g-sozdanie-gorodskogo-nochlejnogo-doma-v-ivanovo-voznesenske-1108",
+    "author": "Е.С. Бутрин, главный археограф ГАИО",
+    "read": "lines 146–155; source-derived account, not original scan",
+    "construction": "1909 project С.В. Напалкова; 26 July tender; location fixed 10 August; completion 17 November except roof painting due spring 1910; living area two long parallel high rooms with large windows, each 12 groups of four; 96 people, heated lavatory",
+    "distinction": "City cholera barrack 1892 reused as shelter in 1898–1909, not automatically identical to zemstvo 1872 building."
+  },
+  "2019GikeObservations": {
+    "p6": "one story, red face brick, rectangular plan, hipped roof with projecting dormers, segmental window lintels, eyebrows and keystones, corbel-supported cornice",
+    "p39": "30 Jan 2019: west view at least ten upper portions of distinct windows and two projecting dormers, ground level obscured by fence; southeast view partly obscured by trees"
+  },
+  "metricReview": {
+    "page": "GIKЭ PDF p43 raster 1274×1800, coordinate table order PDF p4; 2019 graphic only",
+    "pixelOutline": [
+      [
+        906,
+        797
+      ],
+      [
+        986,
+        676
+      ],
+      [
+        997,
+        683
+      ],
+      [
+        1030,
+        640
+      ],
+      [
+        1070,
+        670
+      ],
+      [
+        954,
+        831
+      ]
+    ],
+    "controlPixels": [
+      [
+        576.0,
+        397.0
+      ],
+      [
+        687.0,
+        483.0
+      ],
+      [
+        712.0,
+        455.0
+      ],
+      [
+        743.0,
+        480.0
+      ],
+      [
+        752.0,
+        465.0
+      ],
+      [
+        768.0,
+        489.0
+      ],
+      [
+        774.0,
+        480.0
+      ],
+      [
+        790.0,
+        462.0
+      ],
+      [
+        958.0,
+        581.0
+      ],
+      [
+        1007.0,
+        589.0
+      ],
+      [
+        1046.0,
+        610.0
+      ],
+      [
+        1080.0,
+        648.0
+      ],
+      [
+        1090.0,
+        636.0
+      ],
+      [
+        1110.0,
+        653.0
+      ],
+      [
+        1064.0,
+        747.0
+      ],
+      [
+        971.0,
+        883.0
+      ],
+      [
+        735.0,
+        806.0
+      ],
+      [
+        659.0,
+        805.0
+      ],
+      [
+        555.0,
+        921.0
+      ],
+      [
+        517.0,
+        965.0
+      ],
+      [
+        457.0,
+        1033.0
+      ],
+      [
+        333.0,
+        931.0
+      ],
+      [
+        237.0,
+        863.0
+      ]
+    ],
+    "legalPointTableXY": [
+      [
+        -838.55,
+        697.47
+      ],
+      [
+        -857.68,
+        724.58
+      ],
+      [
+        -850.83,
+        729.27
+      ],
+      [
+        -856.63,
+        737.86
+      ],
+      [
+        -854.7,
+        739.31
+      ],
+      [
+        -857.61,
+        743.2
+      ],
+      [
+        -856.38,
+        744.12
+      ],
+      [
+        -851.84,
+        747.5
+      ],
+      [
+        -880.82,
+        786.26
+      ],
+      [
+        -880.9,
+        799.44
+      ],
+      [
+        -886.19,
+        809.15
+      ],
+      [
+        -893.29,
+        817.58
+      ],
+      [
+        -892.46,
+        818.09
+      ],
+      [
+        -895.51,
+        823.33
+      ],
+      [
+        -917.32,
+        812.95
+      ],
+      [
+        -948.63,
+        791.54
+      ],
+      [
+        -930.8,
+        735.79
+      ],
+      [
+        -930.01,
+        719.74
+      ],
+      [
+        -957.84,
+        696.13
+      ],
+      [
+        969.45,
+        686.36
+      ],
+      [
+        -983.91,
+        675.66
+      ],
+      [
+        -960.62,
+        646.02
+      ],
+      [
+        -944.68,
+        625.73
+      ]
+    ],
+    "row20": "printed +969.45, excluded entirely; not corrected. fit predicted [-967.809,688.647]",
+    "fitRowVector": "[u,v,1] @ A = [X_local,Y_local]",
+    "A": [
+      [
+        0.001596633738810288,
+        0.2300008491228377
+      ],
+      [
+        -0.2283047747544127,
+        0.006961155169795119
+      ],
+      [
+        -748.3199493560998,
+        563.0193864781821
+      ]
+    ],
+    "rmsMeters": 1.1440258998309387,
+    "looRmsMeters": 1.3444076839727381,
+    "looMaxMeters": 3.0695798659569076,
+    "derivedLocalXY": [
+      [
+        -928.8323046680046,
+        776.9481964537998
+      ],
+      [
+        -901.0796962236158,
+        794.5059646080816
+      ],
+      [
+        -902.6602666757698,
+        797.0847020346214
+      ],
+      [
+        -892.7904724479492,
+        804.3754003833737
+      ],
+      [
+        -899.5757503410292,
+        813.7842690033813
+      ],
+      [
+        -936.5180285901916,
+        788.224916487469
+      ]
+    ],
+    "areaM2": 614.8155841086991,
+    "edgeLengthsM": [
+      32.8402572771145,
+      3.024580908036554,
+      12.27057946928424,
+      11.6002933064161,
+      44.92229316576802,
+      13.646785955888506
+    ],
+    "limitation": "manual graphic trace and local (not MSK or UTM) coordinates; no independent as-built scale 1909; no source justification for three modern OSM levels, late additions, original height or exact facade count. Research only."
+  },
+  "CT156": {
+    "url": "https://ivgazeta.ru/article/2026/02/15/_v_gromadnom_kolichestve_kopchenaya_vetchina_",
+    "author": "Е.С. Бутрин",
+    "read": "L20–42",
+    "findings": "Two separate pre-1890 slaughter locations near Bogoliubov ravine and Mineevo behind Shipov; 1889 inspection 3 facilities; public 1890, repair post 1898; trichina inspection station at city slaughterhouse by 1912. No footprints or dimensions. Site only."
+  },
+  "CT157": "No measured historic building or independent plan found; site only"
+}

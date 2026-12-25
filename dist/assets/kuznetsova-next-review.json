@@ -1,0 +1,257 @@
+[
+  {
+    "id": "CT192",
+    "name": "Дом Л.П. Ауэра",
+    "address": "Багаева 57",
+    "oldStreet": "1-я Ильинская",
+    "date": "1910",
+    "description": "Дворянин и инженер-технолог Людвиг Ауэр работал на Куваевской мануфактуре, затем колористом у Каретниковых в Тейкове. Дом построен в 1910 году и сдавался внаём. Осуществлённый проект отличался от утверждённого: башни из чертежа не включены. Одноэтажный объём с мансардой, 4 окна по фасаду; фрагменты марсельской черепицы подтверждают материал кровли. Форма кровли, декор и высота оценочные.",
+    "dimensions": "2005: ширина ули́чного фасада 10,00 м; охранная графика 10,08 м; длина ядра 23,82 м. Ядро 243,53 м²; с крыльцами 305,09 м².",
+    "placementAssessment": "1915: ближайшая графическая ось в 11,94 м от современного пятна; 1920: пересечение 11,22 м.",
+    "sourceOutlineMSK37XY": [
+      [
+        304856.678543,
+        2214841.252806
+      ],
+      [
+        304848.911521,
+        2214847.677137
+      ],
+      [
+        304833.700196,
+        2214829.348791
+      ],
+      [
+        304836.908371,
+        2214826.812814
+      ],
+      [
+        304834.288658,
+        2214823.687715
+      ],
+      [
+        304837.918917,
+        2214820.72912
+      ],
+      [
+        304839.017404,
+        2214821.827058
+      ],
+      [
+        304841.634782,
+        2214820.136217
+      ],
+      [
+        304843.494004,
+        2214822.501206
+      ],
+      [
+        304845.182591,
+        2214821.317675
+      ],
+      [
+        304848.731915,
+        2214825.625269
+      ],
+      [
+        304846.452573,
+        2214827.738426
+      ],
+      [
+        304851.860997,
+        2214834.157538
+      ],
+      [
+        304853.465043,
+        2214832.80506
+      ],
+      [
+        304855.408765,
+        2214835.254506
+      ],
+      [
+        304853.044883,
+        2214837.198716
+      ]
+    ],
+    "sourceGraphicAreaM2": 305.090602996696,
+    "graphicFitRmsM": 0.03523479641522849,
+    "osmWay": 309338551,
+    "osmAreaM2": 267.09569224806734,
+    "actualFloorM2": 305.090598,
+    "nodes": 425,
+    "sha256": "2c87931016500e4da351a08bc646811cad53041231ec5eff674074436533f2cf",
+    "localAxes": "Blender X=MSK Y east, Y=MSK X north, Z=up; metric local XY after subtracting double centroid (then cast Blender Vector). Export glTF Y-up. No absolute scene alignment; do not apply legacy F twice.",
+    "state": "HOLD / самостоятельная метрическая модель",
+    "sources": [
+      {
+        "title": "Государственная историко-культурная экспертиза",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/250/xbzpblxemwft38lkp3b1o11k48udrh5r/%D0%94%D0%9E%D0%9C%20%D0%90%D0%A3%D0%AD%D0%A0%D0%90.pdf"
+      },
+      {
+        "title": "Приказ о включении в реестр",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e08/bcatn0oqpe5oenen0eutp2tkjyf90kb0/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2027.08.2026%20%E2%84%96%2054-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+      },
+      {
+        "title": "Предмет охраны",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/115/vtiom0ytb2akbxm7h5tuyegls6h7dw42/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2027.08.2026%20%E2%84%96%20153-%D0%BE%20u%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Er.pdf"
+      },
+      {
+        "title": "Официальный перечень, стр. 47",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
+      },
+      {
+        "title": "Современный контур OSM (не исторический обмер)",
+        "url": "https://www.openstreetmap.org/way/309338551"
+      }
+    ],
+    "glb": "CT192-local-msk-metric.glb",
+    "preview": "CT192-preview.jpg"
+  },
+  {
+    "id": "CT193",
+    "name": "Дом М.А. Полушкина",
+    "address": "Кузнецова 28",
+    "oldStreet": "Ново-Дмитриевская",
+    "date": "1906–1910",
+    "description": "Дом М. А. Полушкина; постройка не позднее 1906 года, перестройка по проекту Снурилова в 1909, расширение 1910. Шатровая башня на углу восстановлена по снимкам 1960-х годов, до её утраты в 1980. Высота и мелкие детали оценочные; поздняя дворовая пристройка исключена.",
+    "dimensions": "Обмер 1988: примерно 25,1 × 15,2 м; охранная графика 24,46 × 14,5 м. Историческое пятно 283,97 м².",
+    "placementAssessment": "Графика 1915 и 1920 не пересекает современное пятно (20,88 и 2,82 м); площадь и абсолютная привязка ещё проверяются.",
+    "sourceOutlineMSK37XY": [
+      [
+        305366.484386,
+        2214528.093869
+      ],
+      [
+        305382.285876,
+        2214546.759633
+      ],
+      [
+        305376.944878,
+        2214551.288447
+      ],
+      [
+        305370.443185,
+        2214543.558983
+      ],
+      [
+        305364.526814,
+        2214548.335017
+      ],
+      [
+        305361.07028,
+        2214544.305875
+      ],
+      [
+        305360.823802,
+        2214544.55287
+      ],
+      [
+        305358.437073,
+        2214541.674855
+      ],
+      [
+        305358.683551,
+        2214541.42786
+      ],
+      [
+        305355.144601,
+        2214537.151947
+      ],
+      [
+        305363.279466,
+        2214530.39978
+      ],
+      [
+        305363.608617,
+        2214530.728657
+      ]
+    ],
+    "sourceGraphicAreaM2": 283.9741457493484,
+    "graphicFitRmsM": 0.054891053927073295,
+    "osmWay": 120284422,
+    "osmAreaM2": 343.5279130519805,
+    "actualFloorM2": 283.974146,
+    "nodes": 368,
+    "sha256": "b4a946a55fad400516fa9cbff8a08173567c5286ed19b083fa996941f32f0618",
+    "localAxes": "Blender X=MSK Y east, Y=MSK X north, Z=up; metric local XY after subtracting double centroid (then cast Blender Vector). Export glTF Y-up. No absolute scene alignment; do not apply legacy F twice.",
+    "state": "HOLD / самостоятельная метрическая модель",
+    "sources": [
+      {
+        "title": "Государственная историко-культурная экспертиза",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/44c/g0rej0vju6f11oexvszku5y6dhoqjzle/%D0%94%D0%9E%D0%9C%20%D0%9C.%D0%90.%20%D0%9F%D0%BE%D0%BB%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0.pdf"
+      },
+      {
+        "title": "Приказ о включении в реестр",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d1a/c11313iy7czejx8qibutmzf529ov2rfe/2.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2009.12.2026%20%E2%84%96%2076-%D0%BE%20w%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80s.pdf"
+      },
+      {
+        "title": "Предмет охраны",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d04/x6eapw892se20rbn7rz26tcqjga74b1j/2.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2009.12.2026%20%E2%84%96%20221-%D0%BE%20j%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Em.pdf"
+      },
+      {
+        "title": "Официальный перечень, стр. 62",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=62"
+      },
+      {
+        "title": "Современный контур OSM (не исторический обмер)",
+        "url": "https://www.openstreetmap.org/way/120284422"
+      }
+    ],
+    "glb": "CT193-local-msk-metric.glb",
+    "preview": "CT193-preview.jpg"
+  },
+  {
+    "id": "CT194",
+    "name": "Ясли Иваново-Вознесенского благотворительного общества",
+    "address": "Кузнецова 13/2",
+    "oldStreet": "Ярославская; историческое имя участка Кузнецова уточняется",
+    "date": "1901–1910",
+    "description": "Деревянный дом Г. И. Сидорова 1901 года. В 1907 открылись ясли №3 благотворительного общества; в 1910 дом выкуплен и приспособлен. Пять окон главного фасада; бревенчатые стены и поперечные щипцовые кровли. Декор и высота упрощены.",
+    "dimensions": "План 1989: ядро около 15,1 × 9,8 м; охранная графика с выступами 172,68 м². Это разные контуры, не точный обмер стен.",
+    "placementAssessment": "Графика 1915 пересекает современное пятно на 12,60 м; 1920 не пересекает. Привязка не принята.",
+    "sourceOutlineMSK37XY": [
+      [
+        305199.047723,
+        2214643.986602
+      ],
+      [
+        305187.026972,
+        2214655.014488
+      ],
+      [
+        305179.862087,
+        2214648.111378
+      ],
+      [
+        305191.704498,
+        2214636.007649
+      ]
+    ],
+    "sourceGraphicAreaM2": 172.6822780632145,
+    "graphicFitRmsM": 0.05736802169974235,
+    "osmWay": 591569896,
+    "osmAreaM2": 194.44960652871993,
+    "actualFloorM2": 172.682268,
+    "nodes": 225,
+    "sha256": "75032e90f6ed5702123ade182787161b275f2643d08c68fc9a93dc6974d2b446",
+    "localAxes": "Blender X=MSK Y east, Y=MSK X north, Z=up; metric local XY after subtracting double centroid (then cast Blender Vector). Export glTF Y-up. No absolute scene alignment; do not apply legacy F twice.",
+    "state": "HOLD / самостоятельная метрическая модель",
+    "sources": [
+      {
+        "title": "Государственная историко-культурная экспертиза",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/805/r9z1hq9mpz2s8yx7mosgee13ufxqmn5n/%D0%AF%D0%A1%D0%9B%D0%98_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+      },
+      {
+        "title": "Официальный перечень, стр. 62",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=62"
+      },
+      {
+        "title": "Современный контур OSM (не исторический обмер)",
+        "url": "https://www.openstreetmap.org/way/591569896"
+      }
+    ],
+    "glb": "CT194-local-msk-metric.glb",
+    "preview": "CT194-preview.jpg"
+  }
+]

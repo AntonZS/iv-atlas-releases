@@ -1,0 +1,458 @@
+{
+  "source": "https://etomesto.com/map-ivanovo_krasnye-linii/",
+  "mapViewerAtSite": "https://etomesto.com/map-ivanovo_krasnye-linii/?y=57.0237&x=40.9395",
+  "mapDate": "Site describes red line project map, cartographic substrate approx 2000–2005, published georeferencing 2016.",
+  "plan": "https://upload.wikimedia.org/wikivoyage/ru/e/e2/Passport_3700001471.pdf#page=5",
+  "planSource": "Ministry of Culture USSR monument passport inventory 3700001471; 1988 drawn site plan p5; 50m graphic scale. Explication labels 1 = dacha №2, 2 = dacha №1, 3 support buildings, 4 swinery, 5 fountain sculptures. Not historical 1917 site survey.",
+  "frames": {
+    "planRasterSize": [
+      1026,
+      1500
+    ],
+    "redlineReviewCropSize": [
+      1800,
+      1200
+    ],
+    "redlineCropUpperLeft": {
+      "tileX": 55,
+      "tileY": 51,
+      "latLon": [
+        57.02584746425,
+        40.935135360976
+      ]
+    },
+    "redlineTileSize": 200,
+    "planScaleMPerPx": 0.28901734104046245,
+    "redlineMPerPxApprox": 0.326,
+    "sourceGeorefWarning": "Public viewer arrays are rounded interpolation, not surveyed GCPs; verify against independent modern stable anchors; current entrance comparison only."
+  },
+  "fit": {
+    "type": "2D proper similarity, target pixels from source pixels",
+    "matrix": [
+      [
+        0.1603739679673442,
+        -0.8735953665855505,
+        1337.6165037913315
+      ],
+      [
+        0.8735953665855505,
+        0.1603739679673442,
+        266.6875792132597
+      ]
+    ],
+    "scale": 0.8881940520636992,
+    "rotationDegreesClockwiseImage": 79.59751187553968,
+    "expectedScaleBySourceScale": 0.8865562608603142,
+    "scaleDeltaPercent": 0.18473629657700386,
+    "rmsM": 0.3474858998004533,
+    "looRmsM": 1.1750817784205567,
+    "controls": [
+      {
+        "id": "L-service",
+        "planPolygon1988": [
+          [
+            330.3333333333333,
+            839.6666666666666
+          ],
+          [
+            384.33333333333337,
+            830.6666666666666
+          ],
+          [
+            399.33333333333337,
+            941.0
+          ],
+          [
+            359.3333333333333,
+            944.0
+          ],
+          [
+            350.0,
+            876.0
+          ],
+          [
+            333.3333333333333,
+            879.3333333333334
+          ]
+        ],
+        "redlinePolygon2000_05": [
+          [
+            568.5,
+            731.5
+          ],
+          [
+            627.5,
+            715.0
+          ],
+          [
+            625.0,
+            697.5
+          ],
+          [
+            658.0,
+            688.0
+          ],
+          [
+            670.0,
+            738.5
+          ],
+          [
+            577.5,
+            764.0
+          ]
+        ],
+        "planCentroid": [
+          368.02062123518147,
+          884.5284759470245
+        ],
+        "redlineCentroid": [
+          623.3616852826635,
+          729.4738841100698
+        ],
+        "mapFitCentroid": [
+          623.9174529123255,
+          730.044030199982
+        ],
+        "centroidResidualM": 0.2595632025916664,
+        "looPrediction": [
+          626.3498368879046,
+          732.5393432387883
+        ],
+        "looErrorM": 1.3955728241273009,
+        "rasterIoUApprox": 0.9189446161159971,
+        "sourcePhase": "1988 vs 2000–05 footprints of three support buildings; exact construction dates not established; independent shape check only"
+      },
+      {
+        "id": "long-service",
+        "planPolygon1988": [
+          [
+            399.66666666666663,
+            772.0
+          ],
+          [
+            437.33333333333337,
+            766.0
+          ],
+          [
+            442.0,
+            800.0
+          ],
+          [
+            451.66666666666663,
+            798.0
+          ],
+          [
+            455.66666666666663,
+            820.0
+          ],
+          [
+            444.0,
+            823.0
+          ],
+          [
+            457.0,
+            892.6666666666666
+          ],
+          [
+            418.0,
+            899.0
+          ]
+        ],
+        "redlinePolygon2000_05": [
+          [
+            621.0,
+            775.0
+          ],
+          [
+            727.0,
+            742.5
+          ],
+          [
+            737.0,
+            776.5
+          ],
+          [
+            712.5,
+            782.5
+          ],
+          [
+            713.5,
+            790.5
+          ],
+          [
+            693.0,
+            796.0
+          ],
+          [
+            689.5,
+            791.5
+          ],
+          [
+            630.0,
+            807.0
+          ]
+        ],
+        "planCentroid": [
+          428.59831346616795,
+          831.7256445952607
+        ],
+        "redlineCentroid": [
+          679.987888913177,
+          775.8886321289906
+        ],
+        "mapFitCentroid": [
+          679.7608465972123,
+          774.4962218676244
+        ],
+        "centroidResidualM": 0.4599205584341776,
+        "looPrediction": [
+          679.5990794826246,
+          773.5041328407553
+        ],
+        "looErrorM": 0.7876128714787158,
+        "rasterIoUApprox": 0.8868841082581541,
+        "sourcePhase": "1988 vs 2000–05 footprints of three support buildings; exact construction dates not established; independent shape check only"
+      },
+      {
+        "id": "small-service",
+        "planPolygon1988": [
+          [
+            474.33333333333337,
+            844.6666666666666
+          ],
+          [
+            506.6666666666667,
+            840.0
+          ],
+          [
+            513.0,
+            883.3333333333334
+          ],
+          [
+            495.6666666666667,
+            885.3333333333334
+          ],
+          [
+            494.3333333333333,
+            878.3333333333334
+          ],
+          [
+            479.0,
+            880.0
+          ]
+        ],
+        "redlinePolygon2000_05": [
+          [
+            643.5,
+            827.5
+          ],
+          [
+            661.5,
+            822.0
+          ],
+          [
+            661.0,
+            814.5
+          ],
+          [
+            669.5,
+            811.0
+          ],
+          [
+            674.0,
+            822.0
+          ],
+          [
+            679.0,
+            821.0
+          ],
+          [
+            684.5,
+            845.5
+          ],
+          [
+            650.5,
+            857.5
+          ]
+        ],
+        "planCentroid": [
+          494.0921470977176,
+          862.2405015803332
+        ],
+        "redlineCentroid": [
+          663.9354402136142,
+          835.7828559932697
+        ],
+        "mapFitCentroid": [
+          663.606714899917,
+          836.6051201647232
+        ],
+        "centroidResidualM": 0.28868559969340996,
+        "looPrediction": [
+          662.5066168771957,
+          839.3568741413089
+        ],
+        "looErrorM": 1.254788434424886,
+        "rasterIoUApprox": 0.8087649402390438,
+        "sourcePhase": "1988 vs 2000–05 footprints of three support buildings; exact construction dates not established; independent shape check only"
+      }
+    ],
+    "holdouts": [
+      {
+        "id": "dacha1-northern",
+        "planApproxCenter": [
+          460.0,
+          650.0
+        ],
+        "redlineApproxCenter": [
+          825.0,
+          774.0
+        ],
+        "predictionCenter": [
+          843.551540775702,
+          772.7845270213867
+        ],
+        "residualM": 6.06076909580577,
+        "redlineGeoLatLon": [
+          57.02358297289586,
+          40.939560902439126
+        ],
+        "predictionGeoLatLon": [
+          57.02358652909158,
+          40.93966041833361
+        ],
+        "comment": "1988 plan label 2 = dacha №1; north 2000–05 dotted ruin labelled «разв.» clear."
+      },
+      {
+        "id": "dacha2-southern",
+        "planApproxCenter": [
+          718.0,
+          747.0
+        ],
+        "redlineApproxCenter": [
+          775.0,
+          1009.0
+        ],
+        "predictionCenter": [
+          800.1892739524785,
+          1013.728406493291
+        ],
+        "residualM": 8.35512847009872,
+        "redlineGeoLatLon": [
+          57.02289540660578,
+          40.93929268780488
+        ],
+        "predictionGeoLatLon": [
+          57.02288157193343,
+          40.93942781044288
+        ],
+        "comment": "1988 plan label 1 = dacha №2; south 2000–05 former-building graphic faint and text unclear; identity inferred from relative placement, not text."
+      },
+      {
+        "id": "swine-service",
+        "planApproxCenter": [
+          335.0,
+          801.0
+        ],
+        "redlineApproxCenter": [
+          679.0,
+          664.0
+        ],
+        "predictionCenter": [
+          691.5918944253658,
+          687.8015753612618
+        ],
+        "residualM": 8.778247193974115,
+        "redlineGeoLatLon": [
+          57.023904807717955,
+          40.93877771570712
+        ],
+        "predictionGeoLatLon": [
+          57.023835169756396,
+          40.938845262314274
+        ],
+        "comment": "1988 #4 swinery and later elongated service complex are approximate association; not a control."
+      },
+      {
+        "id": "road-entry",
+        "planApproxCenter": [
+          125.0,
+          575.0
+        ],
+        "redlineApproxCenter": [
+          1160.0,
+          400.0
+        ],
+        "predictionCenter": [
+          855.345914000558,
+          468.1020316176764
+        ],
+        "residualM": 101.76840682302563,
+        "redlineGeoLatLon": [
+          57.024677202043,
+          40.941357940487805
+        ],
+        "predictionGeoLatLon": [
+          57.0244779542354,
+          40.93972368680362
+        ],
+        "comment": "1988 sketched exit cannot be tied to 2000–05 road approach; major residual; absolute site outline and north arrow cannot be trusted."
+      }
+    ],
+    "dachaCenterSeparation1988M": 79.6624280476507,
+    "dachaRuinSeparation2000_05M": 78.32484982430545,
+    "notes": "Good internal relative geometry of three support building outlines; independent ruin locations are within ~10m. Road and north arrow inconsistent with internal building fit: hold entire precinct registration, not fitted building group. Southern object text unclear and not treated as named ruin. Site placement should prefer public source coordinates of two candidate footprints, with uncertainty and phase notice; source 2000–05 is not 1917 geometry."
+  },
+  "crossCheck": {
+    "currentOSMMapSource": "https://api.openstreetmap.org/api/0.6/map?bbox=40.938,57.022,40.947,57.027",
+    "node": "https://www.openstreetmap.org/node/6986367697",
+    "entranceOSMLatLon": [
+      57.0246381,
+      40.9413393
+    ],
+    "entrance2000_05LatLon": [
+      57.024677202043,
+      40.941357940487805
+    ],
+    "comment": "Gate near approach, only ~4.5m residual; route continuity and exact old gate not proven, no other independent stable absolute controls established."
+  },
+  "status": "review-only, no scene edits; no direct 1917 phase or engineering geometry proof; no source raster published.",
+  "phaseSources": [
+    {
+      "source": "Постановление Правительства Ивановской области 30.10.2015 №505-п, прил.2 §3",
+      "url": "https://www.lawmix.ru/zakonodatelstvo/286475",
+      "claim": "Усадебный парк А.И. Гарелина, Смольная 11, 3.16 га; конец XIX–начало XX; две деревянные дачи утрачены при пожаре; один из двух фонтанов и хозпостройки еще сохранились. 1958 плотина на Уводи — поздняя фаза."
+    },
+    {
+      "source": "Департамент природных ресурсов и экологии Ивановской области, 13.11.2015",
+      "url": "https://eco.ivanovoobl.ru/news/?PAGEN_1=61&id=29792&type=news",
+      "claim": "Бывшая территория диспансера 3.1 га включена в зону тихого отдыха; внешние специальные ограждения к 2015 отсутствовали."
+    },
+    {
+      "source": "ИвановоLIVE, 06.11.2015",
+      "url": "https://ivanovolive.ru/news/9690",
+      "claim": "Распоряжение правительства от 02.11.2015 о передаче городу участка ~31 тыс.м², участок неправильной грушевидной формы с узким выходом на Смольную. Номер и приложение распоряжения не обнаружены."
+    },
+    {
+      "source": "ИвановоNews, 06.12.2018",
+      "url": "https://www.ivanovonews.ru/reports/1259582/",
+      "claim": "Общественные слушания по сносу комплекса восьми строений; не тождественно дате утраты деревянных дач. Исходный проект сноса не найден."
+    },
+    {
+      "source": "Курсив, 04.12.2018",
+      "url": "https://cursiv.ru/news/2018/12/04/konec-garelinskoy-usadby/",
+      "claim": "Уточняет полное название слушаний: проект организации работ по сносу или демонтажу объектов капитального строительства по Смольной 11."
+    }
+  ],
+  "parcelCaution": {
+    "1988PlanOuterGraphicAreaM2Approx": 50998,
+    "edgeAlongSmolnayaMApprox": 313,
+    "officialEstateAreaM2": 31600,
+    "reason": "1988 графическая внешняя линия не равна кадастровому участку бывшего диспансера: масштабный прикидочный контур площадь 5.1 га, 2015 учтенная усадьба 3.16 га. Не притягивать внешний контур к землеотводу."
+  },
+  "negativeSources": {
+    "demolition2018": "Actual project/map-1.jpg not obtained; no circumvention attempted.",
+    "oldOSM": "Overpass historical query returned service errors and no evidence; OSM current map contains no mapped dachas. Ohsome v1 redirected to migration docs; v2 requires key, so no historic data retrieved.",
+    "esri": "World Imagery Wayback may have historic coverage, but no imagery reviewed/used."
+  }
+}

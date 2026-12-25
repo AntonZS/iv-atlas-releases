@@ -1,0 +1,355 @@
+{
+  "CT204": {
+    "anchorDiagnosticLegacy": [
+      42.46722121696485,
+      -885.4823561105076
+    ],
+    "bodyAreaM2": 464.120012,
+    "fullAreaM2": 494.857609,
+    "modernAreaM2": 459.982669,
+    "modernIntersectionM2": 400.152252,
+    "modernIoU": 0.763722,
+    "centroidDistanceM": 1.42449,
+    "legacyBodyOutline": [
+      [
+        39.11159919359376,
+        -900.7955604294632
+      ],
+      [
+        30.849357003809544,
+        -874.9571660839617
+      ],
+      [
+        45.82284324033594,
+        -870.1691517915519
+      ],
+      [
+        54.08508543012016,
+        -896.0075461370534
+      ],
+      [
+        39.11159919359376,
+        -900.7955604294632
+      ]
+    ],
+    "modernRoads": [
+      {
+        "id": "41422254",
+        "name": "улица 10 Августа",
+        "distM": 7.368351,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "68347643",
+        "name": "улица 10 Августа",
+        "distM": 15.271162,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "309338492",
+        "name": "Шереметевский проспект",
+        "distM": 15.271345,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "309338509",
+        "name": "проспект Ленина",
+        "distM": 20.184451,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "historicalAxes": [
+      {
+        "id": "S004",
+        "name": "Покровская",
+        "distM": 8.996968,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S020",
+        "name": "Петровская",
+        "distM": 84.666591,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S001",
+        "name": "Георгиевская",
+        "distM": 189.91113,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S010",
+        "name": "Рождественская",
+        "distM": 200.255627,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "currentDSMRelativeRange": [
+      15.461240295819845,
+      16.12455718608375
+    ],
+    "currentDSMSpanApprox": 0.6633168902639035,
+    "waterDistanceM": 530.040826,
+    "railDistanceM": 1552.325036,
+    "kokuyMaskOverlapM2": {
+      "rawMask": 51.476366,
+      "lowerHistoricGraphicMask": 494.857609,
+      "pokrovStudyMask": 0.0,
+      "historic1899ShoulderMaskRaw": 0.0
+    },
+    "massIntersectNodeAreaSum_NOTUnionM2": {},
+    "1915GraphicBlocks": [
+      [
+        "Q166",
+        294.970786
+      ]
+    ]
+  },
+  "CT205": {
+    "anchorDiagnosticLegacy": [
+      30.739887556996543,
+      -852.6383743209259
+    ],
+    "bodyAreaM2": 416.329561,
+    "fullAreaM2": 451.537171,
+    "modernAreaM2": 416.329569,
+    "modernIntersectionM2": 416.32956,
+    "modernIoU": 1.0,
+    "centroidDistanceM": 0.0,
+    "legacyBodyOutline": [
+      [
+        26.937333984377837,
+        -866.5843439660224
+      ],
+      [
+        19.51925787703739,
+        -843.4864375852909
+      ],
+      [
+        34.545173133678205,
+        -838.6933719170928
+      ],
+      [
+        41.957784912230125,
+        -861.7893436940844
+      ],
+      [
+        26.937333984377837,
+        -866.5843439660224
+      ]
+    ],
+    "modernRoads": [
+      {
+        "id": "41422254",
+        "name": "улица 10 Августа",
+        "distM": 7.247366,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "119505338",
+        "name": "бульвар Кокуй",
+        "distM": 8.654292,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "646048649",
+        "name": "бульвар Кокуй",
+        "distM": 34.718707,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "646048650",
+        "name": "бульвар Кокуй",
+        "distM": 48.047345,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "historicalAxes": [
+      {
+        "id": "S004",
+        "name": "Покровская",
+        "distM": 11.906053,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S020",
+        "name": "Петровская",
+        "distM": 121.270608,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S001",
+        "name": "Георгиевская",
+        "distM": 188.091176,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S010",
+        "name": "Рождественская",
+        "distM": 213.40512,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "currentDSMRelativeRange": [
+      15.34230021007121,
+      16.491814993443302
+    ],
+    "currentDSMSpanApprox": 1.1495147833720925,
+    "waterDistanceM": 496.385264,
+    "railDistanceM": 1561.491807,
+    "kokuyMaskOverlapM2": {
+      "rawMask": 10.616507,
+      "lowerHistoricGraphicMask": 451.537171,
+      "pokrovStudyMask": 0.0,
+      "historic1899ShoulderMaskRaw": 0.0
+    },
+    "massIntersectNodeAreaSum_NOTUnionM2": {},
+    "1915GraphicBlocks": []
+  },
+  "CT206": {
+    "anchorDiagnosticLegacy": [
+      3.28130113641886,
+      -671.4492143695661
+    ],
+    "bodyAreaM2": 221.957715,
+    "fullAreaM2": 240.980216,
+    "modernAreaM2": 266.213062,
+    "modernIntersectionM2": 221.957715,
+    "modernIoU": 0.83376,
+    "centroidDistanceM": 0.165189,
+    "legacyBodyOutline": [
+      [
+        0.8597349164421302,
+        -676.0444488455892
+      ],
+      [
+        1.8226557319815826,
+        -675.7237264474503
+      ],
+      [
+        -0.47585320967801037,
+        -668.8227947159488
+      ],
+      [
+        -1.3852780895089425,
+        -669.1256990174656
+      ],
+      [
+        -2.614713042884835,
+        -665.4345029615125
+      ],
+      [
+        10.687830525349389,
+        -661.1226557310663
+      ],
+      [
+        15.356035928077175,
+        -675.4951111559495
+      ],
+      [
+        1.999996444336605,
+        -679.824776429574
+      ],
+      [
+        0.8597349164421302,
+        -676.0444488455892
+      ]
+    ],
+    "modernRoads": [
+      {
+        "id": "41422254",
+        "name": "улица 10 Августа",
+        "distM": 9.716487,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "1218549658",
+        "name": "бульвар Кокуй",
+        "distM": 57.765587,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "712211371",
+        "name": "бульвар Кокуй",
+        "distM": 57.972924,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "1220302881",
+        "name": "бульвар Кокуй",
+        "distM": 74.68873,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "historicalAxes": [
+      {
+        "id": "S004",
+        "name": "Покровская",
+        "distM": 0.0,
+        "crossM": 15.784779,
+        "fullCrossM": 17.571992
+      },
+      {
+        "id": "S067",
+        "name": "Крутицкая",
+        "distM": 85.506647,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S001",
+        "name": "Георгиевская",
+        "distM": 223.143526,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S050",
+        "name": "Напалковский",
+        "distM": 223.248818,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "currentDSMRelativeRange": [
+      19.721218160314343,
+      21.219007311794126
+    ],
+    "currentDSMSpanApprox": 1.4977891514797825,
+    "waterDistanceM": 310.418494,
+    "railDistanceM": 1580.742858,
+    "kokuyMaskOverlapM2": {
+      "rawMask": 0.0,
+      "lowerHistoricGraphicMask": 0.0,
+      "pokrovStudyMask": 0.0,
+      "historic1899ShoulderMaskRaw": 0.0
+    },
+    "massIntersectNodeAreaSum_NOTUnionM2": {},
+    "1915GraphicBlocks": [
+      [
+        "Q162",
+        37.753945
+      ]
+    ]
+  }
+}

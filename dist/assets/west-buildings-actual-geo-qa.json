@@ -1,0 +1,962 @@
+{
+  "version": "0.7.51",
+  "F": 1.043231746605853,
+  "method": "actual GLB indexed triangles, all hierarchy transforms, metric x,-z rotated/translated through UTM-to-legacy for CT130; other objects already world-oriented metres, /F once. Floor horizontal triangles <=0.5m. Exact triangulated DSM support not historical elevations. 3m diagnostic ribbons only.",
+  "CT130Orientation": {
+    "originalUTMdeg": 10.033183038465227,
+    "refinementRad": -0.1,
+    "actualUTMdeg": 4.303605087156995,
+    "worldMatrixMetricXZToLegacy": [
+      [
+        0.9195437918998728,
+        -0.27069554582299
+      ],
+      [
+        0.27069554582299,
+        0.9195437918998728
+      ]
+    ],
+    "localAxisLegacyAngleDeg": -16.403388286637743,
+    "warning": "refinedAxisRotationDegrees in passport is overwritten variable bug; do not use.",
+    "actualFullGeometryLegacy": [
+      [
+        [
+          -2035.2996246916637,
+          -1398.0643516026694
+        ],
+        [
+          -2020.5869240212658,
+          -1402.3954803358372
+        ],
+        [
+          -2020.2255453281882,
+          -1401.1678889001005
+        ],
+        [
+          -2018.0784105938333,
+          -1401.7999629937885
+        ],
+        [
+          -2017.329937574852,
+          -1399.2574249704303
+        ],
+        [
+          -2017.3161443763188,
+          -1399.26148541588
+        ],
+        [
+          -2017.2471169811552,
+          -1399.0270016437123
+        ],
+        [
+          -2011.8218086308696,
+          -1400.6241053576139
+        ],
+        [
+          -2006.3965006094384,
+          -1402.2212089747075
+        ],
+        [
+          -2006.465528004602,
+          -1402.4556927468755
+        ],
+        [
+          -2006.4517345320232,
+          -1402.4597532729986
+        ],
+        [
+          -2007.2002075510043,
+          -1405.0022912963568
+        ],
+        [
+          -2005.0530727618402,
+          -1405.6343654061798
+        ],
+        [
+          -2005.7731230015022,
+          -1408.0803521907947
+        ],
+        [
+          -1997.5064245227893,
+          -1410.513905085786
+        ],
+        [
+          -2000.451592092322,
+          -1420.5185416468903
+        ],
+        [
+          -2008.718290571035,
+          -1418.084988751899
+        ],
+        [
+          -2009.438340810697,
+          -1420.5309755365138
+        ],
+        [
+          -2011.585475599861,
+          -1419.898901426691
+        ],
+        [
+          -2012.3339486188422,
+          -1422.441439450049
+        ],
+        [
+          -2012.347742091421,
+          -1422.437378923926
+        ],
+        [
+          -2012.4167694865844,
+          -1422.6718626960937
+        ],
+        [
+          -2017.8420775080156,
+          -1421.0747590790002
+        ],
+        [
+          -2023.2673858583012,
+          -1419.4776553650986
+        ],
+        [
+          -2023.1983584631378,
+          -1419.2431715929306
+        ],
+        [
+          -2023.212151661671,
+          -1419.2391111474808
+        ],
+        [
+          -2022.46367864269,
+          -1416.6965731241228
+        ],
+        [
+          -2024.610813377045,
+          -1416.0644990304345
+        ],
+        [
+          -2024.2494346839674,
+          -1414.8369075946978
+        ],
+        [
+          -2038.9621353543653,
+          -1410.50577886153
+        ],
+        [
+          -2037.8143863020332,
+          -1406.6069133943413
+        ],
+        [
+          -2038.6511710123507,
+          -1406.3605804889473
+        ],
+        [
+          -2039.18308767212,
+          -1408.167483741869
+        ],
+        [
+          -2046.3371390045018,
+          -1406.0614722094945
+        ],
+        [
+          -2043.906293126926,
+          -1397.8039693791673
+        ],
+        [
+          -2036.7522417945443,
+          -1399.909980911542
+        ],
+        [
+          -2037.2841584543135,
+          -1401.7168841644639
+        ],
+        [
+          -2036.447373743996,
+          -1401.9632170698578
+        ],
+        [
+          -2035.2996246916637,
+          -1398.0643516026694
+        ]
+      ]
+    ]
+  },
+  "objects": {
+    "CT130": {
+      "anchorLegacy": [
+        -2019.429662028942,
+        -1409.4959544891922
+      ],
+      "fullM2": 727.489,
+      "groundM2": 685.594,
+      "sourceProxyM2": 767.3779,
+      "floorIoU": 0.79629,
+      "fullIoU": 0.79491,
+      "fullGeometryBoundsLegacy": [
+        -2046.3371390045018,
+        -1422.6718626960937,
+        -1997.5064245227893,
+        -1397.8039693791673
+      ],
+      "localGLBBoundsM": [
+        [
+          -27.940000534057617,
+          0.0,
+          -11.119999885559082
+        ],
+        [
+          22.239999771118164,
+          26.559999465942383,
+          11.119999885559082
+        ]
+      ],
+      "exactTIN": {
+        "min": 26.60841,
+        "max": 27.30338,
+        "span": 0.69498,
+        "technicalLevel": 27.40338,
+        "support": 0.79498
+      },
+      "sourceGraphicOverlapFullM2": {
+        "W-V193": 639.833,
+        "W-V203": 6.2322
+      },
+      "sourceGraphicOverlapGroundM2": {
+        "W-V193": 604.7643,
+        "W-V203": 4.6376
+      },
+      "otherDraftCellsOverlapM2": {
+        "W-G193": 616.8948
+      },
+      "sourceRoutes": {
+        "WV-T04": {
+          "distanceM": 11.842,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T01": {
+          "distanceM": 251.819,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T03": {
+          "distanceM": 257.328,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T02": {
+          "distanceM": 275.425,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "roughArchivedRoutes": {
+        "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+          "distanceM": 13.207,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Церковная": {
+          "distanceM": 70.887,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Дорога к Воробьево": {
+          "distanceM": 237.373,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Воробьевская": {
+          "distanceM": 243.919,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "waterClearanceM": 2129.834,
+      "railClearanceM": 3449.638,
+      "otherActualAssetsOverlapM2": {},
+      "sourceProxyGraphicOverlapM2": {
+        "W-V193": 647.9196,
+        "W-V203": 7.3264
+      },
+      "directLocal1915Corridor": {
+        "rawFull": [
+          [
+            3847,
+            2159
+          ],
+          [
+            3908,
+            2208
+          ],
+          [
+            3968,
+            2259
+          ]
+        ],
+        "legacy": [
+          [
+            -2069.34928,
+            -1502.96347
+          ],
+          [
+            -2034.58582,
+            -1459.68651
+          ],
+          [
+            -1998.40344,
+            -1417.119
+          ]
+        ],
+        "note": "Narrow unnamed graphic alley separating W-V193 and W-V203. Church glyph is inside W-V193 ~31.8m from extant OSM center. Historic symbol is not surveyed position.",
+        "full": {
+          "distanceM": 0.0,
+          "crossM": 1.802,
+          "ribbonM2": 6.3047
+        },
+        "ground": {
+          "distanceM": 0.0,
+          "crossM": 1.055,
+          "ribbonM2": 4.819
+        },
+        "proxy": {
+          "distanceM": 0.029,
+          "crossM": 0.0,
+          "ribbonM2": 5.6235
+        }
+      },
+      "source1920Observation": "Actual geometry and modern source proxy within the gray printed graphic cell near church; no distinct temple glyph. Existing 1915 church sign and wall phase independent; local 1915 alley conflict unresolved.",
+      "independentModernOSM": {
+        "way": "100128460",
+        "areaM2": 767.3779,
+        "proxySymDifferenceM2": 0.0,
+        "groundIoU": 0.79629,
+        "fullIoU": 0.79491,
+        "actualFootprintOutsideModernM2": 65.4583,
+        "legacyOutline": [
+          [
+            -2043.0593894699489,
+            -1395.871783332916
+          ],
+          [
+            -2027.1244099615371,
+            -1401.0084737902464
+          ],
+          [
+            -2026.0329121810155,
+            -1398.528996442221
+          ],
+          [
+            -2006.2860816695552,
+            -1402.2508511534838
+          ],
+          [
+            -2000.1766681919157,
+            -1406.226207689746
+          ],
+          [
+            -1997.3940964166086,
+            -1413.7262023949527
+          ],
+          [
+            -1999.6308368068019,
+            -1418.5197862342943
+          ],
+          [
+            -2005.5416742576124,
+            -1421.5124174763587
+          ],
+          [
+            -2010.0495434558648,
+            -1422.5510473666288
+          ],
+          [
+            -2022.6260606270687,
+            -1418.3271695280764
+          ],
+          [
+            -2022.1602664098102,
+            -1416.320169828138
+          ],
+          [
+            -2029.038534771402,
+            -1413.7840345357088
+          ],
+          [
+            -2028.321495674326,
+            -1410.1588243366655
+          ],
+          [
+            -2032.1401956319532,
+            -1409.0079428548697
+          ],
+          [
+            -2032.995118799076,
+            -1410.7674884298904
+          ],
+          [
+            -2034.672718122909,
+            -1411.4295891376648
+          ],
+          [
+            -2036.370529964013,
+            -1410.955512214221
+          ],
+          [
+            -2037.3681156255893,
+            -1410.3283126218362
+          ],
+          [
+            -2038.766777880165,
+            -1408.1509589092746
+          ],
+          [
+            -2038.7827703764403,
+            -1406.8242782764632
+          ],
+          [
+            -2040.611086517282,
+            -1406.067948710663
+          ],
+          [
+            -2045.5914560396072,
+            -1404.300872033484
+          ],
+          [
+            -2043.0593894699489,
+            -1395.871783332916
+          ]
+        ]
+      },
+      "currentRoads": {
+        "112243101 ": {
+          "distanceM": 3.641,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "527489299 Ореховый переулок": {
+          "distanceM": 3.849,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "1223752624 ": {
+          "distanceM": 6.344,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "112243038 Ореховый переулок": {
+          "distanceM": 15.739,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "CT134": {
+      "anchorLegacy": [
+        -2245.185115,
+        -1208.987752
+      ],
+      "fullM2": 280.3922,
+      "groundM2": 269.6211,
+      "sourceProxyM2": 269.6217,
+      "floorIoU": 0.99999,
+      "fullIoU": 0.96159,
+      "fullGeometryBoundsLegacy": [
+        -2258.1368595287154,
+        -1219.793209556222,
+        -2231.539248883081,
+        -1199.931472070175
+      ],
+      "localGLBBoundsM": [
+        [
+          -13.51167106628418,
+          0.0,
+          -9.447798728942871
+        ],
+        [
+          14.235800743103027,
+          8.609999656677246,
+          11.27259635925293
+        ]
+      ],
+      "exactTIN": {
+        "min": 28.34112,
+        "max": 28.88181,
+        "span": 0.54068,
+        "technicalLevel": 28.98181,
+        "support": 0.64068
+      },
+      "sourceGraphicOverlapFullM2": {},
+      "sourceGraphicOverlapGroundM2": {},
+      "otherDraftCellsOverlapM2": {
+        "W-G139": 40.0543
+      },
+      "sourceRoutes": {
+        "WV-T04": {
+          "distanceM": 161.203,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T01": {
+          "distanceM": 171.449,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T02": {
+          "distanceM": 236.67,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T03": {
+          "distanceM": 280.414,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "roughArchivedRoutes": {
+        "Дорога к Воробьево": {
+          "distanceM": 42.243,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+          "distanceM": 164.11,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Воробьевская": {
+          "distanceM": 175.73,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Боголюбовская": {
+          "distanceM": 175.73,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "waterClearanceM": 2233.491,
+      "railClearanceM": 3199.097,
+      "otherActualAssetsOverlapM2": {},
+      "directLocal1915Corridor": {
+        "rawFull": [
+          [
+            4113,
+            1797
+          ],
+          [
+            4178,
+            1851
+          ],
+          [
+            4251,
+            1911
+          ],
+          [
+            4319,
+            1973
+          ]
+        ],
+        "legacy": [
+          [
+            -2326.17322,
+            -1314.24753
+          ],
+          [
+            -2287.86247,
+            -1268.13273
+          ],
+          [
+            -2245.29497,
+            -1216.34227
+          ],
+          [
+            -2201.30854,
+            -1168.0991
+          ]
+        ],
+        "note": "Direct white corridor alongside printed W-G139, not previously traced rough archive segment; no historical name assertion.",
+        "full": {
+          "distanceM": 0.0,
+          "crossM": 21.776,
+          "ribbonM2": 64.8157
+        },
+        "ground": {
+          "distanceM": 0.0,
+          "crossM": 21.458,
+          "ribbonM2": 63.4824
+        },
+        "proxy": {
+          "distanceM": 0.0,
+          "crossM": 21.458,
+          "ribbonM2": 63.4827
+        }
+      },
+      "directLocal1920Corridor": {
+        "rawFull": [
+          [
+            1767.333,
+            4071.333
+          ],
+          [
+            1755.667,
+            4091.667
+          ],
+          [
+            1747.0,
+            4111.667
+          ],
+          [
+            1741.333,
+            4131.667
+          ],
+          [
+            1734.333,
+            4155.0
+          ],
+          [
+            1727.0,
+            4177.0
+          ]
+        ],
+        "legacy": [
+          [
+            -2175.76032,
+            -1126.98674
+          ],
+          [
+            -2213.34741,
+            -1151.63705
+          ],
+          [
+            -2245.47963,
+            -1178.31923
+          ],
+          [
+            -2272.44369,
+            -1207.60327
+          ],
+          [
+            -2304.57171,
+            -1241.43069
+          ],
+          [
+            -2336.12716,
+            -1272.68912
+          ]
+        ],
+        "note": "Visible unlabeled road between yellow printed blocks, source 1920 coarse. Current proxy at eastern edge, clear of centreline. Not an exact historical red line. No fit.",
+        "full": {
+          "distanceM": 10.734,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "ground": {
+          "distanceM": 10.891,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "proxy": {
+          "distanceM": 10.891,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "independentCurrentOSM": {
+        "way": "211102790",
+        "OSMAreaM2": 269.6217,
+        "sourceProxySymDifferenceM2": 0.0331,
+        "fullOverlapCurrentWayM2": 269.6217,
+        "groundOverlapCurrentWayM2": 269.6035,
+        "currentNeighborBuildingOverlapsM2": {},
+        "currentRoads": {
+          "1214319740 улица Володиной": {
+            "distanceM": 2.717,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "1223747887 ": {
+            "distanceM": 4.56,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "480646491 ": {
+            "distanceM": 16.741,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "1223747888 ": {
+            "distanceM": 18.65,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "note": "Raw OSM source current footprint, not historical survey."
+      }
+    },
+    "CT136": {
+      "anchorLegacy": [
+        -2049.5619115,
+        -1317.02827525
+      ],
+      "fullM2": 176.9808,
+      "groundM2": 167.7187,
+      "sourceProxyM2": 166.6787,
+      "floorIoU": 0.9938,
+      "fullIoU": 0.94179,
+      "fullGeometryBoundsLegacy": [
+        -2060.878861902656,
+        -1324.6053093589944,
+        -2038.1919090928798,
+        -1309.9285300070305
+      ],
+      "localGLBBoundsM": [
+        [
+          -11.806201934814453,
+          0.0,
+          -7.406679630279541
+        ],
+        [
+          11.861547470092773,
+          4.849999904632568,
+          7.904602527618408
+        ]
+      ],
+      "exactTIN": {
+        "min": 26.98381,
+        "max": 27.50514,
+        "span": 0.52133,
+        "technicalLevel": 27.60514,
+        "support": 0.62133
+      },
+      "sourceGraphicOverlapFullM2": {
+        "W-V193": 0.0086
+      },
+      "sourceGraphicOverlapGroundM2": {},
+      "otherDraftCellsOverlapM2": {
+        "W-G184": 176.624
+      },
+      "sourceRoutes": {
+        "WV-T04": {
+          "distanceM": 15.967,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T01": {
+          "distanceM": 177.177,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T03": {
+          "distanceM": 177.201,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "WV-T02": {
+          "distanceM": 184.817,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "roughArchivedRoutes": {
+        "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+          "distanceM": 20.801,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Церковная": {
+          "distanceM": 37.065,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Дорога к Воробьево": {
+          "distanceM": 169.429,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "Воробьевская": {
+          "distanceM": 174.618,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "waterClearanceM": 2113.269,
+      "railClearanceM": 3361.629,
+      "otherActualAssetsOverlapM2": {},
+      "source1915Observation": "Source direct overlay lies almost wholly in yellow W-G184 printed cell at edge near Ilyinskaya. 1920 direct overlay near printed yellow block edge. Does not resolve CT136/CT137 seam. HOLD.",
+      "independentCurrentOSM": {
+        "way": "211102773",
+        "OSMAreaM2": 898.9391,
+        "sourceProxySymDifferenceM2": 1037.1132,
+        "fullOverlapCurrentWayM2": 15.6556,
+        "groundOverlapCurrentWayM2": 14.4001,
+        "currentNeighborBuildingOverlapsM2": {},
+        "currentRoads": {
+          "112243132 улица Кольцова": {
+            "distanceM": 13.368,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "481025976 ": {
+            "distanceM": 23.587,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "112243070 2-я Воробьёвская улица": {
+            "distanceM": 23.759,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "1223752622 ": {
+            "distanceM": 46.368,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "note": "CT136 modern OSM way is the current stone/modern replacement complex, not historical wooden wall. Overlaps are a seam/phase diagnostic only, not grounds to delete geometry."
+      }
+    }
+  },
+  "CT138CurrentPlanBeforeGLB": {
+    "OSMWay211102787AreaM2": 320.3172,
+    "legacyOutline": [
+      [
+        -2357.0176527031513,
+        -1222.8305681198713
+      ],
+      [
+        -2364.9597279150576,
+        -1213.477915050969
+      ],
+      [
+        -2346.648849711125,
+        -1197.982658642212
+      ],
+      [
+        -2338.706796662161,
+        -1207.3352694079808
+      ],
+      [
+        -2357.0176527031513,
+        -1222.8305681198713
+      ]
+    ],
+    "anchorLegacy": [
+      -2351.833262254926,
+      -1210.4066080511955
+    ],
+    "currentRoads": {
+      "1223747890 ": {
+        "distanceM": 0.0,
+        "crossM": 22.537,
+        "ribbonM2": 64.593
+      },
+      "112243002 Дальний тупик": {
+        "distanceM": 7.829,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "975344595 Новая Ильинка": {
+        "distanceM": 8.075,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "979967522 Новая Ильинка": {
+        "distanceM": 16.964,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "exactTIN": {
+      "min": 27.4429,
+      "max": 27.97542,
+      "span": 0.53252,
+      "technicalLevel": 28.07542,
+      "support": 0.63252
+    },
+    "sourceGraphicOverlapM2": {},
+    "draftGraphicOverlapM2": {
+      "W-G111": 143.4605,
+      "W-G124": 120.0229
+    },
+    "sourceRoutes": {
+      "WV-T04": {
+        "distanceM": 266.042,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T01": {
+        "distanceM": 266.757,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T02": {
+        "distanceM": 342.888,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T06": {
+        "distanceM": 354.23,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "roughRoutes": {
+      "Дорога к Воробьево": {
+        "distanceM": 122.951,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+        "distanceM": 267.827,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Воробьевская": {
+        "distanceM": 268.667,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Боголюбовская": {
+        "distanceM": 268.667,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "direct1915GraphicInternalDivision": {
+      "rawFull": [
+        [
+          4168,
+          1816
+        ],
+        [
+          4288,
+          1743
+        ]
+      ],
+      "legacy": [
+        [
+          -2312.69351,
+          -1275.22732
+        ],
+        [
+          -2364.48398,
+          -1190.09231
+        ]
+      ],
+      "crossM": 12.957,
+      "note": "Single black division within contiguous yellow graphic; not a white-space street, not a confirmed ownership boundary. CT138 straddles the symbol, not source-native street. 1920 source position inside yellow graphic away from named road."
+    },
+    "currentServiceWay1223747890Tags": {
+      "highway": "service",
+      "lanes": "1",
+      "maxspeed": "20"
+    }
+  }
+}

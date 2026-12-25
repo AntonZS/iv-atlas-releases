@@ -1,0 +1,450 @@
+{
+  "baseVersion": "0.7.37",
+  "map": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "rawSHA256": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+  "widthM": 3,
+  "note": "Direct manual reading of named rows visible on 1915 graphic; newer names are district-specific registry links, not metric correspondence. Endpoints near open street edges or former northern boundary, not legal bounds and not automatically joined.",
+  "series": [
+    {
+      "id": "HN-G2",
+      "name": "2-я Грачевская",
+      "role": "source-only named candidate, no main insertion; separately compared with OSM and reviewed visually",
+      "originalRasterPixels": [
+        [
+          9309.1,
+          4554
+        ],
+        [
+          9400,
+          4524
+        ],
+        [
+          9504,
+          4491
+        ],
+        [
+          9580,
+          4466
+        ],
+        [
+          9630,
+          4426
+        ],
+        [
+          9686,
+          4395
+        ],
+        [
+          9795,
+          4339
+        ],
+        [
+          9918,
+          4311
+        ]
+      ],
+      "legacy": [
+        [
+          -370.196,
+          2372.169
+        ],
+        [
+          -391.48,
+          2436.659
+        ],
+        [
+          -414.892,
+          2510.443
+        ],
+        [
+          -432.629,
+          2564.362
+        ],
+        [
+          -461.007,
+          2599.835
+        ],
+        [
+          -483.0,
+          2639.564
+        ],
+        [
+          -522.73,
+          2716.895
+        ],
+        [
+          -542.595,
+          2804.159
+        ]
+      ],
+      "lengthM": 489.646,
+      "graphicPlotRibbonM2": {},
+      "parcelRibbonM2": {},
+      "syntheticMassRibbonM2": {},
+      "detailedRibbonM2": {},
+      "waterRibbonM2": 0.0,
+      "railSymbolRibbonM2": 0.0,
+      "legalHospitalRibbonM2": 0.0,
+      "modernOSMComparison": {
+        "medianM": 69.75,
+        "p90M": 92.17,
+        "maxM": 96.96
+      },
+      "registry": [
+        {
+          "id": "TOP0091",
+          "modern": "Зубчатая улица",
+          "historic": "2-я Грачевская",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287760/",
+          "note": "",
+          "osmIds": [
+            "87982878",
+            "88106430"
+          ]
+        }
+      ],
+      "primaryIntersections": {},
+      "pilotIntersections": {}
+    },
+    {
+      "id": "HN-G3",
+      "name": "3-я Грачевская",
+      "role": "source-only named candidate, no main insertion; separately compared with OSM and reviewed visually",
+      "originalRasterPixels": [
+        [
+          9309.1,
+          4644
+        ],
+        [
+          9400,
+          4615
+        ],
+        [
+          9504,
+          4578
+        ],
+        [
+          9580,
+          4551
+        ],
+        [
+          9630,
+          4537
+        ],
+        [
+          9686,
+          4525
+        ],
+        [
+          9770,
+          4490
+        ],
+        [
+          9783,
+          4500
+        ],
+        [
+          9805,
+          4483
+        ],
+        [
+          9880,
+          4462
+        ],
+        [
+          9918,
+          4440
+        ]
+      ],
+      "legacy": [
+        [
+          -306.345,
+          2372.169
+        ],
+        [
+          -326.919,
+          2436.659
+        ],
+        [
+          -353.169,
+          2510.443
+        ],
+        [
+          -372.325,
+          2564.362
+        ],
+        [
+          -382.257,
+          2599.835
+        ],
+        [
+          -390.771,
+          2639.564
+        ],
+        [
+          -415.602,
+          2699.159
+        ],
+        [
+          -408.507,
+          2708.382
+        ],
+        [
+          -420.568,
+          2723.99
+        ],
+        [
+          -435.467,
+          2777.199
+        ],
+        [
+          -451.075,
+          2804.159
+        ]
+      ],
+      "lengthM": 483.042,
+      "graphicPlotRibbonM2": {},
+      "parcelRibbonM2": {},
+      "syntheticMassRibbonM2": {},
+      "detailedRibbonM2": {},
+      "waterRibbonM2": 0.0,
+      "railSymbolRibbonM2": 0.0,
+      "legalHospitalRibbonM2": 0.0,
+      "modernOSMComparison": {
+        "medianM": 69.2,
+        "p90M": 75.92,
+        "maxM": 78.4
+      },
+      "registry": [
+        {
+          "id": "TOP0016",
+          "modern": "Веретенная улица",
+          "historic": "3-я Грачевская",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287746/",
+          "note": "Название читается непосредственно на плане 1915.",
+          "osmIds": [
+            "88106521",
+            "88106573"
+          ]
+        }
+      ],
+      "primaryIntersections": {},
+      "pilotIntersections": {}
+    },
+    {
+      "id": "HN-NU",
+      "name": "Ново-Успенская",
+      "role": "source-only named candidate, no main insertion; separately compared with OSM and reviewed visually",
+      "originalRasterPixels": [
+        [
+          9309.1,
+          4219
+        ],
+        [
+          9439,
+          4134
+        ],
+        [
+          9567,
+          4044
+        ],
+        [
+          9700,
+          3962
+        ],
+        [
+          9867,
+          3860
+        ],
+        [
+          10030,
+          3746
+        ]
+      ],
+      "legacy": [
+        [
+          -607.865,
+          2372.169
+        ],
+        [
+          -668.169,
+          2464.328
+        ],
+        [
+          -732.02,
+          2555.139
+        ],
+        [
+          -790.196,
+          2649.497
+        ],
+        [
+          -862.561,
+          2767.976
+        ],
+        [
+          -943.439,
+          2883.618
+        ]
+      ],
+      "lengthM": 638.402,
+      "graphicPlotRibbonM2": {},
+      "parcelRibbonM2": {},
+      "syntheticMassRibbonM2": {},
+      "detailedRibbonM2": {},
+      "waterRibbonM2": 0.0,
+      "railSymbolRibbonM2": 0.0,
+      "legalHospitalRibbonM2": 0.0,
+      "modernOSMComparison": {
+        "medianM": 89.46,
+        "p90M": 222.88,
+        "maxM": 283.33
+      },
+      "registry": [
+        {
+          "id": "TOP0078",
+          "modern": "4-я Западная улица",
+          "historic": "Ново-Успенская",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287760/",
+          "note": "Порядок исторических рядов по справочнику, плану 1915 и современной топологии. Границы отрезка подтверждаются лишь в пилотной области.",
+          "osmIds": [
+            "87983190"
+          ]
+        },
+        {
+          "id": "TOP0161",
+          "modern": "2-я Напорная улица",
+          "historic": "Ново-Успенская",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287978/",
+          "note": "Последовательность рядов справочника подтверждена графикой 1915; сохранившийся современный отрезок, точная граница вне пилота не установлена.",
+          "osmIds": [
+            "87983182"
+          ]
+        }
+      ],
+      "primaryIntersections": {},
+      "pilotIntersections": {}
+    },
+    {
+      "id": "HN-S",
+      "name": "Средняя",
+      "role": "source-only named candidate, no main insertion; separately compared with OSM and reviewed visually",
+      "originalRasterPixels": [
+        [
+          9376,
+          4267
+        ],
+        [
+          9420,
+          4255
+        ],
+        [
+          9498,
+          4210
+        ],
+        [
+          9604,
+          4143
+        ],
+        [
+          9715,
+          4064
+        ],
+        [
+          9828,
+          3993
+        ],
+        [
+          9900,
+          3950
+        ],
+        [
+          9920,
+          3940
+        ],
+        [
+          9955,
+          3920
+        ],
+        [
+          10048,
+          3866
+        ]
+      ],
+      "legacy": [
+        [
+          -573.811,
+          2419.632
+        ],
+        [
+          -582.324,
+          2450.848
+        ],
+        [
+          -614.25,
+          2506.186
+        ],
+        [
+          -661.784,
+          2581.389
+        ],
+        [
+          -717.831,
+          2660.139
+        ],
+        [
+          -768.203,
+          2740.307
+        ],
+        [
+          -798.709,
+          2791.388
+        ],
+        [
+          -805.804,
+          2805.577
+        ],
+        [
+          -819.993,
+          2830.409
+        ],
+        [
+          -858.304,
+          2896.388
+        ]
+      ],
+      "lengthM": 580.875,
+      "graphicPlotRibbonM2": {},
+      "parcelRibbonM2": {},
+      "syntheticMassRibbonM2": {},
+      "detailedRibbonM2": {},
+      "waterRibbonM2": 0.0,
+      "railSymbolRibbonM2": 0.0,
+      "legalHospitalRibbonM2": 0.0,
+      "modernOSMComparison": {
+        "medianM": 166.49,
+        "p90M": 379.87,
+        "maxM": 436.07
+      },
+      "registry": [
+        {
+          "id": "TOP0162",
+          "modern": "3-я Напорная улица",
+          "historic": "Средняя",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287978/",
+          "note": "Последовательность рядов справочника подтверждена графикой 1915; сохранившийся современный отрезок, точная граница вне пилота не установлена.",
+          "osmIds": [
+            "87983094"
+          ]
+        }
+      ],
+      "primaryIntersections": {},
+      "pilotIntersections": {}
+    }
+  ]
+}

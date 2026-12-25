@@ -1,0 +1,506 @@
+{
+  "id": "CT-42",
+  "slice": "1915–1917",
+  "name": "Дом резчика манер В. Е. Курбатова",
+  "oldStreet": "Боголюбовская (Шуйская до 1896)",
+  "modernAddress": "Постышева 7",
+  "registeredDate": "1800 (family account)",
+  "presentStatus": "severely damaged fire 2017; ruins photographed 2018; complete loss of all remains not verified",
+  "claims": [
+    {
+      "claim": "Pre-1917 identity and existence, two-storey log house, early 20th-century roof phase",
+      "rank": "documented/supported",
+      "sources": [
+        "https://culture37.ru/object/zhiloj-dom-derevyannyj/",
+        "https://ivgoradm.ru/files/putevoditel.pdf#page=43"
+      ],
+      "limits": "Date 1800 traditional, not original permit; subsequent damage excluded."
+    },
+    {
+      "claim": "Three front window axes, doorway from side vestibule, sharp timber gable, carved sun rays and turned balusters",
+      "rank": "supported",
+      "sources": [
+        "https://culture37.ru/object/zhiloj-dom-derevyannyj/",
+        "https://culture37.ru/wp-content/uploads/2019/10/imgpas_006-3.jpg",
+        "https://culture37.ru/wp-content/uploads/2019/10/imgpas_007-3.jpg",
+        "https://culture37.ru/wp-content/uploads/2019/10/imgpas_008-3.jpg",
+        "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%D0%B0.jpg",
+        "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%9F%D0%BE%D1%81%D1%82%D1%8B%D1%88%D0%B5%D0%B2%D0%B0,_7.jpg",
+        "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB._%D0%9F%D0%BE%D1%81%D1%82%D1%8B%D1%88%D0%B5%D0%B2%D0%B0,_%D0%B4.7.JPG"
+      ],
+      "limits": "Official photo dates unknown; post-2012 photographs show same features. Exact profile simplified, 2015 vegetation and collapse excluded; depth partition and side assignment uncertain."
+    },
+    {
+      "claim": "Approx footprint 5.15 × 9.43 m and orientation, 2014 legal scheme before fire",
+      "rank": "supported graphic proxy",
+      "sources": [
+        "https://culture37.ru/wp-content/uploads/2019/10/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-21.04.2014-%E2%84%96-30-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf#page=2",
+        "https://culture37.ru/wp-content/uploads/2019/10/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-21.04.2014-%E2%84%96-30-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf#page=3"
+      ],
+      "limits": "Outer polygon legal territory, inner hatched building outline separately digitized. Four-point fit residual <=0.38m within sheet, not absolute geodetic accuracy; datum unnamed. Model rectangle symm difference 2.93 m² vs trace. Not a 1915 cadastral survey."
+    },
+    {
+      "claim": "Height 7 m, eave 4.45 m",
+      "rank": "inferred",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%D0%B0.jpg",
+        "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%9F%D0%BE%D1%81%D1%82%D1%8B%D1%88%D0%B5%D0%B2%D0%B0,_7.jpg"
+      ],
+      "limits": "Projective ratios approximate, ground/eaves obscured and roof damaged. 6–8m working range, no height survey."
+    },
+    {
+      "claim": "Position in Q126, old name and redline relationship",
+      "rank": "documented identity; inferred placement",
+      "sources": [
+        "https://www.ivanovonews.ru/news/1287979/",
+        "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+        "https://culture37.ru/wp-content/uploads/2019/10/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-21.04.2014-%E2%84%96-30-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+      ],
+      "limits": "17–20m OSM center distance and approx 14m graphic 1915 block/street edge residual. Source states on redline; mark as disagreement, do not move building or global GIS. Modern catalog points differ 7–11m. No independent historical geodetic coordinates."
+    },
+    {
+      "claim": "Color and hidden wall",
+      "rank": "illustrative",
+      "sources": [
+        "https://culture37.ru/object/zhiloj-dom-derevyannyj/",
+        "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%D0%B0.jpg"
+      ],
+      "limits": "Plain reverse and side, unverified color. No chimney position claimed, no interior or neighboring context fabricated."
+    }
+  ],
+  "registration": {
+    "outerLegalWGS84": [
+      [
+        40.982142,
+        56.98805
+      ],
+      [
+        40.98200283333333,
+        56.988072833333334
+      ],
+      [
+        40.982069,
+        56.98818583333333
+      ],
+      [
+        40.98218083333334,
+        56.98816683333333
+      ]
+    ],
+    "outerLegacy": [
+      [
+        -161.66294126986412,
+        -1825.5953918313328
+      ],
+      [
+        -168.53179100193788,
+        -1820.6463555381024
+      ],
+      [
+        -160.95286971842225,
+        -1810.5048052912027
+      ],
+      [
+        -155.45580773438314,
+        -1814.5475070769824
+      ]
+    ],
+    "sourceImagePx": [
+      1190,
+      1684
+    ],
+    "outerControlPx": [
+      [
+        663,
+        1075
+      ],
+      [
+        388,
+        1009
+      ],
+      [
+        512,
+        595
+      ],
+      [
+        778,
+        661
+      ]
+    ],
+    "innerTracePx": [
+      [
+        627,
+        1031
+      ],
+      [
+        452,
+        985
+      ],
+      [
+        544,
+        691
+      ],
+      [
+        716,
+        735
+      ]
+    ],
+    "affineLegacy": [
+      [
+        0.025180282805089924,
+        -0.009716367050065343
+      ],
+      [
+        -0.0093850295791503,
+        -0.028393258272426447
+      ],
+      [
+        -168.55111324424118,
+        -1788.4286404608877
+      ]
+    ],
+    "outerResidualM": [
+      0.362376067857484,
+      0.3605566524451101,
+      0.3719693484269978,
+      0.3737887638590194
+    ],
+    "innerLegacy": [
+      [
+        -162.43904142155375,
+        -1823.7942518801503
+      ],
+      [
+        -166.41387955180357,
+        -1820.7877977658572
+      ],
+      [
+        -161.33809483746512,
+        -1813.33408560237
+      ],
+      [
+        -157.42002749647227,
+        -1816.2546040989678
+      ]
+    ],
+    "sizeM": [
+      5.199241848636168,
+      9.407695655920115,
+      5.098050568120002,
+      9.448984192523994
+    ],
+    "anchorLegacy": [
+      -161.90276082682368,
+      -1818.542684836836
+    ],
+    "anchorRaw1915": [
+      264.8838828531884,
+      615.534564197692
+    ],
+    "plan1915ProjectionPx": [
+      3402.182929441597,
+      4847.595232075109
+    ],
+    "notes": "2014 legal protected area corners georeferenced as WGS84 approximation; inner building outlines read graphically, not legal parcel itself, no exact historic contour. The sheet lacks explicit datum."
+  },
+  "geometryQA": {
+    "triangles": 5836,
+    "extentGLBXYZLegacyXZ": [
+      10.134,
+      7.016,
+      10.967
+    ],
+    "bboxFinite": true,
+    "minLocalY": 0.0,
+    "foundationClearanceM": 0.1,
+    "floorAreaM2": 49.41,
+    "conditionalHousesOverlaps": [],
+    "factoryOverlaps": [],
+    "priorLandmarkOverlaps": [],
+    "historicAxisIntersect": [],
+    "kokuyDistancesM": {
+      "researchMask": 249.8,
+      "lowerHistoricGraphicMask": 730.3,
+      "pokrovStudyMask": 1255.3,
+      "historic1899ShoulderMaskRaw": 869.7
+    },
+    "blockCoverage": [
+      {
+        "id": "Q126",
+        "insideM2": 49.41
+      }
+    ],
+    "modelVs2014GraphTraceSymmetricDifferenceM2": 2.93,
+    "nearest1915GraphicStreetEdgeM": 13.75,
+    "nearestModernOSMRoadAxisM": 15.48,
+    "modernRoadWayId": "88106491"
+  },
+  "foundation": {
+    "units": [
+      {
+        "prefix": "CT-42",
+        "group": "CT-42",
+        "level": 23.405,
+        "gradeMin": 23.2,
+        "gradeMax": 23.305,
+        "gradeSpan": 0.105,
+        "maxSupport": 0.965,
+        "minClearance": 0.1,
+        "floorArea": 49.41,
+        "layers": [
+          {
+            "localTop": 0.0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -0.74,
+                    5.096
+                  ],
+                  [
+                    4.688,
+                    -2.132
+                  ],
+                  [
+                    0.74,
+                    -5.096
+                  ],
+                  [
+                    -4.688,
+                    2.132
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 0.38,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -4.741,
+                    2.083
+                  ],
+                  [
+                    -4.81,
+                    2.175
+                  ],
+                  [
+                    -4.619,
+                    2.319
+                  ],
+                  [
+                    -4.579,
+                    2.267
+                  ],
+                  [
+                    -0.9,
+                    5.03
+                  ],
+                  [
+                    -0.939,
+                    5.082
+                  ],
+                  [
+                    -0.748,
+                    5.226
+                  ],
+                  [
+                    -0.679,
+                    5.134
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 0.48,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -4.746,
+                    2.29
+                  ],
+                  [
+                    -4.718,
+                    2.303
+                  ],
+                  [
+                    -4.699,
+                    2.299
+                  ],
+                  [
+                    -4.72,
+                    2.255
+                  ],
+                  [
+                    -4.768,
+                    2.247
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 0.56,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    0.795,
+                    -5.073
+                  ],
+                  [
+                    0.786,
+                    -5.062
+                  ],
+                  [
+                    4.642,
+                    -2.166
+                  ],
+                  [
+                    4.65,
+                    -2.178
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    0.683,
+                    -5.02
+                  ],
+                  [
+                    0.672,
+                    -5.027
+                  ],
+                  [
+                    -4.652,
+                    2.063
+                  ],
+                  [
+                    -4.642,
+                    2.071
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -0.694,
+                    5.035
+                  ],
+                  [
+                    -0.682,
+                    5.044
+                  ],
+                  [
+                    4.642,
+                    -2.046
+                  ],
+                  [
+                    4.63,
+                    -2.055
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 0.76,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -4.306,
+                    2.566
+                  ],
+                  [
+                    -3.593,
+                    3.101
+                  ],
+                  [
+                    -3.548,
+                    3.041
+                  ],
+                  [
+                    -4.261,
+                    2.506
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -2.428,
+                    3.976
+                  ],
+                  [
+                    -2.383,
+                    3.916
+                  ],
+                  [
+                    -3.096,
+                    3.381
+                  ],
+                  [
+                    -3.141,
+                    3.441
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -1.976,
+                    4.316
+                  ],
+                  [
+                    -1.263,
+                    4.851
+                  ],
+                  [
+                    -1.218,
+                    4.791
+                  ],
+                  [
+                    -1.931,
+                    4.255
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "drape": {},
+    "notes": "Technical terrain interface on unchanged modern DSM. Historic floor elevation unmeasured."
+  },
+  "futureAnchorCandidates": [
+    {
+      "name": "Низшее механико-техническое училище",
+      "address": "Московская 48/2",
+      "date": "1893–1894",
+      "source": "https://culture37.ru/object/uchilishhe-nizshee-mehaniko-tehnicheskoe/",
+      "note": "Original two floors/attached mid-XIX house; third floor added 1930s, so future reconstructed historical state requires source check."
+    },
+    {
+      "name": "Усадьба Кошелева, старый дом Витовых и особняк 1913",
+      "address": "Московская 32,32а,32б",
+      "source": "https://culture37.ru/object/usadba-kosheleva-e-m/",
+      "note": "Surviving group with distinctive documented old/rebuilt volumes and fence line; candidate for local metric anchor, not yet registered."
+    }
+  ]
+}

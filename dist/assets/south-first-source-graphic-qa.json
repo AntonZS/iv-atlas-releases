@@ -1,0 +1,1968 @@
+{
+  "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "F": 1.043231746605853,
+  "rawExpansionExtent": [
+    -700,
+    -693,
+    0,
+    2067
+  ],
+  "originalSeamN": -2372.15,
+  "scope": "Source-native 1915 graphic observations, no OSM deformation, no legal property boundaries inferred. Blue source city boundary, red agricultural allotments, yellow suburban and orange city graphic classes distinguished. Source south atlas seam is computational not administrative.",
+  "polygons": [
+    {
+      "id": "SO-V01",
+      "description": "Vladimirskaya female community, direct printed labelled yellow cell; polygon not historical land-title boundary; temple glyph not footprint",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -207.0792,
+          244.6073
+        ],
+        [
+          -148.6931,
+          139.0372
+        ],
+        [
+          -86.2336,
+          172.3037
+        ],
+        [
+          -151.7482,
+          288.3969
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2011.823,
+          3754.877
+        ],
+        [
+          2183.823,
+          3443.877
+        ],
+        [
+          2367.823,
+          3541.877
+        ],
+        [
+          2174.823,
+          3883.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -937.14074,
+          -2804.94553
+        ],
+        [
+          -1157.78225,
+          -2682.91858
+        ],
+        [
+          -1088.25527,
+          -2552.37822
+        ],
+        [
+          -845.62048,
+          -2689.30374
+        ]
+      ],
+      "areaM2": 42378.017,
+      "southOfSeamAreaM2": 42378.017,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V02",
+      "description": "Vladimirskaya sloboda long yellow cell (suburban map class)",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -353.3837,
+          149.5603
+        ],
+        [
+          -336.7505,
+          161.4411
+        ],
+        [
+          -375.4482,
+          247.3229
+        ],
+        [
+          -394.7971,
+          239.1761
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1580.823,
+          3474.877
+        ],
+        [
+          1629.823,
+          3509.877
+        ],
+        [
+          1515.823,
+          3762.877
+        ],
+        [
+          1458.823,
+          3738.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1135.78897,
+          -3110.72193
+        ],
+        [
+          -1110.9581,
+          -3075.95854
+        ],
+        [
+          -931.46514,
+          -3156.83674
+        ],
+        [
+          -948.49195,
+          -3197.27594
+        ]
+      ],
+      "areaM2": 9411.867,
+      "southOfSeamAreaM2": 9411.867,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V03",
+      "description": "Adjacent parallel yellow cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -329.622,
+          168.2302
+        ],
+        [
+          -309.9337,
+          183.1662
+        ],
+        [
+          -344.2185,
+          259.2038
+        ],
+        [
+          -365.9435,
+          251.7358
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1650.823,
+          3529.877
+        ],
+        [
+          1708.823,
+          3573.877
+        ],
+        [
+          1607.823,
+          3797.877
+        ],
+        [
+          1543.823,
+          3775.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1096.76888,
+          -3061.05998
+        ],
+        [
+          -1065.55264,
+          -3019.91143
+        ],
+        [
+          -906.63406,
+          -3091.56666
+        ],
+        [
+          -922.24218,
+          -3136.97191
+        ]
+      ],
+      "areaM2": 9732.602,
+      "southOfSeamAreaM2": 9732.602,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V04",
+      "description": "Adjacent parallel yellow cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -301.1079,
+          190.2947
+        ],
+        [
+          -282.4379,
+          205.5701
+        ],
+        [
+          -310.952,
+          272.782
+        ],
+        [
+          -333.6954,
+          263.9562
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1734.823,
+          3594.877
+        ],
+        [
+          1789.823,
+          3639.877
+        ],
+        [
+          1705.823,
+          3837.877
+        ],
+        [
+          1638.823,
+          3811.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1050.65408,
+          -3001.46551
+        ],
+        [
+          -1018.72849,
+          -2962.44521
+        ],
+        [
+          -878.25562,
+          -3022.03968
+        ],
+        [
+          -896.70154,
+          -3069.57339
+        ]
+      ],
+      "areaM2": 8683.876,
+      "southOfSeamAreaM2": 8683.876,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V05",
+      "description": "Next row yellow cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -398.8705,
+          250.7175
+        ],
+        [
+          -378.8428,
+          258.8644
+        ],
+        [
+          -403.2834,
+          314.5348
+        ],
+        [
+          -424.3296,
+          306.3879
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1446.823,
+          3772.877
+        ],
+        [
+          1505.823,
+          3796.877
+        ],
+        [
+          1433.823,
+          3960.877
+        ],
+        [
+          1371.823,
+          3936.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -924.37042,
+          -3205.78934
+        ],
+        [
+          -907.3434,
+          -3163.93145
+        ],
+        [
+          -790.99227,
+          -3215.01231
+        ],
+        [
+          -808.01929,
+          -3258.99886
+        ]
+      ],
+      "areaM2": 6401.491,
+      "southOfSeamAreaM2": 6401.491,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V06",
+      "description": "Next row yellow cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -370.6959,
+          262.2589
+        ],
+        [
+          -349.6497,
+          272.1031
+        ],
+        [
+          -372.3931,
+          328.1129
+        ],
+        [
+          -394.4576,
+          318.6082
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1529.823,
+          3806.877
+        ],
+        [
+          1591.823,
+          3835.877
+        ],
+        [
+          1524.823,
+          4000.877
+        ],
+        [
+          1459.823,
+          3972.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -900.2489,
+          -3146.90443
+        ],
+        [
+          -879.67452,
+          -3102.91787
+        ],
+        [
+          -762.61404,
+          -3150.45158
+        ],
+        [
+          -782.47886,
+          -3196.56638
+        ]
+      ],
+      "areaM2": 6826.311,
+      "southOfSeamAreaM2": 6826.311,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V07",
+      "description": "Next row yellow cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -339.4661,
+          276.1765
+        ],
+        [
+          -317.4016,
+          285.0023
+        ],
+        [
+          -340.4845,
+          340.6727
+        ],
+        [
+          -363.2279,
+          331.8469
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1621.823,
+          3847.877
+        ],
+        [
+          1686.823,
+          3873.877
+        ],
+        [
+          1618.823,
+          4037.877
+        ],
+        [
+          1551.823,
+          4011.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -871.16111,
+          -3081.63415
+        ],
+        [
+          -852.71519,
+          -3035.51934
+        ],
+        [
+          -736.36406,
+          -3083.7626
+        ],
+        [
+          -754.80998,
+          -3131.29631
+        ]
+      ],
+      "areaM2": 6912.036,
+      "southOfSeamAreaM2": 6912.036,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-V08",
+      "description": "Narrow yellow cell at east part of Vladimirskaya sloboda",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -123.913,
+          331.8469
+        ],
+        [
+          -112.711,
+          339.6544
+        ],
+        [
+          -143.9407,
+          416.7104
+        ],
+        [
+          -156.5005,
+          409.5819
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2256.823,
+          4011.877
+        ],
+        [
+          2289.823,
+          4034.877
+        ],
+        [
+          2197.823,
+          4261.877
+        ],
+        [
+          2160.823,
+          4240.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -754.80998,
+          -2631.12817
+        ],
+        [
+          -738.4923,
+          -2607.71599
+        ],
+        [
+          -577.44526,
+          -2672.98606
+        ],
+        [
+          -592.34383,
+          -2699.23605
+        ]
+      ],
+      "areaM2": 5504.221,
+      "southOfSeamAreaM2": 5504.221,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B01",
+      "description": "Yellow long cell bordering printed Боголюбовская слобода label",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -367.073,
+          974.7462
+        ],
+        [
+          -171.8871,
+          819.6158
+        ],
+        [
+          -163.0613,
+          834.2123
+        ],
+        [
+          -356.5499,
+          993.0767
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1540.495,
+          5905.8
+        ],
+        [
+          2115.495,
+          5448.8
+        ],
+        [
+          2141.495,
+          5491.8
+        ],
+        [
+          1571.495,
+          5959.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          588.84956,
+          -3139.33257
+        ],
+        [
+          264.62702,
+          -2731.39404
+        ],
+        [
+          295.13371,
+          -2712.94812
+        ],
+        [
+          627.1603,
+          -3117.33929
+        ]
+      ],
+      "areaM2": 22430.704,
+      "southOfSeamAreaM2": 22430.704,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B02",
+      "description": "Opposite long yellow cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -346.7058,
+          1012.765
+        ],
+        [
+          -150.8409,
+          851.8639
+        ],
+        [
+          -139.9784,
+          869.855
+        ],
+        [
+          -334.4854,
+          1031.435
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1600.495,
+          6017.8
+        ],
+        [
+          2177.496,
+          5543.8
+        ],
+        [
+          2209.495,
+          5596.8
+        ],
+        [
+          1636.496,
+          6072.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          668.30885,
+          -3096.76512
+        ],
+        [
+          332.02555,
+          -2687.40748
+        ],
+        [
+          369.62695,
+          -2664.70486
+        ],
+        [
+          707.32915,
+          -3071.22449
+        ]
+      ],
+      "areaM2": 25855.829,
+      "southOfSeamAreaM2": 25855.829,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B03",
+      "description": "Новая Боголюбовка yellow graphic cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -179.355,
+          946.2321
+        ],
+        [
+          -165.7769,
+          935.3695
+        ],
+        [
+          -150.5015,
+          963.2048
+        ],
+        [
+          -163.4007,
+          973.3884
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2093.496,
+          5821.8
+        ],
+        [
+          2133.495,
+          5789.8
+        ],
+        [
+          2178.495,
+          5871.8
+        ],
+        [
+          2140.495,
+          5901.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          529.25509,
+          -2747.00195
+        ],
+        [
+          506.55226,
+          -2718.62372
+        ],
+        [
+          564.72803,
+          -2686.69814
+        ],
+        [
+          586.01176,
+          -2713.65746
+        ]
+      ],
+      "areaM2": 2511.623,
+      "southOfSeamAreaM2": 2511.623,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B04",
+      "description": "Adjacent cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -157.63,
+          926.5437
+        ],
+        [
+          -144.7308,
+          916.6996
+        ],
+        [
+          -129.4553,
+          943.8559
+        ],
+        [
+          -142.3546,
+          955.0579
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2157.495,
+          5763.8
+        ],
+        [
+          2195.495,
+          5734.8
+        ],
+        [
+          2240.496,
+          5814.8
+        ],
+        [
+          2202.495,
+          5847.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          488.10633,
+          -2701.5967
+        ],
+        [
+          467.53216,
+          -2674.63737
+        ],
+        [
+          524.28883,
+          -2642.71158
+        ],
+        [
+          547.70101,
+          -2669.67111
+        ]
+      ],
+      "areaM2": 2471.092,
+      "southOfSeamAreaM2": 2471.092,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B05",
+      "description": "Adjacent cell",
+      "graphicClass": "yellow suburban",
+      "rawSmall": [
+        [
+          -136.9233,
+          910.9289
+        ],
+        [
+          -124.3635,
+          900.0663
+        ],
+        [
+          -109.4276,
+          926.5437
+        ],
+        [
+          -121.6479,
+          935.709
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2218.495,
+          5717.8
+        ],
+        [
+          2255.496,
+          5685.8
+        ],
+        [
+          2299.495,
+          5763.8
+        ],
+        [
+          2263.495,
+          5790.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          455.4714,
+          -2658.3197
+        ],
+        [
+          432.76857,
+          -2632.06971
+        ],
+        [
+          488.10633,
+          -2600.85368
+        ],
+        [
+          507.26181,
+          -2626.39411
+        ]
+      ],
+      "areaM2": 2228.691,
+      "southOfSeamAreaM2": 2228.691,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B06",
+      "description": "Скотобойный двор, directly labelled orange city graphic; no building reconstruction inferred",
+      "graphicClass": "orange city",
+      "rawSmall": [
+        [
+          -71.4087,
+          784.6521
+        ],
+        [
+          -31.6926,
+          755.459
+        ],
+        [
+          -15.3989,
+          773.7895
+        ],
+        [
+          -54.436,
+          805.3587
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2411.496,
+          5345.8
+        ],
+        [
+          2528.496,
+          5259.8
+        ],
+        [
+          2576.495,
+          5313.8
+        ],
+        [
+          2461.496,
+          5406.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          191.55289,
+          -2521.39418
+        ],
+        [
+          130.53931,
+          -2438.38753
+        ],
+        [
+          168.85005,
+          -2404.3337
+        ],
+        [
+          234.82968,
+          -2485.92124
+        ]
+      ],
+      "areaM2": 6056.097,
+      "southOfSeamAreaM2": 6056.097,
+      "oldGraphicOverlapM2": {}
+    },
+    {
+      "id": "SO-B07",
+      "description": "Orange printed cell straddling current atlas seam near Konnyaya square; full independently read source contour; old cell must not be overwritten",
+      "graphicClass": "orange city",
+      "rawSmall": [
+        [
+          -14.72,
+          799.9275
+        ],
+        [
+          10.3996,
+          782.2759
+        ],
+        [
+          27.3723,
+          804.6798
+        ],
+        [
+          1.9133,
+          823.0103
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2578.495,
+          5390.8
+        ],
+        [
+          2652.495,
+          5338.8
+        ],
+        [
+          2702.495,
+          5404.8
+        ],
+        [
+          2627.495,
+          5458.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          223.47848,
+          -2402.9148
+        ],
+        [
+          186.58663,
+          -2350.41484
+        ],
+        [
+          233.41078,
+          -2314.94189
+        ],
+        [
+          271.72153,
+          -2368.1512
+        ]
+      ],
+      "areaM2": 4171.43,
+      "southOfSeamAreaM2": 1076.662,
+      "oldGraphicOverlapM2": {
+        "Q200": 2321.095
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "SO-R01",
+      "label1915": null,
+      "description": "Diagonal access from rural Lezhnevo direction; source road corridor bounded red lines; no legal width or exact modern name; last vertex reaches xraw=0 seam",
+      "rawSmall": [
+        [
+          -396.4944,
+          100.0
+        ],
+        [
+          -330.3009,
+          153.9732
+        ],
+        [
+          -256.3,
+          211.6803
+        ],
+        [
+          -207.0792,
+          250.378
+        ],
+        [
+          -150.0509,
+          293.4887
+        ],
+        [
+          -107.2797,
+          328.4524
+        ],
+        [
+          -56.0222,
+          368.5079
+        ],
+        [
+          -12.9116,
+          405.169
+        ],
+        [
+          0.0,
+          416.3709
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1453.823,
+          3328.877
+        ],
+        [
+          1648.823,
+          3487.877
+        ],
+        [
+          1866.823,
+          3657.877
+        ],
+        [
+          2011.823,
+          3771.877
+        ],
+        [
+          2179.823,
+          3898.877
+        ],
+        [
+          2305.823,
+          4001.877
+        ],
+        [
+          2456.823,
+          4119.877
+        ],
+        [
+          2583.823,
+          4227.877
+        ],
+        [
+          2621.859,
+          4260.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1239.37,
+          -3200.8233
+        ],
+        [
+          -1126.56601,
+          -3062.47888
+        ],
+        [
+          -1005.95817,
+          -2907.817
+        ],
+        [
+          -925.07998,
+          -2804.94553
+        ],
+        [
+          -834.97862,
+          -2685.75638
+        ],
+        [
+          -761.90448,
+          -2596.36457
+        ],
+        [
+          -678.18849,
+          -2489.2364
+        ],
+        [
+          -601.56679,
+          -2399.13524
+        ],
+        [
+          -578.15482,
+          -2372.15
+        ]
+      ],
+      "lengthM": 1106.163,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [
+        [
+          -578.15482,
+          -2372.15
+        ]
+      ],
+      "nearestExistingAxesM": {
+        "S013 Московская": 470.739,
+        "MC-P-S013 Московская (пилот по листу 1920)": 713.008,
+        "S008 Панская": 776.194
+      },
+      "intersections": {
+        "SO-R02": [
+          [
+            -1126.56601,
+            -3062.47888
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SO-R02",
+      "label1915": null,
+      "description": "Unnamed lane between 2 north rows of Vladimirskaya sloboda",
+      "rawSmall": [
+        [
+          -330.3009,
+          153.9732
+        ],
+        [
+          -352.7048,
+          206.9279
+        ],
+        [
+          -369.3381,
+          251.7358
+        ],
+        [
+          -388.6869,
+          294.507
+        ],
+        [
+          -403.2834,
+          325.0579
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1648.823,
+          3487.877
+        ],
+        [
+          1582.823,
+          3643.877
+        ],
+        [
+          1533.823,
+          3775.877
+        ],
+        [
+          1476.823,
+          3901.877
+        ],
+        [
+          1433.823,
+          3991.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1126.56601,
+          -3062.47888
+        ],
+        [
+          -1015.89069,
+          -3109.30303
+        ],
+        [
+          -922.24218,
+          -3144.06663
+        ],
+        [
+          -832.85037,
+          -3184.50562
+        ],
+        [
+          -768.99899,
+          -3215.01231
+        ]
+      ],
+      "lengthM": 405.758,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [],
+      "nearestExistingAxesM": {
+        "S013 Московская": 1350.37,
+        "MC-P-S013 Московская (пилот по листу 1920)": 1594.244,
+        "S008 Панская": 1628.989
+      },
+      "intersections": {
+        "SO-R01": [
+          [
+            -1126.56601,
+            -3062.47888
+          ]
+        ],
+        "SO-R03": [
+          [
+            -922.24218,
+            -3144.06663
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SO-R03",
+      "label1915": null,
+      "description": "Transverse unnamed gap, exact shared node with SO-R02; bounded visible extent",
+      "rawSmall": [
+        [
+          -396.4944,
+          245.9651
+        ],
+        [
+          -369.3381,
+          251.7358
+        ],
+        [
+          -338.1083,
+          265.6534
+        ],
+        [
+          -309.2547,
+          277.1949
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1453.823,
+          3758.877
+        ],
+        [
+          1533.823,
+          3775.877
+        ],
+        [
+          1625.823,
+          3816.877
+        ],
+        [
+          1710.823,
+          3850.877
+        ]
+      ],
+      "legacy1915": [
+        [
+          -934.30294,
+          -3200.8233
+        ],
+        [
+          -922.24218,
+          -3144.06663
+        ],
+        [
+          -893.15439,
+          -3078.79635
+        ],
+        [
+          -869.03266,
+          -3018.49232
+        ]
+      ],
+      "lengthM": 202.838,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [],
+      "nearestExistingAxesM": {
+        "S013 Московская": 1208.129,
+        "MC-P-S013 Московская (пилот по листу 1920)": 1452.19,
+        "S008 Панская": 1496.63
+      },
+      "intersections": {
+        "SO-R02": [
+          [
+            -922.24218,
+            -3144.06663
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SO-R04",
+      "label1915": null,
+      "description": "White longitudinal corridor in Боголюбовская слобода; text denotes sloboda, not proven formal street name",
+      "rawSmall": [
+        [
+          -350.7792,
+          1000.2052
+        ],
+        [
+          -298.1639,
+          959.4708
+        ],
+        [
+          -247.2458,
+          918.3969
+        ],
+        [
+          -196.3277,
+          877.3229
+        ],
+        [
+          -151.1804,
+          839.6436
+        ],
+        [
+          -136.9233,
+          827.0838
+        ]
+      ],
+      "rawFull1915": [
+        [
+          1588.495,
+          5980.8
+        ],
+        [
+          1743.495,
+          5860.8
+        ],
+        [
+          1893.495,
+          5739.8
+        ],
+        [
+          2043.496,
+          5618.8
+        ],
+        [
+          2176.495,
+          5507.8
+        ],
+        [
+          2218.495,
+          5470.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          642.05887,
+          -3105.27853
+        ],
+        [
+          556.92397,
+          -2995.31255
+        ],
+        [
+          471.07952,
+          -2888.89372
+        ],
+        [
+          385.23486,
+          -2782.47489
+        ],
+        [
+          306.48512,
+          -2688.11704
+        ],
+        [
+          280.23514,
+          -2658.3197
+        ]
+      ],
+      "lengthM": 600.001,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [],
+      "nearestExistingAxesM": {
+        "S019 Черкасская": 720.593,
+        "S017 1-я Кладбищенская": 777.585,
+        "S018 2-я Кладбищенская": 818.839
+      },
+      "intersections": {
+        "SO-R05": [
+          [
+            280.23514,
+            -2658.3197
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SO-R05",
+      "label1915": null,
+      "description": "DOTTED source path across ravine to nearby small rect before Bogolyubovskiy pillar; bridge symbol, not inferred vehicular street; never main road",
+      "rawSmall": [
+        [
+          -136.9233,
+          827.0838
+        ],
+        [
+          -123.3452,
+          820.9736
+        ],
+        [
+          -107.7303,
+          811.4689
+        ],
+        [
+          -89.7392,
+          803.6615
+        ],
+        [
+          -76.1611,
+          803.6615
+        ],
+        [
+          -58.8489,
+          818.258
+        ],
+        [
+          -42.2157,
+          828.4416
+        ],
+        [
+          -28.2981,
+          833.5334
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2218.495,
+          5470.8
+        ],
+        [
+          2258.495,
+          5452.8
+        ],
+        [
+          2304.495,
+          5424.8
+        ],
+        [
+          2357.496,
+          5401.8
+        ],
+        [
+          2397.495,
+          5401.8
+        ],
+        [
+          2448.496,
+          5444.8
+        ],
+        [
+          2497.495,
+          5474.8
+        ],
+        [
+          2538.495,
+          5489.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          280.23514,
+          -2658.3197
+        ],
+        [
+          267.46482,
+          -2629.94147
+        ],
+        [
+          247.6,
+          -2597.30633
+        ],
+        [
+          231.28254,
+          -2559.70493
+        ],
+        [
+          231.28254,
+          -2531.3267
+        ],
+        [
+          261.78922,
+          -2495.1442
+        ],
+        [
+          283.07294,
+          -2460.38081
+        ],
+        [
+          293.71481,
+          -2431.29303
+        ]
+      ],
+      "lengthM": 268.897,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [],
+      "nearestExistingAxesM": {
+        "S019 Черкасская": 489.945,
+        "S017 1-я Кладбищенская": 552.981,
+        "S018 2-я Кладбищенская": 607.908
+      },
+      "intersections": {
+        "SO-R04": [
+          [
+            280.23514,
+            -2658.3197
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SO-R06",
+      "label1915": null,
+      "description": "Unnamed access gap north of New Bogolubovka three-cell row; limited to verified source area",
+      "rawSmall": [
+        [
+          -183.4285,
+          932.3145
+        ],
+        [
+          -161.7034,
+          915.0023
+        ],
+        [
+          -140.3179,
+          898.7085
+        ],
+        [
+          -119.6112,
+          882.4148
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2081.495,
+          5780.8
+        ],
+        [
+          2145.496,
+          5729.8
+        ],
+        [
+          2208.495,
+          5681.8
+        ],
+        [
+          2269.495,
+          5633.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          500.1673,
+          -2755.51556
+        ],
+        [
+          463.98481,
+          -2710.11011
+        ],
+        [
+          429.93076,
+          -2665.41441
+        ],
+        [
+          395.87693,
+          -2622.13741
+        ]
+      ],
+      "lengthM": 176.638,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [],
+      "nearestExistingAxesM": {
+        "S019 Черкасская": 662.535,
+        "S017 1-я Кладбищенская": 709.685,
+        "S018 2-я Кладбищенская": 736.781
+      },
+      "intersections": {}
+    },
+    {
+      "id": "SO-R07",
+      "label1915": null,
+      "description": "Unnamed transverse gap southeast of same row; limited extent",
+      "rawSmall": [
+        [
+          -162.0429,
+          980.5169
+        ],
+        [
+          -141.6757,
+          962.8653
+        ],
+        [
+          -120.6295,
+          946.2321
+        ],
+        [
+          -99.9229,
+          932.3145
+        ]
+      ],
+      "rawFull1915": [
+        [
+          2144.495,
+          5922.8
+        ],
+        [
+          2204.495,
+          5870.8
+        ],
+        [
+          2266.496,
+          5821.8
+        ],
+        [
+          2327.495,
+          5780.8
+        ]
+      ],
+      "legacy1915": [
+        [
+          600.91032,
+          -2710.81966
+        ],
+        [
+          564.01848,
+          -2668.25221
+        ],
+        [
+          529.25509,
+          -2624.26565
+        ],
+        [
+          500.1673,
+          -2580.98886
+        ]
+      ],
+      "lengthM": 171.652,
+      "crossNewGraphicM": {},
+      "newGraphicRibbonM2": {},
+      "oldGraphicOverlapM": {},
+      "seamIntersection": [],
+      "nearestExistingAxesM": {
+        "S019 Черкасская": 618.788,
+        "S017 1-я Кладбищенская": 654.434,
+        "S018 2-я Кладбищенская": 665.935
+      },
+      "intersections": {}
+    }
+  ],
+  "source1920": "https://etomesto.com/karta11782/",
+  "source1920Comparisons": [
+    {
+      "id": "SO20-V01",
+      "rawFull1920": [
+        [
+          2710,
+          4858
+        ],
+        [
+          2703,
+          4804
+        ],
+        [
+          2703,
+          4733
+        ],
+        [
+          2718,
+          4662
+        ],
+        [
+          2743,
+          4617
+        ],
+        [
+          2768,
+          4568
+        ],
+        [
+          2784,
+          4523
+        ],
+        [
+          2796,
+          4466
+        ],
+        [
+          2806,
+          4407
+        ],
+        [
+          2815,
+          4347
+        ],
+        [
+          2824,
+          4277
+        ]
+      ],
+      "legacy1920": [
+        [
+          -1228.4189,
+          -3289.69244
+        ],
+        [
+          -1194.03263,
+          -3191.28513
+        ],
+        [
+          -1132.96564,
+          -3069.87997
+        ],
+        [
+          -1046.05783,
+          -2961.48405
+        ],
+        [
+          -964.28535,
+          -2906.2192
+        ],
+        [
+          -879.07249,
+          -2844.11462
+        ],
+        [
+          -812.80451,
+          -2781.04422
+        ],
+        [
+          -743.10624,
+          -2693.9855
+        ],
+        [
+          -675.13322,
+          -2601.77235
+        ],
+        [
+          -608.02282,
+          -2506.98199
+        ],
+        [
+          -532.31143,
+          -2395.0923
+        ]
+      ],
+      "lengthM": 1201.822,
+      "note": "Road from Lezhnevo; clearly printed Дор. из Лежн...; no exact historic present-day correspondence inferred",
+      "comparison1915": "SO-R01",
+      "1915to1920MedianM": 56.986,
+      "1915to1920P90M": 78.79,
+      "1920to1915MedianM": 57.688,
+      "1920to1915P90M": 79.186
+    },
+    {
+      "id": "SO20-B01",
+      "rawFull1920": [
+        [
+          3272,
+          4154
+        ],
+        [
+          3324,
+          4188
+        ],
+        [
+          3382,
+          4223
+        ],
+        [
+          3451,
+          4268
+        ]
+      ],
+      "legacy1920": [
+        [
+          345.25995,
+          -2573.31368
+        ],
+        [
+          405.59813,
+          -2676.55011
+        ],
+        [
+          475.41253,
+          -2786.70017
+        ],
+        [
+          555.57589,
+          -2923.48967
+        ]
+      ],
+      "lengthM": 426.197,
+      "note": "Clearly printed double-edge road of Bogolyubovo graphic; no independently legible proper street name; only visible extent",
+      "comparison1915": "SO-R04",
+      "1915to1920MedianM": 78.877,
+      "1915to1920P90M": 151.932,
+      "1920to1915MedianM": 75.875,
+      "1920to1915P90M": 101.336
+    }
+  ],
+  "source1920Observations": {
+    "Vladimirskaya": "1920 grey cell recognizable adjacent to labelled Lezhnevo road, small black marks not securely individually identifiable; 1915 community plot global projection offset from 1920 grey cell. Selected six yellow parallel cells left in 1915 are in undetailed region labelled Мещанские земли of 1920 plan. Absence of drawing detail is not evidence of demolition.",
+    "Bogolyubovo": "Parallel linear block forms and newer small-cell grid broadly recognizable despite graphic transfer offsets and generalization. Dotted 1915 path/ravine crossing to chapel not independently confirmed in 1920. No reliably identifiable chapel mark.",
+    "globalLOOMetres": 9.08,
+    "noFit": true
+  },
+  "administrativeGraphic": {
+    "note": "Blue boundary line in source in Vladimirskaya group distinguishes orange city vs yellow suburban; red allotment boundaries shown nearby. Map legend graphical claim only, not legal status or ownership determination. Atlas seam at raw x=0 is computational, NOT boundary.",
+    "blueBoundary1915SourceSampleVlad": {
+      "rawFull": [
+        [
+          3091.823,
+          3377.877
+        ],
+        [
+          2914.823,
+          3670.877
+        ],
+        [
+          2739.823,
+          3978.877
+        ],
+        [
+          2584.823,
+          4228.877
+        ],
+        [
+          2508.823,
+          4439.877
+        ],
+        [
+          2422.823,
+          4648.877
+        ]
+      ],
+      "legacy": [
+        [
+          -1204.60661,
+          -2038.73042
+        ],
+        [
+          -996.73521,
+          -2164.30452
+        ],
+        [
+          -778.22195,
+          -2288.45971
+        ],
+        [
+          -600.85744,
+          -2398.42569
+        ],
+        [
+          -451.16161,
+          -2452.34455
+        ],
+        [
+          -302.88489,
+          -2513.35792
+        ]
+      ]
+    }
+  },
+  "seamQ200Diagnostic": {
+    "originalQ200AreaM2": 2502.952,
+    "sourceFullSO-B07AreaM2": 4171.43,
+    "sourceSouthOnlyAreaM2": 1076.662,
+    "sourceOldSideAreaM2": 3094.769,
+    "oldExistingQ200OverlapM2": 2321.095,
+    "oldQ200OutsideNewGraphicM2": 181.857,
+    "sourceSouthOnlyLegacy": [
+      [
+        201.85997996914293,
+        -2372.15
+      ],
+      [
+        266.1722109323541,
+        -2372.15
+      ],
+      [
+        223.47848,
+        -2402.9148
+      ],
+      [
+        201.85997996914293,
+        -2372.15
+      ]
+    ],
+    "note": "Do not replace existing Q200 or duplicate old half. New source-native clipped southern portion can remain separate optional graph overlay only; no auto merge until exact seam and old source identity reviewed."
+  },
+  "sourceSha256": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+  "totals": {
+    "polygonsAreaM2": 161575.887,
+    "southOnlyAreaM2": 158481.119,
+    "routesLengthM": 2931.947,
+    "mutualPolygonOverlapM2": 0.0
+  },
+  "seamLezhnevoCitySideDiagnostic": {
+    "rawSmall": [
+      [
+        0.0,
+        416.3709
+      ],
+      [
+        22.3916,
+        433.6831
+      ],
+      [
+        58.7132,
+        462.8761
+      ],
+      [
+        95.0347,
+        492.4086
+      ],
+      [
+        127.6223,
+        519.2254
+      ],
+      [
+        158.1731,
+        544.0056
+      ]
+    ],
+    "rawFull1915": [
+      [
+        2621.859,
+        4260.877
+      ],
+      [
+        2687.823,
+        4311.877
+      ],
+      [
+        2794.823,
+        4397.877
+      ],
+      [
+        2901.823,
+        4484.877
+      ],
+      [
+        2997.823,
+        4563.877
+      ],
+      [
+        3087.823,
+        4636.877
+      ]
+    ],
+    "legacy1915": [
+      [
+        -578.15482,
+        -2372.15
+      ],
+      [
+        -541.97232,
+        -2325.35156
+      ],
+      [
+        -480.95895,
+        -2249.43941
+      ],
+      [
+        -419.23603,
+        -2173.52748
+      ],
+      [
+        -363.18891,
+        -2105.41939
+      ],
+      [
+        -311.3983,
+        -2041.56822
+      ]
+    ],
+    "lengthM": 443.169,
+    "oldGraphicCrossM": {},
+    "oldGraphicRibbonM2": {
+      "Q019": 20.355,
+      "Q098": 1.064
+    },
+    "closestExistingNamedAxisM": {
+      "S013 Московская": 172.381,
+      "MC-P-S013 Московская (пилот по листу 1920)": 296.679,
+      "S008 Панская": 469.912
+    },
+    "note": "Exact seam shared with SO-R01, independent direct city-side printed street direction and visible partial ЛЕЖНЕВ... label. Not yet connected to existing main road network; source-only continuation."
+  }
+}

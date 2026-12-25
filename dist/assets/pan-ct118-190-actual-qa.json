@@ -1,0 +1,300 @@
+{
+  "scope": "CT190 hypothetical registration from 1988 independent nine control similarity and local front-edge basis, not scene transform. Scale differs slightly from model; only diagnostic. CT118 actual published legacy orientation, unmodified. OSM current #3 may be stale; no proof survival. Modern OSM source does not prove 1915 exterior.",
+  "CT190": {
+    "fullM2": 146.4679,
+    "floorM2": 136.5654,
+    "floorLegacy": [
+      [
+        -152.5645055921147,
+        -1310.3182979538778
+      ],
+      [
+        -147.1686470564184,
+        -1317.023085172142
+      ],
+      [
+        -136.61746946975236,
+        -1306.3716787423882
+      ],
+      [
+        -142.05764009818205,
+        -1300.0209372257632
+      ],
+      [
+        -152.5645055921147,
+        -1310.3182979538778
+      ]
+    ],
+    "centroidLegacy": [
+      -144.61694324656008,
+      -1308.4657716830425
+    ],
+    "currentOSM": "491594221",
+    "currentGrossM2": 242.747,
+    "fullInsideOSMM2": 117.1938,
+    "floorInsideOSMM2": 111.487,
+    "floorIoUOSM": 0.41627,
+    "historicAxes": {
+      "1915": {
+        "baseline": {
+          "full": {
+            "distanceM": 34.023,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 34.201,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "similarity": {
+          "full": {
+            "distanceM": 5.667,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 5.835,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "affine": {
+          "full": {
+            "distanceM": 8.379,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 8.549,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "1920": {
+        "baseline": {
+          "full": {
+            "distanceM": 20.307,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 20.481,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "similarity": {
+          "full": {
+            "distanceM": 6.721,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 6.898,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "affine": {
+          "full": {
+            "distanceM": 18.748,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 18.922,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      }
+    },
+    "modernStanko": {
+      "88106435 улица Станко": {
+        "distanceM": 18.159,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "112175238 переулок Станко": {
+        "distanceM": 472.443,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1219943092 переулок Станко": {
+        "distanceM": 479.936,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "488724274 переулок Станко": {
+        "distanceM": 533.331,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "771084698 переулок Станко": {
+        "distanceM": 611.722,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    }
+  },
+  "CT118": {
+    "fullM2": 220.0197,
+    "floorM2": 211.5739,
+    "floorLegacy": [
+      [
+        -122.02876515266385,
+        -1298.6410512998982
+      ],
+      [
+        -131.21688537899362,
+        -1290.0299145873494
+      ],
+      [
+        -119.78423143784222,
+        -1277.136305101306
+      ],
+      [
+        -113.32322971414402,
+        -1283.5497561984023
+      ],
+      [
+        -117.83674641701333,
+        -1288.469946924819
+      ],
+      [
+        -114.87327812179906,
+        -1291.7357632638877
+      ],
+      [
+        -122.02876515266385,
+        -1298.6410512998982
+      ]
+    ],
+    "centroidLegacy": [
+      -121.73368127989461,
+      -1288.1353434090263
+    ],
+    "currentOSM": "491594224",
+    "currentGrossM2": 360.9609,
+    "fullInsideOSMM2": 191.392,
+    "floorInsideOSMM2": 185.8919,
+    "floorIoUOSM": 0.48078,
+    "historicAxes": {
+      "1915": {
+        "baseline": {
+          "full": {
+            "distanceM": 34.59,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 34.811,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "similarity": {
+          "full": {
+            "distanceM": 7.183,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 7.431,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "affine": {
+          "full": {
+            "distanceM": 10.382,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 10.646,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "1920": {
+        "baseline": {
+          "full": {
+            "distanceM": 21.208,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 21.438,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "similarity": {
+          "full": {
+            "distanceM": 7.279,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 7.5,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "affine": {
+          "full": {
+            "distanceM": 21.403,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 21.676,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      }
+    },
+    "modernStanko": {
+      "88106435 улица Станко": {
+        "distanceM": 18.305,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "112175238 переулок Станко": {
+        "distanceM": 504.096,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1219943092 переулок Станко": {
+        "distanceM": 511.518,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "488724274 переулок Станко": {
+        "distanceM": 564.506,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "771084698 переулок Станко": {
+        "distanceM": 643.107,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    }
+  },
+  "modelMutualDistanceM": {
+    "full": 15.012088454134037,
+    "floor": 15.379886128344792,
+    "fullIntersectionM2": 0.0
+  },
+  "ct190HypotheticalScaleSingularMPerModelM": [
+    1.0018644692223129,
+    1.0018644692223126
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "CT141",
+  "status": "research: 1914/1915 independent map signs, no geometry or exact position",
+  "raw1914MapDims": [
+    3952,
+    4392
+  ],
+  "raw1914GlyphCenterPx": [
+    1737.75,
+    393.25
+  ],
+  "raw1915GlyphCenterPx": [
+    2586,
+    5467
+  ],
+  "raw1914GlyphOutlinePx": [
+    [
+      1728.5,
+      395.5
+    ],
+    [
+      1743,
+      384
+    ],
+    [
+      1747.5,
+      392.5
+    ],
+    [
+      1733.75,
+      403.25
+    ]
+  ],
+  "controlFeatures": [
+    {
+      "name": "Земская больница",
+      "raw1914": [
+        1710.0,
+        522.5
+      ],
+      "raw1915": [
+        2832,
+        5528
+      ],
+      "residualApproxM": 1.8520848152387361,
+      "leaveOneOutApproxM": 5.5356429212877085
+    },
+    {
+      "name": "Ночлежный дом",
+      "raw1914": [
+        1611.25,
+        482.5
+      ],
+      "raw1915": [
+        2754,
+        5718
+      ],
+      "residualApproxM": 5.502207103106765,
+      "leaveOneOutApproxM": 19.6663971275951
+    },
+    {
+      "name": "Успенское кладбище",
+      "raw1914": [
+        1533.75,
+        613.75
+      ],
+      "raw1915": [
+        3001,
+        5873
+      ],
+      "residualApproxM": 5.903574831111529,
+      "leaveOneOutApproxM": 18.945996911992
+    },
+    {
+      "name": "Скотозагонный двор",
+      "raw1914": [
+        1815.0,
+        358.75
+      ],
+      "raw1915": [
+        2492,
+        5333
+      ],
+      "residualApproxM": 10.34867496932457,
+      "leaveOneOutApproxM": 25.0831096618767
+    },
+    {
+      "name": "Соседний квартал к знаку",
+      "raw1914": [
+        1773.75,
+        421.25
+      ],
+      "raw1915": [
+        2638,
+        5397
+      ],
+      "residualApproxM": 9.403350872628122,
+      "leaveOneOutApproxM": 14.215776548719717
+    }
+  ],
+  "affineMatrix1914rawTo1915raw": [
+    [
+      0.022650677949434102,
+      -1.950230722299545
+    ],
+    [
+      2.003304854369577,
+      -0.016616484652750785
+    ],
+    [
+      1744.0631637290905,
+      8871.223890795516
+    ]
+  ],
+  "controlRmsApproxM": 7.267389878207044,
+  "predicted1915GlyphRawFrom1914": [
+    2571.224013316556,
+    5475.676020529787
+  ],
+  "independentGlyphDiscrepancyApproxM": 12.68200935884587,
+  "note": "Affine only compares hand drawn historical maps. Not geodetic or a surveyed anchor. Graphic squares are symbols; not physical footprints. Source1914 square cross not labelled, identified by the five matching landmarks and labelled counterpart 1915. 1914 and 1915 distinct printing plates; may share survey/cartographic information. No archival photograph or measured geometry found; no GLB.",
+  "sources": [
+    {
+      "name": "План 1914, Кирьянов",
+      "url": "https://etomesto.com/karta1017/"
+    },
+    {
+      "name": "План 1915, Власов",
+      "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+    },
+    {
+      "name": "История Варгинского оврага и часовен",
+      "url": "https://prichod.ru/on-the-pages-of-the-history/pro-vargu-razbojnika-chasovni-i-jarmarku/"
+    },
+    {
+      "name": "Тихомиров, храмы города Иванова",
+      "url": "https://director-iv.ru/news/hramy-goroda-ivanova-5/"
+    },
+    {
+      "name": "Земская больница — региональная карточка",
+      "url": "https://culture37.ru/object/soczialnye-obekty-na-territorii-zem/"
+    }
+  ]
+}

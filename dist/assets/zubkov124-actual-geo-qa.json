@@ -1,0 +1,80 @@
+{
+  "id": "CT124",
+  "baseVersion": "0.7.45",
+  "anchorLegacy": [
+    -933.3872636628,
+    1011.3773192223
+  ],
+  "actualFullM2": 661.0655,
+  "actualGroundM2": 636.3439,
+  "bodyFootprintM2": 636.3439,
+  "osmProxyM2": 636.3432,
+  "groundIoU": 1.0,
+  "fullIoU": 0.9626,
+  "fullOutside2024LegalApproxM2": 0.0,
+  "fullInsideCurrentGraphicBlocksM2": 0.0,
+  "exactTIN": {
+    "min": 19.81567,
+    "max": 21.76611,
+    "span": 1.95043,
+    "technicalLevel": 21.86611,
+    "support": 2.05043
+  },
+  "warning": "HOLD; model metric XZ/F exactly once, no historic height/grade inference from contemporary DSM. Contemporary DSM and current road clearances are not historic terrain or roadway rights. Official current protection polygon projected with approximate datum.",
+  "primaryAxes": {
+    "S046 Зубковский": {
+      "distanceM": 345.15,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S027 Дербеневский": {
+      "distanceM": 686.135,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S029 Сретенская": {
+      "distanceM": 716.04,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "modernOSM": {
+    "452645325 Фабричный проезд": {
+      "distanceM": 7.727,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "452645318 Фабричный проезд": {
+      "distanceM": 15.744,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "112011902 улица Поляковой": {
+      "distanceM": 28.515,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "pilotAxes": {
+    "S048 Бочаровский": {
+      "distanceM": 801.707,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S030 Всесвятская": {
+      "distanceM": 939.39,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S031 Мельничная": {
+      "distanceM": 1143.477,
+      "crossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "waterM2": 0.0,
+  "railM2": 0.0,
+  "currentLegalBoundaryClearanceM": 11.411,
+  "conditionalMasses": {},
+  "detailedOverlap": {}
+}

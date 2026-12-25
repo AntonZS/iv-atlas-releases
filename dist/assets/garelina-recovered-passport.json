@@ -1,0 +1,305 @@
+{
+  "name": "Больница хроников М. А. Гарелиной",
+  "address": "Детская, 2/7",
+  "date": "1907",
+  "status": "0.7.39: CT58 A/A1 and CT61 — optional research scene (default off), CT59 separate research only, CT60 and CT62 not modeled.",
+  "sources": [
+    {
+      "title": "ГИКЭ 2026, обмерный план 1988 p41",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/%D0%91%D0%9E%D0%9B%D0%AC%D0%9D%D0%98%D0%A6%D0%90%20%D0%A5%D0%A0%D0%9E%D0%9D%D0%98%D0%9A%D0%9E%D0%92_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=41"
+    },
+    {
+      "title": "ГИКЭ, фото главного корпуса p73–75",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/%D0%91%D0%9E%D0%9B%D0%AC%D0%9D%D0%98%D0%A6%D0%90%20%D0%A5%D0%A0%D0%9E%D0%9D%D0%98%D0%9A%D0%9E%D0%92_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=73"
+    },
+    {
+      "title": "ГИКЭ, баня p80 и хозпостройка p81",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/%D0%91%D0%9E%D0%9B%D0%AC%D0%9D%D0%98%D0%A6%D0%90%20%D0%A5%D0%A0%D0%9E%D0%9D%D0%98%D0%9A%D0%9E%D0%92_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=80"
+    },
+    {
+      "title": "Утверждённая охранная территория 12.11.2026 №67-о",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da8/y2bwp2ln3xj38di0k86y6908v3p92c9l/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2012.11.2026%20%E2%84%96%2067-%D0%BE%20f%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80u.pdf"
+    },
+    {
+      "title": "Проект 1904, ранняя концепция бани и хозяйственной части",
+      "url": "https://ivarh.ru/files/file/759-648b9906a614a4bb30c20591243c65ec.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "id": "CT-58",
+      "name": "Главный корпус А и кухня А1",
+      "anchorLegacy": [
+        -712.8,
+        2435.0
+      ],
+      "outlineLegacy": [
+        [
+          -710.087,
+          2438.176
+        ],
+        [
+          -718.95,
+          2432.67
+        ],
+        [
+          -716.25,
+          2428.349
+        ],
+        [
+          -711.573,
+          2431.26
+        ],
+        [
+          -704.025,
+          2419.176
+        ],
+        [
+          -708.839,
+          2416.189
+        ],
+        [
+          -706.345,
+          2412.198
+        ],
+        [
+          -699.252,
+          2416.612
+        ],
+        [
+          -702.839,
+          2422.357
+        ],
+        [
+          -693.612,
+          2428.099
+        ],
+        [
+          -683.385,
+          2411.759
+        ],
+        [
+          -687.636,
+          2409.118
+        ],
+        [
+          -688.796,
+          2410.163
+        ],
+        [
+          -709.481,
+          2397.643
+        ],
+        [
+          -719.271,
+          2413.731
+        ],
+        [
+          -721.18,
+          2412.573
+        ],
+        [
+          -723.818,
+          2416.896
+        ],
+        [
+          -722.469,
+          2417.716
+        ],
+        [
+          -729.368,
+          2429.022
+        ],
+        [
+          -730.788,
+          2428.158
+        ],
+        [
+          -735.612,
+          2436.025
+        ],
+        [
+          -729.423,
+          2439.802
+        ],
+        [
+          -729.999,
+          2440.735
+        ],
+        [
+          -724.18,
+          2444.313
+        ],
+        [
+          -723.637,
+          2443.425
+        ],
+        [
+          -716.622,
+          2447.775
+        ]
+      ],
+      "mainAreaProxyM2": 1100.89,
+      "kitchenOutlineLegacy": [
+        [
+          -720.8154,
+          2453.9345
+        ],
+        [
+          -709.2336,
+          2436.9225
+        ],
+        [
+          -703.6871,
+          2440.6986
+        ],
+        [
+          -715.2689,
+          2457.7106
+        ]
+      ],
+      "kitchenMeasuredM": [
+        21.47,
+        7.0
+      ],
+      "planHeightLabelsM": [
+        9,
+        4.6
+      ],
+      "modernGradeRangeMainM": [
+        29.13,
+        30.465
+      ],
+      "modernGradeRangeKitchenM": [
+        30.179,
+        30.607
+      ],
+      "optionalCommonTechnicalLevelM": 30.71,
+      "note": "A — современный OSM way681490591, подтверждённая историческая основа, не архивный отпечаток. А1 уменьшен до размера обмерного плана, а не поздней увеличенной площади OSM. Общий технический уровень показателен только для посадки; нет исторического обмера. Кровельные скаты оценочные.",
+      "preview": "garelina-ct58-preview.jpg",
+      "asset": "garelina-ct58.glb"
+    },
+    {
+      "id": "CT-59",
+      "name": "Баня-прачечная Б",
+      "anchorLegacy": [
+        -687.6313,
+        2460.4098
+      ],
+      "outlineLegacy": [
+        [
+          -690.3792,
+          2471.3269
+        ],
+        [
+          -679.5673,
+          2452.5544
+        ],
+        [
+          -684.8834,
+          2449.4926
+        ],
+        [
+          -695.6953,
+          2468.2652
+        ]
+      ],
+      "measuredM": [
+        22.6,
+        6.4
+      ],
+      "planHeightLabelM": 3.63,
+      "modernGradeRangeM": [
+        29.755,
+        30.085
+      ],
+      "note": "Изолирована историческая часть, измеренные размеры; регистрация положения по 2026 схеме и четырём углам основного корпуса, RMS ~2,4 м; центр отличается от современного композитного ряда на ~4,3 м. Два подтверждённых крупных слуховых окна, не пять из проектного чертежа 1904. Форма кровли оценочна.",
+      "preview": "garelina-ct59-preview.jpg",
+      "asset": "garelina-ct59.glb"
+    },
+    {
+      "id": "CT-61",
+      "name": "Хозяйственная постройка Е",
+      "anchorLegacy": [
+        -692.1707,
+        2436.6648
+      ],
+      "outlineLegacy": [
+        [
+          -690.8809,
+          2440.1229
+        ],
+        [
+          -688.4981,
+          2436.2994
+        ],
+        [
+          -693.4605,
+          2433.2068
+        ],
+        [
+          -695.8434,
+          2437.0303
+        ]
+      ],
+      "measuredM": [
+        4.7,
+        6.1
+      ],
+      "planHeightLabelM": 3.1,
+      "modernGradeRangeM": [
+        29.879,
+        30.006
+      ],
+      "note": "Измеренный корпус без позднего расширения; расхождение центра с современным OSM около 2,3 м. Не установлено тождество с проектным отхожим местом.",
+      "preview": "garelina-ct61-preview.jpg",
+      "asset": "garelina-ct61.glb"
+    }
+  ],
+  "limitations": "У основных частей отсутствуют осевые пересечения по предложенным 1915 и 1920 трассам, но точная историческая уличная сеть не подтверждена. Нынешняя административная граница не дореволюционный кадастровый план. Ранее независимая интерпретация 1920 пересекала CT60 на 5.108 м, другая читала уличный коридор без пересечения. Не переносить часовню или ограду. CT60/62 не моделированы здесь. Вертикальные цифры по техплану — не измеренная высота конька; отделка и скаты оценочные.",
+  "qa": "GLB собственные, локальные; текущие позиции не приняты.",
+  "GLB_QA": {
+    "CT-58": {
+      "triangles": 8258,
+      "finite": true
+    },
+    "CT-59": {
+      "triangles": 838,
+      "finite": true
+    },
+    "CT-61": {
+      "triangles": 382,
+      "finite": true
+    },
+    "mainRoof": "Approximate roof facets clipped to exact adopted modern main outline, no overhang outside that outline from those facets. Not a historical roof survey.",
+    "preview": "Three independent own images, visual QA only."
+  },
+  "qaLatest": "Actual floor / full projection checked with legacy horizontal coordinates and uniform F. Current legal boundary is not the historical plot. CT59 actual full GLB partly outside current legal and yellow 1915 plot; no placement.",
+  "foundationQA": {
+    "CT-58": {
+      "group": "CT-58",
+      "floorArea": 1130.04,
+      "gradeSpan": 1.341,
+      "level": 30.709,
+      "maxSupport": 2.419,
+      "minClearance": 0.241
+    },
+    "CT-58-A1": {
+      "group": "CT-58",
+      "floorArea": 156.14,
+      "gradeSpan": 0.432,
+      "level": 30.709,
+      "maxSupport": 1.467,
+      "minClearance": 0.1
+    },
+    "CT-61": {
+      "group": "CT-61",
+      "floorArea": 30.48,
+      "gradeSpan": 0.13,
+      "level": 30.107,
+      "maxSupport": 0.836,
+      "minClearance": 0.1
+    },
+    "sharedContactNote": "A & A1 connected; modeled decorative/plinth floor layers overlap 2.606 m² at the shared junction, while adopted structural bodies have zero areal overlap. They share one technical support datum; this is not a reconstructed historical level."
+  }
+}

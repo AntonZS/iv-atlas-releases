@@ -1,0 +1,46 @@
+{
+  "id": "CT-100",
+  "name": "Деревянный дом на углу Никольской и Врачебного переулка",
+  "address": "Театральная, 9/1",
+  "date": "Начало XX века; двухэтажный деревянный на каменном основании, утрачен.",
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/a/a0/Passport_3700001493.pdf#page=2",
+  "sourcePlanRectPx": [
+    [
+      1178,
+      537
+    ],
+    [
+      1214,
+      584
+    ]
+  ],
+  "widthM": 13.740057693096704,
+  "depthM": 17.938408654876252,
+  "eavesEstimateM": 6.3,
+  "roofEstimateRiseM": 1.47,
+  "globalCandidateLegacy": [
+    -324.9069826417945,
+    -971.0238340384929
+  ],
+  "localCandidateLegacy": [
+    -329.00089195,
+    -965.73071375
+  ],
+  "globalInsideQ102Percent": 86.8,
+  "localInsideQ102Percent": 40.4,
+  "globalOverlapModernReplacementPercent": 64.2,
+  "localOverlapModernReplacementPercent": 88.85,
+  "modernReplacementOSM": "120656108",
+  "candidateConditionalMassOverlapM2": 44.68,
+  "status": "research not place. Modern replacement is not historical footprint. Divergence Q102/S049; no removal or relocation.",
+  "sources": [
+    {
+      "title": "Паспорт, подписанные фотографии p24–25",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a0/Passport_3700001493.pdf#page=24"
+    },
+    {
+      "title": "ГИКЭ 2022 подтверждает утрату",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6e5/%D0%92%D0%A1%D0%AF%20%D0%A2%D0%95%D0%90%D0%A2%D0%A0%D0%90%D0%9B%D0%AC%D0%9D%D0%90%D0%AF%20%D0%98%20%D0%92%D0%90%D0%A0%D0%95%D0%9D%D0%A6%D0%9E%D0%92%D0%9E%D0%99_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C_compressed.pdf#page=12"
+    }
+  ]
+}

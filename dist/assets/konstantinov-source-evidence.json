@@ -1,0 +1,52 @@
+{
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/705/agiw8el7xyf3329tz3b1o6jz66ju5kut/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20(%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE,%20%D0%91%D1%83%D0%B1%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.,%2052)_compressed.pdf",
+  "title": "ГИКЭ, 02.06.2025, Бубнова 52, 214 страниц",
+  "primary": [
+    "1912 p120 Fig36 ГАИО Ф124 оп.1 Д188 л.2 об.: #1 55×26×12 арш., наружная кирпичная кладка216 кв.саж. и железная кровля на стропилах214 кв.саж. Точно 2*(55+26)*12/9=216. Высота стен8.5344м, не измеренный конёк.",
+    "1913 p124 Fig40 Ф124 оп.1 Д188 л.7об. и 1915 p152 Fig67 #19 24×17×12 арш. (17.0688×12.0904×8.5344м), крыт железом, площадь крыши57 кв.саж. Строка стен включает внутренние элементы, поэтому значение высоты инвентарное, а форма скатов не определяется.",
+    "1913 p122 Fig38 и 1915 p150 Fig65: #3 одноэтажное каменное строение с динамо и локомобилем не было застраховано, точных размеров нет. #2 контора/склад: 2 этажа, железная кровля, длина15 арш, 8 арш высота, ширина спорна. Обмерная площадь трех стен40 кв.саж."
+  ],
+  "plan": "1915 p147 Fig62 ГАИО Ф124 оп.1 Д188 л.44; 1916 p155 Fig70 л.78об. Два независимых считывания 60 саж./712px=.17979775 м/пикс, 50 саж./595px=.179294. #19 approx12.19x17.75, #1 37.65x18.11, #2 10.22x11.12, #3 8.79x16.85. Привязка по отдельному сохранившемуся углу не историческая геодезия.",
+  "facades": {
+    "175": "1913 p13 фото: низкая вальма, две трубы; p197–198, p17–18: Бубнова пять верхних окон, 10 Августа шесть 2+2+2, нижний штукатурка, верх красная кладка; входы и поздние пристройки не копировать. Высота крыши условна.",
+    "176": "p196 and p207 фото №15/16 исторической длинной части бывшей Запрудной: 15–16 лучковых верхних окон, кирпичная бровка, парные анкеры; нижние окна согласованы схематично, оригинальный вход и невидимые фасады не доказаны. Условный подъём крыши2.0656м. Фото советских объёмов p189–192 не использовать."
+  },
+  "historicalGIS": {
+    "CT175": {
+      "areaCandidateM2": 211.253,
+      "insurancePlanDirectM2": 211.032,
+      "historic1915CrossingsM": [
+        12.525,
+        16.923
+      ],
+      "analog1920CellOverlapM2": 134.782,
+      "decision": "HOLD"
+    },
+    "CT176": {
+      "areaCandidateM2": 665.294,
+      "independentGraphicM2": 668.882,
+      "graphicIoU": 0.98523,
+      "modernCompositeOverlapM2": 637.26,
+      "modernCoveragePercent": 95.79,
+      "historic1915NearestM": 10.032,
+      "historic1915PlotOverlapM2": 555.056,
+      "decision": "HOLD"
+    },
+    "CT177": {
+      "candidateM2": 106.809,
+      "modernCoveragePercent": 100,
+      "historic1915NearestM": 0.014,
+      "historic1915RibbonM2": 11.319,
+      "decision": "source only"
+    },
+    "CT178": {
+      "candidateM2": 145.86,
+      "rereadM2": 154.977,
+      "graphicIoU": 0.94118,
+      "modernCoveragePercent": 94.4,
+      "historic1915NearestM": 2.25,
+      "decision": "source only"
+    }
+  },
+  "GISnote": "Previous independent QA by geo_validation from actual source plan, source direct 1915/1920 and modern OSM; original staging lost in fresh cloud reprovision, numbers preserved in reports. 1920 all industrial three fully inside analogue cell and axes clear >=12.253m, but single-corner registration and 1915 disagreement prevent world placement. All no main masses/detail/water/rail overlap."
+}

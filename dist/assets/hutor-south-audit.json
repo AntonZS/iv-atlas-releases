@@ -1,0 +1,1212 @@
+{
+  "status": "Published graphic traces and optional archive redlines for comparison, not a geodetic reconstruction",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/karta11782/",
+  "sourcePlanCrop": [
+    7342,
+    3480,
+    10284,
+    5585
+  ],
+  "sourceCropSize": [
+    1400,
+    1002
+  ],
+  "nodes": {
+    "G1N": [
+      180.615,
+      1756.322
+    ],
+    "G1B": [
+      36.342,
+      1860.683
+    ],
+    "G1H": [
+      -136.548,
+      2023.189
+    ],
+    "G1Z": [
+      -328.813,
+      2184.203
+    ],
+    "G1G": [
+      -413.768,
+      2249.802
+    ],
+    "G1X": [
+      -468.914,
+      2372.054
+    ],
+    "G2N": [
+      197.308,
+      1889.01
+    ],
+    "G2B": [
+      104.901,
+      1948.645
+    ],
+    "G2H": [
+      -79.912,
+      2093.26
+    ],
+    "G2Z": [
+      -267.706,
+      2249.802
+    ],
+    "G2E": [
+      -288.572,
+      2291.546
+    ],
+    "HSN": [
+      206.251,
+      1972.499
+    ],
+    "HSB": [
+      134.71,
+      2018.716
+    ],
+    "HSH": [
+      -32.218,
+      2167.804
+    ],
+    "HSZ": [
+      -211.07,
+      2321.364
+    ],
+    "HSNEnd": [
+      -224.483,
+      2327.328
+    ],
+    "ZHN": [
+      209.231,
+      2069.406
+    ],
+    "ZHH": [
+      21.437,
+      2205.076
+    ],
+    "ZHE": [
+      -106.739,
+      2336.273
+    ],
+    "Z3": [
+      -130.586,
+      2337.764
+    ]
+  },
+  "commonNodes": [
+    {
+      "axes": [
+        "S003",
+        "S062"
+      ],
+      "point": [
+        180.615,
+        1756.322
+      ],
+      "sourceCoord": [
+        523,
+        880.8
+      ]
+    },
+    {
+      "axes": [
+        "S003",
+        "S063"
+      ],
+      "point": [
+        197.308,
+        1889.01
+      ],
+      "sourceCoord": [
+        612,
+        892
+      ]
+    },
+    {
+      "axes": [
+        "S003",
+        "S064"
+      ],
+      "point": [
+        206.251,
+        1972.499
+      ],
+      "sourceCoord": [
+        668,
+        898
+      ]
+    },
+    {
+      "axes": [
+        "S003",
+        "S065"
+      ],
+      "point": [
+        209.231,
+        2069.406
+      ],
+      "sourceCoord": [
+        733,
+        900
+      ]
+    },
+    {
+      "axes": [
+        "S048",
+        "S062"
+      ],
+      "point": [
+        36.342,
+        1860.683
+      ],
+      "sourceCoord": [
+        593,
+        784
+      ]
+    },
+    {
+      "axes": [
+        "S048",
+        "S063"
+      ],
+      "point": [
+        104.901,
+        1948.645
+      ],
+      "sourceCoord": [
+        652,
+        830
+      ]
+    },
+    {
+      "axes": [
+        "S048",
+        "S064"
+      ],
+      "point": [
+        134.71,
+        2018.716
+      ],
+      "sourceCoord": [
+        699,
+        850
+      ]
+    },
+    {
+      "axes": [
+        "S047",
+        "S062"
+      ],
+      "point": [
+        -136.548,
+        2023.189
+      ],
+      "sourceCoord": [
+        702,
+        668
+      ]
+    },
+    {
+      "axes": [
+        "S047",
+        "S063"
+      ],
+      "point": [
+        -79.912,
+        2093.26
+      ],
+      "sourceCoord": [
+        749,
+        706
+      ]
+    },
+    {
+      "axes": [
+        "S047",
+        "S064"
+      ],
+      "point": [
+        -32.218,
+        2167.804
+      ],
+      "sourceCoord": [
+        799,
+        738
+      ]
+    },
+    {
+      "axes": [
+        "S047",
+        "S065"
+      ],
+      "point": [
+        21.437,
+        2205.076
+      ],
+      "sourceCoord": [
+        824,
+        774
+      ]
+    },
+    {
+      "axes": [
+        "S066",
+        "S062"
+      ],
+      "point": [
+        -328.813,
+        2184.203
+      ],
+      "sourceCoord": [
+        810,
+        539
+      ]
+    },
+    {
+      "axes": [
+        "S066",
+        "S063"
+      ],
+      "point": [
+        -267.706,
+        2249.802
+      ],
+      "sourceCoord": [
+        854,
+        580
+      ]
+    },
+    {
+      "axes": [
+        "S066",
+        "S064"
+      ],
+      "point": [
+        -211.07,
+        2321.364
+      ],
+      "sourceCoord": [
+        902,
+        618
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "S062",
+      "historic": "1-я Грачевская",
+      "kind": "улица",
+      "registryId": "TOP0031",
+      "currentName": "улица Якова Гарелина",
+      "notes": "Подпись «Первая Грачевская улица»; только видимый участок до границы текущей сцены.",
+      "points": [
+        [
+          180.615,
+          1756.322
+        ],
+        [
+          36.342,
+          1860.683
+        ],
+        [
+          -136.548,
+          2023.189
+        ],
+        [
+          -328.813,
+          2184.203
+        ],
+        [
+          -413.768,
+          2249.802
+        ],
+        [
+          -468.914,
+          2372.054
+        ]
+      ],
+      "lengthM": 946.8,
+      "sourceFullLengthM": 946.8,
+      "osmMetrics": {
+        "medianM": 57.46,
+        "p90M": 90.25,
+        "maxM": 91.76,
+        "within25": 0.0,
+        "within50": 0.151,
+        "samples": 119
+      },
+      "source1920PartialMetrics": {
+        "medianM": 37.56,
+        "p90M": 53.58,
+        "maxM": 60.15,
+        "within25": 0.16,
+        "within50": 0.84,
+        "samples": 81
+      },
+      "modernWayIds": [
+        "87983033",
+        "409668419",
+        "484589178",
+        "484905884",
+        "484905886",
+        "487100519",
+        "488516205",
+        "980163902",
+        "980163903",
+        "980163904",
+        "980163905",
+        "980163906"
+      ],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    },
+    {
+      "id": "S063",
+      "historic": "2-я (Задняя) Грачевская",
+      "kind": "улица",
+      "registryId": "TOP0017",
+      "currentName": "улица Веселова",
+      "notes": "Прямая подпись «2-я (Задняя) Грачевская ул.» на 1915, южный отрезок. Не спутана с одноимённой 2-й Грачевской за Граничным переулком.",
+      "points": [
+        [
+          197.308,
+          1889.01
+        ],
+        [
+          104.901,
+          1948.645
+        ],
+        [
+          -79.912,
+          2093.26
+        ],
+        [
+          -267.706,
+          2249.802
+        ],
+        [
+          -288.572,
+          2291.546
+        ]
+      ],
+      "lengthM": 663.29,
+      "sourceFullLengthM": 663.29,
+      "osmMetrics": {
+        "medianM": 65.98,
+        "p90M": 118.04,
+        "maxM": 144.63,
+        "within25": 0.0,
+        "within50": 0.25,
+        "samples": 84
+      },
+      "source1920PartialMetrics": {
+        "medianM": 12.93,
+        "p90M": 22.08,
+        "maxM": 24.05,
+        "within25": 1.0,
+        "within50": 1.0,
+        "samples": 65
+      },
+      "modernWayIds": [
+        "88106448",
+        "88106498",
+        "444999793"
+      ],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 1,
+      "conditionalCrossings": [
+        1994
+      ]
+    },
+    {
+      "id": "S064",
+      "historic": "Хуторовская (Садовая)",
+      "kind": "улица",
+      "registryId": "TOP0030",
+      "currentName": "улица Гагарина",
+      "notes": "Подпись и зелёная продольная полоса бульвара на плане. Графическая ось по середине улицы, не отдельная проезжая часть.",
+      "points": [
+        [
+          206.251,
+          1972.499
+        ],
+        [
+          134.71,
+          2018.716
+        ],
+        [
+          -32.218,
+          2167.804
+        ],
+        [
+          -211.07,
+          2321.364
+        ],
+        [
+          -224.483,
+          2327.328
+        ]
+      ],
+      "lengthM": 583.58,
+      "sourceFullLengthM": 583.58,
+      "osmMetrics": {
+        "medianM": 68.76,
+        "p90M": 86.27,
+        "maxM": 112.22,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 74
+      },
+      "source1920PartialMetrics": {
+        "medianM": 19.67,
+        "p90M": 27.13,
+        "maxM": 28.79,
+        "within25": 0.778,
+        "within50": 1.0,
+        "samples": 63
+      },
+      "modernWayIds": [
+        "87983072",
+        "444999796",
+        "444999797",
+        "444999801",
+        "487100934",
+        "487100935"
+      ],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    },
+    {
+      "id": "S065",
+      "historic": "Задняя Хуторовская",
+      "kind": "улица",
+      "registryId": "TOP0111",
+      "currentName": "улица Косарева",
+      "notes": "Подпись на плане 1915 и 1920; окончание у железной дороги графически открыто, не достраивается за видимую зону.",
+      "points": [
+        [
+          209.231,
+          2069.406
+        ],
+        [
+          21.437,
+          2205.076
+        ],
+        [
+          -106.739,
+          2336.273
+        ],
+        [
+          -130.586,
+          2337.764
+        ]
+      ],
+      "lengthM": 457.96,
+      "sourceFullLengthM": 457.96,
+      "osmMetrics": {
+        "medianM": 131.5,
+        "p90M": 232.43,
+        "maxM": 274.39,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 58
+      },
+      "source1920PartialMetrics": {
+        "medianM": 49.09,
+        "p90M": 56.42,
+        "maxM": 58.03,
+        "within25": 0.0,
+        "within50": 0.54,
+        "samples": 50
+      },
+      "modernWayIds": [
+        "88106428"
+      ],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    },
+    {
+      "id": "S066",
+      "historic": "Жарковский",
+      "kind": "переулок",
+      "registryId": "TOP0276",
+      "currentName": "улица Фролова",
+      "notes": "Подпись Жарковский переулок, от Мельничной через Грачевские к Хуторовской; не копируется современная улица Фролова.",
+      "points": [
+        [
+          -451.44,
+          2012.67
+        ],
+        [
+          -328.813,
+          2184.203
+        ],
+        [
+          -267.706,
+          2249.802
+        ],
+        [
+          -211.07,
+          2321.364
+        ]
+      ],
+      "lengthM": 408.71,
+      "sourceFullLengthM": 408.71,
+      "osmMetrics": {
+        "medianM": 31.45,
+        "p90M": 38.57,
+        "maxM": 42.53,
+        "within25": 0.365,
+        "within50": 1.0,
+        "samples": 52
+      },
+      "source1920PartialMetrics": null,
+      "modernWayIds": [
+        "87983023",
+        "420187179",
+        "1063988714"
+      ],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    },
+    {
+      "id": "S003",
+      "historic": "Николаевская",
+      "kind": "улица",
+      "registryId": null,
+      "currentName": "проспект Ленина (северный участок)",
+      "notes": "Прямая графика продолжения 1915; ранее узлы не переносились.",
+      "points": [
+        [
+          104.5,
+          1113.97
+        ],
+        [
+          125.4,
+          1306.25
+        ],
+        [
+          154.66,
+          1548.69
+        ],
+        [
+          180.615,
+          1756.322
+        ],
+        [
+          192.28,
+          1849.65
+        ],
+        [
+          197.308,
+          1889.01
+        ],
+        [
+          206.251,
+          1972.499
+        ],
+        [
+          209.231,
+          2069.406
+        ]
+      ],
+      "lengthM": 1003.08,
+      "sourceFullLengthM": 1003.08,
+      "osmMetrics": {
+        "medianM": 24.15,
+        "p90M": 37.33,
+        "maxM": 118.47,
+        "within25": 0.524,
+        "within50": 0.921,
+        "samples": 126
+      },
+      "source1920PartialMetrics": null,
+      "modernWayIds": [],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    },
+    {
+      "id": "S047",
+      "historic": "Худяковский",
+      "kind": "переулок",
+      "registryId": null,
+      "currentName": "улица Тимирязева (часть)",
+      "notes": "Прямая графика продолжения 1915; ранее узлы не переносились.",
+      "points": [
+        [
+          -507.87,
+          1575.86
+        ],
+        [
+          -388.74,
+          1713.8
+        ],
+        [
+          -257.07,
+          1870.55
+        ],
+        [
+          -136.548,
+          2023.189
+        ],
+        [
+          -79.912,
+          2093.26
+        ],
+        [
+          -32.218,
+          2167.804
+        ],
+        [
+          21.437,
+          2205.076
+        ]
+      ],
+      "lengthM": 861.07,
+      "sourceFullLengthM": 861.07,
+      "osmMetrics": {
+        "medianM": 7.74,
+        "p90M": 247.39,
+        "maxM": 329.73,
+        "within25": 0.633,
+        "within50": 0.67,
+        "samples": 109
+      },
+      "source1920PartialMetrics": null,
+      "modernWayIds": [],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    },
+    {
+      "id": "S048",
+      "historic": "Бочаровский",
+      "kind": "переулок",
+      "registryId": null,
+      "currentName": "улица Войкова",
+      "notes": "Прямая графика продолжения 1915; ранее узлы не переносились.",
+      "points": [
+        [
+          -317.68,
+          1423.29
+        ],
+        [
+          -215.27,
+          1571.68
+        ],
+        [
+          -91.96,
+          1734.7
+        ],
+        [
+          36.342,
+          1860.683
+        ],
+        [
+          104.901,
+          1948.645
+        ],
+        [
+          134.71,
+          2018.716
+        ]
+      ],
+      "lengthM": 784.71,
+      "sourceFullLengthM": 784.71,
+      "osmMetrics": {
+        "medianM": 29.19,
+        "p90M": 186.25,
+        "maxM": 263.94,
+        "within25": 0.333,
+        "within50": 0.717,
+        "samples": 99
+      },
+      "source1920PartialMetrics": null,
+      "modernWayIds": [],
+      "footprintCrossings": {},
+      "waterCrossingM": 0.0,
+      "conditionalCrossingCount": 0,
+      "conditionalCrossings": []
+    }
+  ],
+  "existingIntersections": [
+    [
+      "S066",
+      "S031",
+      "POINT (-451.44 2012.67)"
+    ],
+    [
+      "S003",
+      "S029",
+      "POINT (104.5 1113.97)"
+    ],
+    [
+      "S003",
+      "S030",
+      "POINT (125.4 1306.25)"
+    ],
+    [
+      "S003",
+      "S031",
+      "POINT (154.66 1548.69)"
+    ],
+    [
+      "S047",
+      "S029",
+      "POINT (-507.87 1575.86)"
+    ],
+    [
+      "S047",
+      "S030",
+      "POINT (-388.74 1713.8)"
+    ],
+    [
+      "S047",
+      "S031",
+      "POINT (-257.07 1870.55)"
+    ],
+    [
+      "S047",
+      "S046",
+      "POINT (-507.87 1575.86)"
+    ],
+    [
+      "S048",
+      "S029",
+      "POINT (-317.68 1423.29)"
+    ],
+    [
+      "S048",
+      "S030",
+      "POINT (-215.27 1571.68)"
+    ],
+    [
+      "S048",
+      "S031",
+      "POINT (-91.96 1734.7)"
+    ]
+  ],
+  "notes": "New records use source 1915 labels; 1920 comparison is partial and one label (rear Grachevskaya) is unclear. These are graph axes, not surveyed street widths; historic aliases may refer to different segments. No correction using OSM or existing TPS. Original geometry preserved apart from source-read trace extensions. No removal of provisional masses.",
+  "archiveFrontages": {
+    "source": "https://pnj.nngasu.ru/word/articles/1-2022/25.pdf#page=3",
+    "archive": "ГАИО Ф.1157 Оп.2 Д.7391 Л.1, нач. XX в.; подпись к рис.1 ошибается (Оп.1, XIX), библиография русская и английская согласованно указывают Оп.2 и нач. XX.",
+    "ties": {
+      "historicFrontPixels": [
+        [
+          252.0,
+          606.0
+        ],
+        [
+          323.0,
+          606.0
+        ]
+      ],
+      "modernCadastreBrickFrontLegacy": [
+        [
+          -120.14719896115587,
+          1579.7663659926461
+        ],
+        [
+          -104.22708769843629,
+          1565.565589456405
+        ]
+      ]
+    },
+    "rotation": [
+      [
+        0.7462544892590464,
+        -0.665660752381211
+      ],
+      [
+        -0.665660752381211,
+        -0.7462544892590464
+      ]
+    ],
+    "scaleLegacyPerPixel": 0.30046977595520746,
+    "scaleMPerPixel": 0.31345960917202037,
+    "translationLegacy": [
+      -55.44575469697535,
+      1766.0506351805452
+    ],
+    "bar20GraphicLengthPx": 60,
+    "graphicBarImpliedLengthM": 18.807576550321226,
+    "caveat": "Direct one-front similarity using extant historically identified house only. A two-point fit has no independent absolute accuracy; scale checked against source 20-unit bar and ~21m documented main-house length. The modern source is a 2026 cadastral diagram registered independently from OSM neighboring corners, not TPS. Red-line traces are source-derived, not street centrelines. Melnichnaya identity based on archival bibliography and article text, not visible label; 2022 right schematic names Varentsova, text Akademika Maltseva, identity of present alignment requires separate verification. No fit to other buildings of uncertain historic date. Source image limited, no complete quarter.",
+    "historicalLines": {
+      "vsekhsvyatskaya_front": {
+        "sourcePixels": [
+          [
+            118,
+            612
+          ],
+          [
+            231,
+            609
+          ],
+          [
+            409,
+            607
+          ],
+          [
+            490,
+            607
+          ]
+        ],
+        "legacyPoints": [
+          [
+            -151.39367175583007,
+            1605.2224700529277
+          ],
+          [
+            -125.45599707560422,
+            1583.2939149147996
+          ],
+          [
+            -85.14358358494836,
+            1548.1404219440183
+          ],
+          [
+            -66.98120313029645,
+            1531.9395360364754
+          ]
+        ],
+        "lengthM": 116.62297722489555,
+        "nearestHistoricAxes": [
+          [
+            "S048",
+            "Бочаровский",
+            32.04
+          ],
+          [
+            "S030",
+            "Всесвятская",
+            70.89
+          ],
+          [
+            "S031",
+            "Мельничная",
+            134.58
+          ],
+          [
+            "S003",
+            "Николаевская",
+            227.46
+          ],
+          [
+            "S029",
+            "Сретенская",
+            247.6
+          ]
+        ],
+        "nearestModernAxes": [
+          [
+            "S048-87983122-0",
+            "улица Войкова",
+            8.8
+          ],
+          [
+            "S030-488513882-0",
+            "улица Ермака",
+            16.58
+          ],
+          [
+            "S030-484592956-0",
+            "улица Ермака",
+            63.82
+          ],
+          [
+            "S030-484592950-0",
+            "улица Ермака",
+            92.2
+          ],
+          [
+            "S030-477935822-0",
+            "улица Ермака",
+            142.06
+          ]
+        ]
+      },
+      "bocharovsky_east_redline": {
+        "sourcePixels": [
+          [
+            115,
+            67
+          ],
+          [
+            116,
+            239
+          ],
+          [
+            118,
+            425
+          ],
+          [
+            121,
+            612
+          ]
+        ],
+        "legacyPoints": [
+          [
+            -43.060391777474045,
+            1728.0261738246304
+          ],
+          [
+            -77.23804604466787,
+            1689.2591327862642
+          ],
+          [
+            -113.99162651249065,
+            1647.1529039420625
+          ],
+          [
+            -150.7209909982504,
+            1604.6224372415372
+          ]
+        ],
+        "lengthM": 170.8473113072485,
+        "nearestHistoricAxes": [
+          [
+            "S031",
+            "Мельничная",
+            0.0
+          ],
+          [
+            "S048",
+            "Бочаровский",
+            32.97
+          ],
+          [
+            "S030",
+            "Всесвятская",
+            70.91
+          ],
+          [
+            "S003",
+            "Николаевская",
+            227.88
+          ],
+          [
+            "S029",
+            "Сретенская",
+            255.84
+          ]
+        ],
+        "nearestModernAxes": [
+          [
+            "S048-87983122-0",
+            "улица Войкова",
+            8.59
+          ],
+          [
+            "S031-484987968-0",
+            "улица Академика Мальцева",
+            10.42
+          ],
+          [
+            "S030-488513882-0",
+            "улица Ермака",
+            16.57
+          ],
+          [
+            "S030-484592956-0",
+            "улица Ермака",
+            64.72
+          ],
+          [
+            "S030-484592950-0",
+            "улица Ермака",
+            93.13
+          ]
+        ]
+      },
+      "melnichnaya_south_redline_partial": {
+        "sourcePixels": [
+          [
+            114,
+            67
+          ],
+          [
+            224,
+            66
+          ],
+          [
+            338,
+            68
+          ],
+          [
+            490,
+            74
+          ]
+        ],
+        "legacyPoints": [
+          [
+            -43.28461869666728,
+            1728.2261847617606
+          ],
+          [
+            -18.419646648281443,
+            1706.4492085966365
+          ],
+          [
+            6.742200265486851,
+            1683.1995079254123
+          ],
+          [
+            39.62462636007741,
+            1651.452483966469
+          ]
+        ],
+        "lengthM": 117.9048424721612,
+        "nearestHistoricAxes": [
+          [
+            "S031",
+            "Мельничная",
+            19.83
+          ],
+          [
+            "S048",
+            "Бочаровский",
+            51.23
+          ],
+          [
+            "S003",
+            "Николаевская",
+            132.38
+          ],
+          [
+            "S030",
+            "Всесвятская",
+            241.04
+          ],
+          [
+            "S047",
+            "Худяковский",
+            267.93
+          ]
+        ],
+        "nearestModernAxes": [
+          [
+            "S048-87983122-0",
+            "улица Войкова",
+            8.28
+          ],
+          [
+            "S031-484987968-0",
+            "улица Академика Мальцева",
+            10.4
+          ],
+          [
+            "S003-488516204-0",
+            "проспект Ленина",
+            158.05
+          ],
+          [
+            "S003-484597803-0",
+            "проспект Ленина",
+            170.56
+          ],
+          [
+            "S030-488513882-0",
+            "улица Ермака",
+            184.44
+          ]
+        ]
+      },
+      "estate_outline": {
+        "sourcePixels": [
+          [
+            224,
+            66
+          ],
+          [
+            338,
+            67
+          ],
+          [
+            339,
+            354
+          ],
+          [
+            410,
+            355
+          ],
+          [
+            410,
+            607
+          ],
+          [
+            231,
+            609
+          ],
+          [
+            224,
+            66
+          ]
+        ],
+        "legacyPoints": [
+          [
+            -18.419646648281443,
+            1706.4492085966365
+          ],
+          [
+            6.942211202617017,
+            1683.4237348446054
+          ],
+          [
+            -50.236700834544905,
+            1618.8705980990173
+          ],
+          [
+            -34.516600508955484,
+            1604.4455946435828
+          ],
+          [
+            -84.91935666575513,
+            1547.940411006888
+          ],
+          [
+            -125.45599707560422,
+            1583.2939149147996
+          ],
+          [
+            -18.419646648281443,
+            1706.4492085966365
+          ]
+        ],
+        "lengthM": 453.2843679572851
+      }
+    }
+  },
+  "frontageAxisMinDistanceM": {
+    "vsekhsvyatskaya_front": {
+      "original": 70.89,
+      "pilot": 34.0,
+      "modern": 16.58
+    },
+    "bocharovsky_east_redline": {
+      "original": 32.97,
+      "pilot": 0.45,
+      "modern": 8.59
+    },
+    "melnichnaya_south_redline_partial": {
+      "original": 19.83,
+      "pilot": 0.0,
+      "modern": 10.4
+    }
+  },
+  "graphNodeTotal": 80,
+  "historicLineTotal": 63,
+  "streetLabelTotal": 65
+}

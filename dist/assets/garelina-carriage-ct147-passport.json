@@ -1,0 +1,257 @@
+{
+  "id": "CT-147",
+  "name": "Каретник с кучерскими усадьбы А. И. Гарелина",
+  "address": "Володиной, 4 стр.5",
+  "historicalUse": "Каретник с кучерскими",
+  "phase": "вторая половина XIX, существование и назначение подтверждены статистическим описанием 1906",
+  "geometry": {
+    "asset": "garelina-carriage-ct147",
+    "name": "Каретник с кучерскими усадьбы А. И. Гарелина",
+    "anchor": [
+      -2230.323518,
+      -1116.028864
+    ],
+    "plan": [
+      [
+        -2239.158103,
+        -1130.194269
+      ],
+      [
+        -2246.085882,
+        -1121.599126
+      ],
+      [
+        -2221.488903,
+        -1101.863468
+      ],
+      [
+        -2214.561147,
+        -1110.458561
+      ]
+    ],
+    "modernWay": 211102825,
+    "historicName": "Каретник с кучерскими",
+    "address": "Володиной, 4 стр.5",
+    "phase": "вторая половина XIX, существование и назначение подтверждены статистическим описанием 1906",
+    "modernDSMSpanM": 0.743
+  },
+  "actualGroundQA": {
+    "name": "Каретник с кучерскими усадьбы А. И. Гарелина",
+    "phase": "вторая половина XIX, существование и назначение подтверждены статистическим описанием 1906",
+    "anchorLegacy": [
+      -2230.323518,
+      -1116.028864
+    ],
+    "fullM2": 391.6308,
+    "groundM2": 379.1649,
+    "modernSourceM2": 378.89,
+    "floorIoU": 0.9992,
+    "floorSymDifferenceM2": 0.3043,
+    "actualBoundsMetric": [
+      [
+        -16.554838180541992,
+        0.0,
+        -14.888816833496094
+      ],
+      [
+        16.554838180541992,
+        6.099999904632568,
+        14.888945579528809
+      ]
+    ],
+    "exactTIN": {
+      "min": 29.68608,
+      "max": 30.44985,
+      "span": 0.76377,
+      "technicalLevel": 30.54985,
+      "support": 0.86377
+    },
+    "sourceGraphicOverlapM2": {},
+    "draftGraphicOverlapM2": {
+      "W-G127": 186.5533,
+      "W-G141": 57.7693,
+      "W-G167": 30.1838
+    },
+    "new1915Axes": {
+      "IL-X04": {
+        "distanceM": 55.411,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL-X08": {
+        "distanceM": 112.231,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL-X03": {
+        "distanceM": 334.524,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL-X05": {
+        "distanceM": 374.424,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "new1920Axes": {
+      "IL20-A": {
+        "distanceM": 39.162,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL20-B": {
+        "distanceM": 66.298,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL20-C": {
+        "distanceM": 66.298,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "IL20-F": {
+        "distanceM": 327.589,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "previousSourceRoutes": {
+      "WV-T01": {
+        "distanceM": 112.231,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T04": {
+        "distanceM": 112.231,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T02": {
+        "distanceM": 200.44,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T03": {
+        "distanceM": 262.649,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "roughArchiveRoutes": {
+      "Дорога к Воробьево": {
+        "distanceM": 80.846,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Воробьевская": {
+        "distanceM": 111.37,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Боголюбовская": {
+        "distanceM": 111.37,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+        "distanceM": 111.37,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "otherActualModelOverlapsM2": {},
+    "otherModernBuildingOverlapM2": {},
+    "currentRoads": {
+      "480646488 ": {
+        "distanceM": 9.924,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "480646491 ": {
+        "distanceM": 28.256,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1223747886 ": {
+        "distanceM": 51.402,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1214319740 улица Володиной": {
+        "distanceM": 69.216,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "direct1915ThinInternalDivision": {
+      "rawFull": [
+        [
+          4339,
+          1976
+        ],
+        [
+          4522,
+          1826
+        ]
+      ],
+      "legacy": [
+        [
+          -2199.18017,
+          -1153.90993
+        ],
+        [
+          -2305.59893,
+          -1024.07904
+        ]
+      ],
+      "fullCrossM": 11.802,
+      "groundCrossM": 11.517,
+      "note": "Single black line, yellow both sides; no white-space road or confirmed legal boundary. 1920 position within yellow graphic cell away from visible roads."
+    },
+    "recommended": "Optional experimental placement with visible internal source division uncertainty; clear nearby roads and no other geometry overlap; do not move building or reconstruct cadastral border.",
+    "GLBSha256": "97dbd64078c6a769485114d90cc7b573c7e06abb9c9bd2129de0ba84ac81cd19"
+  },
+  "structuralFloorQA": {
+    "sourcePlanM2": 378.88995872621683,
+    "physicalStructuralFloorM2": 378.8912744474885,
+    "symmetricDifferenceM2": 0.004649454556898488,
+    "allFinite": true,
+    "triangles": 954,
+    "bboxMetric": [
+      [
+        -16.554838180541992,
+        0.0,
+        -14.888816833496094
+      ],
+      [
+        16.554838180541992,
+        6.099999904632568,
+        14.888945579528809
+      ]
+    ]
+  },
+  "status": "confirmed_historical_function",
+  "modelState": "experimental",
+  "note": "Каретник с кучерскими — историческое назначение по статистическому описанию 1906 года; позднее назван флигелем. Одноэтажный оштукатуренный корпус, вальмовая крыша и рустованные лопатки. Точные места первоначальных ворот и тыльных окон не установлены; поздние отверстия не воспроизведены. Графическая чёрная линия 1915 внутри жёлтого поля пересекает полный объём на 11,8 м, это не доказанная дорога. Современный контур как опора; высота, конкретные детали и уровень земли 1915 не обмерены. Только отключённый пробный слой.",
+  "sources": [
+    {
+      "title": "ГИКЭ 2023, с.37–38 и 53: статистическое описание 1906, тип и конфигурация",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=37"
+    },
+    {
+      "title": "ГИКЭ 2026, с.108: архивный чертёж ГАИО Ф.1157 Оп.2 Д.7384 Л.1",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=108"
+    },
+    {
+      "title": "ГИКЭ 2026, фото современного корпуса",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=124"
+    },
+    {
+      "title": "Современный контур OSM",
+      "url": "https://www.openstreetmap.org/way/211102825"
+    }
+  ]
+}

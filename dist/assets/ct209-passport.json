@@ -1,0 +1,130 @@
+{
+  "id": "CT209",
+  "name": "Соединённый банк",
+  "address": "Красной Армии, 11",
+  "oldStreet": "Рождественская",
+  "date": "1883, 1904, 1914",
+  "originalUse": "Банк",
+  "registry": "OKN-DEC-391",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e11/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%91%D0%B0%D0%BD%D0%BA%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9.pdf",
+      "pages": "4, 7–10",
+      "evidence": "ГИКЭ 2023: одноэтажный дом 1883, надстройка 1914, 1904 лестничный ризалит; третий этаж 1955 не реализован; главный фасад шестипилястровый, фронтон в центре, трёхскатная вальмовая кровля с восточным щипцом. Перечень обмеров 1957/1976, сами чертежи не приложены. 1527 м² площадь здания по сведениям 2003, не пятно."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/4/44/Passport_3700001406.pdf",
+      "pages": "2–3, 6–11",
+      "evidence": "Паспорт 1988, фотографии фасада и ризалита. Историческая открытка p6 изображает предыдущий облик; для 1914 взято описание и сохранившийся фасад."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/1/16/Passport_3700001403.pdf",
+      "pages": "2, 5, 8",
+      "evidence": "Фаза 1914; фасад 11 оконных осей и асимметричный вход."
+    },
+    {
+      "url": "https://culture37.ru/object/bank-soedinitelnyj/",
+      "evidence": "Официальное архитектурное описание."
+    }
+  ],
+  "phase": "Фаза к 1917: два этажа над подвалом, не 3 этаж OSM. Нижний старый объём 1883, 1904 задний вход, 1914 фасад и надстройка. Проект 1913 был изменён при строительстве; показан существующий центральный фронтон.",
+  "limits": "Современный наружный контур OSM 450.57 м² не показывает отдельно задний лестничный ризалит; его фасад и геометрия не восстановлены. Этажные высоты, крыша, окна на торцах и цвет ориентировочны. 1976 измерения, указанные в ГИКЭ, не приложены. Никакой исторической точной привязки и сцены.",
+  "height": {
+    "wall": 8.0,
+    "ridge": 10.65
+  },
+  "frontEdges": {
+    "street": [
+      0,
+      1
+    ],
+    "eastGable": [
+      1,
+      2
+    ]
+  },
+  "osmWay": 119148190,
+  "sourceGeometry": "https://www.openstreetmap.org/way/119148190",
+  "footprintAreaM2": 450.5706860666744,
+  "outlineUTM37N": [
+    [
+      620074.41270727,
+      6318495.859105565
+    ],
+    [
+      620091.1334260285,
+      6318512.78295843
+    ],
+    [
+      620104.6922637579,
+      6318499.063389058
+    ],
+    [
+      620097.5963714786,
+      6318492.598342595
+    ],
+    [
+      620087.7643241306,
+      6318482.3673856035
+    ]
+  ],
+  "outlineLegacy": [
+    [
+      -254.39133475673287,
+      -1080.4776099953754
+    ],
+    [
+      -233.6628018703862,
+      -1070.970303160932
+    ],
+    [
+      -226.1554961456767,
+      -1087.8673669704863
+    ],
+    [
+      -234.709178820526,
+      -1091.2591162825513
+    ],
+    [
+      -246.99260465163132,
+      -1097.1001407838846
+    ]
+  ],
+  "anchorUTM37N": [
+    620091.1198185331,
+    6318496.53423625
+  ],
+  "anchorLegacy": [
+    -239.18228324899064,
+    -1085.5349074386459
+  ],
+  "geometryStatus": "modern-contour candidate, not measured historic plan",
+  "modelStatus": "research only, no scene or proxy deletion",
+  "model": {
+    "path": "models/CT209-local-msk-metric.glb",
+    "sha256": "924c9ca13047bc6af987777cfa5752f0c5fe019e22a9c3b08bf46ef91f65ee42",
+    "preview": "models/CT209-preview.png",
+    "previewSHA256": "1970138c3aaacf6ac02b49cc1414b2681aa3503078319c119fa7330308f09127",
+    "qa": {
+      "meshObjects": 446,
+      "vertices": 11675,
+      "boundsBlenderReimportZUpMeters": [
+        [
+          -16.920520782470703,
+          -14.377873420715332,
+          0.0
+        ],
+        [
+          13.785822868347168,
+          16.4596004486084,
+          10.649999618530273
+        ]
+      ],
+      "finite": true,
+      "AABBConnected": 446,
+      "AABBDetached": [],
+      "footprintNotRepositioned": true
+    },
+    "axis": "Blender +X East,+Y North,+Z up; glTF Y up (+X east,-Z north); physical metres. No legacy factor baked in. Absolute MSK/UTM subtracted in double before Vector. Source geometry is WGS→UTM37N even though helper name shapeMSK."
+  }
+}

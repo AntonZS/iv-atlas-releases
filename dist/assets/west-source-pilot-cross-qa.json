@@ -1,0 +1,21 @@
+{
+  "scope": "independent source layers, no main scene placement",
+  "verifiedPolygons": 7,
+  "verifiedRoads": 7,
+  "remainingUnverifiedFragments": 350,
+  "mergedRatherThanDuplicated": [
+    "W-G101",
+    "W-G107",
+    "W-G116",
+    "W-G120",
+    "W-G193",
+    "W-G198",
+    "W-G203",
+    "W-G219"
+  ],
+  "verifiedPolygonWaterOverlapM2": 0,
+  "verifiedPolygonRailRibbonOverlapM2": 0,
+  "verifiedRoadWaterAndRailCollision": false,
+  "railWaterCrossM": 86.509,
+  "railWaterCrossNote": "видимое железнодорожное пересечение водной графики; не длина мостового пролёта"
+}

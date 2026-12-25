@@ -1,0 +1,2181 @@
+{
+  "status": "direct source 1915 graphical axes, archive frontage diagnostic only; no width claim",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "sourceCrop": [
+    4200,
+    5000,
+    6400,
+    6600
+  ],
+  "sourceRead": [
+    [
+      658,
+      32
+    ],
+    [
+      680,
+      67
+    ],
+    [
+      706,
+      126
+    ],
+    [
+      735,
+      203
+    ],
+    [
+      782,
+      298
+    ],
+    [
+      806,
+      369
+    ],
+    [
+      821,
+      399
+    ],
+    [
+      789,
+      423
+    ],
+    [
+      770,
+      449
+    ],
+    [
+      768,
+      484
+    ],
+    [
+      785,
+      586
+    ],
+    [
+      781,
+      638
+    ],
+    [
+      756,
+      691
+    ],
+    [
+      714,
+      782
+    ]
+  ],
+  "source1920Caveat": "Plan 1920 checked visually; name not readable in this crop; not used for geodetic adjustment.",
+  "newNodes": [
+    {
+      "axes": [
+        "S067",
+        "S004"
+      ],
+      "point": [
+        -20.9,
+        -585.2
+      ]
+    },
+    {
+      "axes": [
+        "S067",
+        "S014"
+      ],
+      "point": [
+        428.68,
+        -473.685
+      ]
+    },
+    {
+      "axes": [
+        "S067",
+        "S021"
+      ],
+      "point": [
+        738.788,
+        -528.877
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "S067",
+      "name": "Крутицкая",
+      "points": [
+        [
+          -20.9,
+          -585.2
+        ],
+        [
+          14.127,
+          -563.336
+        ],
+        [
+          73.925,
+          -536.985
+        ],
+        [
+          151.965,
+          -507.593
+        ],
+        [
+          248.249,
+          -459.958
+        ],
+        [
+          320.208,
+          -435.634
+        ],
+        [
+          350.613,
+          -420.431
+        ],
+        [
+          374.938,
+          -452.864
+        ],
+        [
+          401.289,
+          -472.12
+        ],
+        [
+          428.68,
+          -473.685
+        ],
+        [
+          436.762,
+          -474.147
+        ],
+        [
+          540.14,
+          -456.918
+        ],
+        [
+          592.843,
+          -460.972
+        ],
+        [
+          646.559,
+          -486.31
+        ],
+        [
+          738.788,
+          -528.877
+        ]
+      ],
+      "lengthM": 870.83,
+      "gardenClearanceM": 7.05,
+      "gardenIntersectionsM": 0.0,
+      "modelCrossings": {},
+      "waterIntersectionsM": 0.0,
+      "conditionalMassIndices": [
+        2572,
+        2570,
+        2571
+      ],
+      "osm": {
+        "medianM": 13.72,
+        "p90M": 19.81,
+        "maxM": 30.49,
+        "within25": 0.989,
+        "within50": 1.0,
+        "sampleCount": 88
+      }
+    },
+    {
+      "id": "S014",
+      "name": "Садовая",
+      "points": [
+        [
+          913.33,
+          -1423.29
+        ],
+        [
+          808.83,
+          -1226.83
+        ],
+        [
+          704.33,
+          -1019.92
+        ],
+        [
+          612.37,
+          -840.18
+        ],
+        [
+          526.68,
+          -670.89
+        ],
+        [
+          482.37,
+          -593.742
+        ],
+        [
+          464.127,
+          -586.647
+        ],
+        [
+          439.802,
+          -537.999
+        ],
+        [
+          418.519,
+          -494.418
+        ],
+        [
+          428.68,
+          -473.685
+        ]
+      ],
+      "lengthM": 1127.2,
+      "gardenClearanceM": 11.33,
+      "gardenIntersectionsM": 0.0,
+      "modelCrossings": {
+        "CT-41": 12.06
+      },
+      "waterIntersectionsM": 0.0,
+      "conditionalMassIndices": [
+        3357,
+        3360,
+        3361,
+        2571
+      ],
+      "osm": {
+        "medianM": 16.81,
+        "p90M": 43.28,
+        "maxM": 50.88,
+        "within25": 0.754,
+        "within50": 0.982,
+        "sampleCount": 114
+      }
+    },
+    {
+      "id": "S021",
+      "name": "Соковская",
+      "points": [
+        [
+          526.68,
+          -670.89
+        ],
+        [
+          651.7818717530058,
+          -574.999732818762
+        ],
+        [
+          738.788,
+          -528.877
+        ],
+        [
+          938.41,
+          -355.3
+        ]
+      ],
+      "lengthM": 543.14,
+      "gardenClearanceM": 79.85,
+      "gardenIntersectionsM": 0.0,
+      "modelCrossings": {},
+      "waterIntersectionsM": 8.35,
+      "conditionalMassIndices": [
+        3045,
+        2559
+      ],
+      "osm": {
+        "medianM": 17.11,
+        "p90M": 24.96,
+        "maxM": 49.93,
+        "within25": 0.891,
+        "within50": 1.0,
+        "sampleCount": 55
+      }
+    }
+  ],
+  "archiveFrontage": {
+    "archiveSource": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44",
+    "archiveReference": "Н.В. Гарнова, рис. 2, ГАИО Ф.1157 Оп.2 Д.7389, квартал №74 ул. Крутицкая, 2-я половина XIX в.",
+    "trainTies": {
+      "historicPixels": [
+        [
+          511.3,
+          528.3
+        ],
+        [
+          543.0,
+          528.3
+        ],
+        [
+          602.7,
+          339.7
+        ],
+        [
+          571.7,
+          327.3
+        ],
+        [
+          649.0,
+          442.7
+        ],
+        [
+          675.0,
+          457.0
+        ],
+        [
+          747.7,
+          335.7
+        ],
+        [
+          722.0,
+          324.3
+        ]
+      ],
+      "modernOSMLegacy": [
+        [
+          533.4262237243894,
+          -428.2321307388673
+        ],
+        [
+          543.6198931709624,
+          -429.56009609621805
+        ],
+        [
+          557.3289848200965,
+          -368.56181701045494
+        ],
+        [
+          546.5839913544665,
+          -365.9935898865145
+        ],
+        [
+          568.038151079485,
+          -401.32937833070025
+        ],
+        [
+          580.1567689785796,
+          -406.62956255225697
+        ],
+        [
+          596.2664475161466,
+          -369.8411539621545
+        ],
+        [
+          584.147950013752,
+          -364.5410242560941
+        ]
+      ],
+      "ways": [
+        "459390317",
+        "118064750",
+        "118064756"
+      ]
+    },
+    "fit": {
+      "rotation": [
+        [
+          0.9970237950950663,
+          0.07709443568916341
+        ],
+        [
+          0.07709443568916345,
+          -0.9970237950950667
+        ]
+      ],
+      "scaleMPerPixel": 0.30068621714475435,
+      "translationLegacy": [
+        374.1668738908523,
+        -287.84680898738367
+      ],
+      "trainResidualsM": [
+        0.6187581220247825,
+        2.690474111633642,
+        4.447311607151184,
+        3.4609979771416266,
+        2.6718434417889814,
+        3.213903513026054,
+        2.2440630041589578,
+        4.931070086837986
+      ],
+      "rmsM": 3.2824875137660054
+    },
+    "warning": "Historic plan fragment with historical shapes before 1900 joining and possible additions. Poor correspondence must be disclosed; no model or street adjusted, archive redline not centerline. Approx old house shapes tentative. Current OSM rows independently georeferenced via shared EPSG:32637.",
+    "traces": {
+      "udinComplex": {
+        "sourcePixels": [
+          [
+            511.3,
+            528.3
+          ],
+          [
+            543.0,
+            528.3
+          ],
+          [
+            602.7,
+            339.7
+          ],
+          [
+            571.7,
+            327.3
+          ]
+        ],
+        "legacy": [
+          [
+            532.8372221605351,
+            -428.3018768645064
+          ],
+          [
+            541.9467845028701,
+            -427.5974838784889
+          ],
+          [
+            554.9118430099517,
+            -372.07332870405276
+          ],
+          [
+            545.7279027689738,
+            -369.1988053451124
+          ]
+        ]
+      },
+      "baburinWorkshop": {
+        "sourcePixels": [
+          [
+            649.0,
+            442.7
+          ],
+          [
+            675.0,
+            457.0
+          ],
+          [
+            747.7,
+            335.7
+          ],
+          [
+            722.0,
+            324.3
+          ]
+        ],
+        "legacy": [
+          [
+            570.5056983414948,
+            -400.64340838884425
+          ],
+          [
+            578.2950182342634,
+            -404.17503374717023
+          ],
+          [
+            596.4913057132483,
+            -367.7018702705548
+          ],
+          [
+            588.8526359265413,
+            -364.9969456345306
+          ]
+        ]
+      },
+      "fligelHypothesis": {
+        "sourcePixels": [
+          [
+            614,
+            528
+          ],
+          [
+            653,
+            541
+          ],
+          [
+            670,
+            501
+          ],
+          [
+            632,
+            485
+          ]
+        ],
+        "legacy": [
+          [
+            562.3432390268441,
+            -425.9336109854306
+          ],
+          [
+            573.8394548050553,
+            -428.8027902912877
+          ],
+          [
+            577.8358851009225,
+            -416.93032422013005
+          ],
+          [
+            566.560375423162,
+            -413.17682062364133
+          ]
+        ]
+      },
+      "mainHypothesis": {
+        "sourcePixels": [
+          [
+            676,
+            556
+          ],
+          [
+            744,
+            582
+          ],
+          [
+            765,
+            528
+          ],
+          [
+            736,
+            518
+          ],
+          [
+            729,
+            539
+          ],
+          [
+            704,
+            530
+          ],
+          [
+            715,
+            505
+          ],
+          [
+            699,
+            501
+          ]
+        ],
+        "legacy": [
+          [
+            580.7822254253697,
+            -432.6022349744619
+          ],
+          [
+            600.9009780094465,
+            -438.5627995754561
+          ],
+          [
+            605.7357915092599,
+            -422.57830054730283
+          ],
+          [
+            597.1799165001783,
+            -420.3490189438694
+          ],
+          [
+            595.6349737970245,
+            -426.53928897829076
+          ],
+          [
+            588.2507909758089,
+            -424.5084928763798
+          ],
+          [
+            590.8563228721889,
+            -417.07986885730827
+          ],
+          [
+            586.1695541207242,
+            -416.2859268512181
+          ]
+        ]
+      },
+      "krutitskayaNorthRedline": {
+        "sourcePixels": [
+          [
+            126,
+            638
+          ],
+          [
+            180,
+            626
+          ],
+          [
+            265,
+            601
+          ],
+          [
+            379,
+            573
+          ],
+          [
+            540,
+            553
+          ],
+          [
+            559,
+            553
+          ],
+          [
+            665,
+            574
+          ],
+          [
+            836,
+            626
+          ]
+        ],
+        "legacy": [
+          [
+            424.55197105846764,
+            -468.3877319580935
+          ],
+          [
+            439.8031903219969,
+            -463.7394048491671
+          ],
+          [
+            463.673946613733,
+            -454.6664565094237
+          ],
+          [
+            495.81171012848677,
+            -444.08700710906464
+          ],
+          [
+            541.633529604688,
+            -434.76213273696607
+          ],
+          [
+            547.0935196521443,
+            -434.33994135733406
+          ],
+          [
+            578.0211493364936,
+            -438.0192837128916
+          ],
+          [
+            628.3165309078563,
+            -449.1626919524
+          ]
+        ],
+        "nearestHistoricAxes": []
+      },
+      "uvodBankPartial": {
+        "sourcePixels": [
+          [
+            14,
+            58
+          ],
+          [
+            86,
+            60
+          ],
+          [
+            161,
+            73
+          ],
+          [
+            251,
+            65
+          ],
+          [
+            333,
+            60
+          ],
+          [
+            410,
+            80
+          ],
+          [
+            506,
+            104
+          ],
+          [
+            603,
+            124
+          ],
+          [
+            694,
+            130
+          ],
+          [
+            771,
+            110
+          ],
+          [
+            866,
+            88
+          ],
+          [
+            969,
+            85
+          ]
+        ],
+        "legacy": [
+          [
+            379.4788191899598,
+            -304.2030586419951
+          ],
+          [
+            400.2137489887028,
+            -303.1779113136483
+          ],
+          [
+            422.0552090673574,
+            -305.2471490580974
+          ],
+          [
+            447.74055502704215,
+            -300.94835197670125
+          ],
+          [
+            471.1936196056346,
+            -297.68942337843265
+          ],
+          [
+            493.76535967125426,
+            -301.7257952056676
+          ],
+          [
+            521.8859721800422,
+            -306.4894472422087
+          ],
+          [
+            550.2050701903528,
+            -310.0814070908837
+          ],
+          [
+            576.4888724322641,
+            -309.7835399718431
+          ],
+          [
+            598.1717885407638,
+            -302.3251959096964
+          ],
+          [
+            624.9828856016293,
+            -293.8921452723766
+          ],
+          [
+            654.515117220003,
+            -290.7413198910891
+          ]
+        ]
+      }
+    }
+  },
+  "archiveFrontageMinDistanceToNewHistoricAxisM": 5.27,
+  "counts": {
+    "labels": 66,
+    "axes": 64,
+    "graphNodes": 83,
+    "modernWays": 418
+  },
+  "oldS014End": [
+    484.88,
+    -578.93
+  ],
+  "newS014End": [
+    428.68,
+    -473.685
+  ],
+  "notes": "Old S014 incomplete end reread along source garden margin; S021 keeps previous start/end and existing S042 common node, new intermediate 1915 graphic Kрут junction. Existing building CT41 intentional crossing of historical road retained. No old structures removed; no DSM or map scale changed.",
+  "terrainReview": {
+    "type": "technical display on modern smoothed Copernicus DSM, not a historic ground model; no flattening",
+    "resolutionM": 30,
+    "profiles": [
+      {
+        "id": "CT-63",
+        "gradeMinAbsoluteM": 122.063,
+        "gradeMaxAbsoluteM": 124.461,
+        "baseLevelAbsoluteM": 124.561,
+        "maxTechnicalSupportM": 2.998,
+        "profile": [
+          {
+            "distanceM": 0.0,
+            "elevationM": 123.49,
+            "legacy": [
+              585.16,
+              -429.428
+            ]
+          },
+          {
+            "distanceM": 0.97,
+            "elevationM": 123.5,
+            "legacy": [
+              586.032,
+              -429.744
+            ]
+          },
+          {
+            "distanceM": 1.93,
+            "elevationM": 123.51,
+            "legacy": [
+              586.903,
+              -430.06
+            ]
+          },
+          {
+            "distanceM": 2.9,
+            "elevationM": 123.52,
+            "legacy": [
+              587.775,
+              -430.377
+            ]
+          },
+          {
+            "distanceM": 3.87,
+            "elevationM": 123.53,
+            "legacy": [
+              588.647,
+              -430.693
+            ]
+          },
+          {
+            "distanceM": 4.84,
+            "elevationM": 123.54,
+            "legacy": [
+              589.518,
+              -431.009
+            ]
+          },
+          {
+            "distanceM": 5.8,
+            "elevationM": 123.55,
+            "legacy": [
+              590.39,
+              -431.326
+            ]
+          },
+          {
+            "distanceM": 6.77,
+            "elevationM": 123.55,
+            "legacy": [
+              591.262,
+              -431.642
+            ]
+          },
+          {
+            "distanceM": 7.74,
+            "elevationM": 123.55,
+            "legacy": [
+              592.133,
+              -431.958
+            ]
+          },
+          {
+            "distanceM": 8.71,
+            "elevationM": 123.55,
+            "legacy": [
+              593.005,
+              -432.275
+            ]
+          },
+          {
+            "distanceM": 9.67,
+            "elevationM": 123.55,
+            "legacy": [
+              593.877,
+              -432.591
+            ]
+          },
+          {
+            "distanceM": 10.64,
+            "elevationM": 123.53,
+            "legacy": [
+              594.748,
+              -432.907
+            ]
+          },
+          {
+            "distanceM": 11.61,
+            "elevationM": 123.53,
+            "legacy": [
+              595.62,
+              -433.224
+            ]
+          },
+          {
+            "distanceM": 12.58,
+            "elevationM": 123.53,
+            "legacy": [
+              596.492,
+              -433.54
+            ]
+          },
+          {
+            "distanceM": 13.54,
+            "elevationM": 123.53,
+            "legacy": [
+              597.363,
+              -433.856
+            ]
+          },
+          {
+            "distanceM": 14.51,
+            "elevationM": 123.53,
+            "legacy": [
+              598.235,
+              -434.173
+            ]
+          },
+          {
+            "distanceM": 15.48,
+            "elevationM": 123.53,
+            "legacy": [
+              599.107,
+              -434.489
+            ]
+          },
+          {
+            "distanceM": 16.45,
+            "elevationM": 123.53,
+            "legacy": [
+              599.978,
+              -434.805
+            ]
+          },
+          {
+            "distanceM": 17.41,
+            "elevationM": 123.54,
+            "legacy": [
+              600.85,
+              -435.122
+            ]
+          },
+          {
+            "distanceM": 18.38,
+            "elevationM": 123.54,
+            "legacy": [
+              601.721,
+              -435.438
+            ]
+          },
+          {
+            "distanceM": 19.35,
+            "elevationM": 123.54,
+            "legacy": [
+              602.593,
+              -435.755
+            ]
+          },
+          {
+            "distanceM": 20.31,
+            "elevationM": 123.54,
+            "legacy": [
+              603.465,
+              -436.071
+            ]
+          },
+          {
+            "distanceM": 21.28,
+            "elevationM": 123.54,
+            "legacy": [
+              604.336,
+              -436.387
+            ]
+          },
+          {
+            "distanceM": 22.25,
+            "elevationM": 123.55,
+            "legacy": [
+              605.208,
+              -436.704
+            ]
+          },
+          {
+            "distanceM": 23.22,
+            "elevationM": 123.55,
+            "legacy": [
+              606.08,
+              -437.02
+            ]
+          }
+        ],
+        "noHistoricalGroundClaim": true
+      },
+      {
+        "id": "CT-64",
+        "gradeMinAbsoluteM": 121.919,
+        "gradeMaxAbsoluteM": 124.06,
+        "baseLevelAbsoluteM": 124.16,
+        "maxTechnicalSupportM": 2.241,
+        "profile": [
+          {
+            "distanceM": 0.0,
+            "elevationM": 121.95,
+            "legacy": [
+              571.937,
+              -413.781
+            ]
+          },
+          {
+            "distanceM": 0.65,
+            "elevationM": 122.03,
+            "legacy": [
+              571.8,
+              -414.385
+            ]
+          },
+          {
+            "distanceM": 1.29,
+            "elevationM": 122.11,
+            "legacy": [
+              571.664,
+              -414.989
+            ]
+          },
+          {
+            "distanceM": 1.94,
+            "elevationM": 122.2,
+            "legacy": [
+              571.527,
+              -415.593
+            ]
+          },
+          {
+            "distanceM": 2.58,
+            "elevationM": 122.28,
+            "legacy": [
+              571.391,
+              -416.196
+            ]
+          },
+          {
+            "distanceM": 3.23,
+            "elevationM": 122.36,
+            "legacy": [
+              571.254,
+              -416.8
+            ]
+          },
+          {
+            "distanceM": 3.87,
+            "elevationM": 122.44,
+            "legacy": [
+              571.117,
+              -417.404
+            ]
+          },
+          {
+            "distanceM": 4.52,
+            "elevationM": 122.52,
+            "legacy": [
+              570.981,
+              -418.008
+            ]
+          },
+          {
+            "distanceM": 5.17,
+            "elevationM": 122.61,
+            "legacy": [
+              570.844,
+              -418.612
+            ]
+          },
+          {
+            "distanceM": 5.81,
+            "elevationM": 122.69,
+            "legacy": [
+              570.708,
+              -419.216
+            ]
+          },
+          {
+            "distanceM": 6.46,
+            "elevationM": 122.77,
+            "legacy": [
+              570.571,
+              -419.819
+            ]
+          },
+          {
+            "distanceM": 7.1,
+            "elevationM": 122.85,
+            "legacy": [
+              570.435,
+              -420.423
+            ]
+          },
+          {
+            "distanceM": 7.75,
+            "elevationM": 122.93,
+            "legacy": [
+              570.298,
+              -421.027
+            ]
+          },
+          {
+            "distanceM": 8.4,
+            "elevationM": 123.01,
+            "legacy": [
+              570.162,
+              -421.631
+            ]
+          },
+          {
+            "distanceM": 9.04,
+            "elevationM": 123.1,
+            "legacy": [
+              570.025,
+              -422.235
+            ]
+          },
+          {
+            "distanceM": 9.69,
+            "elevationM": 123.18,
+            "legacy": [
+              569.889,
+              -422.838
+            ]
+          },
+          {
+            "distanceM": 10.33,
+            "elevationM": 123.26,
+            "legacy": [
+              569.752,
+              -423.442
+            ]
+          },
+          {
+            "distanceM": 10.98,
+            "elevationM": 123.35,
+            "legacy": [
+              569.616,
+              -424.046
+            ]
+          },
+          {
+            "distanceM": 11.62,
+            "elevationM": 123.43,
+            "legacy": [
+              569.479,
+              -424.65
+            ]
+          },
+          {
+            "distanceM": 12.27,
+            "elevationM": 123.51,
+            "legacy": [
+              569.342,
+              -425.254
+            ]
+          },
+          {
+            "distanceM": 12.92,
+            "elevationM": 123.6,
+            "legacy": [
+              569.206,
+              -425.857
+            ]
+          },
+          {
+            "distanceM": 13.56,
+            "elevationM": 123.68,
+            "legacy": [
+              569.069,
+              -426.461
+            ]
+          },
+          {
+            "distanceM": 14.21,
+            "elevationM": 123.77,
+            "legacy": [
+              568.933,
+              -427.065
+            ]
+          },
+          {
+            "distanceM": 14.85,
+            "elevationM": 123.85,
+            "legacy": [
+              568.796,
+              -427.669
+            ]
+          },
+          {
+            "distanceM": 15.5,
+            "elevationM": 123.93,
+            "legacy": [
+              568.66,
+              -428.273
+            ]
+          }
+        ],
+        "noHistoricalGroundClaim": true
+      },
+      {
+        "id": "CT-65",
+        "gradeMinAbsoluteM": 115.748,
+        "gradeMaxAbsoluteM": 120.81,
+        "baseLevelAbsoluteM": 120.91,
+        "maxTechnicalSupportM": 5.162,
+        "profile": [
+          {
+            "distanceM": 0.0,
+            "elevationM": 115.86,
+            "legacy": [
+              590.806,
+              -367.453
+            ]
+          },
+          {
+            "distanceM": 1.75,
+            "elevationM": 116.05,
+            "legacy": [
+              590.135,
+              -368.986
+            ]
+          },
+          {
+            "distanceM": 3.49,
+            "elevationM": 116.25,
+            "legacy": [
+              589.465,
+              -370.519
+            ]
+          },
+          {
+            "distanceM": 5.24,
+            "elevationM": 116.44,
+            "legacy": [
+              588.794,
+              -372.053
+            ]
+          },
+          {
+            "distanceM": 6.98,
+            "elevationM": 116.63,
+            "legacy": [
+              588.123,
+              -373.586
+            ]
+          },
+          {
+            "distanceM": 8.73,
+            "elevationM": 116.82,
+            "legacy": [
+              587.453,
+              -375.119
+            ]
+          },
+          {
+            "distanceM": 10.47,
+            "elevationM": 117.02,
+            "legacy": [
+              586.782,
+              -376.652
+            ]
+          },
+          {
+            "distanceM": 12.22,
+            "elevationM": 117.22,
+            "legacy": [
+              586.112,
+              -378.185
+            ]
+          },
+          {
+            "distanceM": 13.97,
+            "elevationM": 117.41,
+            "legacy": [
+              585.441,
+              -379.718
+            ]
+          },
+          {
+            "distanceM": 15.71,
+            "elevationM": 117.61,
+            "legacy": [
+              584.771,
+              -381.251
+            ]
+          },
+          {
+            "distanceM": 17.46,
+            "elevationM": 117.81,
+            "legacy": [
+              584.1,
+              -382.784
+            ]
+          },
+          {
+            "distanceM": 19.2,
+            "elevationM": 118.02,
+            "legacy": [
+              583.43,
+              -384.318
+            ]
+          },
+          {
+            "distanceM": 20.95,
+            "elevationM": 118.22,
+            "legacy": [
+              582.759,
+              -385.851
+            ]
+          },
+          {
+            "distanceM": 22.69,
+            "elevationM": 118.43,
+            "legacy": [
+              582.089,
+              -387.384
+            ]
+          },
+          {
+            "distanceM": 24.44,
+            "elevationM": 118.64,
+            "legacy": [
+              581.418,
+              -388.917
+            ]
+          },
+          {
+            "distanceM": 26.19,
+            "elevationM": 118.85,
+            "legacy": [
+              580.748,
+              -390.45
+            ]
+          },
+          {
+            "distanceM": 27.93,
+            "elevationM": 119.05,
+            "legacy": [
+              580.077,
+              -391.983
+            ]
+          },
+          {
+            "distanceM": 29.68,
+            "elevationM": 119.26,
+            "legacy": [
+              579.406,
+              -393.516
+            ]
+          },
+          {
+            "distanceM": 31.42,
+            "elevationM": 119.46,
+            "legacy": [
+              578.736,
+              -395.049
+            ]
+          },
+          {
+            "distanceM": 33.17,
+            "elevationM": 119.67,
+            "legacy": [
+              578.065,
+              -396.583
+            ]
+          },
+          {
+            "distanceM": 34.91,
+            "elevationM": 119.87,
+            "legacy": [
+              577.395,
+              -398.116
+            ]
+          },
+          {
+            "distanceM": 36.66,
+            "elevationM": 120.08,
+            "legacy": [
+              576.724,
+              -399.649
+            ]
+          },
+          {
+            "distanceM": 38.41,
+            "elevationM": 120.28,
+            "legacy": [
+              576.054,
+              -401.182
+            ]
+          },
+          {
+            "distanceM": 40.15,
+            "elevationM": 120.49,
+            "legacy": [
+              575.383,
+              -402.715
+            ]
+          },
+          {
+            "distanceM": 41.9,
+            "elevationM": 120.69,
+            "legacy": [
+              574.713,
+              -404.248
+            ]
+          }
+        ],
+        "noHistoricalGroundClaim": true
+      },
+      {
+        "id": "CT-66",
+        "gradeMinAbsoluteM": 120.648,
+        "gradeMaxAbsoluteM": 125.453,
+        "baseLevelAbsoluteM": 125.553,
+        "maxTechnicalSupportM": 4.905,
+        "profile": [
+          {
+            "distanceM": 0.0,
+            "elevationM": 120.76,
+            "legacy": [
+              545.501,
+              -391.971
+            ]
+          },
+          {
+            "distanceM": 1.63,
+            "elevationM": 120.94,
+            "legacy": [
+              545.212,
+              -393.51
+            ]
+          },
+          {
+            "distanceM": 3.27,
+            "elevationM": 121.13,
+            "legacy": [
+              544.923,
+              -395.048
+            ]
+          },
+          {
+            "distanceM": 4.9,
+            "elevationM": 121.32,
+            "legacy": [
+              544.634,
+              -396.587
+            ]
+          },
+          {
+            "distanceM": 6.53,
+            "elevationM": 121.51,
+            "legacy": [
+              544.345,
+              -398.126
+            ]
+          },
+          {
+            "distanceM": 8.17,
+            "elevationM": 121.7,
+            "legacy": [
+              544.057,
+              -399.665
+            ]
+          },
+          {
+            "distanceM": 9.8,
+            "elevationM": 121.88,
+            "legacy": [
+              543.768,
+              -401.204
+            ]
+          },
+          {
+            "distanceM": 11.43,
+            "elevationM": 122.07,
+            "legacy": [
+              543.479,
+              -402.742
+            ]
+          },
+          {
+            "distanceM": 13.07,
+            "elevationM": 122.26,
+            "legacy": [
+              543.19,
+              -404.281
+            ]
+          },
+          {
+            "distanceM": 14.7,
+            "elevationM": 122.41,
+            "legacy": [
+              542.901,
+              -405.82
+            ]
+          },
+          {
+            "distanceM": 16.33,
+            "elevationM": 122.57,
+            "legacy": [
+              542.612,
+              -407.359
+            ]
+          },
+          {
+            "distanceM": 17.97,
+            "elevationM": 122.77,
+            "legacy": [
+              542.323,
+              -408.897
+            ]
+          },
+          {
+            "distanceM": 19.6,
+            "elevationM": 122.97,
+            "legacy": [
+              542.034,
+              -410.436
+            ]
+          },
+          {
+            "distanceM": 21.23,
+            "elevationM": 123.17,
+            "legacy": [
+              541.745,
+              -411.975
+            ]
+          },
+          {
+            "distanceM": 22.87,
+            "elevationM": 123.38,
+            "legacy": [
+              541.456,
+              -413.514
+            ]
+          },
+          {
+            "distanceM": 24.5,
+            "elevationM": 123.58,
+            "legacy": [
+              541.167,
+              -415.052
+            ]
+          },
+          {
+            "distanceM": 26.13,
+            "elevationM": 123.78,
+            "legacy": [
+              540.878,
+              -416.591
+            ]
+          },
+          {
+            "distanceM": 27.77,
+            "elevationM": 123.98,
+            "legacy": [
+              540.589,
+              -418.13
+            ]
+          },
+          {
+            "distanceM": 29.4,
+            "elevationM": 124.19,
+            "legacy": [
+              540.3,
+              -419.669
+            ]
+          },
+          {
+            "distanceM": 31.03,
+            "elevationM": 124.39,
+            "legacy": [
+              540.011,
+              -421.207
+            ]
+          },
+          {
+            "distanceM": 32.67,
+            "elevationM": 124.59,
+            "legacy": [
+              539.722,
+              -422.746
+            ]
+          },
+          {
+            "distanceM": 34.3,
+            "elevationM": 124.8,
+            "legacy": [
+              539.433,
+              -424.285
+            ]
+          },
+          {
+            "distanceM": 35.93,
+            "elevationM": 124.98,
+            "legacy": [
+              539.144,
+              -425.824
+            ]
+          },
+          {
+            "distanceM": 37.57,
+            "elevationM": 125.17,
+            "legacy": [
+              538.855,
+              -427.363
+            ]
+          },
+          {
+            "distanceM": 39.2,
+            "elevationM": 125.35,
+            "legacy": [
+              538.566,
+              -428.901
+            ]
+          }
+        ],
+        "noHistoricalGroundClaim": true
+      },
+      {
+        "id": "CT-67",
+        "gradeMinAbsoluteM": 117.254,
+        "gradeMaxAbsoluteM": 120.916,
+        "baseLevelAbsoluteM": 121.016,
+        "maxTechnicalSupportM": 3.763,
+        "profile": [
+          {
+            "distanceM": 0.0,
+            "elevationM": 117.41,
+            "legacy": [
+              552.056,
+              -367.302
+            ]
+          },
+          {
+            "distanceM": 1.11,
+            "elevationM": 117.56,
+            "legacy": [
+              551.809,
+              -368.337
+            ]
+          },
+          {
+            "distanceM": 2.22,
+            "elevationM": 117.7,
+            "legacy": [
+              551.561,
+              -369.372
+            ]
+          },
+          {
+            "distanceM": 3.33,
+            "elevationM": 117.84,
+            "legacy": [
+              551.314,
+              -370.408
+            ]
+          },
+          {
+            "distanceM": 4.44,
+            "elevationM": 117.99,
+            "legacy": [
+              551.066,
+              -371.443
+            ]
+          },
+          {
+            "distanceM": 5.55,
+            "elevationM": 118.13,
+            "legacy": [
+              550.819,
+              -372.478
+            ]
+          },
+          {
+            "distanceM": 6.66,
+            "elevationM": 118.27,
+            "legacy": [
+              550.572,
+              -373.513
+            ]
+          },
+          {
+            "distanceM": 7.77,
+            "elevationM": 118.42,
+            "legacy": [
+              550.324,
+              -374.549
+            ]
+          },
+          {
+            "distanceM": 8.88,
+            "elevationM": 118.56,
+            "legacy": [
+              550.077,
+              -375.584
+            ]
+          },
+          {
+            "distanceM": 9.99,
+            "elevationM": 118.7,
+            "legacy": [
+              549.829,
+              -376.619
+            ]
+          },
+          {
+            "distanceM": 11.1,
+            "elevationM": 118.85,
+            "legacy": [
+              549.582,
+              -377.655
+            ]
+          },
+          {
+            "distanceM": 12.22,
+            "elevationM": 118.99,
+            "legacy": [
+              549.334,
+              -378.69
+            ]
+          },
+          {
+            "distanceM": 13.33,
+            "elevationM": 119.13,
+            "legacy": [
+              549.087,
+              -379.725
+            ]
+          },
+          {
+            "distanceM": 14.44,
+            "elevationM": 119.28,
+            "legacy": [
+              548.839,
+              -380.761
+            ]
+          },
+          {
+            "distanceM": 15.55,
+            "elevationM": 119.42,
+            "legacy": [
+              548.592,
+              -381.796
+            ]
+          },
+          {
+            "distanceM": 16.66,
+            "elevationM": 119.56,
+            "legacy": [
+              548.345,
+              -382.831
+            ]
+          },
+          {
+            "distanceM": 17.77,
+            "elevationM": 119.71,
+            "legacy": [
+              548.097,
+              -383.866
+            ]
+          },
+          {
+            "distanceM": 18.88,
+            "elevationM": 119.85,
+            "legacy": [
+              547.85,
+              -384.902
+            ]
+          },
+          {
+            "distanceM": 19.99,
+            "elevationM": 119.98,
+            "legacy": [
+              547.602,
+              -385.937
+            ]
+          },
+          {
+            "distanceM": 21.1,
+            "elevationM": 120.1,
+            "legacy": [
+              547.355,
+              -386.972
+            ]
+          },
+          {
+            "distanceM": 22.21,
+            "elevationM": 120.23,
+            "legacy": [
+              547.107,
+              -388.008
+            ]
+          },
+          {
+            "distanceM": 23.32,
+            "elevationM": 120.36,
+            "legacy": [
+              546.86,
+              -389.043
+            ]
+          },
+          {
+            "distanceM": 24.43,
+            "elevationM": 120.48,
+            "legacy": [
+              546.613,
+              -390.078
+            ]
+          },
+          {
+            "distanceM": 25.54,
+            "elevationM": 120.61,
+            "legacy": [
+              546.365,
+              -391.114
+            ]
+          },
+          {
+            "distanceM": 26.65,
+            "elevationM": 120.74,
+            "legacy": [
+              546.118,
+              -392.149
+            ]
+          }
+        ],
+        "noHistoricalGroundClaim": true
+      },
+      {
+        "id": "CT-68",
+        "gradeMinAbsoluteM": 121.137,
+        "gradeMaxAbsoluteM": 123.193,
+        "baseLevelAbsoluteM": 123.293,
+        "maxTechnicalSupportM": 2.156,
+        "profile": [
+          {
+            "distanceM": 0.0,
+            "elevationM": 122.93,
+            "legacy": [
+              356.818,
+              -395.019
+            ]
+          },
+          {
+            "distanceM": 0.85,
+            "elevationM": 122.87,
+            "legacy": [
+              356.603,
+              -394.236
+            ]
+          },
+          {
+            "distanceM": 1.69,
+            "elevationM": 122.81,
+            "legacy": [
+              356.389,
+              -393.453
+            ]
+          },
+          {
+            "distanceM": 2.54,
+            "elevationM": 122.76,
+            "legacy": [
+              356.174,
+              -392.671
+            ]
+          },
+          {
+            "distanceM": 3.39,
+            "elevationM": 122.7,
+            "legacy": [
+              355.959,
+              -391.888
+            ]
+          },
+          {
+            "distanceM": 4.23,
+            "elevationM": 122.64,
+            "legacy": [
+              355.744,
+              -391.106
+            ]
+          },
+          {
+            "distanceM": 5.08,
+            "elevationM": 122.58,
+            "legacy": [
+              355.529,
+              -390.323
+            ]
+          },
+          {
+            "distanceM": 5.93,
+            "elevationM": 122.52,
+            "legacy": [
+              355.315,
+              -389.54
+            ]
+          },
+          {
+            "distanceM": 6.77,
+            "elevationM": 122.47,
+            "legacy": [
+              355.1,
+              -388.758
+            ]
+          },
+          {
+            "distanceM": 7.62,
+            "elevationM": 122.41,
+            "legacy": [
+              354.885,
+              -387.975
+            ]
+          },
+          {
+            "distanceM": 8.47,
+            "elevationM": 122.35,
+            "legacy": [
+              354.67,
+              -387.193
+            ]
+          },
+          {
+            "distanceM": 9.31,
+            "elevationM": 122.29,
+            "legacy": [
+              354.455,
+              -386.41
+            ]
+          },
+          {
+            "distanceM": 10.16,
+            "elevationM": 122.23,
+            "legacy": [
+              354.241,
+              -385.627
+            ]
+          },
+          {
+            "distanceM": 11.01,
+            "elevationM": 122.18,
+            "legacy": [
+              354.026,
+              -384.845
+            ]
+          },
+          {
+            "distanceM": 11.85,
+            "elevationM": 122.12,
+            "legacy": [
+              353.811,
+              -384.062
+            ]
+          },
+          {
+            "distanceM": 12.7,
+            "elevationM": 122.06,
+            "legacy": [
+              353.596,
+              -383.28
+            ]
+          },
+          {
+            "distanceM": 13.55,
+            "elevationM": 121.97,
+            "legacy": [
+              353.382,
+              -382.497
+            ]
+          },
+          {
+            "distanceM": 14.39,
+            "elevationM": 121.88,
+            "legacy": [
+              353.167,
+              -381.714
+            ]
+          },
+          {
+            "distanceM": 15.24,
+            "elevationM": 121.79,
+            "legacy": [
+              352.952,
+              -380.932
+            ]
+          },
+          {
+            "distanceM": 16.09,
+            "elevationM": 121.7,
+            "legacy": [
+              352.737,
+              -380.149
+            ]
+          },
+          {
+            "distanceM": 16.93,
+            "elevationM": 121.62,
+            "legacy": [
+              352.522,
+              -379.367
+            ]
+          },
+          {
+            "distanceM": 17.78,
+            "elevationM": 121.54,
+            "legacy": [
+              352.308,
+              -378.584
+            ]
+          },
+          {
+            "distanceM": 18.63,
+            "elevationM": 121.47,
+            "legacy": [
+              352.093,
+              -377.801
+            ]
+          },
+          {
+            "distanceM": 19.47,
+            "elevationM": 121.39,
+            "legacy": [
+              351.878,
+              -377.019
+            ]
+          },
+          {
+            "distanceM": 20.32,
+            "elevationM": 121.31,
+            "legacy": [
+              351.663,
+              -376.236
+            ]
+          }
+        ],
+        "noHistoricalGroundClaim": true
+      }
+    ],
+    "status": "optional experimental placement: old floor levels and exact grade not established; off by default",
+    "ct66Ct67IndependentDifferenceM": 4.537
+  },
+  "nextPreservedProxyComparison": {
+    "status": "independent present-day proxies from 5 documented preserved buildings, not placed in 0.7.31",
+    "osmAttribution": "© OpenStreetMap contributors; ODbL",
+    "objects": [
+      {
+        "id": "CT-69",
+        "name": "Дом Д. Г. Бурылина",
+        "osmWay": "118064748",
+        "osmOutlineLegacy": [
+          [
+            322.1912908453255,
+            -379.51504823299683
+          ],
+          [
+            328.65741536058925,
+            -392.7662739572322
+          ],
+          [
+            317.93312979409586,
+            -397.97217420989926
+          ],
+          [
+            311.46701298055234,
+            -384.72092784954555
+          ]
+        ],
+        "source": "https://www.openstreetmap.org/way/118064748",
+        "crossM": 0.0
+      },
+      {
+        "id": "CT-70",
+        "name": "Главный дом усадьбы Мужжухина — Фролова",
+        "osmWay": "145224123",
+        "osmOutlineLegacy": [
+          [
+            329.92645411072937,
+            -438.0824399714492
+          ],
+          [
+            318.8922804583777,
+            -443.97170967358494
+          ],
+          [
+            306.9076843949034,
+            -421.61245431031864
+          ],
+          [
+            317.93286256868817,
+            -415.7314114926211
+          ]
+        ],
+        "source": "https://www.openstreetmap.org/way/145224123",
+        "crossM": 13.12
+      },
+      {
+        "id": "CT-71",
+        "name": "Служебный корпус усадьбы Мужжухина — Фролова",
+        "osmWay": "145225713",
+        "osmOutlineLegacy": [
+          [
+            299.3973621835066,
+            -425.0036514744646
+          ],
+          [
+            311.2507913486933,
+            -448.92085159845396
+          ],
+          [
+            301.8958770494947,
+            -453.6397986302137
+          ],
+          [
+            289.90349669752754,
+            -430.0358792709988
+          ]
+        ],
+        "source": "https://www.openstreetmap.org/way/145225713",
+        "crossM": 11.15
+      },
+      {
+        "id": "CT-72",
+        "name": "Дом архитектора С. В. Напалкова",
+        "osmWay": "145224121",
+        "osmOutlineLegacy": [
+          [
+            307.38255276262885,
+            -456.414407421737
+          ],
+          [
+            332.41300737288367,
+            -443.1406843638673
+          ],
+          [
+            337.66070205182,
+            -452.9793728219823
+          ],
+          [
+            312.637766833276,
+            -466.26702345984313
+          ]
+        ],
+        "source": "https://www.openstreetmap.org/way/145224121",
+        "crossM": 0.0
+      },
+      {
+        "id": "CT-73",
+        "name": "Дом С. И. Надеждиной",
+        "osmWay": "145225721",
+        "osmOutlineLegacy": [
+          [
+            236.34529723898615,
+            -455.8609220075129
+          ],
+          [
+            247.333471349956,
+            -449.60594963101096
+          ],
+          [
+            253.61646276119097,
+            -460.603801583243
+          ],
+          [
+            242.6227815535792,
+            -466.8568939424131
+          ]
+        ],
+        "source": "https://www.openstreetmap.org/way/145225721",
+        "crossM": 13.29
+      }
+    ],
+    "crossM": {
+      "CT-70": 13.12,
+      "CT-71": 11.15,
+      "CT-73": 13.29
+    },
+    "notes": "Source map centerline intersects 3 present-day footprints. This is local geometry disagreement and not proof that the historic street crossed a building. Original street retained, no movement or correction adopted."
+  }
+}

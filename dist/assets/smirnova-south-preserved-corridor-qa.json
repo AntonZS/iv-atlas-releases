@@ -1,0 +1,1401 @@
+{
+  "version": "0.7.56",
+  "F": 1.043231746605853,
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "source1915Crop": [
+    3147,
+    5044,
+    4273,
+    6003
+  ],
+  "source1920Crop": [
+    2795,
+    3445,
+    3276,
+    3964
+  ],
+  "scope": "Independent source midline reread with preserved buildings held fixed. 3m graphic ribbons diagnostic only. No fit to modern OSM geometry. No main correction.",
+  "routes1915": [
+    {
+      "id": "C15-S017",
+      "rawFull": [
+        [
+          3214,
+          5817
+        ],
+        [
+          3327,
+          5750
+        ],
+        [
+          3429,
+          5691
+        ],
+        [
+          3532,
+          5630
+        ],
+        [
+          3638,
+          5568
+        ],
+        [
+          3697,
+          5530
+        ],
+        [
+          3799,
+          5471
+        ],
+        [
+          3927,
+          5363
+        ]
+      ],
+      "legacy": [
+        [
+          525.84961,
+          -1952.05065
+        ],
+        [
+          478.3159,
+          -1871.88185
+        ],
+        [
+          436.45785,
+          -1799.51709
+        ],
+        [
+          393.18089,
+          -1726.44287
+        ],
+        [
+          349.19447,
+          -1651.24028
+        ],
+        [
+          322.23505,
+          -1609.38223
+        ],
+        [
+          280.377,
+          -1537.01747
+        ],
+        [
+          203.75549,
+          -1446.2068
+        ]
+      ],
+      "lengthM": 627.039,
+      "note": "1-я Кладбищенская, direct midpoint source, not modern Smirnova correction",
+      "sourceBlockInteriorCrossM": {},
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 17.093,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 35.19,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 0.0,
+          "crossM": 10.887,
+          "ribbonM2": 32.66
+        }
+      }
+    },
+    {
+      "id": "C15-S016",
+      "rawFull": [
+        [
+          3927,
+          5363
+        ],
+        [
+          4027,
+          5254
+        ],
+        [
+          4126,
+          5151
+        ],
+        [
+          4237,
+          5044
+        ]
+      ],
+      "legacy": [
+        [
+          203.75549,
+          -1446.2068
+        ],
+        [
+          126.42452,
+          -1375.26096
+        ],
+        [
+          53.35031,
+          -1305.02457
+        ],
+        [
+          -22.56175,
+          -1226.27469
+        ]
+      ],
+      "lengthM": 329.329,
+      "note": "Часовенная, direct local source, exact joint with 1-я Кладбищенская",
+      "sourceBlockInteriorCrossM": {},
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 236.804,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 145.487,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 206.332,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    {
+      "id": "C15-S019",
+      "rawFull": [
+        [
+          3176,
+          5714
+        ],
+        [
+          3307,
+          5634
+        ],
+        [
+          3441,
+          5551
+        ],
+        [
+          3572,
+          5474
+        ],
+        [
+          3679,
+          5374
+        ],
+        [
+          3790,
+          5264
+        ],
+        [
+          3882,
+          5170
+        ],
+        [
+          3988,
+          5066
+        ]
+      ],
+      "legacy": [
+        [
+          452.77539,
+          -1979.01007
+        ],
+        [
+          396.01872,
+          -1886.07102
+        ],
+        [
+          337.13367,
+          -1791.00359
+        ],
+        [
+          282.50537,
+          -1698.06453
+        ],
+        [
+          211.55953,
+          -1622.15248
+        ],
+        [
+          133.51911,
+          -1543.4026
+        ],
+        [
+          66.83002,
+          -1478.13243
+        ],
+        [
+          -6.95366,
+          -1402.92983
+        ]
+      ],
+      "lengthM": 774.049,
+      "note": "Черкасская source, modern Пророкова toponymy TOP0197, distinct geometry",
+      "sourceBlockInteriorCrossM": {},
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 38.625,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 142.164,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 89.604,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    {
+      "id": "C15-X01",
+      "rawFull": [
+        [
+          3456,
+          5335
+        ],
+        [
+          3518,
+          5405
+        ],
+        [
+          3572,
+          5474
+        ],
+        [
+          3638,
+          5568
+        ],
+        [
+          3670,
+          5621
+        ],
+        [
+          3697,
+          5681
+        ]
+      ],
+      "legacy": [
+        [
+          183.89065,
+          -1780.36171
+        ],
+        [
+          233.55274,
+          -1736.37529
+        ],
+        [
+          282.50537,
+          -1698.06453
+        ],
+        [
+          349.19447,
+          -1651.24028
+        ],
+        [
+          386.79576,
+          -1628.53761
+        ],
+        [
+          429.36327,
+          -1609.38223
+        ]
+      ],
+      "lengthM": 313.586,
+      "note": "Unnamed transverse source corridor local; pond at end, not assume official Запрудная along entire",
+      "sourceBlockInteriorCrossM": {},
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 0.0,
+          "crossM": 28.703,
+          "ribbonM2": 86.109
+        },
+        "CT159": {
+          "distanceM": 114.365,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 45.03,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    {
+      "id": "C15-X02",
+      "rawFull": [
+        [
+          3790,
+          5264
+        ],
+        [
+          3852,
+          5313
+        ],
+        [
+          3927,
+          5363
+        ]
+      ],
+      "legacy": [
+        [
+          133.51911,
+          -1543.4026
+        ],
+        [
+          168.28257,
+          -1499.41618
+        ],
+        [
+          203.75549,
+          -1446.2068
+        ]
+      ],
+      "lengthM": 125.203,
+      "note": "Unnamed transverse direct source connecting Черкасская and S016/S017 at chapel landmark; separate geometry",
+      "sourceBlockInteriorCrossM": {},
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 207.416,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 145.257,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 192.58,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    }
+  ],
+  "routes1920": [
+    {
+      "id": "C20-S017",
+      "rawFull": [
+        [
+          2945,
+          3649
+        ],
+        [
+          2970,
+          3656
+        ],
+        [
+          2995,
+          3670
+        ],
+        [
+          3020,
+          3684
+        ],
+        [
+          3045,
+          3698
+        ],
+        [
+          3065,
+          3716
+        ],
+        [
+          3095,
+          3731
+        ],
+        [
+          3120,
+          3746
+        ],
+        [
+          3145,
+          3761
+        ],
+        [
+          3170,
+          3777
+        ],
+        [
+          3195,
+          3792
+        ],
+        [
+          3223,
+          3808
+        ]
+      ],
+      "legacy": [
+        [
+          216.27972,
+          -1426.19635
+        ],
+        [
+          253.32707,
+          -1459.84796
+        ],
+        [
+          284.35373,
+          -1505.46909
+        ],
+        [
+          315.38039,
+          -1551.09023
+        ],
+        [
+          346.40705,
+          -1596.71136
+        ],
+        [
+          365.37971,
+          -1644.83581
+        ],
+        [
+          404.15988,
+          -1696.50329
+        ],
+        [
+          434.32645,
+          -1743.83436
+        ],
+        [
+          464.49301,
+          -1791.16542
+        ],
+        [
+          493.79947,
+          -1840.20642
+        ],
+        [
+          523.96604,
+          -1887.53749
+        ],
+        [
+          558.44066,
+          -1939.18034
+        ]
+      ],
+      "lengthM": 646.283,
+      "note": "Direct continuation of analogous 1-я Кладбищенская corridor, same association previous source read",
+      "sourceBlockInteriorCrossM": {
+        "Q209": 225.387,
+        "Q235": 11.705,
+        "Q244": 262.608
+      },
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 35.057,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 11.612,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 15.874,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    {
+      "id": "C20-S019",
+      "rawFull": [
+        [
+          2829,
+          3689
+        ],
+        [
+          2870,
+          3700
+        ],
+        [
+          2911,
+          3712
+        ],
+        [
+          2946,
+          3713
+        ],
+        [
+          2990,
+          3728
+        ],
+        [
+          3030,
+          3740
+        ],
+        [
+          3046,
+          3745
+        ],
+        [
+          3055,
+          3749
+        ],
+        [
+          3095,
+          3775
+        ],
+        [
+          3135,
+          3795
+        ],
+        [
+          3180,
+          3818
+        ]
+      ],
+      "legacy": [
+        [
+          -17.95992,
+          -1393.98874
+        ],
+        [
+          43.21058,
+          -1448.35661
+        ],
+        [
+          103.52098,
+          -1504.43442
+        ],
+        [
+          162.95614,
+          -1536.49927
+        ],
+        [
+          225.85441,
+          -1600.30873
+        ],
+        [
+          284.44209,
+          -1655.51925
+        ],
+        [
+          307.70515,
+          -1677.94545
+        ],
+        [
+          319.76925,
+          -1692.59073
+        ],
+        [
+          366.31555,
+          -1771.7403
+        ],
+        [
+          418.02244,
+          -1840.63027
+        ],
+        [
+          475.76265,
+          -1918.98647
+        ]
+      ],
+      "lengthM": 759.894,
+      "note": "Distinct lower parallel printed corridor corresponding general Черкасская direction; names not separately legible in this fragment",
+      "sourceBlockInteriorCrossM": {
+        "Q170": 93.593,
+        "Q187": 166.359,
+        "Q221": 77.47,
+        "Q232": 180.332
+      },
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 4.993,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 114.08,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 57.84,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    {
+      "id": "C20-X01",
+      "rawFull": [
+        [
+          3084,
+          3699
+        ],
+        [
+          3073,
+          3707
+        ],
+        [
+          3065,
+          3716
+        ],
+        [
+          3060,
+          3732
+        ],
+        [
+          3055,
+          3749
+        ],
+        [
+          3042,
+          3795
+        ]
+      ],
+      "legacy": [
+        [
+          412.7331,
+          -1632.24535
+        ],
+        [
+          386.90237,
+          -1636.38469
+        ],
+        [
+          365.37971,
+          -1644.83581
+        ],
+        [
+          343.00453,
+          -1667.8583
+        ],
+        [
+          319.76925,
+          -1692.59073
+        ],
+        [
+          257.80934,
+          -1759.97291
+        ]
+      ],
+      "lengthM": 215.804,
+      "note": "Unlabeled transverse junction between two parallel source corridors; round landmark near x300 y238",
+      "sourceBlockInteriorCrossM": {
+        "Q207": 36.115,
+        "Q221": 35.441
+      },
+      "preservedProxyMetrics": {
+        "CT158": {
+          "distanceM": 8.359,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT159": {
+          "distanceM": 118.656,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "CT160": {
+          "distanceM": 49.719,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    }
+  ],
+  "blocks1915": [
+    {
+      "id": "SC15-SCHOOL",
+      "rawFull": [
+        [
+          3602,
+          5479
+        ],
+        [
+          3789,
+          5279
+        ],
+        [
+          3891,
+          5361
+        ],
+        [
+          3648,
+          5531
+        ]
+      ],
+      "legacy": [
+        [
+          286.05267,
+          -1676.78078
+        ],
+        [
+          144.16098,
+          -1544.11206
+        ],
+        [
+          202.33657,
+          -1471.7473
+        ],
+        [
+          322.9445,
+          -1644.1457
+        ]
+      ],
+      "areaM2": 15390.209,
+      "note": "Printed graphic plot, not legal parcel or verified 1920 identical property.",
+      "objectOverlapM2": {
+        "CT158": 123.701,
+        "CT159": 0.0,
+        "CT160": 0.0
+      },
+      "roadCrossM": {}
+    },
+    {
+      "id": "SC15-SELV",
+      "rawFull": [
+        [
+          3667,
+          5586
+        ],
+        [
+          3924,
+          5397
+        ],
+        [
+          3984,
+          5439
+        ],
+        [
+          3987,
+          5480
+        ],
+        [
+          3725,
+          5645
+        ]
+      ],
+      "legacy": [
+        [
+          361.96472,
+          -1630.66599
+        ],
+        [
+          227.87708,
+          -1448.33517
+        ],
+        [
+          257.67433,
+          -1405.76767
+        ],
+        [
+          286.76212,
+          -1403.63929
+        ],
+        [
+          403.82276,
+          -1589.5174
+        ]
+      ],
+      "areaM2": 16598.09,
+      "note": "Printed graphic plot, not legal parcel or verified 1920 identical property.",
+      "objectOverlapM2": {
+        "CT158": 0.0,
+        "CT159": 251.709,
+        "CT160": 0.0
+      },
+      "roadCrossM": {}
+    },
+    {
+      "id": "SC15-WEDGE",
+      "rawFull": [
+        [
+          3478,
+          5559
+        ],
+        [
+          3570,
+          5505
+        ],
+        [
+          3612,
+          5558
+        ],
+        [
+          3521,
+          5618
+        ]
+      ],
+      "legacy": [
+        [
+          342.80934,
+          -1764.75363
+        ],
+        [
+          304.49859,
+          -1699.48345
+        ],
+        [
+          342.09988,
+          -1669.6862
+        ],
+        [
+          384.66739,
+          -1734.24691
+        ]
+      ],
+      "areaM2": 4133.91,
+      "note": "Printed graphic plot, not legal parcel or verified 1920 identical property.",
+      "objectOverlapM2": {
+        "CT158": 0.0,
+        "CT159": 0.0,
+        "CT160": 0.0
+      },
+      "roadCrossM": {}
+    }
+  ],
+  "blocks1920": [
+    {
+      "id": "SC20-SCHOOL-CANDIDATE",
+      "rawFull": [
+        [
+          2968,
+          3659
+        ],
+        [
+          3062,
+          3715
+        ],
+        [
+          3050,
+          3739
+        ],
+        [
+          2952,
+          3705
+        ]
+      ],
+      "legacy": [
+        [
+          247.30133,
+          -1463.24319
+        ],
+        [
+          361.07165,
+          -1640.52402
+        ],
+        [
+          319.75662,
+          -1671.15499
+        ],
+        [
+          180.17326,
+          -1528.02352
+        ]
+      ],
+      "areaM2": 16030.949,
+      "note": "Printed graphic plot, not legal parcel or verified 1920 identical property.",
+      "objectOverlapM2": {
+        "CT158": 355.253,
+        "CT159": 0.0,
+        "CT160": 153.231
+      },
+      "roadCrossM": {}
+    },
+    {
+      "id": "SC20-OPPOSITE-CANDIDATE",
+      "rawFull": [
+        [
+          2972,
+          3610
+        ],
+        [
+          3077,
+          3663
+        ],
+        [
+          3062,
+          3699
+        ],
+        [
+          2960,
+          3639
+        ]
+      ],
+      "legacy": [
+        [
+          296.33704,
+          -1382.92566
+        ],
+        [
+          431.63759,
+          -1564.61682
+        ],
+        [
+          374.83322,
+          -1613.16511
+        ],
+        [
+          250.72153,
+          -1422.10628
+        ]
+      ],
+      "areaM2": 16579.376,
+      "note": "Printed graphic plot, not legal parcel or verified 1920 identical property.",
+      "objectOverlapM2": {
+        "CT158": 0.0,
+        "CT159": 190.116,
+        "CT160": 0.0
+      },
+      "roadCrossM": {}
+    }
+  ],
+  "objects": {
+    "CT158": {
+      "areaM2": 691.67,
+      "existingBlocksOverlapM2": {},
+      "existingAxes": {
+        "S017 1-я Кладбищенская": {
+          "distanceM": 14.008,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S019 Черкасская": {
+          "distanceM": 31.833,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S018 2-я Кладбищенская": {
+          "distanceM": 126.084,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S016 Часовенная": {
+          "distanceM": 236.343,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S015 Федоровская": {
+          "distanceM": 272.438,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "modernStreetRef": {
+        "83944502 улица Пророкова": {
+          "distanceM": 10.971,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "479800118 улица Смирнова": {
+          "distanceM": 44.261,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "611272085 улица Смирнова": {
+          "distanceM": 44.334,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "479800117 улица Смирнова": {
+          "distanceM": 48.207,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "491601549 улица Пророкова": {
+          "distanceM": 104.799,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "previousDirectSources": {
+        "1915": {
+          "S016": {
+            "distanceM": 236.591,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "S017": {
+            "distanceM": 13.997,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "1920": {
+          "S016": {
+            "distanceM": 250.151,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "S017": {
+            "distanceM": 40.122,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "new1915and1920": {
+        "C15-S017": {
+          "distanceM": 17.093,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-S016": {
+          "distanceM": 236.804,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-S019": {
+          "distanceM": 38.625,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-X01": {
+          "distanceM": 0.0,
+          "crossM": 28.703,
+          "ribbonM2": 86.109
+        },
+        "C15-X02": {
+          "distanceM": 207.416,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-S017": {
+          "distanceM": 35.057,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-S019": {
+          "distanceM": 4.993,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-X01": {
+          "distanceM": 8.359,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "directGraphicMembership": {
+        "SC15-SCHOOL": 123.701,
+        "SC15-SELV": 0.0,
+        "SC15-WEDGE": 0.0,
+        "SC20-SCHOOL-CANDIDATE": 355.253,
+        "SC20-OPPOSITE-CANDIDATE": 0.0
+      },
+      "conditionalMassOverlapM2": {},
+      "detailedSceneOverlapM2": {}
+    },
+    "CT159": {
+      "areaM2": 251.709,
+      "existingBlocksOverlapM2": {
+        "Q209": 251.709
+      },
+      "existingAxes": {
+        "S017 1-я Кладбищенская": {
+          "distanceM": 31.156,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S019 Черкасская": {
+          "distanceM": 144.785,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S016 Часовенная": {
+          "distanceM": 146.779,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S015 Федоровская": {
+          "distanceM": 152.421,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S018 2-я Кладбищенская": {
+          "distanceM": 183.905,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "modernStreetRef": {
+        "479800117 улица Смирнова": {
+          "distanceM": 12.437,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "129755577 улица Смирнова": {
+          "distanceM": 58.503,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "479800118 улица Смирнова": {
+          "distanceM": 91.843,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "83944502 улица Пророкова": {
+          "distanceM": 120.451,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "611272085 улица Смирнова": {
+          "distanceM": 120.478,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "previousDirectSources": {
+        "1915": {
+          "S016": {
+            "distanceM": 147.167,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "S017": {
+            "distanceM": 31.13,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "1920": {
+          "S016": {
+            "distanceM": 149.603,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "S017": {
+            "distanceM": 19.989,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "new1915and1920": {
+        "C15-S017": {
+          "distanceM": 35.19,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-S016": {
+          "distanceM": 145.487,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-S019": {
+          "distanceM": 142.164,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-X01": {
+          "distanceM": 114.365,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-X02": {
+          "distanceM": 145.257,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-S017": {
+          "distanceM": 11.612,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-S019": {
+          "distanceM": 114.08,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-X01": {
+          "distanceM": 118.656,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "directGraphicMembership": {
+        "SC15-SCHOOL": 0.0,
+        "SC15-SELV": 251.709,
+        "SC15-WEDGE": 0.0,
+        "SC20-SCHOOL-CANDIDATE": 0.0,
+        "SC20-OPPOSITE-CANDIDATE": 190.116
+      },
+      "conditionalMassOverlapM2": {},
+      "detailedSceneOverlapM2": {}
+    },
+    "CT160": {
+      "areaM2": 153.231,
+      "existingBlocksOverlapM2": {},
+      "existingAxes": {
+        "S017 1-я Кладбищенская": {
+          "distanceM": 0.0,
+          "crossM": 10.975,
+          "ribbonM2": 32.925
+        },
+        "S019 Черкасская": {
+          "distanceM": 83.69,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S018 2-я Кладбищенская": {
+          "distanceM": 138.984,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S016 Часовенная": {
+          "distanceM": 206.426,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S015 Федоровская": {
+          "distanceM": 228.909,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "modernStreetRef": {
+        "479800117 улица Смирнова": {
+          "distanceM": 15.719,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "479800118 улица Смирнова": {
+          "distanceM": 28.65,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "611272085 улица Смирнова": {
+          "distanceM": 54.63,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "83944502 улица Пророкова": {
+          "distanceM": 64.718,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "129755577 улица Смирнова": {
+          "distanceM": 126.258,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "previousDirectSources": {
+        "1915": {
+          "S016": {
+            "distanceM": 206.721,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "S017": {
+            "distanceM": 0.0,
+            "crossM": 10.97,
+            "ribbonM2": 32.91
+          }
+        },
+        "1920": {
+          "S016": {
+            "distanceM": 215.842,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "S017": {
+            "distanceM": 8.907,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "new1915and1920": {
+        "C15-S017": {
+          "distanceM": 0.0,
+          "crossM": 10.887,
+          "ribbonM2": 32.66
+        },
+        "C15-S016": {
+          "distanceM": 206.332,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-S019": {
+          "distanceM": 89.604,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-X01": {
+          "distanceM": 45.03,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C15-X02": {
+          "distanceM": 192.58,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-S017": {
+          "distanceM": 15.874,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-S019": {
+          "distanceM": 57.84,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "C20-X01": {
+          "distanceM": 49.719,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "directGraphicMembership": {
+        "SC15-SCHOOL": 0.0,
+        "SC15-SELV": 0.0,
+        "SC15-WEDGE": 0.0,
+        "SC20-SCHOOL-CANDIDATE": 153.231,
+        "SC20-OPPOSITE-CANDIDATE": 0.0
+      },
+      "conditionalMassOverlapM2": {},
+      "detailedSceneOverlapM2": {}
+    }
+  },
+  "routeAnalogueComparisons": [
+    {
+      "1915": "C15-S017",
+      "1920": "C20-S017",
+      "1915to1920MedianM": 27.379,
+      "1915to1920P90M": 32.495,
+      "1920to1915MedianM": 27.342,
+      "1920to1915P90M": 32.643,
+      "warning": "approximate analogous direction only; no common geodetic endpoints or precise geometry fit"
+    },
+    {
+      "1915": "C15-S019",
+      "1920": "C20-S019",
+      "1915to1920MedianM": 30.878,
+      "1915to1920P90M": 49.741,
+      "1920to1915MedianM": 29.292,
+      "1920to1915P90M": 46.532,
+      "warning": "approximate analogous direction only; no common geodetic endpoints or precise geometry fit"
+    },
+    {
+      "1915": "C15-X01",
+      "1920": "C20-X01",
+      "1915to1920MedianM": 21.905,
+      "1915to1920P90M": 53.642,
+      "1920to1915MedianM": 15.147,
+      "1920to1915P90M": 31.475,
+      "warning": "approximate analogous direction only; no common geodetic endpoints or precise geometry fit"
+    }
+  ],
+  "decision": "No coherent local warp or replacement. 1915 named midpoints follow printed graphic roads but CT160 intersects S017 and CT158 is in transverse white-space; 1920 analogous centerlines clear all preserved proxies but traverse existing 1915 graphic interiors, partial plot membership CT158/159. CT159 only candidate for separately flagged optional model after actual GLB and duplicate review; CT158/160 research HOLD. Do not infer redline shift or demolish proxy masses."
+}

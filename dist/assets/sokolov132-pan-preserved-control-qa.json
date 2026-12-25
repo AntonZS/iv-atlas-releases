@@ -1,0 +1,138 @@
+{
+  "id": "CT132",
+  "baseVersion": "0.7.46",
+  "sourceCurrentOSM": "https://www.openstreetmap.org/way/120776117",
+  "sourceHistoricRedline": "https://culture37.ru/object/panskaya-ulicza/",
+  "sourceArchivePassport": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=26",
+  "sourceArchivePlan": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+  "anchorLegacy": [
+    -203.53492072235,
+    -1305.55349053282
+  ],
+  "outlineLegacy": [
+    [
+      -217.477251,
+      -1300.276892
+    ],
+    [
+      -209.014532,
+      -1291.70521
+    ],
+    [
+      -189.592608,
+      -1310.83006
+    ],
+    [
+      -198.05529,
+      -1319.40179
+    ],
+    [
+      -217.477251,
+      -1300.276892
+    ]
+  ],
+  "fullProjectionM2": 381.3211,
+  "groundProjectionM2": 357.4017,
+  "proxyM2": 357.3292,
+  "groundIoU": 0.99979,
+  "fullIoU": 0.93708,
+  "axes": {
+    "source1915-direct": {
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 12.567,
+        "ribbonOverlapM2": 37.7002
+      },
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 13.152,
+        "ribbonOverlapM2": 39.4557
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 12.567,
+        "ribbonOverlapM2": 37.7001
+      }
+    },
+    "source1920-direct": {
+      "proxy": {
+        "distanceM": 3.259,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "full": {
+        "distanceM": 2.975,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "ground": {
+        "distanceM": 3.259,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      }
+    },
+    "primaryS008": {
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 12.573,
+        "ribbonOverlapM2": 37.7178
+      },
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 13.158,
+        "ribbonOverlapM2": 39.474
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 12.573,
+        "ribbonOverlapM2": 37.7176
+      }
+    },
+    "modernOSM88106435": {
+      "proxy": {
+        "distanceM": 8.933,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "full": {
+        "distanceM": 8.641,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "ground": {
+        "distanceM": 8.908,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      }
+    },
+    "1915-midpoint-reread": {
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 12.624,
+        "ribbonOverlapM2": 37.8717
+      },
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 13.212,
+        "ribbonOverlapM2": 39.6351
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 12.624,
+        "ribbonOverlapM2": 37.8716
+      }
+    }
+  },
+  "conditionalMasses": {},
+  "graphicBlocks": {
+    "Q111": 124.6761
+  },
+  "warning": "Sokolov surviving 1903 main house (original single storey; later added floors excluded) on historic red line, documented in official history and 1988 passport. Strong independent preserved control for future Pan local registration. 1915 painted centerline conflict is not evidence to move surviving structure. No single-point warp. Research HOLD; 1920 and OSM modern alignment compare independently.",
+  "exactTIN": {
+    "min": 22.74859,
+    "max": 23.56905,
+    "span": 0.82046,
+    "level": 23.66905,
+    "support": 0.92046
+  }
+}

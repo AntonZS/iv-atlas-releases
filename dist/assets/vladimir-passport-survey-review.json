@@ -1,0 +1,148 @@
+{
+  "id": "T-20",
+  "title": "Владимирская церковь",
+  "status": "recovered source documentation / HOLD geometry and placement",
+  "sourceCard": "https://web.archive.org/web/20240320222401id_/http://nasledie-archive.ru/objs/3700001409.html",
+  "passportDate": "15 декабря 198[последняя цифра неразборчива], Л. Шлычков",
+  "addressThen": "Лежневская ул., 120",
+  "archiveContext": "Archived mirror of former Ministry cultural heritage catalogue, actual scans retrieved and visually reviewed in previous environment before reset. No raw scans published. Current hashes included only for files recovered again, not invented. Date-only links use nearest Wayback capture until timestamp receipt available.",
+  "inventory": "Титульный лист фиксирует два обмерных плана и три фотографии деталей; учётная карточка подтверждает наличие обмеров. Однако сами два плана не содержатся в восстановленном цифровом комплекте из 10 листов.",
+  "findings": "Три апсиды, более крупная выступающая средняя, двустолпные крыльца, тройные окна и профилированные щипцы подтверждены снимками до реставрации. Поздние закладки окон, складские пристройки и утраченные главы не представляют 1917 год. Датировка 1907–1908 в паспорте прямо названа косвенной; сведения об освящении главного престола в 1904 и приделов в 1907 сохраняют приоритет.",
+  "archiveLead": "ГАИО ф. 2 оп. 1 ед.хр. 3709; паспорт 3.4–1.17.4, штрихкод D000026953. Два обмерных приложения — конкретный предмет дальнейшего архивного поиска.",
+  "scans": [
+    {
+      "leaf": 1,
+      "captureTimestamp": "20240321053103",
+      "url": "https://web.archive.org/web/20240321053103id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_001.jpg",
+      "observation": "Титульный лист: код 3700001409, 1900-е, Лежневская 120, указаны два обмерных плана.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "e0dcc50344629c95c69d8d15fff2f33dd657f46bbb72bd4fe887566cf7aafa5f",
+      "pixels": [
+        539,
+        800
+      ]
+    },
+    {
+      "leaf": 2,
+      "captureTimestamp": "20240321053103",
+      "url": "https://web.archive.org/web/20240321053103id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_002.jpg",
+      "observation": "Историческая справка: предполагаемая, не точная датировка 1907/08; главки и интерьер утрачены.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "c0e7666f29d034e6d79883a9805e755fd3d2ef7fc3f6a4243a797bb03da8de6a",
+      "pixels": [
+        561,
+        800
+      ]
+    },
+    {
+      "leaf": 3,
+      "captureTimestamp": "20240321053102",
+      "url": "https://web.archive.org/web/20240321053102id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_003.jpg",
+      "observation": "Описание: компактный четверик, три апсиды, ризалиты, крыльца, кокошники, красный кирпич, архивная ссылка ГАИО.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "3b3537e7abf9d5dc45b7cb16b39aacb2eae598ca017d7869cca64d2ca54f9b46",
+      "pixels": [
+        578,
+        800
+      ]
+    },
+    {
+      "leaf": 4,
+      "captureTimestamp": "20240321053102",
+      "url": "https://web.archive.org/web/20240321053102id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_004.jpg",
+      "observation": "Подпись составителя Л. Шлычков; 15 декабря 198[?]; штрихкод D000026953.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "c6d1a9a1d037e83c372b294266407efe5bface1e00ad699107f8297ff2e072c5",
+      "pixels": [
+        539,
+        800
+      ]
+    },
+    {
+      "leaf": 5,
+      "captureTimestamp": "20240321053103",
+      "url": "https://web.archive.org/web/20240321053103id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_005.jpg",
+      "observation": "Вкладыш: пересекающиеся арки большого пролёта, западные хоры; размеры не указаны.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "ebce62875826fef1d674bc9f78eebeddeef92db8fd3e88a6aa4e9594c8248e77",
+      "pixels": [
+        800,
+        354
+      ]
+    },
+    {
+      "leaf": 6,
+      "captureTimestamp": "20240321053104",
+      "url": "https://web.archive.org/web/20240321053104id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_006.jpg",
+      "observation": "Фото западного облика до реставрации; поздние складские приспособления.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "bd168680fd86496c37d70b48463080d0660e2b1ae930af8e8f5afbd75c8b5f11",
+      "pixels": [
+        800,
+        607
+      ]
+    },
+    {
+      "leaf": 7,
+      "captureTimestamp": "20240321053103",
+      "url": "https://web.archive.org/web/20240321053103id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_007.jpg",
+      "observation": "Фото восточных трёх апсид и щипца до реставрации.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "98e7859285287473f5d6b4e2fbe25b31362a3479dd8f7d148cd4b4653447785c",
+      "pixels": [
+        800,
+        594
+      ]
+    },
+    {
+      "leaf": 8,
+      "captureTimestamp": "20240321053102",
+      "url": "https://web.archive.org/web/20240321053102id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_008.jpg",
+      "observation": "Фото бокового фасада и двустолпного крыльца; поздние закладки окон.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "dc809253bb5c215e05492db6fda8cc048b666936c3311c76670bdc54566d30c1",
+      "pixels": [
+        800,
+        617
+      ]
+    },
+    {
+      "leaf": 9,
+      "captureTimestamp": "20240321053104",
+      "url": "https://web.archive.org/web/20240321053104id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_009.jpg",
+      "observation": "Учётная карточка: отметка наличия обмеров.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "0246dd7d140e7b00ff0ce8cf1b1c59b2d6454952912670c87ac8256b277b72bc",
+      "pixels": [
+        800,
+        585
+      ]
+    },
+    {
+      "leaf": 10,
+      "captureTimestamp": "20240321053104",
+      "url": "https://web.archive.org/web/20240321053104id_/http://nasledie-archive.ru/upload/pas/3700001409/imgpas_010.jpg",
+      "observation": "Оборот карточки, близкий повтор фото листа 8 и описания.",
+      "priorVisualReview": true,
+      "currentCDXReceipt": true,
+      "currentRecoveredSHA256": "bb288f9f8f2aba5903fb066c4eb0c740a226e029d7ccdc5dfb3facef0cafc894",
+      "pixels": [
+        800,
+        579
+      ]
+    }
+  ],
+  "confirmedPriorScanCount": 10,
+  "currentHashCount": 10,
+  "noMeasuredPlansRecovered": true,
+  "noNewGeometry": true
+}

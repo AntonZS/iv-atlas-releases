@@ -1,0 +1,250 @@
+{
+  "version": "0.7.57",
+  "id": "CT165",
+  "method": "Actual GLB physical metres, node hierarchy projection x,-z /F once; named structural floors, all ground, full and roof separately. Independent historic source comparison; no scene registration changes.",
+  "phase": "1820-е; документы 1899 и 1905; 2016 схема охраны, 2023 фасадная графика. Современный OSM 412.580m², только приблизительные A1/A modeled; A3, северный и боковой западный объёмы исключены до датировки.",
+  "anchorLegacy": [
+    211.401719,
+    -1353.787105
+  ],
+  "planAreaM2": 322.6329,
+  "actualFullM2": 325.7809,
+  "allGroundM2": 322.6329,
+  "namedFloorM2": 322.6329,
+  "namedFloorIoUPlan": 0.999996,
+  "namedFloorSymDifferenceM2": 0.0014,
+  "A1NamedProjectionM2": 176.1598,
+  "ANamedProjectionM2": 146.4731,
+  "A1PlanM2": 176.1598,
+  "APlanM2": 146.473,
+  "A3ExcludedPlanM2": 64.3705,
+  "A3ActualFloorOverlapM2": 0.0,
+  "A3ActualFullProjectionM2": 0.0001,
+  "currentWholeProxyM2": 412.5797,
+  "actualFullOutsideCurrentM2": 2.8833,
+  "roofM2": 322.6329,
+  "roofGapAgainstNamedFloorM2": 0.0,
+  "roofExtrusionOutsideNamedFloorM2": 0.0,
+  "roofGroupsM2": {
+    "А1 восстановленная вальма, высота ": 176.1598,
+    "Двускатная крыша сушильной галере": 146.4731
+  },
+  "roofMutualOverlapM2": {
+    "А1 восстановленная вальма, высота  / Двускатная крыша сушильной галере": 0.0
+  },
+  "exactTIN": {
+    "min": 17.4628,
+    "max": 18.97027,
+    "span": 1.50747,
+    "technicalLevel": 19.07027,
+    "support": 1.60747
+  },
+  "oldGraphicOverlapM2": {
+    "Q165": 325.7809
+  },
+  "conditionalMassOverlapM2": {},
+  "detailOverlapM2": {},
+  "primaryAxes": {
+    "S015 Федоровская": {
+      "distanceM": 0.0,
+      "crossM": 10.259,
+      "ribbonM2": 30.5442
+    },
+    "S016 Часовенная": {
+      "distanceM": 64.642,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S017 1-я Кладбищенская": {
+      "distanceM": 84.326,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S013 Московская": {
+      "distanceM": 156.103,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "pilotAxes": {
+    "MC-P-S013 Московская (пилот по листу 1920)": {
+      "distanceM": 176.259,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "PILOT-PLAZA-S008-S016 Неназванный проход на открытой площади (1915/1920, исследовательский)": {
+      "distanceM": 304.692,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "CG-P-S005 Напалковская (локальный пилот)": {
+      "distanceM": 512.515,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "KR-P-S067 Крутицкая — независимый штрих 1920, не ось 1915": {
+      "distanceM": 819.428,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "modernRoads": {
+    "88106605 Красногвардейская улица": {
+      "distanceM": 36.4,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "479800116 улица Смирнова": {
+      "distanceM": 36.409,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "1214553671 улица Смирнова": {
+      "distanceM": 38.766,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "536468679 улица Марии Рябининой": {
+      "distanceM": 58.227,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "priorDirectHistoricalAxes": {
+    "1920 S016": {
+      "distanceM": 45.016,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "1920 S017": {
+      "distanceM": 61.527,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "1915 S016": {
+      "distanceM": 63.543,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "1915 S017": {
+      "distanceM": 84.33,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "waterM2": 0.0,
+  "railM2": 0.0,
+  "sha256": "a25c6401c7a50a1ee190542b2941253e51e9fac6371be5f744c3e62d45363040",
+  "directFedorovskaya": {
+    "1915": {
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 4.195,
+        "ribbonM2": 14.0238
+      },
+      "floor": {
+        "distanceM": 0.0,
+        "crossM": 4.195,
+        "ribbonM2": 13.7357
+      },
+      "rawFull": [
+        [
+          4006.4363636363632,
+          5449.931818181818
+        ],
+        [
+          4031,
+          5438
+        ],
+        [
+          4085,
+          5380
+        ],
+        [
+          4140,
+          5326
+        ],
+        [
+          4195,
+          5270
+        ],
+        [
+          4248,
+          5218
+        ],
+        [
+          4286.297727272728,
+          5170.070454545455
+        ]
+      ]
+    },
+    "1920": {
+      "full": {
+        "distanceM": 33.047,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "floor": {
+        "distanceM": 33.047,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "rawFull": [
+        [
+          2813,
+          3550
+        ],
+        [
+          2840,
+          3560
+        ],
+        [
+          2875,
+          3573
+        ],
+        [
+          2910,
+          3582
+        ],
+        [
+          2940,
+          3594
+        ],
+        [
+          2960,
+          3599
+        ]
+      ]
+    }
+  },
+  "sourceNativeGraphic": {
+    "1915": {
+      "A-between-CH-FED": {
+        "fullM2": 195.2562,
+        "floorM2": 193.3198
+      },
+      "B-square-side": {
+        "fullM2": 0.0,
+        "floorM2": 0.0
+      },
+      "C-east-of-FED": {
+        "fullM2": 0.0,
+        "floorM2": 0.0
+      },
+      "D-small-Kokuy-island": {
+        "fullM2": 0.0,
+        "floorM2": 0.0
+      }
+    },
+    "1920": {
+      "A-CH-FED-long": {
+        "fullM2": 325.7809,
+        "floorM2": 322.6329
+      },
+      "C-beyond-FED": {
+        "fullM2": 0.0,
+        "floorM2": 0.0
+      }
+    }
+  }
+}

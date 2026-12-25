@@ -1,0 +1,619 @@
+{
+  "baseVersion": "0.7.38",
+  "sourcePassport": "garelina-recovered-passport.json",
+  "F": 1.043231746605853,
+  "method": "Latest actual outlines as published from metric modern-proxy/1988 measured dimensions; no new pose. 1920 direct manual readings inherited from separate source review. Present 2026 legal boundary not historical plot. Ribbon width 3 m as visualization QA only.",
+  "objects": {
+    "CT-58": {
+      "areaM2": 1100.887,
+      "outsideCurrentLegalM2": 0.0,
+      "currentLegalBoundaryClearanceM": 3.472,
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "existingGraphicPlots": {
+        "N-B016": 1100.887
+      },
+      "existingHistoricParcels": {},
+      "conditionalMasses": {},
+      "detailedModelOverlaps": {},
+      "axes": {
+        "1915-original-proposals": {
+          "HN-U": {
+            "distanceM": 10.746,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-NU": {
+            "distanceM": 44.937,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 45.81,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920-direct-reread": {
+          "HN-P": {
+            "distanceM": 8.96,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 11.721,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 46.0,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-pilot": {
+          "HN-P": {
+            "distanceM": 12.374,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 32.062,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 35.778,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-primary-1915": {
+          "S062": {
+            "distanceM": 201.355,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031": {
+            "distanceM": 274.882,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030": {
+            "distanceM": 355.094,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern-OSM": {
+          "87983192 Детская улица": {
+            "distanceM": 9.833,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983029 2-й Северный переулок": {
+            "distanceM": 16.236,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87982941 2-я Западная улица": {
+            "distanceM": 16.296,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "earlierComponentComparison": {
+        "areaIoU": 0.709,
+        "centerShiftM": 3.929,
+        "hausdorffM": 9.952
+      },
+      "otherCandidateComponents": {
+        "CT-58-A1": {
+          "overlapM2": 0.0,
+          "distanceM": 0.0
+        },
+        "CT-59": {
+          "overlapM2": 0.0,
+          "distanceM": 24.105
+        },
+        "CT-61": {
+          "overlapM2": 0.0,
+          "distanceM": 5.331
+        },
+        "CT-60-diagnostic": {
+          "overlapM2": 0.0,
+          "distanceM": 21.079
+        }
+      }
+    },
+    "CT-58-A1": {
+      "areaM2": 150.289,
+      "outsideCurrentLegalM2": 0.0,
+      "currentLegalBoundaryClearanceM": 19.777,
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "existingGraphicPlots": {
+        "N-B016": 150.289
+      },
+      "existingHistoricParcels": {},
+      "conditionalMasses": {},
+      "detailedModelOverlaps": {},
+      "axes": {
+        "1915-original-proposals": {
+          "HN-U": {
+            "distanceM": 34.996,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-NU": {
+            "distanceM": 47.342,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 83.581,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920-direct-reread": {
+          "HN-P": {
+            "distanceM": 36.311,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 47.799,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 49.263,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-pilot": {
+          "HN-P": {
+            "distanceM": 36.745,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 37.056,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 69.972,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-primary-1915": {
+          "S062": {
+            "distanceM": 209.32,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031": {
+            "distanceM": 313.256,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030": {
+            "distanceM": 392.847,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern-OSM": {
+          "87983192 Детская улица": {
+            "distanceM": 33.406,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983117 1-я Напорная улица": {
+            "distanceM": 39.179,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983029 2-й Северный переулок": {
+            "distanceM": 53.374,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "earlierComponentComparison": null,
+      "otherCandidateComponents": {
+        "CT-58": {
+          "overlapM2": 0.0,
+          "distanceM": 0.0
+        },
+        "CT-59": {
+          "overlapM2": 0.0,
+          "distanceM": 21.578
+        },
+        "CT-61": {
+          "overlapM2": 0.0,
+          "distanceM": 9.033
+        },
+        "CT-60-diagnostic": {
+          "overlapM2": 0.0,
+          "distanceM": 47.659
+        }
+      }
+    },
+    "CT-59": {
+      "areaM2": 144.639,
+      "outsideCurrentLegalM2": 7.388,
+      "currentLegalBoundaryClearanceM": 0.0,
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "existingGraphicPlots": {
+        "N-B016": 130.355
+      },
+      "existingHistoricParcels": {},
+      "conditionalMasses": {},
+      "detailedModelOverlaps": {},
+      "axes": {
+        "1915-original-proposals": {
+          "HN-NU": {
+            "distanceM": 18.635,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 63.617,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-S": {
+            "distanceM": 70.293,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920-direct-reread": {
+          "HN-U": {
+            "distanceM": 18.918,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 51.398,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-P": {
+            "distanceM": 64.074,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-pilot": {
+          "HN-U": {
+            "distanceM": 7.796,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-P": {
+            "distanceM": 65.382,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 91.698,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-primary-1915": {
+          "S062": {
+            "distanceM": 181.337,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031": {
+            "distanceM": 318.731,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030": {
+            "distanceM": 414.957,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern-OSM": {
+          "87983117 1-я Напорная улица": {
+            "distanceM": 10.758,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983029 2-й Северный переулок": {
+            "distanceM": 54.694,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983192 Детская улица": {
+            "distanceM": 62.486,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "earlierComponentComparison": {
+        "areaIoU": 0.689,
+        "centerShiftM": 2.504,
+        "hausdorffM": 3.452
+      },
+      "otherCandidateComponents": {
+        "CT-58": {
+          "overlapM2": 0.0,
+          "distanceM": 24.105
+        },
+        "CT-58-A1": {
+          "overlapM2": 0.0,
+          "distanceM": 21.578
+        },
+        "CT-61": {
+          "overlapM2": 0.0,
+          "distanceM": 11.606
+        },
+        "CT-60-diagnostic": {
+          "overlapM2": 0.0,
+          "distanceM": 38.664
+        }
+      }
+    },
+    "CT-61": {
+      "areaM2": 28.67,
+      "outsideCurrentLegalM2": 0.0,
+      "currentLegalBoundaryClearanceM": 17.918,
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "existingGraphicPlots": {
+        "N-B016": 28.67
+      },
+      "existingHistoricParcels": {},
+      "conditionalMasses": {},
+      "detailedModelOverlaps": {},
+      "axes": {
+        "1915-original-proposals": {
+          "HN-NU": {
+            "distanceM": 36.193,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 46.748,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 73.713,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920-direct-reread": {
+          "HN-U": {
+            "distanceM": 36.856,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 39.202,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-P": {
+            "distanceM": 46.099,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-pilot": {
+          "HN-U": {
+            "distanceM": 26.333,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-P": {
+            "distanceM": 48.4,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 72.497,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-primary-1915": {
+          "S062": {
+            "distanceM": 196.451,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031": {
+            "distanceM": 304.616,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030": {
+            "distanceM": 395.785,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern-OSM": {
+          "87983117 1-я Напорная улица": {
+            "distanceM": 27.998,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983029 2-й Северный переулок": {
+            "distanceM": 42.986,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983192 Детская улица": {
+            "distanceM": 45.793,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "earlierComponentComparison": {
+        "areaIoU": 0.372,
+        "centerShiftM": 1.964,
+        "hausdorffM": 2.129
+      },
+      "otherCandidateComponents": {
+        "CT-58": {
+          "overlapM2": 0.0,
+          "distanceM": 5.331
+        },
+        "CT-58-A1": {
+          "overlapM2": 0.0,
+          "distanceM": 9.033
+        },
+        "CT-59": {
+          "overlapM2": 0.0,
+          "distanceM": 11.606
+        },
+        "CT-60-diagnostic": {
+          "overlapM2": 0.0,
+          "distanceM": 31.718
+        }
+      }
+    },
+    "CT-60-diagnostic": {
+      "areaM2": 41.1,
+      "outsideCurrentLegalM2": 1.114,
+      "currentLegalBoundaryClearanceM": 0.0,
+      "waterOverlapM2": 0.0,
+      "railOverlapM2": 0.0,
+      "existingGraphicPlots": {
+        "N-B016": 33.51
+      },
+      "existingHistoricParcels": {},
+      "conditionalMasses": {},
+      "detailedModelOverlaps": {},
+      "axes": {
+        "1915-original-proposals": {
+          "HN-NU": {
+            "distanceM": 15.733,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 41.482,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 62.978,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "1920-direct-reread": {
+          "HN-A2": {
+            "distanceM": 7.422,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-U": {
+            "distanceM": 21.422,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-P": {
+            "distanceM": 58.299,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-pilot": {
+          "HN-U": {
+            "distanceM": 8.21,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-P": {
+            "distanceM": 63.823,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "HN-A2": {
+            "distanceM": 80.403,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "published-primary-1915": {
+          "S062": {
+            "distanceM": 170.875,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031": {
+            "distanceM": 276.78,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030": {
+            "distanceM": 394.055,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern-OSM": {
+          "87983117 1-я Напорная улица": {
+            "distanceM": 7.464,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87983029 2-й Северный переулок": {
+            "distanceM": 9.824,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "87982847 3-я Западная улица": {
+            "distanceM": 47.979,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "earlierComponentComparison": {
+        "areaIoU": 1.0,
+        "centerShiftM": 0.0,
+        "hausdorffM": 0.0
+      },
+      "otherCandidateComponents": {
+        "CT-58": {
+          "overlapM2": 0.0,
+          "distanceM": 21.079
+        },
+        "CT-58-A1": {
+          "overlapM2": 0.0,
+          "distanceM": 47.659
+        },
+        "CT-59": {
+          "overlapM2": 0.0,
+          "distanceM": 38.664
+        },
+        "CT-61": {
+          "overlapM2": 0.0,
+          "distanceM": 31.718
+        }
+      }
+    }
+  }
+}

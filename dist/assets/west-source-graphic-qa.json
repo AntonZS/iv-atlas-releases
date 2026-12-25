@@ -1,0 +1,1079 @@
+{
+  "scope": "Manual source-native contours and axes from 1915 Vlasov yellow suburban graphic legend. Not cadastral boundaries, street right-of-way or surveyed historical geometry. Routes are source-only independent disconnected panels; no modern matching, no legal significance, no automatic main integration. Archive scan not included.",
+  "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "F": 1.043231746605853,
+  "polygons": [
+    {
+      "id": "W-V193",
+      "revisesDraftCandidate": "W-G193",
+      "areaM2": 11386.961,
+      "draftAreaM2": 11005.383,
+      "draftCoveragePct": 93.93,
+      "draftOutsideM2": 309.738,
+      "rawSmall": [
+        [
+          415.1751,
+          -300.4845
+        ],
+        [
+          443.6892,
+          -319.4939
+        ],
+        [
+          507.5066,
+          -280.7962
+        ],
+        [
+          463.0381,
+          -263.484
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3844.927,
+          2149.086
+        ],
+        [
+          3928.927,
+          2093.086
+        ],
+        [
+          4116.927,
+          2207.086
+        ],
+        [
+          3985.927,
+          2258.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2076.3826,
+          -1504.43404
+        ],
+        [
+          -2116.11225,
+          -1444.83957
+        ],
+        [
+          -2035.23406,
+          -1311.46121
+        ],
+        [
+          -1999.05156,
+          -1404.40037
+        ]
+      ],
+      "description": "church symbol printed within yellow graphic cell, not building footprint",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {
+        "W-G184": 0.833
+      }
+    },
+    {
+      "id": "W-V203",
+      "revisesDraftCandidate": "W-G203",
+      "areaM2": 9654.267,
+      "draftAreaM2": 9063.396,
+      "draftCoveragePct": 93.43,
+      "draftOutsideM2": 43.548,
+      "rawSmall": [
+        [
+          378.1747,
+          -271.2915
+        ],
+        [
+          416.8724,
+          -291.9981
+        ],
+        [
+          459.3041,
+          -262.4657
+        ],
+        [
+          406.0099,
+          -243.1168
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3735.927,
+          2235.086
+        ],
+        [
+          3849.927,
+          2174.087
+        ],
+        [
+          3974.927,
+          2261.086
+        ],
+        [
+          3817.927,
+          2318.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2015.36923,
+          -1581.76488
+        ],
+        [
+          -2058.64603,
+          -1500.88668
+        ],
+        [
+          -1996.92331,
+          -1412.20443
+        ],
+        [
+          -1956.48411,
+          -1523.58931
+        ]
+      ],
+      "description": "separate yellow graphic cell southwest of church, not ownership",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {}
+    },
+    {
+      "id": "W-V219",
+      "revisesDraftCandidate": "W-G219",
+      "areaM2": 4107.34,
+      "draftAreaM2": 3724.716,
+      "draftCoveragePct": 87.69,
+      "draftOutsideM2": 122.847,
+      "rawSmall": [
+        [
+          601.8747,
+          -267.8969
+        ],
+        [
+          639.8935,
+          -249.5664
+        ],
+        [
+          628.0127,
+          -231.2359
+        ],
+        [
+          593.7278,
+          -248.2086
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4394.927,
+          2245.086
+        ],
+        [
+          4506.927,
+          2299.086
+        ],
+        [
+          4471.927,
+          2353.086
+        ],
+        [
+          4370.927,
+          2303.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2008.27452,
+          -1114.23188
+        ],
+        [
+          -1969.96378,
+          -1034.77258
+        ],
+        [
+          -1931.65303,
+          -1059.60346
+        ],
+        [
+          -1967.12597,
+          -1131.2589
+        ]
+      ],
+      "description": "cell between 2-я and 1-я Стретенская",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {}
+    },
+    {
+      "id": "W-V198",
+      "revisesDraftCandidate": "W-G198",
+      "areaM2": 6236.619,
+      "draftAreaM2": 6108.819,
+      "draftCoveragePct": 95.37,
+      "draftOutsideM2": 161.186,
+      "rawSmall": [
+        [
+          604.9298,
+          -277.7411
+        ],
+        [
+          618.8474,
+          -310.3287
+        ],
+        [
+          660.9397,
+          -259.4106
+        ],
+        [
+          656.1873,
+          -251.2637
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4403.927,
+          2216.086
+        ],
+        [
+          4444.927,
+          2120.086
+        ],
+        [
+          4568.927,
+          2270.086
+        ],
+        [
+          4554.927,
+          2294.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2028.8489,
+          -1107.84672
+        ],
+        [
+          -2096.95698,
+          -1078.75893
+        ],
+        [
+          -1990.53815,
+          -990.78603
+        ],
+        [
+          -1973.51113,
+          -1000.71854
+        ]
+      ],
+      "description": "cell bounded by Воробьевская, Боголюбовская and 2-я Стретенская",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {}
+    },
+    {
+      "id": "W-V101",
+      "revisesDraftCandidate": "W-G101",
+      "areaM2": 8091.423,
+      "draftAreaM2": 7183.211,
+      "draftCoveragePct": 88.65,
+      "draftOutsideM2": 9.921,
+      "rawSmall": [
+        [
+          256.5885,
+          -429.9337
+        ],
+        [
+          282.0475,
+          -483.2279
+        ],
+        [
+          307.846,
+          -472.0259
+        ],
+        [
+          282.7264,
+          -417.3739
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3377.745,
+          1767.741
+        ],
+        [
+          3452.745,
+          1610.741
+        ],
+        [
+          3528.745,
+          1643.741
+        ],
+        [
+          3454.745,
+          1804.741
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2346.93143,
+          -1835.88003
+        ],
+        [
+          -2458.31631,
+          -1782.67072
+        ],
+        [
+          -2434.90413,
+          -1728.75186
+        ],
+        [
+          -2320.68145,
+          -1781.25182
+        ]
+      ],
+      "description": "Воробьево graphic cell, unnamed roads",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {}
+    },
+    {
+      "id": "W-V107",
+      "revisesDraftCandidate": "W-G107",
+      "areaM2": 8553.498,
+      "draftAreaM2": 7924.826,
+      "draftCoveragePct": 92.64,
+      "draftOutsideM2": 0.955,
+      "rawSmall": [
+        [
+          292.2311,
+          -412.961
+        ],
+        [
+          318.3691,
+          -468.6314
+        ],
+        [
+          344.8465,
+          -456.411
+        ],
+        [
+          319.3874,
+          -401.0801
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3482.745,
+          1817.741
+        ],
+        [
+          3559.746,
+          1653.741
+        ],
+        [
+          3637.746,
+          1689.741
+        ],
+        [
+          3562.745,
+          1852.741
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2311.45849,
+          -1761.387
+        ],
+        [
+          -2427.80963,
+          -1706.75858
+        ],
+        [
+          -2402.26899,
+          -1651.42081
+        ],
+        [
+          -2286.62741,
+          -1704.63033
+        ]
+      ],
+      "description": "Воробьево graphic cell, unnamed roads",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {}
+    },
+    {
+      "id": "W-V116",
+      "revisesDraftCandidate": "W-G116",
+      "areaM2": 8632.099,
+      "draftAreaM2": 5184.177,
+      "draftCoveragePct": 58.88,
+      "draftOutsideM2": 101.19,
+      "rawSmall": [
+        [
+          330.9289,
+          -395.9883
+        ],
+        [
+          357.7457,
+          -451.3192
+        ],
+        [
+          384.902,
+          -438.42
+        ],
+        [
+          357.4063,
+          -383.7679
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3596.746,
+          1867.741
+        ],
+        [
+          3675.745,
+          1704.741
+        ],
+        [
+          3755.745,
+          1742.741
+        ],
+        [
+          3674.746,
+          1903.741
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2275.98555,
+          -1680.5086
+        ],
+        [
+          -2391.62713,
+          -1624.46149
+        ],
+        [
+          -2364.6678,
+          -1567.70482
+        ],
+        [
+          -2250.44491,
+          -1625.17083
+        ]
+      ],
+      "description": "Воробьево graphic cell, draft fill fragment W-G116 clipped by source artifacts",
+      "graphicClass": "yellow suburban blocks (map legend only)",
+      "otherDraftOverlapM2": {
+        "W-G120": 2434.02
+      }
+    }
+  ],
+  "routeCandidates": [
+    {
+      "id": "WV-T01",
+      "rawSmall": [
+        [
+          609.6821,
+          -315.4205
+        ],
+        [
+          600.8563,
+          -295.0532
+        ],
+        [
+          592.0306,
+          -271.2915
+        ],
+        [
+          581.168,
+          -248.2086
+        ],
+        [
+          571.6633,
+          -224.4468
+        ],
+        [
+          560.4613,
+          -200.3456
+        ],
+        [
+          550.2777,
+          -176.5839
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4417.927,
+          2105.086
+        ],
+        [
+          4391.927,
+          2165.086
+        ],
+        [
+          4365.927,
+          2235.086
+        ],
+        [
+          4333.927,
+          2303.086
+        ],
+        [
+          4305.927,
+          2373.086
+        ],
+        [
+          4272.927,
+          2444.086
+        ],
+        [
+          4242.927,
+          2514.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2107.59884,
+          -1097.91441
+        ],
+        [
+          -2065.03119,
+          -1116.36033
+        ],
+        [
+          -2015.36923,
+          -1134.80605
+        ],
+        [
+          -1967.12597,
+          -1157.50888
+        ],
+        [
+          -1917.46381,
+          -1177.3737
+        ],
+        [
+          -1867.0923,
+          -1200.78588
+        ],
+        [
+          -1817.43035,
+          -1222.06961
+        ]
+      ],
+      "label": "Воробьевская улица",
+      "lengthM": 329.403,
+      "note": "candidate printed axis, historical names from map; no assumed modern match",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T02": [
+          [
+            -2015.36923,
+            -1134.80605
+          ]
+        ],
+        "WV-T03": [
+          [
+            -1967.12597,
+            -1157.50888
+          ]
+        ],
+        "WV-T04": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WV-T02",
+      "rawSmall": [
+        [
+          592.0306,
+          -271.2915
+        ],
+        [
+          600.1774,
+          -274.686
+        ],
+        [
+          640.5724,
+          -256.016
+        ],
+        [
+          665.3526,
+          -242.7773
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4365.927,
+          2235.086
+        ],
+        [
+          4389.927,
+          2225.086
+        ],
+        [
+          4508.927,
+          2280.087
+        ],
+        [
+          4581.927,
+          2319.087
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2015.36923,
+          -1134.80605
+        ],
+        [
+          -2022.46374,
+          -1117.77923
+        ],
+        [
+          -1983.44344,
+          -1033.35368
+        ],
+        [
+          -1955.77456,
+          -981.56307
+        ]
+      ],
+      "label": "2-я Стретенская",
+      "lengthM": 177.528,
+      "note": "potential graphic axis connecting Vorobyevskaya; check hand trace",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T01": [
+          [
+            -2015.36923,
+            -1134.80605
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WV-T03",
+      "rawSmall": [
+        [
+          581.168,
+          -248.2086
+        ],
+        [
+          588.2966,
+          -243.1168
+        ],
+        [
+          629.3705,
+          -223.089
+        ],
+        [
+          668.7471,
+          -201.0245
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4333.927,
+          2303.086
+        ],
+        [
+          4354.927,
+          2318.086
+        ],
+        [
+          4475.927,
+          2377.086
+        ],
+        [
+          4591.927,
+          2442.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1967.12597,
+          -1157.50888
+        ],
+        [
+          -1956.48411,
+          -1142.61011
+        ],
+        [
+          -1914.62601,
+          -1056.76565
+        ],
+        [
+          -1868.5112,
+          -974.46856
+        ]
+      ],
+      "label": "1-я Стретенская",
+      "lengthM": 217.15,
+      "note": "potential graphic axis connecting Vorobyevskaya",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T01": [
+          [
+            -1967.12597,
+            -1157.50888
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WV-T04",
+      "rawSmall": [
+        [
+          459.3041,
+          -257.3739
+        ],
+        [
+          463.0381,
+          -256.3555
+        ],
+        [
+          488.1577,
+          -265.5208
+        ],
+        [
+          513.2773,
+          -278.0805
+        ],
+        [
+          539.0758,
+          -287.5852
+        ],
+        [
+          562.1586,
+          -295.3927
+        ],
+        [
+          584.2231,
+          -305.5763
+        ],
+        [
+          609.6821,
+          -315.4205
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3974.927,
+          2276.086
+        ],
+        [
+          3985.927,
+          2279.086
+        ],
+        [
+          4059.927,
+          2252.086
+        ],
+        [
+          4133.927,
+          2215.086
+        ],
+        [
+          4209.927,
+          2187.087
+        ],
+        [
+          4277.927,
+          2164.086
+        ],
+        [
+          4342.927,
+          2134.086
+        ],
+        [
+          4417.927,
+          2105.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1986.28145,
+          -1412.20443
+        ],
+        [
+          -1984.15299,
+          -1404.40037
+        ],
+        [
+          -2003.30847,
+          -1351.90041
+        ],
+        [
+          -2029.55824,
+          -1299.40044
+        ],
+        [
+          -2049.42307,
+          -1245.48158
+        ],
+        [
+          -2065.74074,
+          -1197.23853
+        ],
+        [
+          -2087.02447,
+          -1151.12372
+        ],
+        [
+          -2107.59884,
+          -1097.91441
+        ]
+      ],
+      "label": null,
+      "lengthM": 353.55,
+      "note": "unnamed space south of church; only source graphic connector, not a surveyed street",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T01": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WV-T05",
+      "rawSmall": [
+        [
+          315.314,
+          -473.7232
+        ],
+        [
+          284.7632,
+          -407.8692
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3550.745,
+          1638.741
+        ],
+        [
+          3460.746,
+          1832.741
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2438.45149,
+          -1713.14374
+        ],
+        [
+          -2300.81663,
+          -1776.99491
+        ]
+      ],
+      "label": null,
+      "lengthM": 158.284,
+      "note": "unnamed internal road separating W-V101 and W-V107",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T06": [
+          [
+            -2438.45149,
+            -1713.14374
+          ]
+        ],
+        "WV-T07": [
+          [
+            -2300.81663,
+            -1776.99491
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WV-T06",
+      "rawSmall": [
+        [
+          277.2952,
+          -490.017
+        ],
+        [
+          315.314,
+          -473.7232
+        ],
+        [
+          353.6723,
+          -457.4294
+        ],
+        [
+          387.6177,
+          -442.154
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3438.746,
+          1590.741
+        ],
+        [
+          3550.745,
+          1638.741
+        ],
+        [
+          3663.746,
+          1686.741
+        ],
+        [
+          3763.746,
+          1731.741
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2472.50553,
+          -1792.60303
+        ],
+        [
+          -2438.45149,
+          -1713.14374
+        ],
+        [
+          -2404.39745,
+          -1632.97489
+        ],
+        [
+          -2372.47186,
+          -1562.02901
+        ]
+      ],
+      "label": null,
+      "lengthM": 262.215,
+      "note": "unnamed cross-road, near north edges of verified row",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T05": [
+          [
+            -2438.45149,
+            -1713.14374
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WV-T07",
+      "rawSmall": [
+        [
+          253.5334,
+          -422.4657
+        ],
+        [
+          284.7632,
+          -407.8692
+        ],
+        [
+          323.1214,
+          -390.8965
+        ],
+        [
+          357.0668,
+          -376.6394
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3368.745,
+          1789.741
+        ],
+        [
+          3460.746,
+          1832.741
+        ],
+        [
+          3573.745,
+          1882.741
+        ],
+        [
+          3673.745,
+          1924.741
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2331.32331,
+          -1842.26519
+        ],
+        [
+          -2300.81663,
+          -1776.99491
+        ],
+        [
+          -2265.34368,
+          -1696.82627
+        ],
+        [
+          -2235.54635,
+          -1625.88039
+        ]
+      ],
+      "label": null,
+      "lengthM": 246.894,
+      "note": "unnamed cross-road, near south edges of verified row",
+      "verifiedPolygonCrossingsM": {},
+      "verifiedPolygonRibbonM2": {},
+      "draftOtherCrossingsM": {},
+      "otherDraftRibbonM2": {},
+      "intersections": {
+        "WV-T05": [
+          [
+            -2300.81663,
+            -1776.99491
+          ]
+        ]
+      }
+    }
+  ],
+  "mutualPolygonIntersectionM2": 0.0,
+  "totalPolygonAreaM2": 56662.207,
+  "totalRouteLengthM": 1745.024,
+  "sourceSha256": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+  "rubric": "Manual black printed edges, no broad closing, no administrative extrapolation. Approximate source transfer; precision of digitized coordinates not historical surveying precision.",
+  "crossSource1920": {
+    "source": "https://etomesto.com/map-ivanovo_1920/",
+    "rawCropIlyin": [
+      1673,
+      3844,
+      2081,
+      4366
+    ],
+    "rawCropVorob": [
+      1663,
+      4201,
+      1973,
+      4564
+    ],
+    "finding": "1920 plan depicts recognizable Ilyin road junction topology and divergent printed block boundaries; cannot transfer one layer to another as survey. Selected Vorobyevo row falls within unpartitioned colored region of 1920 sheet, with grid lines but no recognizable street/block lines. This is absence of drawn detail, not evidence of demolition. Do not claim 1920 confirmation for the seven polygons or routes.",
+    "globalTransferLOOMetres": 9.08
+  },
+  "draftInterpretation": {
+    "W-G116": [
+      "W-G116",
+      "W-G120"
+    ],
+    "note": "W-G120 is wholly covered by W-V116 (2434.02m²); both are color components from same historical graphic rectangle. Combined fill covers ~87.08%; use one manually traced contour, do not display both components and manual polygon as independent parcels. W-G184 0.833m² edge overlap with W-V193 is sub-symbol line uncertainty; no main topology change."
+  }
+}

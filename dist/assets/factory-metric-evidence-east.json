@@ -1,0 +1,137 @@
+{
+  "title": "Покровская мануфактура / восточная часть, самостоятельные метрические модели по ГИКЭ 2025",
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf",
+  "sourceType": "15.12.2025 ГИКЭ А.В.Снитко, натурное обследование и историко-архитектурный анализ, PDF 152 страницы; pages below machine text and indicated drawings/photos visually inspected",
+  "otherSource": "А.В.Снитко 2024, fig3 1899/1930/1990, PDF p6, https://aac.raasn.ru/index.php/aac/ru/article/download/602/460/1472 ; same author, not independently corroborating measurement",
+  "models": [
+    {
+      "name": "Первоначальный отделочный блок",
+      "date": "1893",
+      "dimensionsM": [
+        83,
+        24
+      ],
+      "dimsPage": 35,
+      "floors": "2 main wings, central 3 axes 3 floors",
+      "floorHeightM": [
+        5.88,
+        7.4
+      ],
+      "floorSource": "p36 first four bays; 5/6 early XX c extensions lower second 5.38",
+      "roof": "p35 metal on timber, present entire complex hip/gable; Fig16 wings low sloped, exact original pitch and eave height not stated",
+      "facade": "p39–41 Fig16 drawn south elevation, photo33/34 p40; 12 visible left rhythm axes, central 3, >=5 visible right; diagram edge cropped and includes 1910 tower, not complete historic 1893 elevation. Central 3 pairs arched windows level3, three-part attic semicircular raised centre/round field/dates on flanking piers, pilasters each central bay, dark red brick and white contrasting pilasters per p39 (historical exact palette unresolved), segmental windows, spandrels nearly opening width, rust brick arches, dentil/corbel cornices. No modern utility wires/doors/infilled windows.",
+      "tower": "p46 1910 over central block, two additional levels, narrow slit pairs at ends and triplets long sides, lower rectangular windows with keystones in segmental niches, upper arch slits in large stepped cornice. Fig16 includes tower silhouette but no independently measured apex or horizontal dims; model tower separate research variant. Photo42 and 1927 panorama Fig17 confirm later state.",
+      "grade": "dimension supported; facade source drawn/2025 photo, roof height not measured; standalone review"
+    },
+    {
+      "name": "Электростанция / электроподстанция отделочного производства",
+      "date": "02.04.1910 operational",
+      "dimensionsM": [
+        20.1,
+        20.1,
+        12
+      ],
+      "dimsPage": 36,
+      "floors": "2 physical, three facade tiers; generator room second floor double-height",
+      "roof": "p45 gabled front, triangular raised centre with 2 window openings, heavy cornice. 12m text height not explicitly eave/apex, do not invent distinction",
+      "facade": "p45 photo41 gable face displays five visible tall bays each upper grouping of three narrow slits and large segmental windows at second tier; side ≥3 visible bays, uncertainty hidden portions; tall pilasters with П-shaped stepped tongues, dentil multi-stage cornice, 2 gable centre windows; contemporary blocking and one-story utility sheds not historical. p46 Fig17 panorama 1927 identifies powerstation separate from 1927 dye house.",
+      "grade": "dimension supported, gable rhythm supported, unknown base details; standalone review"
+    },
+    {
+      "name": "Контрольная палатка",
+      "date": "1907–08",
+      "dimensionsM": [
+        37,
+        32
+      ],
+      "dimsPage": 52,
+      "floors": 2,
+      "floorHeightM": [
+        5.25,
+        6.24
+      ],
+      "basementHeightM": 2.71,
+      "roof": "hipped metal on timber; no measured pitch/apex",
+      "facade": "p52 Fig19 25m scale bar plan, p53 photo56 north and 57 south; plan top north shows ~10 bays, photo tall segmental windows with slender pilasters, simple thin frames, mid belt, heavy corbel cornice; south small 2-storey projection shown, rough 6–7×4–5m graphically, not measured independently; later utility shed omit.",
+      "grade": "documented main dims/floors; projection/pitch approximate"
+    },
+    {
+      "name": "Палилка",
+      "date": "1904",
+      "dimensionsM": [
+        22.1,
+        14.3
+      ],
+      "dimsPage": 54,
+      "floors": 2,
+      "floorHeightM": [
+        3.56,
+        3.62
+      ],
+      "roof": "p54 two connected rectangular blocks under hip roofs, separate heights; p55 photo59 dated attic medallion on south facade",
+      "facade": "7 small segmental windows per floor on south, north segmental regular; figured continuous valance above windows, corner pilasters, triangular broken fronts, multi-step cornice, round medallion with 1904 date, panes grid. p54 Fig20 25m shared scale plan; p55–56 photo59 and date. Exclude later overhead passage and annex.",
+      "grade": "explicit metric and south rhythm supported"
+    },
+    {
+      "name": "Склад товара",
+      "date": "1912 (p11,p54)",
+      "dimensionsM": [
+        25,
+        14.3
+      ],
+      "dimsPage": 54,
+      "floors": 4,
+      "floorHeightM": [
+        3.9,
+        4.05,
+        3.53,
+        3.65
+      ],
+      "roof": "p54 general hip description, p56 triangular end gable/photo60; ambiguity in roof type; ridge height unmeasured",
+      "facade": "south 5 broad segmental windows per floor, decreasing size upper floors; pilasters between, wall setback at 2→3 transition; north rectangular windows, blind side with pilasters/belt. p54 Fig20 paired structure, photo60 p56. Original interior open halls without supports; Soviet columns not historical.",
+      "grade": "documented metrics and rhythm, roof unresolved"
+    },
+    {
+      "name": "Набойный корпус 1820-х",
+      "date": "1820-е",
+      "dimensionsM": [
+        34,
+        10
+      ],
+      "dimsPage": 58,
+      "floors": "2 work floors + drying attic (described as 3 levels in p58 text)",
+      "floorHeightM": null,
+      "roof": "gable metal on timber; p105 1975 partial raised drying loft, original extent unknown",
+      "facade": "p58–59 seven structural modules at pitch 2 sazhen (~4.267m), two second-floor windows each = 14 rhythm, drying gaps correspond module; first floor preparatory, external stair to second; p102 1975 passport red brick 26×12.5×7.5cm, plaster pale pink then, east internal floor lost; p105 photo drying loft partial (post alterations), p58 photo65 current partially blocked windows. Historify both materials/roof only as supported.",
+      "attribution": "1975 p105 account names manufacture of Грачёв; p93/p88 names Гарелиных; ownership phase unresolved; retain generic historic building label.",
+      "grade": "dimension and rhythm supported, drying extent/height unknown"
+    },
+    {
+      "name": "Кузница",
+      "date": "1900-е",
+      "dimensionsM": [
+        14,
+        14
+      ],
+      "dimsPage": 59,
+      "floors": 1,
+      "roof": "gable metal on timber, present; h unknown",
+      "facade": "p59/60 photographs east/west, square segmental windows, flat pilasters with three-part tongues and multi-stage dentil cornice",
+      "grade": "main dimensions documented, later parts exclude"
+    },
+    {
+      "name": "Старая граверная",
+      "date": "small cross-block 1890-е; long hall late1900-е",
+      "dimensionsM": [
+        103,
+        14
+      ],
+      "dimsPage": 61,
+      "floors": 1,
+      "roof": "long central top lantern along 57m, gable; exact pitch/height unknown",
+      "facade": "p60 Fig21 T-plan, p61/62 photos68/69; old part small windows/attic centred entrance; hall two visual window tiers in areas, large segmental windows with pilasters; original 103m span length long limb only, cross-block dimensions unknown.",
+      "grade": "strong hall dimensions; overall T extent not independently measured"
+    }
+  ],
+  "hold": "No 1917 cadastral geometry, no exact original tower height/color or full roof pitch. Do not georeference or infer world placement from this file. Refer phase metric JSON separately. No image reproduced."
+}

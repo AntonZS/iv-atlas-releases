@@ -1,0 +1,112 @@
+{
+  "116": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      -851.8867,
+      1070.9369
+    ],
+    "structuralPlanLegacy": [
+      [
+        -838.4362,
+        1073.2759
+      ],
+      [
+        -833.9892,
+        1079.6208
+      ],
+      [
+        -845.1598,
+        1087.1175
+      ],
+      [
+        -850.1942,
+        1090.5177
+      ],
+      [
+        -861.7572,
+        1073.8165
+      ],
+      [
+        -868.4777,
+        1064.1029
+      ],
+      [
+        -869.6997,
+        1062.3339
+      ],
+      [
+        -853.6745,
+        1051.2734
+      ]
+    ],
+    "floorAreaM2": 734.5832566493925,
+    "structuralPlanM2": 729.1893058284819,
+    "structuralFloorAreaM2": 729.190286228232,
+    "floorPlanSymDiffM2": 0.00212469794328373,
+    "fullProjectionM2": 739.4676811575109,
+    "bboxGLTFMeter": [
+      [
+        -18.65770149230957,
+        0.0,
+        -20.502458572387695
+      ],
+      [
+        18.745506286621094,
+        14.640000343322754,
+        20.588163375854492
+      ]
+    ],
+    "nodesWithGeometry": 425,
+    "vertices": 10152,
+    "triangles": 5996,
+    "allFinite": true,
+    "researchOnly": true
+  },
+  "117": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      -834.4283,
+      1090.8557
+    ],
+    "structuralPlanLegacy": [
+      [
+        -845.1598,
+        1087.1175
+      ],
+      [
+        -834.7646,
+        1102.2229
+      ],
+      [
+        -823.7433,
+        1094.383
+      ],
+      [
+        -833.9892,
+        1079.6208
+      ]
+    ],
+    "floorAreaM2": 271.4035592515797,
+    "structuralPlanM2": 266.4736051979639,
+    "structuralFloorAreaM2": 266.473042996981,
+    "floorPlanSymDiffM2": 0.0014287631505659735,
+    "fullProjectionM2": 278.7805959402787,
+    "bboxGLTFMeter": [
+      [
+        -11.393664360046387,
+        0.0,
+        -12.054853439331055
+      ],
+      [
+        11.344635963439941,
+        8.050000190734863,
+        11.85822868347168
+      ]
+    ],
+    "nodesWithGeometry": 241,
+    "vertices": 5760,
+    "triangles": 3108,
+    "allFinite": true,
+    "researchOnly": true
+  }
+}

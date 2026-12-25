@@ -1,0 +1,1293 @@
+{
+  "version": "0.7.17",
+  "sourceMaps": {
+    "source1915": "https://etomesto.com/karta6375/",
+    "source1920": "https://etomesto.com/karta11782/",
+    "sourceMapsSHA256": {
+      "1915": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+      "1920": "f9d43fb3268ab855d8b1a1a3454722d9eb9d9dcad5e8c8a195331e3e5a61c866"
+    },
+    "crop1915": [
+      7342,
+      3480,
+      10284,
+      5585
+    ],
+    "thumbnail1915": [
+      1400,
+      1002
+    ],
+    "crop1920": [
+      1320,
+      1720,
+      2380,
+      2580
+    ]
+  },
+  "notes": "1915 raw graphic centre traces; 1920 verified/name-readable partial traces, candidate topology separately, no transformation applied. Coverage lengths differ: modern full named ways, historic visible selected source stretches. Distance metrics directional, not geodetic accuracy.",
+  "records": [
+    {
+      "id": "TOP0031",
+      "historic": "1-я Грачевская",
+      "modern": "улица Якова Гарелина",
+      "points1915": [
+        [
+          160.047,
+          1762.285
+        ],
+        [
+          -32.218,
+          1926.282
+        ],
+        [
+          -146.981,
+          2029.152
+        ],
+        [
+          -293.043,
+          2166.313
+        ],
+        [
+          -424.201,
+          2263.22
+        ],
+        [
+          -470.404,
+          2386.963
+        ],
+        [
+          -546.416,
+          2556.922
+        ],
+        [
+          -559.83,
+          2591.213
+        ],
+        [
+          -598.581,
+          2653.829
+        ],
+        [
+          -640.313,
+          2743.282
+        ],
+        [
+          -670.122,
+          2813.353
+        ],
+        [
+          -680.555,
+          2910.26
+        ]
+      ],
+      "source1915LengthM": 1534.9,
+      "osmLengthM": 1760.1,
+      "historicalToModern": {
+        "medianM": 66.4,
+        "p90M": 86.3,
+        "within25": 0.0,
+        "within50": 0.1,
+        "samples": 154
+      },
+      "modernToHistorical": {
+        "medianM": 56.9,
+        "p90M": 86.0,
+        "within25": 0.0,
+        "within50": 0.1,
+        "samples": 188
+      },
+      "osmWayIds": [
+        "87983033",
+        "409668419",
+        "484589178",
+        "484905884",
+        "484905886",
+        "487100519",
+        "488516205",
+        "980163902",
+        "980163903",
+        "980163904",
+        "980163905",
+        "980163906"
+      ],
+      "evidence1920": "Only clearly visible named eastern segment retained as comparison; westward overprinted topology kept as draft, not used for fit.",
+      "points1920": [
+        [
+          -246.542,
+          2190.505
+        ],
+        [
+          -91.449,
+          2030.994
+        ],
+        [
+          104.132,
+          1844.67
+        ],
+        [
+          197.179,
+          1763.54
+        ]
+      ],
+      "source1920LengthM": 642.7,
+      "plan1920To1915": {
+        "medianM": 37.7,
+        "p90M": 48.7,
+        "within25": 0.0,
+        "within50": 0.94,
+        "samples": 65
+      },
+      "plan1920ToOSM": {
+        "medianM": 16.1,
+        "p90M": 20.2,
+        "within25": 1.0,
+        "within50": 1.0,
+        "samples": 65
+      },
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 12
+    },
+    {
+      "id": "TOP0091",
+      "historic": "2-я Грачевская",
+      "modern": "Зубчатая улица",
+      "points1915": [
+        [
+          -345.208,
+          2299.001
+        ],
+        [
+          -379.488,
+          2401.871
+        ],
+        [
+          -427.182,
+          2533.068
+        ],
+        [
+          -451.029,
+          2607.612
+        ],
+        [
+          -483.818,
+          2710.483
+        ],
+        [
+          -546.416,
+          2838.698
+        ]
+      ],
+      "source1915LengthM": 601.9,
+      "osmLengthM": 530.5,
+      "historicalToModern": {
+        "medianM": 67.7,
+        "p90M": 98.1,
+        "within25": 0.0,
+        "within50": 0.43,
+        "samples": 61
+      },
+      "modernToHistorical": {
+        "medianM": 71.5,
+        "p90M": 99.0,
+        "within25": 0.0,
+        "within50": 0.36,
+        "samples": 55
+      },
+      "osmWayIds": [
+        "87982878",
+        "88106430"
+      ],
+      "evidence1920": "candidate topology only; check railward section against original",
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 6
+    },
+    {
+      "id": "TOP0016",
+      "historic": "3-я Грачевская",
+      "modern": "Веретенная улица",
+      "points1915": [
+        [
+          -297.514,
+          2321.364
+        ],
+        [
+          -334.775,
+          2434.671
+        ],
+        [
+          -379.488,
+          2564.377
+        ],
+        [
+          -401.844,
+          2637.43
+        ],
+        [
+          -436.124,
+          2747.755
+        ],
+        [
+          -465.933,
+          2829.753
+        ]
+      ],
+      "source1915LengthM": 558.8,
+      "osmLengthM": 569.8,
+      "historicalToModern": {
+        "medianM": 82.5,
+        "p90M": 84.6,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 57
+      },
+      "modernToHistorical": {
+        "medianM": 82.8,
+        "p90M": 86.5,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 59
+      },
+      "osmWayIds": [
+        "88106521",
+        "88106573"
+      ],
+      "evidence1920": "candidate topology only; exact historic endpoints not verified",
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 6
+    },
+    {
+      "id": "TOP0030",
+      "historic": "Хуторовская (Садовая)",
+      "modern": "улица Гагарина",
+      "points1915": [
+        [
+          177.932,
+          1960.572
+        ],
+        [
+          66.15,
+          2051.515
+        ],
+        [
+          -26.256,
+          2139.477
+        ],
+        [
+          -126.115,
+          2225.948
+        ],
+        [
+          -230.445,
+          2313.91
+        ]
+      ],
+      "source1915LengthM": 563.6,
+      "osmLengthM": 664.4,
+      "historicalToModern": {
+        "medianM": 92.1,
+        "p90M": 100.4,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 57
+      },
+      "modernToHistorical": {
+        "medianM": 97.4,
+        "p90M": 102.8,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 72
+      },
+      "osmWayIds": [
+        "87983072",
+        "444999796",
+        "444999797",
+        "444999801",
+        "487100934",
+        "487100935"
+      ],
+      "evidence1920": "clear street name and graphic axis; check historic ends and adjacent node",
+      "points1920": [
+        [
+          -164.802,
+          2301.503
+        ],
+        [
+          -68.312,
+          2222.925
+        ],
+        [
+          32.489,
+          2135.748
+        ],
+        [
+          200.483,
+          2001.886
+        ]
+      ],
+      "source1920LengthM": 492.9,
+      "plan1920To1915": {
+        "medianM": 38.4,
+        "p90M": 47.8,
+        "within25": 0.0,
+        "within50": 1.0,
+        "samples": 50
+      },
+      "plan1920ToOSM": {
+        "medianM": 44.8,
+        "p90M": 55.8,
+        "within25": 0.0,
+        "within50": 0.72,
+        "samples": 50
+      },
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 5
+    },
+    {
+      "id": "TOP0017",
+      "historic": "Задняя Грачевская",
+      "modern": "улица Веселова",
+      "points1915": [
+        [
+          163.028,
+          1872.61
+        ],
+        [
+          76.583,
+          1948.645
+        ],
+        [
+          -24.766,
+          2035.116
+        ],
+        [
+          -114.192,
+          2114.132
+        ],
+        [
+          -212.56,
+          2200.603
+        ],
+        [
+          -294.534,
+          2263.22
+        ]
+      ],
+      "source1915LengthM": 627.8,
+      "osmLengthM": 364.7,
+      "historicalToModern": {
+        "medianM": 70.3,
+        "p90M": 116.1,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 64
+      },
+      "modernToHistorical": {
+        "medianM": 65.4,
+        "p90M": 84.3,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 40
+      },
+      "osmWayIds": [
+        "88106448",
+        "88106498",
+        "444999793"
+      ],
+      "evidence1920": "neighbouring narrow parallel block corridor; no clear name on this scan",
+      "points1920": [
+        [
+          -224.184,
+          2243.537
+        ],
+        [
+          -121.658,
+          2151.206
+        ],
+        [
+          -19.132,
+          2058.875
+        ],
+        [
+          148.865,
+          1920.725
+        ]
+      ],
+      "source1920LengthM": 514.8,
+      "plan1920To1915": {
+        "medianM": 24.3,
+        "p90M": 26.9,
+        "within25": 0.69,
+        "within50": 1.0,
+        "samples": 52
+      },
+      "plan1920ToOSM": {
+        "medianM": 45.4,
+        "p90M": 60.7,
+        "within25": 0.0,
+        "within50": 0.71,
+        "samples": 52
+      },
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 6
+    },
+    {
+      "id": "TOP0111",
+      "historic": "Задняя Хуторовская",
+      "modern": "улица Косарева",
+      "points1915": [
+        [
+          197.308,
+          2072.388
+        ],
+        [
+          113.844,
+          2152.895
+        ],
+        [
+          12.495,
+          2242.348
+        ],
+        [
+          -103.759,
+          2340.745
+        ]
+      ],
+      "source1915LengthM": 420.9,
+      "osmLengthM": 204.9,
+      "historicalToModern": {
+        "medianM": 109.1,
+        "p90M": 210.8,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 43
+      },
+      "modernToHistorical": {
+        "medianM": 103.9,
+        "p90M": 107.2,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 21
+      },
+      "osmWayIds": [
+        "88106428"
+      ],
+      "evidence1920": "label in source; modern is shorter remaining segment",
+      "points1920": [
+        [
+          -51.158,
+          2338.579
+        ],
+        [
+          91.856,
+          2219.436
+        ],
+        [
+          235.735,
+          2093.428
+        ]
+      ],
+      "source1920LengthM": 393.7,
+      "plan1920To1915": {
+        "medianM": 36.8,
+        "p90M": 41.7,
+        "within25": 0.0,
+        "within50": 1.0,
+        "samples": 40
+      },
+      "plan1920ToOSM": {
+        "medianM": 70.3,
+        "p90M": 158.7,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 40
+      },
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 4
+    },
+    {
+      "id": "TOP0223",
+      "historic": "Граничный переулок",
+      "modern": "1-й Северный переулок",
+      "points1915": [
+        [
+          -835.559,
+          2087.296
+        ],
+        [
+          -698.44,
+          2142.459
+        ],
+        [
+          -546.416,
+          2202.094
+        ],
+        [
+          -404.825,
+          2261.729
+        ],
+        [
+          -275.158,
+          2315.401
+        ],
+        [
+          -123.134,
+          2372.054
+        ],
+        [
+          -23.275,
+          2416.78
+        ]
+      ],
+      "source1915LengthM": 914.6,
+      "osmLengthM": 941.2,
+      "historicalToModern": {
+        "medianM": 17.6,
+        "p90M": 39.3,
+        "within25": 0.8,
+        "within50": 0.93,
+        "samples": 92
+      },
+      "modernToHistorical": {
+        "medianM": 17.6,
+        "p90M": 58.7,
+        "within25": 0.78,
+        "within50": 0.88,
+        "samples": 98
+      },
+      "osmWayIds": [
+        "54676186",
+        "487100518",
+        "487100520"
+      ],
+      "evidence1920": "topological corridor; name less legible, check endpoints",
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 7
+    },
+    {
+      "id": "TOP0045",
+      "historic": "Преображенская",
+      "modern": "Детская улица",
+      "points1915": [
+        [
+          -704.402,
+          2142.459
+        ],
+        [
+          -784.885,
+          2310.928
+        ],
+        [
+          -869.839,
+          2439.143
+        ],
+        [
+          -941.38,
+          2553.941
+        ],
+        [
+          -1024.844,
+          2686.629
+        ],
+        [
+          -1102.346,
+          2801.426
+        ]
+      ],
+      "source1915LengthM": 804.4,
+      "osmLengthM": 477.7,
+      "historicalToModern": {
+        "medianM": 105.1,
+        "p90M": 177.1,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 81
+      },
+      "modernToHistorical": {
+        "medianM": 104.2,
+        "p90M": 105.5,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 49
+      },
+      "osmWayIds": [
+        "87983192"
+      ],
+      "evidence1920": "overprinted locality name; topology supports partial corridor, endpoints approximate",
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 6
+    },
+    {
+      "id": "TOP0085",
+      "historic": "Крестовая",
+      "modern": "Звездная улица (часть)",
+      "points1915": [
+        [
+          -789.356,
+          2117.114
+        ],
+        [
+          -862.387,
+          2293.037
+        ],
+        [
+          -945.851,
+          2434.671
+        ],
+        [
+          -1015.901,
+          2552.45
+        ],
+        [
+          -1120.231,
+          2679.174
+        ]
+      ],
+      "source1915LengthM": 684.4,
+      "osmLengthM": 459.8,
+      "historicalToModern": {
+        "medianM": 92.1,
+        "p90M": 184.2,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 69
+      },
+      "modernToHistorical": {
+        "medianM": 88.9,
+        "p90M": 95.5,
+        "within25": 0.0,
+        "within50": 0.0,
+        "samples": 47
+      },
+      "osmWayIds": [
+        "87983153"
+      ],
+      "evidence1920": "partial corridor, separated from other modern Zapadnye fragments; exact historic full extent not assumed",
+      "verticesInsideFitHull": 0,
+      "verticesTotal": 5
+    }
+  ],
+  "tripleNodes": [],
+  "localFit": {
+    "version": "draft",
+    "controlCount": 8,
+    "controls": [
+      {
+        "routes": [
+          "S003",
+          "S030"
+        ],
+        "point1915": [
+          125.4,
+          1306.25
+        ],
+        "point1920": [
+          143.79708986123336,
+          1322.474316736559
+        ],
+        "pointOSM": [
+          141.86353664818404,
+          1327.4772908572768
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 8.6,
+        "difference1920toOSMM": 5.6
+      },
+      {
+        "routes": [
+          "S003",
+          "S031"
+        ],
+        "point1915": [
+          154.66,
+          1548.69
+        ],
+        "point1920": [
+          175.3725510868799,
+          1557.5946294244131
+        ],
+        "pointOSM": [
+          176.99903819866861,
+          1551.1614425982825
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 24.7,
+        "difference1920toOSMM": 6.9
+      },
+      {
+        "routes": [
+          "S029",
+          "S047"
+        ],
+        "point1915": [
+          -507.87,
+          1575.86
+        ],
+        "point1920": [
+          -475.72056498847564,
+          1598.1114262990054
+        ],
+        "pointOSM": [
+          -480.9807783400573,
+          1611.079038474518
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 0.0,
+        "difference1920toOSMM": 14.6
+      },
+      {
+        "routes": [
+          "S030",
+          "S047"
+        ],
+        "point1915": [
+          -388.74,
+          1713.8
+        ],
+        "point1920": [
+          -346.0460900297177,
+          1731.108534889105
+        ],
+        "pointOSM": [
+          -349.63606461952537,
+          1758.535117784465
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 0.0,
+        "difference1920toOSMM": 28.9
+      },
+      {
+        "routes": [
+          "S031",
+          "S047"
+        ],
+        "point1915": [
+          -257.07,
+          1870.55
+        ],
+        "point1920": [
+          -224.38114690716338,
+          1867.2932314130805
+        ],
+        "pointOSM": [
+          -221.0387837681298,
+          1902.2055345663452
+        ],
+        "osmCrossingCount": 2,
+        "osmCarriagewaySpreadM": 3.7,
+        "gap1920M": 9.8,
+        "difference1920toOSMM": 36.6
+      },
+      {
+        "routes": [
+          "S029",
+          "S048"
+        ],
+        "point1915": [
+          -317.68,
+          1423.29
+        ],
+        "point1920": [
+          -294.23786315970665,
+          1442.4170098010634
+        ],
+        "pointOSM": [
+          -295.69768671143527,
+          1450.81696003651
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 0.0,
+        "difference1920toOSMM": 8.9
+      },
+      {
+        "routes": [
+          "S030",
+          "S048"
+        ],
+        "point1915": [
+          -215.27,
+          1571.68
+        ],
+        "point1920": [
+          -166.80135950753467,
+          1581.6891946620167
+        ],
+        "pointOSM": [
+          -168.1469222567278,
+          1598.798171041619
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 0.0,
+        "difference1920toOSMM": 17.9
+      },
+      {
+        "routes": [
+          "S031",
+          "S048"
+        ],
+        "point1915": [
+          -91.96,
+          1734.7
+        ],
+        "point1920": [
+          -47.6852553937681,
+          1724.0645478951535
+        ],
+        "pointOSM": [
+          -42.65425883556203,
+          1740.9318196164497
+        ],
+        "osmCrossingCount": 1,
+        "osmCarriagewaySpreadM": 0.0,
+        "gap1920M": 0.0,
+        "difference1920toOSMM": 18.4
+      }
+    ],
+    "reviewHoldouts": [
+      {
+        "routes": [
+          "S003",
+          "S029"
+        ],
+        "point1915": [
+          104.5,
+          1113.97
+        ],
+        "point1920": [
+          108.26227603326791,
+          1133.0850780913297
+        ],
+        "pointOSM": [
+          111.54602671268404,
+          1082.331176901745
+        ],
+        "osmCrossingCount": 2,
+        "osmCarriagewaySpreadM": 17.2,
+        "gap1920M": 24.2,
+        "difference1920toOSMM": 53.1,
+        "exclusionReason": "1920 to present crossing differs ~50m; potential road evolution, georef, or divided avenue; independent review-only holdout, not stable control."
+      },
+      {
+        "routes": [
+          "TOP0031",
+          "S003"
+        ],
+        "point1915": [
+          170.53944057943863,
+          1760.9739338052211
+        ],
+        "point1920": [
+          210.15932981041277,
+          1761.2354978188682
+        ],
+        "pointOSM": [
+          211.6367063819459,
+          1767.8331000237104
+        ],
+        "osmCrossingCount": 1,
+        "gap1915M": 22.1,
+        "gap1920M": 27.5,
+        "difference1920toOSMM": 7.1,
+        "exclusionReason": "New 1-я Грачевская/Николаевская: approximated near-intersection with >20m graphic endpoint gaps; review-only independent check."
+      }
+    ],
+    "method": "Only shared graph nodes of matching street names, 1920 graphical near-intersections retain gap, current named OSM intersections average closely spaced carriageways; one duplicate removed. Excluded uncertain node and newly traced near-endpoint node as review-only holdouts. Use metre-scale RMS on training and leave-one-out; holdouts are uncertain, not truth. No historic stability asserted merely from geometry.",
+    "results1915": {
+      "identity": {
+        "trainingRMSM": 46.2,
+        "looRMSM": 46.2,
+        "looMaxM": 62.0,
+        "reviewHoldoutResidualsM": [
+          33.8,
+          43.5
+        ],
+        "reviewHoldoutRMSM": 38.9,
+        "trainingResidualsM": [
+          28.0,
+          23.4,
+          46.2,
+          62.0,
+          50.0,
+          36.8,
+          56.7,
+          51.8
+        ],
+        "looResidualsM": [
+          28.0,
+          23.4,
+          46.2,
+          62.0,
+          50.0,
+          36.8,
+          56.7,
+          51.8
+        ]
+      },
+      "translation": {
+        "trainingRMSM": 18.4,
+        "looRMSM": 21.0,
+        "looMaxM": 29.7,
+        "reviewHoldoutResidualsM": [
+          64.3,
+          20.5
+        ],
+        "reviewHoldoutRMSM": 47.7,
+        "trainingResidualsM": [
+          17.0,
+          25.3,
+          12.6,
+          22.2,
+          8.3,
+          11.3,
+          15.6,
+          26.0
+        ],
+        "looResidualsM": [
+          19.4,
+          28.9,
+          14.3,
+          25.4,
+          9.5,
+          12.9,
+          17.8,
+          29.7
+        ]
+      },
+      "affine": {
+        "trainingRMSM": 11.8,
+        "looRMSM": 19.0,
+        "looMaxM": 24.4,
+        "reviewHoldoutResidualsM": [
+          48.5,
+          3.0
+        ],
+        "reviewHoldoutRMSM": 34.4,
+        "trainingResidualsM": [
+          10.2,
+          9.3,
+          8.2,
+          11.7,
+          12.1,
+          6.4,
+          16.4,
+          16.5
+        ],
+        "looResidualsM": [
+          24.4,
+          16.6,
+          14.9,
+          15.7,
+          23.1,
+          10.4,
+          18.9,
+          23.3
+        ]
+      },
+      "tps:0.01": {
+        "trainingRMSM": 0.4,
+        "looRMSM": 14.6,
+        "looMaxM": 17.7,
+        "reviewHoldoutResidualsM": [
+          61.5,
+          19.7
+        ],
+        "reviewHoldoutRMSM": 45.7,
+        "trainingResidualsM": [
+          0.2,
+          0.3,
+          0.3,
+          0.5,
+          0.4,
+          0.4,
+          0.6,
+          0.6
+        ],
+        "looResidualsM": [
+          17.7,
+          16.9,
+          13.7,
+          9.3,
+          16.0,
+          14.5,
+          11.4,
+          15.1
+        ]
+      },
+      "tps:0.2": {
+        "trainingRMSM": 4.8,
+        "looRMSM": 16.4,
+        "looMaxM": 19.6,
+        "reviewHoldoutResidualsM": [
+          59.0,
+          13.1
+        ],
+        "reviewHoldoutRMSM": 42.7,
+        "trainingResidualsM": [
+          2.6,
+          3.5,
+          3.6,
+          5.3,
+          4.6,
+          3.9,
+          6.4,
+          6.7
+        ],
+        "looResidualsM": [
+          19.6,
+          16.3,
+          14.9,
+          12.4,
+          19.3,
+          13.6,
+          14.8,
+          18.3
+        ]
+      },
+      "tps:1.0": {
+        "trainingRMSM": 8.8,
+        "looRMSM": 17.8,
+        "looMaxM": 22.3,
+        "reviewHoldoutResidualsM": [
+          53.7,
+          7.0
+        ],
+        "reviewHoldoutRMSM": 38.3,
+        "trainingResidualsM": [
+          6.5,
+          6.9,
+          6.3,
+          9.2,
+          8.9,
+          5.5,
+          12.0,
+          12.3
+        ],
+        "looResidualsM": [
+          22.3,
+          16.4,
+          14.8,
+          14.4,
+          21.5,
+          11.4,
+          17.2,
+          21.1
+        ]
+      }
+    },
+    "results1920": {
+      "identity": {
+        "trainingRMSM": 20.0,
+        "looRMSM": 20.0,
+        "looMaxM": 36.6,
+        "reviewHoldoutResidualsM": [
+          53.1,
+          7.1
+        ],
+        "reviewHoldoutRMSM": 37.8,
+        "trainingResidualsM": [
+          5.6,
+          6.9,
+          14.6,
+          28.9,
+          36.6,
+          8.9,
+          17.9,
+          18.4
+        ],
+        "looResidualsM": [
+          5.6,
+          6.9,
+          14.6,
+          28.9,
+          36.6,
+          8.9,
+          17.9,
+          18.4
+        ]
+      },
+      "translation": {
+        "trainingRMSM": 13.0,
+        "looRMSM": 14.9,
+        "looMaxM": 25.1,
+        "reviewHoldoutResidualsM": [
+          68.2,
+          8.5
+        ],
+        "reviewHoldoutRMSM": 48.6,
+        "trainingResidualsM": [
+          10.1,
+          22.0,
+          5.3,
+          13.8,
+          21.6,
+          6.5,
+          2.8,
+          6.2
+        ],
+        "looResidualsM": [
+          11.5,
+          25.1,
+          6.0,
+          15.8,
+          24.7,
+          7.4,
+          3.3,
+          7.1
+        ]
+      },
+      "affine": {
+        "trainingRMSM": 7.3,
+        "looRMSM": 14.0,
+        "looMaxM": 23.7,
+        "reviewHoldoutResidualsM": [
+          40.3,
+          10.1
+        ],
+        "reviewHoldoutRMSM": 29.4,
+        "trainingResidualsM": [
+          10.0,
+          13.1,
+          7.8,
+          4.4,
+          6.8,
+          3.3,
+          3.5,
+          3.0
+        ],
+        "looResidualsM": [
+          23.7,
+          23.0,
+          14.3,
+          5.9,
+          12.9,
+          5.5,
+          4.1,
+          4.1
+        ]
+      },
+      "tps:0.01": {
+        "trainingRMSM": 0.2,
+        "looRMSM": 11.4,
+        "looMaxM": 24.2,
+        "reviewHoldoutResidualsM": [
+          57.9,
+          9.3
+        ],
+        "reviewHoldoutRMSM": 41.5,
+        "trainingResidualsM": [
+          0.3,
+          0.4,
+          0.2,
+          0.2,
+          0.1,
+          0.1,
+          0.2,
+          0.1
+        ],
+        "looResidualsM": [
+          24.2,
+          18.0,
+          7.7,
+          2.8,
+          5.1,
+          5.0,
+          3.7,
+          2.7
+        ]
+      },
+      "tps:0.2": {
+        "trainingRMSM": 2.6,
+        "looRMSM": 12.7,
+        "looMaxM": 24.8,
+        "reviewHoldoutResidualsM": [
+          52.3,
+          5.5
+        ],
+        "reviewHoldoutRMSM": 37.2,
+        "trainingResidualsM": [
+          3.5,
+          4.7,
+          2.6,
+          1.8,
+          2.1,
+          1.5,
+          1.9,
+          1.2
+        ],
+        "looResidualsM": [
+          24.8,
+          20.3,
+          11.2,
+          4.2,
+          8.2,
+          5.2,
+          4.3,
+          3.1
+        ]
+      },
+      "tps:1.0": {
+        "trainingRMSM": 5.4,
+        "looRMSM": 13.6,
+        "looMaxM": 24.5,
+        "reviewHoldoutResidualsM": [
+          45.4,
+          6.7
+        ],
+        "reviewHoldoutRMSM": 32.5,
+        "trainingResidualsM": [
+          7.2,
+          9.6,
+          5.6,
+          3.4,
+          4.7,
+          2.5,
+          3.0,
+          2.2
+        ],
+        "looResidualsM": [
+          24.5,
+          22.1,
+          13.4,
+          5.2,
+          11.2,
+          5.3,
+          4.3,
+          3.6
+        ]
+      }
+    },
+    "note": "Diagnostic transformations only. Do not apply to terrain, buildings or citywide network. Need independent preserved building anchors and verified local topology, then validate on other area."
+  },
+  "controlHull1915": [
+    [
+      -257.07,
+      1870.55
+    ],
+    [
+      -507.87,
+      1575.86
+    ],
+    [
+      -317.68,
+      1423.29
+    ],
+    [
+      125.4,
+      1306.25
+    ],
+    [
+      154.66,
+      1548.69
+    ]
+  ],
+  "fitExtrapolationNotice": "None of the new trace vertices are inside the convex hull of the eight existing graph controls. This precludes using these local fits to warp the extended district. New controls needed.",
+  "literatureSupplement": {
+    "1-я Грачевская": "https://www.newsru.com/russia/25dec2010/boev.html",
+    "currentRename": "https://ivgorduma.ru/files/document/166/izmeneniya-v-generalnyy-plan-goroda-ivanova.pdf"
+  }
+}

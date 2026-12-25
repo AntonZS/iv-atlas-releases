@@ -1,0 +1,42 @@
+{
+  "originalSHA256": "f2fc03ed11620ec6b1d75b747dcee8680acd63b5fe7dea9353fd483e4167beab",
+  "correctedSHA256": "f8559504aaeff5f85f240ae7654a160f0d0a4f9b3a9ea6881577142a61a1ffa3",
+  "binaryChunkSHA256": "ce4ad92cb32b26351ce71bd7bdc9057fab3da790aba9abf24387f793e903bc92",
+  "geometryUnchanged": true,
+  "allAccessorsIdentical": true,
+  "nodeTransformsIdentical": true,
+  "crossMaterialUnchanged": true,
+  "headNodes": {
+    "9": "CT-76 центральная главка глава",
+    "18": "CT-76 боковая главка глава",
+    "27": "CT-76 боковая главка глава.001",
+    "36": "CT-76 боковая главка глава.002",
+    "45": "CT-76 боковая главка глава.003",
+    "128": "CT-76 глава колокольни глава"
+  },
+  "headMaterial": 7,
+  "otherRoofNodes": {
+    "3": "CT-76 кровля восьмерика",
+    "49": "CT-76 угловая башенка",
+    "51": "CT-76 угловая малая главка глава",
+    "55": "CT-76 угловая башенка.001",
+    "57": "CT-76 угловая малая главка глава.001",
+    "61": "CT-76 угловая башенка.002",
+    "63": "CT-76 угловая малая главка глава.002",
+    "67": "CT-76 угловая башенка.003",
+    "69": "CT-76 угловая малая главка глава.003",
+    "74": "CT-76 кровля апсиды",
+    "76": "CT-76 кровля притвора",
+    "79": "CT-76 кровля западного крыльца",
+    "110": "CT-76 шатёр колокольни",
+    "264": "CT-76 шатровый навес входа",
+    "267": "CT-76 шатровый навес входа.001"
+  },
+  "sRGBIllustrativePalette": {
+    "whitePlaster": "#EAE8E2",
+    "whiteTrim": "#F0EEE8",
+    "lightBlueRoof": "#9FBFD4",
+    "whiteIronHeads": "#E1E5E5"
+  },
+  "notes": "Historical material classes confirmed by 1893 journal; numerical RGB/metallic/roughness are visual approximations; corner micro-heads and roof cones not individually described and left in blue roof class. Geometry, original foundations and gold cross material untouched."
+}

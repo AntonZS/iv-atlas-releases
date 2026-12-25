@@ -1,0 +1,136 @@
+{
+  "id": "CT-113",
+  "name": "Главный дом усадьбы И.И. Тизюкова (Тезикова)",
+  "address": "Смирнова 49/1",
+  "historicStreet": "1-я Кладбищенская, продолжение Часовенной",
+  "date": "1890-е; датировка 1897 в OSM не первична; фактический снос подтверждён в 2025–2026",
+  "status": "lost, research only",
+  "sources": [
+    {
+      "title": "Паспорт, генплан 1988",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=7"
+    },
+    {
+      "title": "Подписанный вид главного дома, с.34–35",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=34"
+    },
+    {
+      "title": "История OSM до сноса",
+      "url": "https://www.openstreetmap.org/way/491599757/history"
+    },
+    {
+      "title": "Сообщение о сносе и застройке, 19.10.2026",
+      "url": "https://ivanovolive.ru/news/24609"
+    }
+  ],
+  "fullPrelossOSMLegacy": [
+    [
+      380.500481,
+      -1613.189679
+    ],
+    [
+      372.653819,
+      -1619.784685
+    ],
+    [
+      380.08123,
+      -1628.602168
+    ],
+    [
+      394.054081,
+      -1616.861863
+    ],
+    [
+      389.61902,
+      -1611.605866
+    ],
+    [
+      387.031114,
+      -1613.783642
+    ],
+    [
+      385.994065,
+      -1612.556481
+    ],
+    [
+      382.461277,
+      -1615.525878
+    ]
+  ],
+  "fullPrelossAreaM2": 196.5095,
+  "Q209coverage": 0.230965,
+  "anchorFullPrelossLegacy": [
+    383.057703,
+    -1619.395208
+  ],
+  "modelGeometryPrincipalRectangle": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      380.28717481273486,
+      -1620.8917071942797
+    ],
+    "structuralPlanLegacy": [
+      [
+        372.653819,
+        -1619.784685
+      ],
+      [
+        380.08123,
+        -1628.602168
+      ],
+      [
+        387.92053062546967,
+        -1621.9987293885592
+      ],
+      [
+        380.49311962546966,
+        -1613.1812463885594
+      ]
+    ],
+    "floorAreaM2": 128.6075407852894,
+    "structuralPlanM2": 128.60754420953472,
+    "structuralFloorAreaM2": 128.6075407852894,
+    "floorPlanSymDiffM2": 4.12351087438668e-06,
+    "fullProjectionM2": 139.18844002715983,
+    "bboxGLTFMeter": [
+      [
+        -8.273353576660156,
+        0.0,
+        -8.353791236877441
+      ],
+      [
+        8.273353576660156,
+        8.100000381469727,
+        8.353791236877441
+      ]
+    ],
+    "nodesWithGeometry": 164,
+    "vertices": 4320,
+    "triangles": 2224,
+    "allFinite": true,
+    "researchOnly": true
+  },
+  "primary1988PlanControl": {
+    "similarityScaleMPerPixel": 0.4545595,
+    "residualM": [
+      1.196,
+      2.088,
+      1.485
+    ],
+    "twoControlPredictionToPrelossCenterM": 5.38,
+    "note": "Supported locality at 1988/2017, not exact pre-1917 footprint. Left shop and irregular rear not modelled."
+  },
+  "limitations": "Модель только переднего прямоугольного ядра. Пять проёмов каждого этажа; кирпичный первый и деревянный верх. Высоты, крыша, задний фасад, окраска оценочные. Историческая геопривязка макета Q209 не согласована; не сдвигать дом.",
+  "independentQA": {
+    "source": "tizukov113_independent_geo_qa.json",
+    "actualFullM2": 139.1884,
+    "structuralM2": 128.6075,
+    "Q209fullOverlapM2": 43.7468,
+    "historicalGraphicAxisCrossM": {
+      "1915": 11.158,
+      "1920": 11.14
+    },
+    "currentOSMMinClearanceM": 4.892,
+    "conclusion": "Manual historic centerline read intersects footprint on both maps, not surveyed metric line. HOLD, no relocation."
+  }
+}

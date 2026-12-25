@@ -1,0 +1,204 @@
+[
+  {
+    "id": "HN-P",
+    "name": "Преображенская",
+    "role": "1915-only direct re-read, separate from corrected pilot; not metric relocation",
+    "originalRasterPixel": [
+      [
+        9309.1,
+        3934.1
+      ],
+      [
+        9359,
+        3900
+      ],
+      [
+        9468,
+        3822
+      ],
+      [
+        9591,
+        3750
+      ],
+      [
+        9693,
+        3683
+      ],
+      [
+        9799,
+        3612
+      ],
+      [
+        9860,
+        3565
+      ],
+      [
+        9878,
+        3559
+      ],
+      [
+        9961.9,
+        3510.9
+      ]
+    ],
+    "legacy": [
+      [
+        -809.99,
+        2372.169
+      ],
+      [
+        -834.182,
+        2407.571
+      ],
+      [
+        -889.52,
+        2484.902
+      ],
+      [
+        -940.601,
+        2572.166
+      ],
+      [
+        -988.135,
+        2644.53
+      ],
+      [
+        -1038.506,
+        2719.733
+      ],
+      [
+        -1071.851,
+        2763.01
+      ],
+      [
+        -1076.107,
+        2775.78
+      ],
+      [
+        -1110.232,
+        2835.304
+      ]
+    ],
+    "lengthM": 576.786,
+    "graphicPlotRibbonM2": {},
+    "parcelRibbonM2": {},
+    "syntheticMassRibbonM2": {},
+    "detailedRibbonM2": {},
+    "waterRibbonM2": 0.0,
+    "railSymbolRibbonM2": 0.0,
+    "legalHospitalRibbonM2": 0.0,
+    "modernOSMComparison": {
+      "names": [
+        "улица Детская",
+        "улица 2-я Западная",
+        "Детская улица",
+        "2-я Западная улица"
+      ],
+      "medianM": 94.41,
+      "p90M": 131.01,
+      "maxM": 174.01
+    },
+    "primaryIntersections": {}
+  },
+  {
+    "id": "HN-U",
+    "name": "Успенская",
+    "role": "1915-only direct re-read, separate from corrected pilot; not metric relocation",
+    "originalRasterPixel": [
+      [
+        9309.1,
+        4079.8
+      ],
+      [
+        9434,
+        3996
+      ],
+      [
+        9511,
+        3953
+      ],
+      [
+        9641,
+        3868
+      ],
+      [
+        9703,
+        3808
+      ],
+      [
+        9750,
+        3783
+      ],
+      [
+        9817,
+        3751
+      ],
+      [
+        9900,
+        3692
+      ],
+      [
+        10005.5,
+        3633.0
+      ]
+    ],
+    "legacy": [
+      [
+        -706.622,
+        2372.169
+      ],
+      [
+        -766.074,
+        2460.781
+      ],
+      [
+        -796.581,
+        2515.409
+      ],
+      [
+        -856.885,
+        2607.639
+      ],
+      [
+        -899.452,
+        2651.625
+      ],
+      [
+        -917.189,
+        2684.97
+      ],
+      [
+        -939.891,
+        2732.503
+      ],
+      [
+        -981.75,
+        2791.388
+      ],
+      [
+        -1023.608,
+        2866.236
+      ]
+    ],
+    "lengthM": 614.601,
+    "graphicPlotRibbonM2": {},
+    "parcelRibbonM2": {},
+    "syntheticMassRibbonM2": {},
+    "detailedRibbonM2": {},
+    "waterRibbonM2": 0.0,
+    "railSymbolRibbonM2": 0.0,
+    "legalHospitalRibbonM2": 0.0,
+    "modernOSMComparison": {
+      "names": [
+        "3-я Западная улица",
+        "1-я Напорная улица",
+        "улица 3-я Западная",
+        "улица 1-я Напорная"
+      ],
+      "medianM": 84.6,
+      "p90M": 93.45,
+      "maxM": 97.13
+    },
+    "primaryIntersections": {}
+  }
+]

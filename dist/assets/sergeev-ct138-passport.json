@@ -1,0 +1,232 @@
+{
+  "id": "CT-138",
+  "name": "Жилой дом и рогожная мастерская С. О. Сергеева",
+  "address": "Дальний тупик, 6",
+  "date": "1905–1907 мастерская; второй этаж вероятно 1910-е",
+  "historicalUse": "Рогожная мастерская и жилой верхний этаж",
+  "status": "confirmed",
+  "modelState": "research_not_placed",
+  "phaseEvidence": "Каменная мастерская С. О. Сергеева. Исследование кладки и архивная справка ГИКЭ указывают на одноэтажную мастерскую и более поздний жилой верхний этаж, вероятно 1910-е; точный год не установлен. Источники описывают прямоугольный корпус, пять осей главного фасада и восемь осей на продольных сторонах, арочный первоначальный вход и аттик. Современные заблокированные проёмы и поздние пристройки не воспроизведены как историческая норма; центральная глухая панель верхнего этажа оставлена по наблюдаемому состоянию. Размеры стен по OSM (не прямой исторический обмер), высоты и декор оценочные. Независимый контроль нашёл пересечение современного служебного проезда самой существующей постройкой; ось не переносится на историческую сцену. В 1915 фактический объём пересекает графическую внутреннюю линию квартала, не доказанную улицу.",
+  "modelGeometry": {
+    "asset": "sergeev-ct138",
+    "name": "Жилой дом и рогожная мастерская С. О. Сергеева",
+    "anchor": [
+      -2351.83304,
+      -1210.40602
+    ],
+    "plan": [
+      [
+        -2357.01743,
+        -1222.82998
+      ],
+      [
+        -2364.959505,
+        -1213.477327
+      ],
+      [
+        -2346.648627,
+        -1197.98207
+      ],
+      [
+        -2338.706574,
+        -1207.334681
+      ]
+    ],
+    "modernWay": 211102787,
+    "phase": "1905/1906 workshop; second residential floor probable 1910s (tax record 1909 stone body); by 1917 likely; modern service line conflicts, leave separate"
+  },
+  "sources": [
+    {
+      "title": "ГИКЭ 2023, Дальний тупик 6, с.9,11–16 — облик, фазы и архив",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d78/7.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%A2%D1%83%D0%BF%D0%B8%D0%BA%20%D1%83%D0%BB.%2C%206%29.pdf#page=13"
+    },
+    {
+      "title": "ГИКЭ 28.05.2024, с.16 — сведения налоговой ведомости 1909",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/837/vlcfn2e0mpkq7842juyla6t6woluzmw6/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8%20%D0%AD%D0%A6%D0%9F%20%D0%9F%D0%97%D0%9E%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%96%D0%98%D0%9B%D0%9E%D0%99%20%D0%94%D0%9E%D0%9C_%D0%BE%D1%82%2028.05.24.pdf#page=16"
+    },
+    {
+      "title": "Современный контур OSM 211102787",
+      "url": "https://www.openstreetmap.org/way/211102787"
+    },
+    {
+      "title": "Противоречащий ему современный служебный проезд OSM 1223747890",
+      "url": "https://www.openstreetmap.org/way/1223747890"
+    }
+  ],
+  "independentActualGLBQA": {
+    "asset": "sergeev-ct138",
+    "phase": "1905/1906 workshop; second residential floor probable 1910s (tax record 1909 stone body); by 1917 likely; modern service line conflicts, leave separate",
+    "anchorLegacy": [
+      -2351.83304,
+      -1210.40602
+    ],
+    "fullM2": 338.6631,
+    "groundM2": 321.3863,
+    "sourcePlanM2": 320.3172,
+    "floorIoU": 0.99667,
+    "floorSymDifferenceM2": 1.0709,
+    "actualBoundsMetric": [
+      [
+        -13.911185264587402,
+        0.0,
+        -13.178614616394043
+      ],
+      [
+        13.87804889678955,
+        9.725000381469727,
+        13.178614616394043
+      ]
+    ],
+    "exactTIN": {
+      "min": 27.439,
+      "max": 27.97541,
+      "span": 0.53641,
+      "technicalLevel": 28.07541,
+      "support": 0.63641
+    },
+    "sourceGraphicOverlapM2": {},
+    "draftGraphicOverlapM2": {
+      "W-G111": 153.8301,
+      "W-G124": 125.4684
+    },
+    "sourceRoutes": {
+      "WV-T04": {
+        "distanceM": 265.948,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T01": {
+        "distanceM": 266.683,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T02": {
+        "distanceM": 342.77,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T06": {
+        "distanceM": 354.021,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "roughRoutes": {
+      "Дорога к Воробьево": {
+        "distanceM": 122.668,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+        "distanceM": 267.741,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Воробьевская": {
+        "distanceM": 268.603,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Боголюбовская": {
+        "distanceM": 268.603,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "OSM": {
+      "way": 211102787,
+      "currentAreaM2": 320.3172,
+      "fullOverlapCurrentM2": 320.3172,
+      "floorOverlapCurrentM2": 320.3044,
+      "fullOutsideCurrentM2": 18.3458,
+      "floorOutsideCurrentM2": 1.0818,
+      "floorIoU": 0.99659,
+      "otherCurrentBuildingOverlapsM2": {},
+      "currentRoads": {
+        "1223747890 ": {
+          "distanceM": 0.0,
+          "crossM": 22.822,
+          "ribbonM2": 70.8887
+        },
+        "112243002 Дальний тупик": {
+          "distanceM": 7.415,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "975344595 Новая Ильинка": {
+          "distanceM": 7.76,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "979967522 Новая Ильинка": {
+          "distanceM": 16.68,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "otherNewAssetOverlapsM2": {},
+    "direct1915GraphicInternalDivision": {
+      "rawFull": [
+        [
+          4168.0,
+          1816.0
+        ],
+        [
+          4288.0,
+          1743.0
+        ]
+      ],
+      "legacy": [
+        [
+          -2312.69351,
+          -1275.22732
+        ],
+        [
+          -2364.48398,
+          -1190.09231
+        ]
+      ],
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 13.534,
+        "ribbonM2": 40.6026
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 12.957,
+        "ribbonM2": 38.9652
+      },
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 12.957,
+        "ribbonM2": 38.8714
+      },
+      "note": "Black thin internal division, yellow both sides, not white-space road. 1920 proxy inside yellow cell. Modern service disagreement is current-data only."
+    },
+    "GLBSha256": "70ad1b84dc10982606d67d96addaa9425321f781f3a9b77421eadca18b1b0276"
+  },
+  "structuralFloorQA": {
+    "sourcePlanM2": 320.31724219742887,
+    "physicalStructuralFloorM2": 320.3179591803537,
+    "symmetricDifferenceM2": 0.0029457855171451885,
+    "allFinite": true,
+    "triangles": 6219,
+    "bboxMetric": [
+      [
+        -13.911185264587402,
+        0.0,
+        -13.178614616394043
+      ],
+      [
+        13.87804889678955,
+        9.725000381469727,
+        13.178614616394043
+      ]
+    ]
+  },
+  "conflictSummary": "Современная служебная ось OSM way1223747890 пересекает полный объём на 22,82 м. Это противоречие современных данных; настоящая именованная улица Дальний тупик оставляет 7,42 м. На графике 1915 видна внутренняя разделительная линия в жёлтом поле, не открытая улица. Не переносим современную линию.",
+  "licenseNote": "Original 3D geometry and own renders; sources linked, not reproduced. Modern geometry OpenStreetMap contributors, ODbL."
+}

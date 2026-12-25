@@ -1,0 +1,2439 @@
+{
+  "catalogue": "https://sobory.ru/geo/distr/1600",
+  "scope": "Исторические храмы внутри города — основной список; окрестности и неустановленные фазы отдельно. Каталожная точка — ориентир, не GCP. Граница города отдельно проверяется при расширении, не приравнивать к современному округу.",
+  "historic_plan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "entries": [
+    {
+      "name": "Крестовоздвиженская церковь",
+      "date": "1795; существовала",
+      "source": "https://sobory.ru/article/?object=36997",
+      "catalogue_lat": 56.995378,
+      "catalogue_lon": 40.981649,
+      "catalogue_projected_to_plan_raw": [
+        619.7,
+        724.76
+      ],
+      "historic_raw_mark": [
+        580,
+        680
+      ],
+      "distance_to_mark_m": 130.4,
+      "status": "смоделирована",
+      "note": "Площадь Георгиевская; крупный знак и контур на плане. Каталог прямо маркирует координаты как приблизительные (100–200 м или больше); точку не применять как координату отдельного здания.",
+      "id": "T-01",
+      "address": "пл. Революции",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "Высокая — ансамбль",
+      "lossDate": "не установлен",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=36997"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        }
+      ],
+      "modelLink": "georg-preview.jpg"
+    },
+    {
+      "name": "Рождественская церковь",
+      "date": "1864; существовала",
+      "source": "https://sobory.ru/article/?object=37003",
+      "catalogue_lat": 56.995466,
+      "catalogue_lon": 40.980618,
+      "catalogue_projected_to_plan_raw": [
+        633.32,
+        699.07
+      ],
+      "historic_raw_mark": [
+        635,
+        685
+      ],
+      "distance_to_mark_m": 30.9,
+      "status": "смоделирована",
+      "note": "Второй знак на Георгиевской площади; храм расширен к 1912–1914 гг.",
+      "id": "T-02",
+      "address": "пл. Революции",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "Высокая — ансамбль",
+      "lossDate": "1932",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=37003"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        }
+      ],
+      "modelLink": "georg-preview.jpg"
+    },
+    {
+      "name": "Покровский собор",
+      "date": "1693; существовал",
+      "source": "https://sobory.ru/article/?object=35048",
+      "catalogue_lat": 56.999771,
+      "catalogue_lon": 40.976696,
+      "catalogue_projected_to_plan_raw": [
+        876.78,
+        667.49
+      ],
+      "historic_raw_mark": [
+        897,
+        670
+      ],
+      "distance_to_mark_m": 44.4,
+      "status": "смоделирован · общий знак",
+      "note": "На плане единый знак на Покровской горе. Индивидуальное положение собора по знаку не устанавливается; датировка и комплекс подтверждены.",
+      "id": "T-03",
+      "address": "Подгорная, 2 / пл. Пушкина",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "Высокая — комплекс",
+      "lossDate": "1931",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=35048"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        }
+      ],
+      "modelLink": "pokrov-preview.jpg"
+    },
+    {
+      "name": "Троицкий собор",
+      "date": "1815–1819; существовал",
+      "source": "https://sobory.ru/article/?object=50562",
+      "catalogue_lat": 57.000211,
+      "catalogue_lon": 40.976146,
+      "catalogue_projected_to_plan_raw": [
+        903.02,
+        660.34
+      ],
+      "historic_raw_mark": [
+        897,
+        670
+      ],
+      "distance_to_mark_m": 24.8,
+      "status": "смоделирован · общий знак",
+      "note": "Тот же общий знак, не вторая независимая точка. Координаты в каталоге прямо оговорены как приблизительные.",
+      "id": "T-04",
+      "address": "Подгорная, 2 / пл. Пушкина",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "Высокая — комплекс",
+      "lossDate": "1931",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=50562"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        }
+      ],
+      "modelLink": "pokrov-preview.jpg"
+    },
+    {
+      "name": "Вознесенская церковь (старая)",
+      "date": "1848–1851; существовала",
+      "source": "https://sobory.ru/article/?object=37000",
+      "catalogue_lat": 57.0117,
+      "catalogue_lon": 40.970498,
+      "catalogue_projected_to_plan_raw": [
+        1508.92,
+        703.09
+      ],
+      "historic_raw_mark": [
+        1500,
+        699
+      ],
+      "distance_to_mark_m": 21.4,
+      "status": "смоделирована",
+      "note": "Знак и ограда на Вознесенской площади. Не путать с новой церковью у вокзала.",
+      "id": "T-05",
+      "address": "пр. Ленина, 43 / пл. Ленина",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "Высокая — комплекс",
+      "lossDate": "1930",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=37000"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        }
+      ],
+      "modelLink": "voznesensk-preview.jpg"
+    },
+    {
+      "name": "Введенская церковь",
+      "date": "1901–1907; существовала",
+      "source": "https://sobory.ru/article/?object=05666",
+      "catalogue_lat": 57.010757,
+      "catalogue_lon": 40.98893,
+      "catalogue_projected_to_plan_raw": [
+        1295.84,
+        1172.75
+      ],
+      "historic_raw_mark": [
+        1304,
+        1175
+      ],
+      "distance_to_mark_m": 18.5,
+      "status": "модель в атласе",
+      "note": "Историческая церковь сохранилась; современный монастырский ансамбль не переносить в 1915 г. См. независимый контур OSM. Техническая посадка на современный DSM, не обмер исторического цоколя. Подтверждает современное положение храма (2.75 м центроиды), не доказывает точный 1917 обмер; прилегающие корпуса не аттестованы. Доказательная схема частей 1909–1913 отражена отдельно, никаких новых объёмов не посажено.",
+      "id": "T-06",
+      "address": "Базисная, 23",
+      "survival": "survived",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "Включено в сцену · 0.7.32",
+      "lossDate": null,
+      "evidenceLevel": "documented chronology / supported architecture / inferred metrics",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "до постройки; не привязывать знак",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "ИГИКМ, фотография 1907–1908, каталог Соборы.ру",
+          "url": "https://sobory.ru/photo/530380"
+        },
+        {
+          "title": "Северный фасад, фото 2014 (для проверки сохранившихся деталей)",
+          "url": "https://sobory.ru/photo/217205"
+        },
+        {
+          "title": "Южный фасад, фото 2014 (для проверки сохранившихся деталей)",
+          "url": "https://sobory.ru/photo/217206"
+        },
+        {
+          "title": "Официальный перечень ОКН, №303",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/fe2/1bmg4de5xmangeuh69mmyupy9tpt4dxs/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2025.02.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=46"
+        },
+        {
+          "title": "Свод памятников, описание архитектурного ансамбля",
+          "url": "https://www.culture.ru/objects/1496/cerkov-vvedeniya-presvyatoi-bogorodicy-vo-khram-v-ivanovskom-vvedenskom-monastyre"
+        },
+        {
+          "title": "История Введенского храма (монастырь)",
+          "url": "https://vvedenskiymon.ru/hram/"
+        },
+        {
+          "title": "Православная энциклопедия: даты и состав комплекса",
+          "url": "https://pravenc.ru/text/200511.html"
+        },
+        {
+          "title": "План 1915, условный знак",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Современный контур, OSM way 110310054",
+          "url": "https://www.openstreetmap.org/way/110310054"
+        },
+        {
+          "title": "Свод памятников архитектуры и монументального искусства России. Ивановская область, ч. 1, 1997, с.456–459 (перепечатка)",
+          "url": "https://sobory.ru/article/?object=05666"
+        },
+        {
+          "title": "Фотосвидетельства современного ансамбля, 23.12.2018",
+          "url": "https://vladmuz.ru/travel_photos/ivanovo/"
+        },
+        {
+          "title": "Ивановский музей: 1937 год, ограда справа",
+          "url": "https://ivmk.net/lithos-oldivan05.htm"
+        },
+        {
+          "title": "Фотогалерея Соборы.ру, 1934 и 1937",
+          "url": "https://sobory.ru/article/?object=05666"
+        }
+      ],
+      "modelLink": "vvedensky07.html",
+      "modelId": "CT-74",
+      "reviewLinks": [
+        {
+          "title": "Независимая проверка схемы 2017",
+          "url": "vvedensky74-survey2017.html"
+        }
+      ]
+    },
+    {
+      "name": "Преображенский собор",
+      "date": "1889–1893; существовал",
+      "source": "https://sobory.ru/article/?object=04595",
+      "catalogue_lat": 56.996324,
+      "catalogue_lon": 41.000788,
+      "catalogue_projected_to_plan_raw": [
+        491.38,
+        1244.74
+      ],
+      "historic_raw_mark": [
+        473,
+        1281
+      ],
+      "distance_to_mark_m": 88.6,
+      "status": "модель в атласе",
+      "note": "Рылиха (Преображенское) входила в состав города после Февральской революции 1917 г.; в правовой границе 1915 г. находилась вне города, хотя на историческом плане локализуется. Следует показывать в сцене как пригород/зона расширения, не как дореволюционный городской объект. Фотография 1901 г. частично закрыта деревьями. Подлинное описание освящения 1893 подтверждает белые стены, светло-голубую кровлю, пять глав над храмом и главу колокольни из белого железа, позолоченные кресты. Цветовые классы исправлены; точные оттенки условны. Внутренние размеры 29,337 × 19,2024 × 17,9578 м не являются внешним габаритом. Геометрия и основание модели не изменены; наружные размеры, форма ярусов колокольни и интерьер требуют дальнейшей проверки. 1920 independent symbol aligns with current position at ~10m; this supports modern preserved proxy, cannot certify absolute historical outline. 1915 discrepancy preserved in passport. Схема 890.3 м² vs OSM 719.8, IoU0.741; не метрический исторический обмер. Ворота осевой кандидат. ГИКЭ 2016 описывает верхние два яруса колокольни восьмигранными; текущая модель использует квадратные, ещё не исправлено в этой версии.",
+      "id": "T-07",
+      "address": "Колотилова, 44",
+      "survival": "survived",
+      "scope": "border",
+      "modelStatus": "scene",
+      "priority": "В сцене · 0.7.61 цвет по источнику 1893",
+      "lossDate": null,
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "Независимый знак собора на карте 1899 вне административной черты; отдельный двор с двумя неподписанными строениями рядом.",
+      "plan1920Status": "Независимый знак собора, 10.33 м до текущей OSM-привязки при LOO 9.08 м",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=04595"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Официальный региональный реестр ОКН",
+          "url": "https://culture37.ru/object/preobrazhenskij-sobor-1893-g/"
+        },
+        {
+          "title": "История прихода и граница города",
+          "url": "https://sobor-ivanovo.prihod.ru/o-xrame/"
+        },
+        {
+          "title": "Архивная фотография, 1901",
+          "url": "https://sobory.ru/photo/263441"
+        },
+        {
+          "title": "Современная фотография 2021",
+          "url": "https://sobory.ru/photo/439050"
+        },
+        {
+          "title": "Современный измерительный контур (OSM)",
+          "url": "https://www.openstreetmap.org/way/123304196"
+        },
+        {
+          "title": "Описание 1893, цвет и материалы",
+          "url": "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/558/"
+        },
+        {
+          "title": "Описание 1893, масштаб внутреннего объёма",
+          "url": "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/559/"
+        }
+      ],
+      "modelLink": "preob07.html",
+      "modelId": "CT-76",
+      "scopeLabel": "Исторический пригород в 1915; присоединение в 1917",
+      "reviewLinks": [
+        {
+          "title": "Дом священнослужителей 1893 и независимый исторический контроль собора",
+          "url": "preobhouse114-review.html"
+        },
+        {
+          "title": "Официальная схема 2014, независимая проверка масштаба; ворота CT-115",
+          "url": "preob76-survey2014.html"
+        }
+      ],
+      "sourceReview": "preob1893-source-review.html"
+    },
+    {
+      "name": "Успенский каменный собор",
+      "date": "1834–1843; существовал",
+      "source": "https://sobory.ru/article/?object=16762",
+      "catalogue_lat": 56.988642,
+      "catalogue_lon": 40.996067,
+      "catalogue_projected_to_plan_raw": [
+        163.46,
+        992.44
+      ],
+      "historic_raw_mark": [
+        145,
+        955
+      ],
+      "distance_to_mark_m": 91.0,
+      "status": "исследовательская модель, не размещена",
+      "note": "Не аттестован для основной сцены. Современный вектор OSM отображает расширенную восточную часть единым прямоугольным блоком, не отделяя полукруглую апсиду и боковые портики. Спутник Esri подтверждает наличие пятиглавой композиции и протяжённость корпуса, но не метрическую форму исторических стен. Вариант использует консервативную интерпретацию Свода и архивного фото, не переносит целиком современный контур. Контур, пропорции, материал кровли, высоты и невидимые детали оценочные. Не найдены исторические обмеры/поэтажный план, точная форма портиков и алтаря требует уточнения.",
+      "id": "T-08",
+      "address": "Смирнова, 76",
+      "survival": "partial",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "Уточнить обмер/контур восточной части",
+      "lossDate": null,
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=16762"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Официальный приход — 1834–43 и восстановление 2014",
+          "url": "https://iv-uspensk-sobor.cerkov.ru/"
+        },
+        {
+          "title": "Архивное фото конца XIX в., Госкаталог",
+          "url": "https://sobory.ru/photo/605125"
+        },
+        {
+          "title": "Фото со стороны парка 2018, проверка сохранившегося фасада",
+          "url": "https://sobory.ru/photo/348625"
+        },
+        {
+          "title": "OSM 124185342 — современный схематический контур",
+          "url": "https://www.openstreetmap.org/way/124185342"
+        },
+        {
+          "title": "История OSM, версия 2011 — упрощённый прямоугольник; уточнение 2017/2019",
+          "url": "https://www.openstreetmap.org/way/124185342/history"
+        },
+        {
+          "title": "Спутниковый контроль современных кровель (Esri World Imagery, z18; не публикуется)",
+          "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+        }
+      ],
+      "modelLink": "usp07-review.html",
+      "modelId": "CT-77"
+    },
+    {
+      "name": "Казанская церковь",
+      "date": "1810; пятиглавие 1907",
+      "source": "https://sobory.ru/article/?object=04524",
+      "catalogue_lat": 57.003003,
+      "catalogue_lon": 40.988217,
+      "catalogue_projected_to_plan_raw": [
+        928.03,
+        1024.81
+      ],
+      "historic_raw_mark": [
+        901,
+        1054
+      ],
+      "distance_to_mark_m": 86.7,
+      "status": "пробная посадка в исследовательском слое",
+      "note": "Федеральная датировка 1801/1907 и рассказ о переустройстве в 1810 г. различаются; точная первая дата не установлена. Ворота 1910 г. не включены: исторический план их локализации не найден. Размеры, кровля, цвета, детали невидимых фасадов и толщина стен приближённые; интерьер не смоделирован. Современный DSM: перепад 2,288 м; тех. опора до 3,62 м. Не исторический цоколь, выключено по умолчанию. Схематический современный план не совпадает метрически с OSM; исторические габариты и цоколь остаются неопределёнными. Звонница 2010-е/историческая 1910 не аттестованы как совпадающие.",
+      "id": "T-09",
+      "address": "Шереметевский проспект, 41",
+      "survival": "survived",
+      "scope": "historic",
+      "modelStatus": "experimental",
+      "priority": "0.7.34 · исследовательский слой",
+      "lossDate": null,
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=04524"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Официальный региональный реестр ОКН",
+          "url": "https://culture37.ru/object/kazanskaya-czerkov-1801-god-1907-god/"
+        },
+        {
+          "title": "Архивная фотография, 1910–1917",
+          "url": "https://sobory.ru/photo/533915"
+        },
+        {
+          "title": "Современный измерительный контур (OSM)",
+          "url": "https://www.openstreetmap.org/way/145225725"
+        }
+      ],
+      "modelLink": "kazan07.html",
+      "modelId": "CT-75",
+      "reviewLinks": [
+        {
+          "title": "Независимая проверка плана 2013",
+          "url": "kazan75-survey2013.html"
+        }
+      ]
+    },
+    {
+      "name": "Благовещенская единоверческая церковь",
+      "date": "1837–1839; существовала",
+      "source": "https://sobory.ru/article/?object=52929",
+      "catalogue_lat": 56.995863,
+      "catalogue_lon": 40.962664,
+      "catalogue_projected_to_plan_raw": [
+        815.83,
+        232.73
+      ],
+      "historic_raw_mark": [
+        845,
+        229
+      ],
+      "distance_to_mark_m": 64.1,
+      "status": "Исследовательская реконструкция, не размещена",
+      "note": "Модель вне основной сцены: только фотокомпозиция и оценочные пропорции. План 1899 графически показывает контур и участок храма, знак 1915 подтверждает район, план 1920 подтверждает уличную сеть, но сам знак храма на нём не опознан. Локальная двухточечная привязка по пересечениям Ярославской улицы с Небурчиловской и Ямановской не имеет независимой статистической проверки. Результаты расходятся на десятки метров. Нужны третья/четвёртая точка, архивный план владения или независимый обмер/инвентарная документация. Не использовать модель как основу для удаления современных условных домов или точного фундамента. Ограда, кладбищенские надгробия, богадельни и интерьеры не моделируются.",
+      "id": "T-10",
+      "address": "Парижской Коммуны × Ярославская",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "5 · искать ракурсы",
+      "lossDate": "1971",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "контур и участок прочитаны; локальная привязка по двум узлам, не обмер",
+      "plan1920Status": "два уличных узла прочитаны; отдельный знак храма не верифицирован",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=52929"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Историко-статистическое описание 1898 г., единоверческие приходы",
+          "url": "https://azbyka.ru/otechnik/bibliog/istoriko-statisticheskoe-opisanie-tserkvej-i-prihodov-vladimirskij-eparhii/23"
+        },
+        {
+          "title": "Архивное фото 1891–1900, PastVu (точка съёмки, не центр здания)",
+          "url": "https://pastvu.com/p/1305025"
+        },
+        {
+          "title": "План 1899 — контур и кладбищенский участок",
+          "url": "https://etomesto.com/karta3605/"
+        },
+        {
+          "title": "План 1920 — уличные узлы, знак храма не прочитан",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "История Ямановской/Ново-Дмитриевской и Небурчиловской",
+          "url": "https://old.iv-obdu.ru/content/view/188/38/"
+        },
+        {
+          "title": "История Ярославской улицы",
+          "url": "https://www.ivanovonews.ru/news/1287981/"
+        },
+        {
+          "title": "Современный узел Ярославская × Парижской Коммуны",
+          "url": "https://www.openstreetmap.org/node/685055940"
+        },
+        {
+          "title": "Современный узел Ярославская × Кузнецова",
+          "url": "https://www.openstreetmap.org/node/4836513100"
+        }
+      ],
+      "modelLink": "blagov78-review.html",
+      "modelId": "CT-78"
+    },
+    {
+      "name": "Церковь Александра Невского",
+      "date": "1875–1891; существовала",
+      "source": "https://sobory.ru/article/?object=37002",
+      "catalogue_lat": 57.000348,
+      "catalogue_lon": 40.986389,
+      "catalogue_projected_to_plan_raw": [
+        816.49,
+        932.43
+      ],
+      "historic_raw_mark": [
+        807,
+        948
+      ],
+      "distance_to_mark_m": 39.8,
+      "status": "смоделирована (графическая привязка)",
+      "note": "Круглый знак посреди Садовой на стыке Петровской/Соковской; адрес и дата согласуются. Утрачена в 1924 г. Модель CT-41: паспорт источников; положение приблизительное, 1915–1920 расхождение 38 м.",
+      "passport": "assets/nevsky07.html",
+      "id": "T-11",
+      "address": "Садовая × Соковская",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "CT-41",
+      "lossDate": "1924",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "сравнение с отметкой 1920, 38 м",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=37002"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Паспорт CT-41",
+          "url": "nevsky07-passport.json"
+        }
+      ],
+      "modelLink": "nevsky07.html",
+      "modelId": "CT-41"
+    },
+    {
+      "name": "«Всех скорбящих Радость» (старый храм на Дмитровке)",
+      "date": "1879; колокольня 1901",
+      "source": "https://sobory.ru/article/?object=51033",
+      "catalogue_lat": 57.00717,
+      "catalogue_lon": 40.95086,
+      "catalogue_projected_to_plan_raw": [
+        1468.97,
+        110.45
+      ],
+      "historic_raw_mark": [
+        1444,
+        130
+      ],
+      "distance_to_mark_m": 69.1,
+      "status": "исследование; размещение не утверждено",
+      "note": "Знак на углу Дмитриевской и Корноуховской. Новый храм на том же участке после 1997 г.; не использовать его как облик 1915 г. Восстановлены все 10 сканов архивного паспорта №3700001400. Дата титульного паспорта 25.08.1974 (прежнее чтение 26.08 исправлено), учетная карточка 26.12.1974; ГАИО Ф.205 оп.1 ед.хр.269 л.95. Генплан указан в составе, но отсутствует в открытых сканах; обмерные чертежи не найдены. PDF и отдельные сканы — один документ. HOLD размеров и исторической посадки.",
+      "id": "T-12",
+      "address": "Рабфаковская, 7 / Кузнецова",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "CT-50; корректная посадка не утверждена",
+      "lossDate": "1976",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "сопоставлен графический знак; метрический конфликт",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=51033"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Паспорт CT-50",
+          "url": "sorrow07-passport.json"
+        },
+        {
+          "title": "Восстановленный советский паспорт и точные архивные ссылки",
+          "url": "sorrow-passport-survey-review.html"
+        }
+      ],
+      "modelLink": "sorrow-placement-review.html",
+      "modelId": "CT-50"
+    },
+    {
+      "name": "Никольская церковь при больнице рабочих",
+      "date": "1866; существовала",
+      "source": "https://sobory.ru/article/?object=36999",
+      "catalogue_lat": 57.018214,
+      "catalogue_lon": 40.968497,
+      "catalogue_projected_to_plan_raw": [
+        1841.51,
+        759.0
+      ],
+      "historic_raw_mark": [
+        1831,
+        740
+      ],
+      "distance_to_mark_m": 47.3,
+      "status": "модель на проверке; размещение не утверждено",
+      "note": "Знак внутри участка больницы чернорабочих, непосредственно у Николаевской. Утрачена в 1990 г. Исследовательская фасадная модель CT44, две посадки, геометрический конфликт не разрешен.",
+      "passport": "assets/hospital-placement-review.html",
+      "id": "T-13",
+      "address": "пр. Ленина, 57А",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "CT-44; не дублировать больницу",
+      "lossDate": "1990 (исторический корпус 1990–1991)",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=36999"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Паспорт CT-44",
+          "url": "nikola-hospital07-passport.json"
+        }
+      ],
+      "modelLink": "nikola-hospital07-passport.json",
+      "modelId": "CT-44"
+    },
+    {
+      "name": "Церковь Спаса Всемилостивого",
+      "date": "1903; существовала",
+      "source": "https://sobory.ru/article/?object=35526",
+      "catalogue_lat": 57.019731,
+      "catalogue_lon": 40.954724,
+      "catalogue_projected_to_plan_raw": [
+        2040.0,
+        421.72
+      ],
+      "historic_raw_mark": [
+        2007,
+        400
+      ],
+      "distance_to_mark_m": 86.1,
+      "status": "смоделирована (графическая привязка)",
+      "note": "Знак в границах благотворительного учреждения Гарелиной, напротив городской больницы Куваевых. Каталог предупреждает об приблизительной точке. Модель CT43 на знаке 1915; размеры и ориентация оценочны.",
+      "passport": "assets/spas07.html",
+      "id": "T-14",
+      "address": "Ермака, 41",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "scene",
+      "priority": "CT-43",
+      "lossDate": "1937",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=35526"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        }
+      ],
+      "modelLink": "spas07.html",
+      "modelId": "CT-43"
+    },
+    {
+      "name": "Феодоровская часовня Крестовоздвиженского ансамбля",
+      "date": "1820-е первая постройка; новая часовня 1877; керамическая облицовка 1913; снесена 1932",
+      "source": "https://sobory.ru/article/?object=57585",
+      "catalogue_lat": 56.995695,
+      "catalogue_lon": 40.981277,
+      "catalogue_projected_to_plan_raw": [
+        638.38,
+        720.24
+      ],
+      "historic_raw_mark": [
+        586.6239777812066,
+        703.9299490819319
+      ],
+      "distance_to_mark_m": 118.31719746355637,
+      "status": "Пробная исследовательская посадка (слой выключен по умолчанию)",
+      "note": "Сильная относительная локализация по двум историческим картам и описанию; абсолютная привязка, обмер и историческая отметка основания не подтверждены. Независимая проверка фактической проекции не выявила пересечений осей, домов, фабрик, храмовых корпусов или читаемых сегментов ограды. Точное положение не обмерено, виртуальное продолжение ограды через ворота не моделируется.",
+      "id": "T-15",
+      "address": "пл. Революции",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "experimental_placement",
+      "priority": "Проверить привязку и обмер; кандидат для экспериментального ансамбля",
+      "lossDate": "1932",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "Отдельный крестовый знак на соответствующей восточной стороне ограды",
+      "plan1920Status": "Топология; отдельный знак не прочитан",
+      "sources": [
+        {
+          "id": "S1",
+          "title": "Исторический план 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+          "role": "Малый квадратный крестовый значок на восточной границе Крестовоздвиженского двора, при окончании Федоровской улицы."
+        },
+        {
+          "id": "S2",
+          "title": "Исторический план 1899 г.",
+          "url": "https://etomesto.com/karta3605/",
+          "role": "Отдельный прямоугольный крестовый знак на той же стороне ограды, противоположный круглый знак не приравнивается к часовне."
+        },
+        {
+          "id": "S3",
+          "title": "Игумен Виталий (Уткин), «Загадка Феодоровской иконы», 2016",
+          "url": "https://history.pravorg.ru/2016/05/31/zagadka-feodorovskoj-ikony/",
+          "role": "Первоначальная святыня над восточными воротами за алтарем; часовня 1820-х, перестройка 1877, улица названа 1893. Фото явно подписано; визуально проверено."
+        },
+        {
+          "id": "S4",
+          "title": "Соборы.ру, историческая Феодоровская часовня 57585",
+          "url": "https://sobory.ru/article/?object=57585",
+          "role": "Новый объем 1877 на средства Напалкова; облицована керамической плиткой в 1913; снесена 1932. Галерея: фото 1890-х С.Е. Соколова из музейных фондов, само изображение не получено."
+        },
+        {
+          "id": "S5",
+          "title": "Русские церкви, Феодоровская часовня 798",
+          "url": "https://russian-church.ru/viewpage.php?page=798",
+          "role": "Фотография визуально проверена, совпадает с S3; не независимый ракурс. Текст о фазах совпадает с частью S4."
+        },
+        {
+          "id": "S6",
+          "title": "Музейная открытка «Феодоровская улица и Воздвиженский храм», начало XX в., Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Федоровская_улица_Иваново-Вознесенск2.jpg",
+          "role": "Вид квартала с другой точки: низкий округлый купол и небольшая глава над квадратным объемом слева, связь с улицей и ансамблем. Детали нижней части скрыты."
+        },
+        {
+          "id": "S7",
+          "title": "План 1920 г.",
+          "url": "https://etomesto.com/map-ivanovo_1920/",
+          "role": "Уличная структура и церковный участок, отдельный знак не распознан."
+        },
+        {
+          "id": "S8",
+          "title": "Современная часовня — отдельный объект",
+          "url": "https://sobory.ru/article/?object=28367",
+          "role": "Новая постройка 2011–2014; не использовать в 1917."
+        }
+      ],
+      "modelLink": "feodor110-review.html",
+      "modelId": "CT-110"
+    },
+    {
+      "name": "Старая Казанская часовня (Смирнова/Лежневская)",
+      "date": "Дата первоначальной постройки неизвестна; кирпичный этап до расширения в 1830-х; существовала к 1878 и на планах 1899/1915; снесена в 1925",
+      "source": "https://sobory.ru/article/?object=66510",
+      "catalogue_lat": 56.992786,
+      "catalogue_lon": 40.986422,
+      "catalogue_projected_to_plan_raw": [
+        451.18,
+        807.32
+      ],
+      "historic_raw_mark": [
+        441.3377565190558,
+        786.0777657768863
+      ],
+      "distance_to_mark_m": 51.0569647476028,
+      "status": "Исследовательская модель CT-105; подтверждено существование и исторический перекресток, точная посадка требует проверки",
+      "note": "Положение — подтвержденный исторический перекресток, географическая привязка условная; объем — гипотеза по фото и описанию, не обмер. Независимый пересчёт: leave-one-out RMS 53,76 м, поэтому согласование 1899/1915 не является точным обмером. Модель отдельно.",
+      "id": "T-16",
+      "address": "Смирнова × Лежневская",
+      "survival": "lost",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "Уточнить точный обмер и угол оси",
+      "lossDate": "1925",
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "Двухчастный знак на том же перекрестке",
+      "plan1920Status": "Топология; отдельный знак не прочитан",
+      "sources": [
+        {
+          "id": "S1",
+          "title": "Исторический план Иваново-Вознесенска 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+          "role": "Виден отдельный знак в перекрестке."
+        },
+        {
+          "id": "S2",
+          "title": "План Иваново-Вознесенска 1899 г.",
+          "url": "https://etomesto.com/karta3605/",
+          "role": "На том же перекрестке виден двухчастный знак, морфология условна."
+        },
+        {
+          "id": "S3",
+          "title": "План Иваново-Вознесенска 1920 г.",
+          "url": "https://etomesto.com/map-ivanovo_1920/",
+          "role": "Уличная топология, но значок часовни отдельно не распознан."
+        },
+        {
+          "id": "S4",
+          "title": "Официальный исторический очерк улицы Смирнова",
+          "url": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/",
+          "role": "Местоположение на пересечении с Лежневской; название Часовенная с 1878 г."
+        },
+        {
+          "id": "S5",
+          "title": "Старая Казанская часовня — Русские церкви",
+          "url": "https://russian-church.ru/viewpage.php?page=796",
+          "role": "Фотография визуально проверена: светлая стена, одноэтажный вытянутый объем, крыша, граненый барабан, малая луковичная глава. Деревья закрывают фасад; дата и автор фотографии на странице не указаны. Текст: старая шестигранная часть и западная паперть с двумя колоннами."
+        },
+        {
+          "id": "S6",
+          "title": "Соборы.ру 66510 — старая часовня",
+          "url": "https://sobory.ru/article/?object=66510",
+          "role": "Подтверждает историческую хронологию по опубликованному очерку; архивные фото 1910-х указаны в галерее, индивидуальные изображения недоступны. Координата прямо приблизительная. Текст совпадает с S5 и не считается независимым свидетельством."
+        }
+      ],
+      "modelLink": "oldkazan105-review.html",
+      "modelId": "CT-105",
+      "reviewLinks": [
+        {
+          "title": "Независимая пространственная проверка двух часовен",
+          "url": "kazan-chapels-geo-review.html"
+        }
+      ]
+    },
+    {
+      "name": "Ново-Казанская часовня архитектора И.Е. Бондаренко",
+      "date": "1915–1917 наружная постройка; внутренняя отделка до 1919; снесена 1927",
+      "source": "https://sobory.ru/article/?object=37001",
+      "catalogue_lat": 56.998397,
+      "catalogue_lon": 40.973373,
+      "catalogue_projected_to_plan_raw": [
+        840.69,
+        557.06
+      ],
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "status": "CT-107 · исследование переходной фазы 1917–20, место в пределах исторического участка",
+      "note": "Переходная фаза 1917–1920. Не законченная постройка на базовой карте начала 1915. Точный месяц завершения внешней формы не установлен. Силуэт и тип композиции хорошо подтверждены двумя ракурсами 1927 и источниками; масштаб приблизительный, исторический обмер и ориентация не найдены. Изразцовые изображения не реконструированы. Независимая проверка: каталог в 21,1 м от исторического перекрёстка, отдельных контуров 1915/1920 не найдено; размещение не допускается.",
+      "id": "T-17",
+      "address": "пр. Ленина, 17",
+      "survival": "lost",
+      "scope": "historic_transition",
+      "modelStatus": "research",
+      "priority": "Уточнить проект 1915 и отпаспортовать точный контур участка",
+      "lossDate": "1927",
+      "evidenceLevel": "supported",
+      "plan1915": "Положение перекрестка; значок законченной часовни не идентифицирован",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "Уличная топология; отдельный контур не прочитан",
+      "sources": [
+        {
+          "id": "S1",
+          "title": "Государственная историко-культурная экспертиза, пр. Ленина, 4, с.10",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/Akt-Lenina-4.pdf#page=10",
+          "role": "Строительство 1915–1917; место на углу Павловской; высокая точка над рекой; снесена 1927."
+        },
+        {
+          "id": "S2",
+          "title": "И.Е. Бондаренко, Записки художника-архитектора, книга 2 (фрагмент)",
+          "url": "https://iknigi.net/avtor-ilya-bondarenko/171985-zapiski-hudozhnika-arhitektora-trudy-vstrechi-vpechatleniya-kniga-2-ilya-bondarenko/read/page-1.html",
+          "role": "Сам архитектор вспоминает заказ Маракушева, строительство и фрески А.В. Манганари; датировка 1915–1917 в примечании редакторов. Архив мемуаров РГАЛИ Ф.964, оп.3, ед.хр.29."
+        },
+        {
+          "id": "S3",
+          "title": "Соборы.ру, Новая Казанская часовня",
+          "url": "https://sobory.ru/article/?object=37001",
+          "role": "Утверждение проекта 21.02.1915, закладка 17.05.1915, отделка внутри до 1919; железобетон, зеленая глазурованная черепица, угловые декоративные шатры, изразцовый фриз и панно. Интервал 1915–1919 включает отделку."
+        },
+        {
+          "id": "S4",
+          "title": "Архивная фотография 1927, фасад с крыльцом, Соборы.ру №263474",
+          "url": "https://sobory.ru/photo/263474",
+          "role": "Визуально проверена: стройный шатер, узкая шея, луковичная глава, угловые шатрики, крупный арочный верхний проем, крыльцо и ступени."
+        },
+        {
+          "id": "S5",
+          "title": "Архивная фотография 1927, противоположный высокий ракурс, Соборы.ру №602959",
+          "url": "https://sobory.ru/photo/602959",
+          "role": "Визуально проверена: видны покрытие черепицей, ряд малых окон барабана, боковые арочные окна, рельеф фронтона, угловые главы, изразцовый фриз. Не датирует каждый элемент 1917 годом."
+        },
+        {
+          "id": "S6",
+          "title": "Русские церкви, Казанская часовня, Иваново 804",
+          "url": "https://russian-church.ru/viewpage.php?page=804",
+          "role": "Текст совпадает с S3; фото совпадает с S4 по ракурсу, не считается независимым."
+        },
+        {
+          "id": "S7",
+          "title": "План 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+          "role": "Исторический узел улиц Георгиевской и Павловской; законченная часовня отдельно не распознана."
+        },
+        {
+          "id": "S8",
+          "title": "План 1920 г.",
+          "url": "https://etomesto.com/map-ivanovo_1920/",
+          "role": "Поддерживает уличную топологию; отдельный знак часовни не идентифицирован."
+        }
+      ],
+      "modelLink": "newkazan107-review.html",
+      "modelId": "CT-107",
+      "reviewLinks": [
+        {
+          "title": "Независимая пространственная проверка двух часовен",
+          "url": "kazan-chapels-geo-review.html"
+        }
+      ]
+    },
+    {
+      "name": "Домовая церковь Спаса Нерукотворного Образа при реальном училище",
+      "date": "1890",
+      "source": "https://sobory.ru/article/?object=36998",
+      "catalogue_lat": 57.008176,
+      "catalogue_lon": 40.971849,
+      "catalogue_projected_to_plan_raw": [
+        1326.54,
+        679.92
+      ],
+      "historic_raw_mark": [
+        1337,
+        663
+      ],
+      "distance_to_mark_m": 43.4,
+      "status": "Исследовательская реконструкция, не размещена",
+      "note": "Это не Спас Всемилостивый и не самостоятельный храм. Здание училища сохранилось; домовый храм перестал действовать, историческая дворовая колокольня утрачена. Местоположение колокольни в 1917 не уточнено. Малая главка на фасадной открытке в модели оценочная. Реконструкция R2 по охранной схеме 2015: из западного крыла исключена поздняя часть, площадь 2876.23 м²; DSM всё ещё требует проверки.",
+      "id": "T-18",
+      "address": "пр. Ленина, 33",
+      "survival": "partial",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "Уточнить место дворовой звонницы 1902 и исторические отметки пола",
+      "lossDate": null,
+      "evidenceLevel": "supported",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=36998"
+        },
+        {
+          "title": "План 1915 — графический знак, не обмер",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "ГИКЭ 7 сентября 2026 г., описание исторических корпусов и фазы pp.6–10, фото pp.21–26",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/127/hv1avd8n93utl81nzi0j58zkaecbgd7n/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%B3.%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%BF%D1%80.%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%20%D0%B4.33.pdf#page=6"
+        },
+        {
+          "title": "Архивное фото около 1900, Соборы.ру",
+          "url": "https://sobory.ru/photo/263455"
+        },
+        {
+          "title": "Старинный фотоальбом реального училища 1911",
+          "url": "https://russiahistory.ru/ivanovskoe-real-noe-uchilishhe-1911-g/"
+        },
+        {
+          "title": "Приказ 16.11.2015 №68 — цветовая фазировка pp.3–5, первичный документ",
+          "url": "https://culture37.ru/wp-content/uploads/2018/04/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%94%D0%B5%D0%BF%D0%B0%D1%80%D1%82%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%82-16.11.2015-%E2%84%96-68-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86.pdf#page=3"
+        },
+        {
+          "title": "Предмет охраны 16.11.2015 №687, Ш- и Г-образные исторические части",
+          "url": "https://culture37.ru/wp-content/uploads/2018/04/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-16.11.2015-%E2%84%96-687-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0-%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8B.pdf#page=2"
+        }
+      ],
+      "modelLink": "school07-review.html#church",
+      "historicFunction": "Однопрестольный домовый храм на втором этаже учебного здания; по справочнику 1898 г. устроен на средства городских купцов в память события 17.10.1888.",
+      "modelId": "CT-90"
+    },
+    {
+      "name": "Деревянная Успенская церковь (старая)",
+      "date": "1690–1700; перенесена 1904–1905",
+      "source": "https://sobory.ru/article/?object=01820",
+      "catalogue_lat": 57.028084,
+      "catalogue_lon": 40.966483,
+      "catalogue_projected_to_plan_raw": [
+        2336.19,
+        870.54
+      ],
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "status": "исследование локализации и фазы; вне размещённых моделей",
+      "note": "На 1915 храм уже на новом кладбище после переноса. Точка в расширенном рельефе .44; глобальная привязка 1915 расходится с нынешним OSM центром на 95,9 м. Оригинал практически уничтожен в 2015, позднее воссоздан; точных исторических обмеров пока нет.",
+      "id": "T-19",
+      "address": "Фрунзе, 7 (после переноса)",
+      "survival": "lost",
+      "scope": "border",
+      "modelStatus": "research",
+      "priority": "Локальная привязка 1915/1920 и получение обмеров 1960/2013 либо 2019; не размещать автоматически",
+      "lossDate": "2015",
+      "evidenceLevel": "historical phase documented; position and metric geometry unresolved",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "Подтверждает участок кладбища, отдельный храм не различим.",
+      "sources": [
+        {
+          "title": "ГИКЭ 2019, с. 11–13 — перенос и переделки",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=11"
+        },
+        {
+          "title": "ГИКЭ 2019, с. 17–18 — проект воссоздания начала XX в.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=17"
+        },
+        {
+          "title": "ГИКЭ 2019, с. 28–29 — перечень томов",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=28"
+        },
+        {
+          "title": "Соборы.ру: историческая фотография 1905",
+          "url": "https://sobory.ru/photo/601695"
+        },
+        {
+          "title": "Соборы.ру: А.Д. Корнилов, 1929",
+          "url": "https://sobory.ru/photo/551434"
+        },
+        {
+          "title": "Соборы.ру: каталог и история объекта",
+          "url": "https://sobory.ru/article/?object=01820"
+        },
+        {
+          "title": "План 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1920 г.",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "OSM, контур 675662389 v3 (2019)",
+          "url": "https://www.openstreetmap.org/way/675662389/history"
+        },
+        {
+          "title": "Ополовников 1986, научное издание, библиография",
+          "url": "https://www.booksite.ru/folk/st-246.html"
+        },
+        {
+          "title": "Приказ 23.10.2018 №69-о — границы территории, не план храма",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/707/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2023.10.2018%20%E2%84%96%2069-%D0%BE.PDF"
+        },
+        {
+          "title": "Современное воссоздание — региональная туристическая карточка",
+          "url": "https://media.visitivanovo.ru/ivanovo/uspenskaya-czerkov"
+        }
+      ],
+      "modelLink": "wood-uspensky-review.html",
+      "reviewLink": "wood-uspensky-review.html",
+      "historicMarkCandidate": {
+        "fullPx": [
+          9575,
+          5513
+        ],
+        "legacy": [
+          310.1742524301805,
+          2560.8143419225426
+        ],
+        "interpretation": "Знак в Рабочем кладбище, не метрический контур."
+      },
+      "modelId": "CT-120"
+    },
+    {
+      "name": "Владимирская церковь",
+      "date": "1903 закладка; 1904 освящён главный алтарь; 1907 освящены приделы; 1916 монастырь",
+      "source": "https://sobory.ru/article/?object=12106",
+      "catalogue_lat": 56.978743,
+      "catalogue_lon": 40.975908,
+      "catalogue_projected_to_plan_raw": [
+        -130.99,
+        296.27
+      ],
+      "historic_raw_mark": [
+        -162.211,
+        250.759
+      ],
+      "distance_to_mark_m": null,
+      "status": "подтверждена на плане 1915; южная окраина, привязка и обмер требуют проверки",
+      "note": "Городская окраина, правовая граница ещё не проверена. На плане 1915 обозначен участок Владимирской женской общины и храмовая пиктограмма. Современный OSM-контур 21,22 × 20,77 м — схематичный прямоугольник без трёх апсид, не полный обмер. Глобальное смещение знака до нынешнего центра около 127 м. На карте 1920 серый участок на западной стороне Лежневской дороги, individual glyph не различим. Официальный портал датирует здание 1907–08, тогда как архивно-биографические сведения датируют освящения 1904 и 1907. Не добавлены непостроенная каменная богадельня и поздние главы как точная форма 1917. Наличие чертежа в двух архивных делах ещё не установлено. 0.7.54: южная поверхность теперь охватывает участок. Независимый 1914 план Кирьянова подтверждает участок и знак; размеры пиктограммы не размеры церкви. Историческая фотография 1909 подтверждает форму центральной и боковых глав, восточные апсиды; за оградой вероятная деревянная звонница (описание Тихомирова). Фото 1927 — более поздняя фаза; точный исходный обмер не найден. Современная карта OSM и независимый автоматический набор крыш Microsoft различаются: IoU 21,28%, разброс центра 8,71 м; ни одна не годится как полный обмер. Официальная опись ГАВО Ф.556 оп.1 подтверждает дела 4727, 4808, 4937 о земельных вопросах 1909–1914. Сами документы не оцифрованы в открытой описи, не просмотрены. Восстановлено 10 сканов советского паспорта №3700001409, три дореставрационных фотографии. Два плана обмеров перечислены, но отсутствуют среди сканов; архивная ссылка ГАИО Ф.2 оп.1 ед.хр.3709. Новых размеров нет, HOLD.",
+      "id": "T-20",
+      "address": "Лежневская, 118А (ОКН: 120)",
+      "survival": "survived",
+      "scope": "border",
+      "modelStatus": "research",
+      "priority": "Найти измеренный архитектурный план. 1914 и 1915 подтверждают участок, не размер.",
+      "lossDate": null,
+      "evidenceLevel": "review",
+      "plan1915": {
+        "fullPx": [
+          2144,
+          3773
+        ],
+        "legacy": [
+          -924.2833929949079,
+          -2711.1711541428795
+        ],
+        "parcelFullPx": [
+          [
+            2014,
+            3753
+          ],
+          [
+            2187,
+            3443
+          ],
+          [
+            2369,
+            3540
+          ],
+          [
+            2176,
+            3883
+          ]
+        ],
+        "glyphToModernM": 126.91742863453806
+      },
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "Серый участок западнее дороги из Лежнева; отдельный знак храма не доказан",
+      "sources": [
+        {
+          "title": "Соборы.ру, карточка 12106",
+          "url": "https://sobory.ru/article/?object=12106"
+        },
+        {
+          "title": "Региональный портал ОКН, описание храма и проект Бегена",
+          "url": "https://culture37.ru/object/czerkov-vladimirskaya/"
+        },
+        {
+          "title": "Монастырь, публикация с архивными ссылками",
+          "url": "https://vvedenskiymon.ru/2013/12/16/%D0%B2-%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C-%D0%BE-%D0%BC%D0%BE%D0%BD%D0%B0%D1%85%D0%B8%D0%BD%D1%8F%D1%85-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D1%89/"
+        },
+        {
+          "title": "План 1915",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1920",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "Современный контур OSM (2019)",
+          "url": "https://www.openstreetmap.org/way/120596473/history"
+        },
+        {
+          "title": "История строительства и общины",
+          "url": "https://azbyka.ru/palomnik/%D0%A5%D1%80%D0%B0%D0%BC_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29"
+        },
+        {
+          "title": "Государственный архив Ивановской области, календарь 1901/1908/1916",
+          "url": "https://ivarh.ru/kalendar-pamyatnyh-dat/2026-god/sentyabr-2026-1909"
+        },
+        {
+          "title": "Епархиальная статья с архивной библиографией",
+          "url": "https://history.pravorg.ru/2015/01/06/iz-istorii-vladimirskoj-zhenskoj-obshhiny-g-ivanovo-voznesenska/"
+        },
+        {
+          "title": "ГАВО, фонд 556, онлайн каталог",
+          "url": "https://vlarhiv.ru/ElectronicCatalog?fund_inventory=58472"
+        },
+        {
+          "title": "Фото 1909",
+          "url": "https://pastvu.com/p/986271"
+        },
+        {
+          "title": "Фото 1927",
+          "url": "https://pastvu.com/p/1288543"
+        },
+        {
+          "title": "Описание А. Тихомирова",
+          "url": "https://russian-church.ru/viewpage.php?page=815"
+        },
+        {
+          "title": "Разбор восстановленного советского паспорта",
+          "url": "vladimir-passport-survey-review.html"
+        }
+      ],
+      "modelLink": "vladimir-map-review.html",
+      "archiveLeads": [
+        {
+          "ref": "ГАВО Ф.556 Оп.1 Д.4222",
+          "detail": "Дело об открытии женской богадельни: л.1–4 устав, л.72 рапорт благочинного 21.12.1905",
+          "status": "цитируется в статье; содержание целого дела и наличие чертежа не подтверждены"
+        },
+        {
+          "ref": "ГАВО Ф.556 Оп.1 Д.4700 Л.37–48",
+          "detail": "ведомость общины 1908",
+          "status": "цитируется; листы не просмотрены"
+        }
+      ],
+      "photoReview": "vladimir-photo-profile.html",
+      "metricCheck": "vladimir-metric-check.html",
+      "archiveCatalogue": "vladimir-archive-catalogue.html"
+    },
+    {
+      "name": "Ильинская церковь",
+      "date": "1838–1842; существовала",
+      "source": "https://sobory.ru/article/?object=08239",
+      "catalogue_lat": 56.986027,
+      "catalogue_lon": 40.949179,
+      "catalogue_projected_to_plan_raw": [
+        463.92,
+        -286.59
+      ],
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "status": "опциональная посадка 0.7.51",
+      "note": "Пиктограммы 1899 и 1915 в Ильинской слободе. Сохранившийся храм 1838–42, внутреннее переустройство 1893. GLB построен с ориентиром на нынешний OSM, высоты оценочные; западнее нынешнего рельефа. Богадельня и сторожка исторические, не смоделированы. Новый черновой западный DEM охватывает точку, но пока не включён в основную сцену, отдельный контур у храма не обмерен. CT130 — храм, CT131 — сохранившаяся сторожка второй половины XIX в. отдельно, богадельня пока частичный контур. Не размещать вне текущего рельефа. 0.7.51: современный DSM подключён. Ильинская церковь размещена только в отключённом исследовательском слое; знак 1915 на 31,8 м от центра, 76,2 м² пола вне двух графических участков, узкий печатный проход пересекает полный объём на 1,8 м. Не историческая съёмка. Восстановлено 21 скан советского паспорта №3700001408: карточка 28.06.1974 и дореставрационные фото; утрата в 1971 верхней главы колокольни от молнии, четыре дорические колонны портиков с двух сторон. Указан общий план и обмеры, но приложения не обнаружены; ГАИО Ф.205 оп.1 д.269. Масштаб и историческая посадка прежние.",
+      "id": "T-21",
+      "address": "Кольцова, 19А",
+      "survival": "survived",
+      "scope": "border",
+      "modelStatus": "experimental",
+      "priority": "Локальная проверка западного фрагмента 1915/1920, рельеф и архивные обмеры; не размещать в текущей сцене.",
+      "lossDate": null,
+      "evidenceLevel": "historical phase and broad exterior supported, present footprint proxy, historic geometry estimates",
+      "plan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "plan1899Status": "Пиктограмма отдельного храма в Ильинской слободе; [3037,6921] полной карты, не обмер.",
+      "plan1920Status": "Подтверждается квартал, отдельный знак храма не различается",
+      "sources": [
+        {
+          "title": "Распоряжение комитета 18.05.2020 №69-о, с.2–3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-18.05.2020-%E2%84%96-69-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=2"
+        },
+        {
+          "title": "Ильинская слобода, официальный каталог",
+          "url": "https://culture37.ru/object/czerkov-byvshaya-ilinskaya/"
+        },
+        {
+          "title": "Березин, Добронравов. Описание приходов, 1898, вып. V",
+          "url": "https://azbyka.ru/otechnik/bibliog/istoriko-statisticheskoe-opisanie-tserkvej-i-prihodov-vladimirskij-eparhii/6"
+        },
+        {
+          "title": "Исторический снимок 1910-х в публикации о храме",
+          "url": "https://molitva-ivanovo.narod.ru/churchs/prophet.htm"
+        },
+        {
+          "title": "Историческое фото 1910-х — оригинальная страница изображения",
+          "url": "https://molitva-ivanovo.narod.ru/hrampics/prophet.jpg"
+        },
+        {
+          "title": "Соборы.ру, карточка 08239",
+          "url": "https://sobory.ru/article/?object=08239"
+        },
+        {
+          "title": "Фото 2013, Евгений Зуйков, CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F.JPG"
+        },
+        {
+          "title": "Контур OpenStreetMap v5, 2023, очертание современных кровель и выступов",
+          "url": "https://www.openstreetmap.org/way/100128460/history"
+        },
+        {
+          "title": "План 1899 г.",
+          "url": "https://etomesto.com/karta3605/"
+        },
+        {
+          "title": "План 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1920 г.",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "ГИКЭ 2026, с.18–19 — историческая характеристика",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=18"
+        },
+        {
+          "title": "ГИКЭ, с.142–143 — подписанные современные фотографии сторожки",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=142"
+        },
+        {
+          "title": "ГИКЭ, с.139–140 — фотографии богадельни",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=139"
+        },
+        {
+          "title": "ГИКЭ, с.108 — архивный кадастр 1906, ГАИО Ф.1157 Оп.2 Д.7384 Л.1",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=108"
+        },
+        {
+          "title": "Приказ 25.11.2026 №69-о — карта ценных элементов №13–15",
+          "url": "https://ivgazeta.ru/document/2026/11/26/prikaz_komiteta_ivanovskoy_oblasti_po_gosudarstvennoy_ohrane_obektov_kulturnogo_naslediya_ot_25_11_2026_69_o#page=3"
+        },
+        {
+          "title": "Распоряжение 18.05.2020 №69-о — предмет охраны, с.3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-18.05.2020-%E2%84%96-69-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=3"
+        },
+        {
+          "title": "Фото ансамбля 1910-е",
+          "url": "https://molitva-ivanovo.narod.ru/hrampics/prophet.jpg"
+        },
+        {
+          "title": "Разбор восстановленного советского паспорта",
+          "url": "ilyin130-passport-survey-review.html"
+        }
+      ],
+      "modelLink": "ilyin130-placement-review.html",
+      "historicMarkCandidate": {
+        "fullPx": [
+          4016,
+          2208
+        ],
+        "legacy": [
+          -2034.585815460577,
+          -1383.064997685542
+        ]
+      },
+      "modelId": "CT-130",
+      "reviewLinks": [
+        {
+          "title": "Сторожка Ильинской церкви",
+          "url": "ilyin131-review.html"
+        }
+      ],
+      "relatedResearch": [
+        {
+          "id": "CT131",
+          "name": "Сторожка Ильинской церкви",
+          "href": "ilyin131-review.html",
+          "status": "standalone research; no scene"
+        }
+      ]
+    },
+    {
+      "name": "Троицкая церковь в Авдотьине",
+      "date": "1776 храм; 1819 колокольня; 1862 ограда",
+      "source": "https://sobory.ru/article/?object=52924",
+      "catalogue_lat": 57.033396,
+      "catalogue_lon": 40.91098,
+      "catalogue_projected_to_plan_raw": [
+        3097.71,
+        -501.28
+      ],
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "status": "вне дореволюционного города — не добавлять в основную модель",
+      "note": "ГИКЭ по участку улицы Революционной, с.8, подтверждает, что в начале XX в. он находился вне городских границ и что Авдотьино вошло в черту города только в 1958. Синодик по метрическим книгам подтверждает храм, колокольню, ограду и разрушение в 1958. Каталожная отметка приблизительна; отдельный план и исторический обмер не подтверждены.",
+      "id": "T-22",
+      "address": "бывшее с. Авдотьино",
+      "survival": "lost",
+      "scope": "outside",
+      "modelStatus": "unbuilt",
+      "priority": "При отдельной реконструкции сельских окрестностей искать историческую карту, план прихода и точное место",
+      "lossDate": "1958–1959 (источники расходятся)",
+      "evidenceLevel": "review",
+      "plan1915": null,
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Соборы.ру, Троицкая церковь в Авдотьине",
+          "url": "https://sobory.ru/article/?object=52924"
+        },
+        {
+          "title": "ГИКЭ, ул. Революционная, с.8 — Авдотьино в черте города с 1958",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d1a/30.10.%20%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D1%83%D0%BB%20%D0%A0%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pdf#page=8"
+        },
+        {
+          "title": "Синодик Троицкого храма, т.4, с.2",
+          "url": "https://history.pravorg.ru/files/2017/04/%D0%90%D0%B2%D0%B4%D0%BE%D1%82%D1%8C%D0%B8%D0%BD%D0%BE_%D1%81%D0%B8%D0%BD%D0%BE%D0%B4%D0%B8%D0%BA_%D1%82.4.pdf#page=2"
+        }
+      ],
+      "modelLink": "peripheral-temples-review.html#avdotyino"
+    },
+    {
+      "name": "Неизвестная часовня на фабрике БТИ",
+      "date": "Дата неизвестна",
+      "source": "https://sobory.ru/article/?object=30175",
+      "catalogue_lat": 57.002203,
+      "catalogue_lon": 40.978995,
+      "catalogue_projected_to_plan_raw": [
+        973.26,
+        768.58
+      ],
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "status": "дата не подтверждена",
+      "note": "Нужны данные о датировке и назначении; не добавлять автоматически.",
+      "id": "T-23",
+      "address": "Подгорная, 12",
+      "survival": "unknown",
+      "scope": "uncertain",
+      "modelStatus": "unbuilt",
+      "priority": "Дата неизвестна; до проверки не моделировать",
+      "lossDate": null,
+      "evidenceLevel": "review",
+      "plan1915": null,
+      "plan1899Status": "не проверен отдельно",
+      "plan1920Status": "не проверен отдельно",
+      "sources": [
+        {
+          "title": "Каталог Соборы.ру",
+          "url": "https://sobory.ru/article/?object=30175"
+        }
+      ],
+      "modelLink": ""
+    },
+    {
+      "id": "T-24",
+      "name": "Введенская церковь — дом причта",
+      "date": "1909",
+      "address": "Базисная, 23 (ансамбль)",
+      "source": "https://pravenc.ru/text/200511.html",
+      "catalogue_lat": null,
+      "catalogue_lon": null,
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "survival": "partial",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "После CT-74 — подтвердить индивидуальную посадку",
+      "evidenceLevel": "documented chronology / placement review",
+      "note": "Просфорня и квартиры сторожей; отдельная историческая геометрия пока не подтверждена. Подтверждены две этажности и башня, точная форма и исторические габариты неизвестны; собственная немасштабная схема, без GLB.",
+      "sources": [
+        {
+          "title": "Свод памятников, описание архитектурного ансамбля",
+          "url": "https://www.culture.ru/objects/1496/cerkov-vvedeniya-presvyatoi-bogorodicy-vo-khram-v-ivanovskom-vvedenskom-monastyre"
+        },
+        {
+          "title": "История Введенского храма (монастырь)",
+          "url": "https://vvedenskiymon.ru/hram/"
+        },
+        {
+          "title": "Православная энциклопедия: даты и состав комплекса",
+          "url": "https://pravenc.ru/text/200511.html"
+        },
+        {
+          "title": "Свод памятников архитектуры и монументального искусства России. Ивановская область, ч. 1, 1997, с.456–459 (перепечатка)",
+          "url": "https://sobory.ru/article/?object=05666"
+        },
+        {
+          "title": "Фотосвидетельства современного ансамбля, 23.12.2018",
+          "url": "https://vladmuz.ru/travel_photos/ivanovo/"
+        },
+        {
+          "title": "Ивановский музей: 1937 год, ограда справа",
+          "url": "https://ivmk.net/lithos-oldivan05.htm"
+        },
+        {
+          "title": "Фотогалерея Соборы.ру, 1934 и 1937",
+          "url": "https://sobory.ru/article/?object=05666"
+        }
+      ],
+      "modelLink": "vvedensky-ensemble-review.html",
+      "plan1899Status": "до постройки",
+      "plan1920Status": "не проверен отдельно"
+    },
+    {
+      "id": "T-25",
+      "name": "Введенская церковь — ограда и ворота с башнями",
+      "date": "1912–1913",
+      "address": "Базисная, 23 (ансамбль)",
+      "source": "https://pravenc.ru/text/200511.html",
+      "catalogue_lat": null,
+      "catalogue_lon": null,
+      "historic_raw_mark": null,
+      "distance_to_mark_m": null,
+      "survival": "partial",
+      "scope": "historic",
+      "modelStatus": "research",
+      "priority": "После CT-74 — подтвердить индивидуальную посадку",
+      "evidenceLevel": "documented chronology / placement review",
+      "note": "Ограда с тремя воротами и башнями/часовнями; не смешивать с поздней монастырской стеной. Три исторических ворот напротив С/Ю/З порталов, СВ прямоугольная и ЮЗ восьмигранная башня, ранняя деревянная звонница ЮЗ без подтверждённой точки. Поздняя звонница и монастырские здания не переносились.",
+      "sources": [
+        {
+          "title": "Свод памятников, описание архитектурного ансамбля",
+          "url": "https://www.culture.ru/objects/1496/cerkov-vvedeniya-presvyatoi-bogorodicy-vo-khram-v-ivanovskom-vvedenskom-monastyre"
+        },
+        {
+          "title": "История Введенского храма (монастырь)",
+          "url": "https://vvedenskiymon.ru/hram/"
+        },
+        {
+          "title": "Православная энциклопедия: даты и состав комплекса",
+          "url": "https://pravenc.ru/text/200511.html"
+        },
+        {
+          "title": "Свод памятников архитектуры и монументального искусства России. Ивановская область, ч. 1, 1997, с.456–459 (перепечатка)",
+          "url": "https://sobory.ru/article/?object=05666"
+        },
+        {
+          "title": "Фотосвидетельства современного ансамбля, 23.12.2018",
+          "url": "https://vladmuz.ru/travel_photos/ivanovo/"
+        },
+        {
+          "title": "Ивановский музей: 1937 год, ограда справа",
+          "url": "https://ivmk.net/lithos-oldivan05.htm"
+        },
+        {
+          "title": "Фотогалерея Соборы.ру, 1934 и 1937",
+          "url": "https://sobory.ru/article/?object=05666"
+        }
+      ],
+      "modelLink": "vvedensky-ensemble-review.html",
+      "plan1899Status": "до постройки",
+      "plan1920Status": "не проверен отдельно"
+    },
+    {
+      "id": "T-26",
+      "newTempleRecordSuggested": true,
+      "name": "Часовня «Боголюбовский столбик»",
+      "date": "Память события 1822; к 1915 документирована; точная дата сооружения и утраты не установлены",
+      "scope": "border",
+      "modelStatus": "research",
+      "modelLink": "bogolub141-review.html",
+      "survival": "lost",
+      "status": "подтверждён подписанный знак 1915 и самостоятельный знак с крестом 1914; без объёма и размещения",
+      "note": "На верхней левой кромке Конной площади по графике плана, в нижнем конце Боголюбовской улицы, слева от участка земской больницы по плану и рядом с малым прямоугольным строением в сторону Варгина ручья. Глобальная проекция исторической пиктограммы, не точная современная локализация и не разрешение установки. Часовня при святом источнике на 1-й Полянской заложена в 1995, освящена в 1996; не исторический столп. 0.7.54: исходная графическая точка уже внутри южного покрытия DEM, но размеров исторической часовни нет, поэтому объём не размещён. Независимый план Кирьянова 1914 подтверждает отдельный знак в том же окружении; локальный графический affine 5 точек RMS 7,27 м; независимая невязка знака 12,68 м. Это согласование пиктограмм, не размеры часовни и не геодезия.",
+      "plan1915": {
+        "fullPx": [
+          2586,
+          5467
+        ],
+        "legacy": [
+          277.53916525,
+          -2397.59053387
+        ]
+      },
+      "plan1899Status": "Локальный фрагмент Варгинского ручья, дороги в Кохму, земских строений просмотрен; одиночный подписанный символ часовни не установлен.",
+      "plan1920Status": "По глобальному преобразованию попадает к Варгинскому оврагу; отдельный подписанный знак часовни не подтвержден.",
+      "sources": [
+        {
+          "title": "План Власова, 1915; подписанный знак «Богол. стол.»",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1899",
+          "url": "https://etomesto.com/karta3605/"
+        },
+        {
+          "title": "План 1920",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "Игумен Виталий (Уткин), история Варгинского оврага и часовен",
+          "url": "https://prichod.ru/on-the-pages-of-the-history/pro-vargu-razbojnika-chasovni-i-jarmarku/"
+        },
+        {
+          "title": "А. Тихомиров, Храмы города Иванова, 2012",
+          "url": "https://director-iv.ru/news/hramy-goroda-ivanova-5/"
+        },
+        {
+          "title": "Региональный портал ОКН: земская больница",
+          "url": "https://culture37.ru/object/soczialnye-obekty-na-territorii-zem/"
+        },
+        {
+          "title": "Соборы.ру: новая часовня, 1995–1996, другой объект",
+          "url": "https://sobory.ru/article/?object=10671"
+        },
+        {
+          "title": "План Кирьянова 1914, независимый знак с крестом",
+          "url": "https://etomesto.com/karta1017/"
+        }
+      ],
+      "modelId": "CT-141",
+      "address": "Конная площадь, исторический локальный ориентир",
+      "evidenceLevel": "documented map symbol; exact dimensions unknown",
+      "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "priority": "Найти самостоятельное фото или обмер. Не переносить новую часовню 1995.",
+      "crossCheckLink": "bogolub141-1914-cross-check.html"
+    },
+    {
+      "id": "T-27",
+      "newTempleRecordSuggested": true,
+      "name": "Владимирская часовня в Иконникове",
+      "date": "1888 закладка; существовала 1899/1915; утрачена 1925",
+      "scope": "border",
+      "modelStatus": "research",
+      "modelLink": "ikon149-review.html",
+      "survival": "lost",
+      "status": "подтверждены два исторических знака; без объёма",
+      "note": "1899: овальный знак с крестом на улице Ново-Иконниковской, напротив 1-го Крестьянского; 1915: квадрат-крест в выемке жёлтого графического квартала с речной стороны Гандуринской улицы, напротив 1-го Крестьянского. 1920: характерная выемка видна у того же узла, отдельный крест не читается. Иконниково включено в состав города постановлением 26.07.1917 (ст. ст.); в 1915 пригород, не доказанная юридическая городская граница. Фото показывает частичный демонтаж, масштаб неизвестен.",
+      "plan1915": {
+        "fullPx": [
+          5958,
+          5571
+        ],
+        "legacy": [
+          351.32284061101666,
+          -5.296752044437601
+        ]
+      },
+      "plan1899Status": "отдельный крест в овале [5828,3904]",
+      "plan1920Status": "выемка в том же уличном узле, отдельный знак не доказан",
+      "sources": [
+        {
+          "title": "План 1915 — квадратный сакральный знак",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1899 — знак на Ново-Иконниковской",
+          "url": "https://etomesto.com/karta3605/"
+        },
+        {
+          "title": "План 1920 — выступ участка",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "Русские церкви, Владимирская часовня: описание и фото разборки",
+          "url": "https://russian-church.ru/viewpage.php?page=848"
+        },
+        {
+          "title": "Фото разборки — источник, не публикуется здесь",
+          "url": "https://photo.russian-church.ru/1b/1c/ad/ab/cd/1000-865-01cf2f60e218c4b62b06def50c0ca.jpg"
+        },
+        {
+          "title": "А. Тихомиров, улица Калинина, 2010",
+          "url": "https://director-iv.ru/news/progulka-po-ul-kalinina/"
+        },
+        {
+          "title": "Муниципальный путеводитель, с.60",
+          "url": "https://ivgoradm.ru/files/putevoditel.pdf#page=60"
+        },
+        {
+          "title": "Журнал Временного правительства №140 от 26 июля 1917, т.3 с.169 п.г",
+          "url": "https://djvu.online/file/A1ZvPXTSyCsFq"
+        },
+        {
+          "title": "Современный узел уличной сети OSM",
+          "url": "https://www.openstreetmap.org/node/506236211"
+        }
+      ],
+      "modelId": "CT-149",
+      "address": "Гандуринская / 1-й Крестьянский переулок (исторический узел)",
+      "evidenceLevel": "два подписанных знака, индивидуальный обмер неизвестен",
+      "priority": "Найти целый дореволюционный вид и обмер; вид разборки не восстанавливает крышу."
+    },
+    {
+      "id": "T-28",
+      "newTempleRecordSuggested": true,
+      "name": "Морг и часовня Куваевской больницы (лит. Е)",
+      "date": "1909–1910",
+      "scope": "historic",
+      "modelStatus": "research",
+      "modelLink": "kuvaev150-review.html",
+      "status": "сохранившийся изменённый корпус; отдельный GLB без размещения",
+      "survival": "partial",
+      "note": "Лит. Е: морг и часовня в одном корпусе, не самостоятельный храмовый объём. Красный дореволюционный кирпич, вальмовая кровля, лучковые окна с архивольтами и замковым камнем, плоские угловые лопатки, карниз и один сохранившийся металлический зонт. Сохранившийся корпус, существенно изменён поздними проёмами/воротами. Включался в выявленный ансамбль, но по приказу 2020 отмечен синим как элемент среды, не самостоятельный ОКН. Современная часовня в бывшей караульне (2003); соседние присоединённые строения 681750658/681750650; поздняя широкая дверь/гаражные ворота не перенесены. Не добавлять главку или крест.",
+      "plan1915Status": "Labelled city Kouvayev hospital cell, no individual chapel outline. Modern projected position falls beyond it near road. No historical placement.",
+      "plan1920Status": "No distinctive chapel symbol read; hospital vicinity roads only.",
+      "sources": [
+        {
+          "title": "ГИКЭ 2024, с.11–12. Лит. Е и отдельная караульня",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/173/y4t8rc482ios24v4jgnfwvtvnpmzm0qt/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C%20%D0%9A%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B.pdf#page=11"
+        },
+        {
+          "title": "Приказ 09.06.2020 №38-о, графика с.3, координаты с.4",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-09.06.2020-%E2%84%96-38-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf#page=3"
+        },
+        {
+          "title": "Паспорт от 19.04.1988, с.2–3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F-%D0%BE%D1%82-19.04.1988-%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C.pdf#page=3"
+        },
+        {
+          "title": "Региональная карточка ансамбля, описание и галерея",
+          "url": "https://culture37.ru/object/ansambl-bolniczy-kuvaevyh-glavnyj-k/"
+        },
+        {
+          "title": "Фото из галереи, вероятно лит. Е (без подписи)",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/DSC_0382-scaled.jpg"
+        },
+        {
+          "title": "Второй ракурс, вероятно лит. Е (без подписи)",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/DSC_0383-scaled.jpg"
+        },
+        {
+          "title": "Более ранний ракурс из галереи, вероятно лит. Е (без даты и подписи)",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA-19-scaled.jpg"
+        },
+        {
+          "title": "OSM way681750651",
+          "url": "https://www.openstreetmap.org/way/681750651/history"
+        },
+        {
+          "title": "Соборы.ру: караульня, перестроенная в часовню 2003; иной объект",
+          "url": "https://sobory.ru/article/?object=11458"
+        },
+        {
+          "title": "План 1915 — подписанный больничный участок",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1920",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        }
+      ],
+      "modelId": "CT-150",
+      "address": "Ермака 52/2, корпус лит. Е",
+      "evidenceLevel": "официальный документ о фазе и назначении; место на плане 1915 не индивидуализировано",
+      "priority": "Сверить участок Куваевской больницы и ранний чертёж; не смешивать с новой часовней в караульне."
+    },
+    {
+      "id": "T-29",
+      "name": "Часовня в Глинищеве",
+      "date": "Дата не установлена",
+      "scope": "border",
+      "address": "Глинищево, 3-я линия (историческая Часовенная)",
+      "survival": "unknown",
+      "modelStatus": "research",
+      "status": "Неподтверждённый кандидат, без места и модели",
+      "note": "Вторичный перечень упоминает часовню; тёмный знак цветного экземпляра карты 1915 не подтверждён в другом экземпляре той же карты, 1914/1920 неразличим. Топоним сам по себе не доказательство.",
+      "modelLink": "glin-chapel-research.html",
+      "sources": [
+        {
+          "title": "Топонимический справочник: бывшая Часовенная улица соответствует 3-й линии; ряд 2–7 совпадает с графикой плана.",
+          "url": "https://www.ivanovonews.ru/news/1287761/"
+        },
+        {
+          "title": "Вторичный список: утраченная часовня Глинищево (3-я линия). Не доказательство точной фазы или геометрии.",
+          "url": "https://avialine.com/country/3/photo/141/347/510/"
+        },
+        {
+          "title": "Глинищево включено в город после революции 1917.",
+          "url": "https://ivgazeta.ru/article/2024/12/01/imya_na_karte"
+        },
+        {
+          "title": "План Власова 1915: Часовенная улица. Возможная чёрная отметка в надписи, не читается знак креста.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Другой, чёрно-белый экземпляр плана 1915 Власова, не независимый план. Чёрная отметка на том же месте не различима.",
+          "url": "https://etomesto.com/karta1018/"
+        },
+        {
+          "title": "Кирьянов 1914: улица под номером 3, отдельная часовня не различена.",
+          "url": "https://etomesto.com/karta1017/"
+        },
+        {
+          "title": "1920: графика массива улиц и кварталов; отдельный знак не различим.",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        }
+      ]
+    },
+    {
+      "id": "T-30",
+      "name": "Преображенская часовня в Рылихе",
+      "date": "К 1911; утрачена в 1929",
+      "scope": "border",
+      "address": "Рылиха, Преображенская улица",
+      "survival": "lost",
+      "modelStatus": "research",
+      "status": "Подтверждён знак на плане 1915, без объёма и размещения",
+      "note": "Квадрат с крестом напротив волостного правления, повторён в другом экземпляре плана Власова. Расположение топологическое, не геодезическое; отдельный храм T07. Размеры не найдены.",
+      "modelLink": "ryliha-chapel-research.html",
+      "sources": [
+        {
+          "title": "Убедительная прямая графика расположения.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Альтернативный экземпляр того же издания.",
+          "url": "https://etomesto.com/karta1018/"
+        },
+        {
+          "title": "Независимый план 1914, знак не обнаружен.",
+          "url": "https://etomesto.com/karta1017/"
+        },
+        {
+          "title": "Независимый план 1920, знак не различим.",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "А.Тихомиров: кирпичная часовня с небольшой звонницей, в проезжей части, напротив волостного правления, памятник перед ней в 1911, снесена 19",
+          "url": "https://director-iv.ru/news/hramy-goroda-ivanova-5/"
+        },
+        {
+          "title": "Торжественное открытие мраморного бюста Александра II 15 августа 1911; дополнительное подтверждение исторической фазы.",
+          "url": "https://ivgazeta.ru/article/2018/06/19/imperatorskim_poveleniem"
+        },
+        {
+          "title": "Музейная статья датирует памятник февралем 1911; противоречие месяцу, но год устойчив. Не утверждать точный месяц без первичного документа.",
+          "url": "https://www.igikm.ru/pdf/Ezhegodnik_IGIKM_2011.pdf#page=26"
+        },
+        {
+          "title": "ГАВО Ф.40 Оп.1 Д.20073, 1903, утверждение плана проектируемого поселка Преображенская слобода, 15л. Перспективный источник для улиц, оригина",
+          "url": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-15.pdf#page=100"
+        },
+        {
+          "title": "ГАВО Ф.40 Оп.1 Д.18907, 1896, переименование деревни Рылиха в село Преображенское; Д.21110 1910–11 по полицейскому надзору Новой Рылихи. Не ",
+          "url": "https://vlarhiv.ru/ZagolovkiDel?id_inventory=39109"
+        }
+      ]
+    }
+  ],
+  "excluded_modern_examples": [
+    {
+      "name": "Новая Вознесенская церковь у вокзала",
+      "date": "не ранее 2008",
+      "source": "https://sobory.ru/article/?object=35000"
+    },
+    {
+      "name": "Новое здание «Всех скорбящих Радость» в Дмитровке",
+      "date": "1997–1999",
+      "source": "https://sobory.ru/article/?object=01344"
+    },
+    {
+      "name": "Новая Феодоровская церковь",
+      "date": "2011–2012",
+      "source": "https://sobory.ru/article/?object=28367"
+    },
+    {
+      "name": "Новая деревянная Успенская церковь",
+      "date": "2020–2022",
+      "source": "https://sobory.ru/article/?object=64441"
+    },
+    {
+      "name": "Часовня Александра Невского",
+      "date": "1995",
+      "source": "https://sobory.ru/article/?object=09654"
+    },
+    {
+      "name": "Современная Троицкая церковь на Почтовой",
+      "date": "2000–2007",
+      "source": "https://sobory.ru/article/?object=04583"
+    },
+    {
+      "name": "Церковь Николая и Александры в Успенском монастыре",
+      "date": "2000–2004",
+      "source": "https://sobory.ru/article/?object=12124"
+    }
+  ],
+  "catalogue_checked": "2026-12-24",
+  "catalogue_total_reported": 61,
+  "catalogue_rows_consulted": 61,
+  "catalogue_exclusions": [
+    {
+      "id": "CAT-01",
+      "name": "Часовня Александра Невского",
+      "date": "1995.",
+      "address": "Ивановская обл., г. Иваново, Шереметевский пр-т, д. 11",
+      "catalogueCoords": "56.999184, 40.983877",
+      "source": "https://sobory.ru/article/?object=09654",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-02",
+      "name": "Церковь иконы Божией Матери \"Благодатное небо\" в военном городке при Северном аэродроме",
+      "date": "Между 2005 и 2006.",
+      "address": "Город Иваново, ул. 5-я Деревенская, местечко Пустошь Бор, военный гарнизон",
+      "catalogueCoords": "57.041348, 40.992812",
+      "source": "https://sobory.ru/article/?object=19843",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-03",
+      "name": "Часовня Боголюбской иконы Божией Матери",
+      "date": "1996.",
+      "address": "г. Иваново, улица 1-я Полянская, 30",
+      "catalogueCoords": "56.981784, 41.00815",
+      "source": "https://sobory.ru/article/?object=10671",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-04",
+      "name": "Введенский женский монастырь",
+      "date": "современная монастырская институция; исторические части отдельно",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=01830",
+      "scope": "modern_complex",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-05",
+      "name": "Введенский женский монастырь. Колокольня",
+      "date": "приблизительно 1991 - 2000.",
+      "address": "Россия, Ивановская область, г. Иваново, ул. Базисная, д. 23",
+      "catalogueCoords": "57.01073, 40.988526",
+      "source": "https://sobory.ru/article/?object=53964",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-06",
+      "name": "Введенский женский монастырь. Часовня Амвросия Медиоланского",
+      "date": "не позже 2012.",
+      "address": "г.Иваново, ул.Базисная, 23, Свято-Введенский женский монастырь",
+      "catalogueCoords": "57.010641, 40.989406",
+      "source": "https://sobory.ru/article/?object=19641",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-07",
+      "name": "Часовня иконы Божией Матери \"Взыскание погибших\"",
+      "date": "Между 2018 и 2019.",
+      "address": "Ивановская область, город Иваново, проспект Ленина (между домами 25 и 31) в сквере Воинов-Интернационалистов",
+      "catalogueCoords": "57.007091, 40.971338",
+      "source": "https://sobory.ru/article/?object=55686",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-08",
+      "name": "Церковь Вознесения Господня (новая)",
+      "date": "Между 2008 и 2024.",
+      "address": "Ивановская область, г Иваново, на площади перед Железнодорожным вокзалом",
+      "catalogueCoords": "57.016521, 40.98181",
+      "source": "https://sobory.ru/article/?object=35000",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-09",
+      "name": "Церковь Всех Святых при Государственном университете",
+      "date": "Между 2000 и 2018.",
+      "address": "г. Иваново, переулок Посадский, 8Б",
+      "catalogueCoords": "57.00776, 40.967728",
+      "source": "https://sobory.ru/article/?object=18153",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-10",
+      "name": "Церковь иконы Божией Матери \"Всех скорбящих Радость\" на Дмитровке (новая)",
+      "date": "Между 1997 и 1999.",
+      "address": "Ивановская область, Ивановский район, Иваново, ул. Рабфаковская, д. 7",
+      "catalogueCoords": "57.007167, 40.950861",
+      "source": "https://sobory.ru/article/?object=01344",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-11",
+      "name": "Церковь Георгия Победоносца",
+      "date": "Между 2007 и 2019.",
+      "address": "г. Иваново пл. 40-летия Победы.",
+      "catalogueCoords": "56.993246, 40.974856",
+      "source": "https://sobory.ru/article/?object=11929",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-12",
+      "name": "Церковь Иоанна Богослова в Сухово-Дерябинском микрорайоне",
+      "date": "не проверена",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=07626",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-13",
+      "name": "Часовня Иоанна Богослова",
+      "date": "2011.",
+      "address": "Иваново, въезд в город со стороны Костромы",
+      "catalogueCoords": "57.063519, 40.954242",
+      "source": "https://sobory.ru/article/?object=18651",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-14",
+      "name": "Церковь Иоанна Воина в Авдотиьине",
+      "date": "Между 2003 и 2014.",
+      "address": "Ивановская обл., г. Иваново, ул. Революционная, 20",
+      "catalogueCoords": "57.030167, 40.924511",
+      "source": "https://sobory.ru/article/?object=12172",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-15",
+      "name": "Церковь Луки (Войно-Ясенецкого) при Областной клинической больнице",
+      "date": "Между 2010 и 2019.",
+      "address": "Ивановская область, г. Иваново, ул. Любимова, д. 1",
+      "catalogueCoords": "56.959571, 41.028458",
+      "source": "https://sobory.ru/article/?object=50389",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-16",
+      "name": "Часовня Михаила Архангела",
+      "date": "не проверена",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=12153",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-17",
+      "name": "Церковь иконы Божией Матери \"Неопалимая Купина\" при пожарной части",
+      "date": "приблизительно 2007 - 2008.",
+      "address": "Россия, Ивановская область, г. Иваново, ул. Советская, д. 26, территория пожарной части",
+      "catalogueCoords": "56.996074, 40.984169",
+      "source": "https://sobory.ru/article/?object=12127",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-18",
+      "name": "Церковь Николая Чудотворца (строящаяся)",
+      "date": "не ранее 2016. Строится.",
+      "address": "г. Иваново, ул. Ермака, 56",
+      "catalogueCoords": "57.020466, 40.954887",
+      "source": "https://sobory.ru/article/?object=58944",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-19",
+      "name": "Часовня иконы Божией Матери \"Одигитрия\" в Сухово-Дерябинском микрорайоне",
+      "date": "2004.",
+      "address": "г. Иваново, Кохомское шоссе (Сухово-Дерябинский микрорайон)",
+      "catalogueCoords": "56.951912, 41.046357",
+      "source": "https://sobory.ru/article/?object=09813",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-20",
+      "name": "Домовая церковь Пантелеимона Целителя при Областном психоневрологическом интернате",
+      "date": "между приблизительно 2007 и 2010.",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=16725",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-21",
+      "name": "Церковь Петра и Павла при кладбище \"Балино\"",
+      "date": "Между 1999 и 2000.",
+      "address": "Ивановская обл., г. Иваново, ул. 2-я Сельская, 1",
+      "catalogueCoords": "57.003082, 40.899247",
+      "source": "https://sobory.ru/article/?object=12171",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-22",
+      "name": "Церковь Покрова Пресвятой Богородицы",
+      "date": "Между 2008 и 2014.",
+      "address": "Ивановская обл., г. Иваново, ул. Генерала Хлебникова, 32",
+      "catalogueCoords": "56.968634, 40.995576",
+      "source": "https://sobory.ru/article/?object=11928",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-23",
+      "name": "Церковь иконы Божией Матери \"Прибавление ума\" при лицее \"Гармония\"",
+      "date": "Между 2004 и 2008.",
+      "address": "Россия, Ивановская область, г. Иваново, ул. Андрианова, возле дома 37",
+      "catalogueCoords": "57.013027, 40.979894",
+      "source": "https://sobory.ru/article/?object=14228",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-24",
+      "name": "Часовня Происхождения Честных Древ Креста Господня при Второй городской больнице",
+      "date": "не проверена",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=11458",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-25",
+      "name": "Церковь Серафима Саровского",
+      "date": "Между 2003 и 2004.",
+      "address": "Ивановская обл., г. Иваново, ул. Генерала Хлебникова, 32А",
+      "catalogueCoords": "56.968779, 40.995069",
+      "source": "https://sobory.ru/article/?object=11927",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-26",
+      "name": "Церковь Сергия Радонежского в Курьянове",
+      "date": "Между 1998 и 2000.",
+      "address": "Россия, Ивановская область, г. Иваново, ул. Старокурьяновская, д. 19",
+      "catalogueCoords": "57.019812, 40.921093",
+      "source": "https://sobory.ru/article/?object=43777",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-27",
+      "name": "Церковь Собора Ивановских святых при семинарии",
+      "date": "2005.",
+      "address": "Ивановская область, г. Иваново, микрорайон ТЭЦ-3, д. 15",
+      "catalogueCoords": "56.952095, 41.099221",
+      "source": "https://sobory.ru/article/?object=18426",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-28",
+      "name": "Часовня Спаса Всемилостивого",
+      "date": "Между 2011 и 2012.",
+      "address": "Иваново, въезд в город со стороны Москвы, недалеко от деревни Жуково",
+      "catalogueCoords": "56.941709, 40.974155",
+      "source": "https://sobory.ru/article/?object=18650",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-29",
+      "name": "Церковь Троицы Живоначальной",
+      "date": "Между 2000 и 2007.",
+      "address": "г. Иваново, ул. Почтовая, 6",
+      "catalogueCoords": "56.998627, 40.972382",
+      "source": "https://sobory.ru/article/?object=04583",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-30",
+      "name": "Церковь Успения Пресвятой Богородицы (новая)",
+      "date": "Между 2020 и 2022.",
+      "address": "Ивановская область, г. Иваново, ул. Фрунзе, д. 7",
+      "catalogueCoords": "57.028096, 40.966413",
+      "source": "https://sobory.ru/article/?object=64441",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-31",
+      "name": "Часовня Успения Пресвятой Богородицы в Горине",
+      "date": "не проверена",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=11878",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-32",
+      "name": "Домовая церковь Успения Пресвятой Богородицы в православном приюте при Николо-Шартомском монастыре",
+      "date": "не проверена",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=12139",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-33",
+      "name": "Успенский мужской монастырь",
+      "date": "современная монастырская институция; исторические части отдельно",
+      "address": "г. Иваново, ул. Смирнова, 76",
+      "catalogueCoords": "56.989028, 40.995467",
+      "source": "https://sobory.ru/article/?object=12123",
+      "scope": "modern_complex",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-34",
+      "name": "Успенский мужской монастырь. Церковь Николая и Александры, царственных страстотерпцев",
+      "date": "Между 2000 и 2004.",
+      "address": "г. Иваново, ул. Смирнова, 76",
+      "catalogueCoords": "56.987904, 40.997682",
+      "source": "https://sobory.ru/article/?object=12124",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-35",
+      "name": "Церковь Феодоровской иконы Божией Матери",
+      "date": "Между 2011 и 2012.",
+      "address": "Россия, Ивановская область, г. Иваново, пл. Революции",
+      "catalogueCoords": "56.995686, 40.98125",
+      "source": "https://sobory.ru/article/?object=28367",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-36",
+      "name": "Церковь Царственных страстотерпцев",
+      "date": "не проверена",
+      "address": "не проверен",
+      "catalogueCoords": "не проверены",
+      "source": "https://sobory.ru/article/?object=64149",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-37",
+      "name": "Церковь иконы Божией Матери \"Целительница\" при Первой городской больнице",
+      "date": "1999. В 2009 перенесена в другое помещение.",
+      "address": "Россия, Ивановская область, г. Иваново, ул. Парижской Коммуны, д. 5",
+      "catalogueCoords": "56.996592, 40.958259",
+      "source": "https://sobory.ru/article/?object=09817",
+      "scope": "after1917",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    },
+    {
+      "id": "CAT-38",
+      "name": "Домовая церковь иконы Божией Матери \"Неувядаемый Цвет\" при городской клинической больнице №8",
+      "date": "Дата постройки неизвестна.",
+      "address": "Россия, Ивановская область, г. Иваново, ул. Станкостроителей, д. 4, на территории 8-й городской клинической больнице",
+      "catalogueCoords": "56.965506, 40.967192 (приблизительно)",
+      "source": "https://sobory.ru/article/?object=43081",
+      "scope": "uncertain",
+      "note": "Не включать в 1915; при неясной дате проверять отдельно.",
+      "survival": "unknown",
+      "modelStatus": "excluded"
+    }
+  ],
+  "screening_summary": {
+    "existingCurated": 23,
+    "additionalCatalogueRows": 38,
+    "additionalHistoricComponents": 5,
+    "conditionalChurchesCurrent": 0,
+    "deduplication": [
+      "Троицкий и Покровский соборы имеют один графический знак — не независимые опоры.",
+      "Новая Вознесенская и старая Вознесенская — разные здания.",
+      "Новый храм Скорбящей и CT50 — разные фазы, совпадающие приблизительно координаты.",
+      "Феодоровская церковь 2012 ≠ часовня 1877.",
+      "Новая Успенская 2020–22 ≠ сгоревший деревянный храм ≠ каменный собор.",
+      "Введенский монастырь 1991 ≠ храм 1907; современные ворота/башни не переносить.",
+      "Александра Невского часовня 1995 ≠ CT41.",
+      "Троица в Авдотьино вне города; современная Иоанна Воина не заместитель храма.",
+      "Слой churches пуст; условных религиозных примитивов нет; CT74 проверен относительно всех детальных зданий, условных масс, заводов и осей.",
+      "Боголюбовский столбик, знак 1915, не часовня 1995–1996 на 1-й Полянской."
+    ],
+    "scopeRevision": "Т-07: Рылиха / Преображенское включено в город после Февральской революции 1917; в законной границе 1915 пригород."
+  },
+  "maps": [
+    {
+      "title": "1899 — до постройки CT74",
+      "url": "https://etomesto.com/karta3605/"
+    },
+    {
+      "title": "План 1915",
+      "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+    },
+    {
+      "title": "План 1920",
+      "url": "https://etomesto.com/map-ivanovo_1920/"
+    }
+  ],
+  "nextPriority": [
+    "Подлинный обмер восточной части Успенского собора, границы исторической фазы",
+    "Домовая церковь Реального училища — связанная карточка ансамбля, архивный план",
+    "Благовещенская единоверческая — проверить историческую посадку и фасадные источники",
+    "Владимирская церковь: локальная геопривязка, юридические границы 1915 и архитектурные обмеры; знак и OSM не совпадают."
+  ],
+  "researchQueueSupplement": [
+    {
+      "name": "Часовня Воздвижения Креста, д. Афанасово",
+      "status": "вне исторического города, не моделировать в городском слое",
+      "date": "реестр РПЦ 1802; церковный источник сообщает знак 1802, не установлен возраст нынешней кладки",
+      "source": [
+        "https://edh.psk-mp.ru/public/objects/object1008.html",
+        "https://iv-eparhya.cerkov.ru/2026/09/26/26-09-26-g-v-derevne-afanasovo-sovershena-bozhestvennaya-liturgiya/"
+      ],
+      "note": "182 м³ по реестру РПЦ; восстановление 2022, новые глава и крест. Исторический объём не вытекает из современного объёма."
+    },
+    {
+      "name": "Часовенный столп в Горине",
+      "status": "вне текущей территории, датировка требует проверки",
+      "date": "каталог ориентировочно 1890–1910, освящение в честь Успения 2013",
+      "source": [
+        "https://sobory.ru/article/?object=11878"
+      ],
+      "note": "первоначальное посвящение неизвестно, 2013 не переносить в 1915."
+    },
+    {
+      "name": "Часовня Александра Невского, Курьяново",
+      "status": "вне исторической городской черты, источник вторичный",
+      "date": "конец XIX, по Тихомирову, утрата 1985",
+      "source": [
+        "https://director-iv.ru/news/hramy-goroda-ivanova-5/"
+      ],
+      "note": "каменная по Тихомирову; старое Курьяново включено в город в 1958; обмер и точный участок не установлены, современные сооружения не являются старой часовней."
+    }
+  ]
+}

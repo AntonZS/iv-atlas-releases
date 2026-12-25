@@ -1,0 +1,1724 @@
+{
+  "baseVersion": "0.7.44",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "raw1915": {
+    "S008": [
+      [
+        3665,
+        4372
+      ],
+      [
+        3758,
+        4458
+      ],
+      [
+        3850,
+        4541
+      ],
+      [
+        3940,
+        4627
+      ],
+      [
+        4030,
+        4711
+      ],
+      [
+        4120,
+        4798
+      ],
+      [
+        4202,
+        4877
+      ],
+      [
+        4233,
+        4907
+      ]
+    ],
+    "PLAZA-UNNAMED": [
+      [
+        4233,
+        4907
+      ],
+      [
+        4228,
+        4923
+      ],
+      [
+        4219,
+        4947
+      ],
+      [
+        4231,
+        4960
+      ],
+      [
+        4245,
+        4982
+      ],
+      [
+        4248,
+        4999
+      ]
+    ],
+    "S016": [
+      [
+        4248,
+        4999
+      ],
+      [
+        4230,
+        5055
+      ],
+      [
+        4186,
+        5101
+      ],
+      [
+        4124,
+        5155
+      ],
+      [
+        4068,
+        5215
+      ],
+      [
+        4015,
+        5261
+      ],
+      [
+        3968,
+        5315
+      ],
+      [
+        3924,
+        5358
+      ]
+    ],
+    "S017": [
+      [
+        3924,
+        5358
+      ],
+      [
+        3840,
+        5431
+      ],
+      [
+        3771,
+        5494
+      ],
+      [
+        3699,
+        5531
+      ],
+      [
+        3635,
+        5565
+      ],
+      [
+        3535,
+        5621
+      ],
+      [
+        3435,
+        5680
+      ],
+      [
+        3325,
+        5746
+      ],
+      [
+        3211,
+        5815
+      ]
+    ]
+  },
+  "raw1920": {
+    "S008": [
+      [
+        2674,
+        3907
+      ],
+      [
+        2676,
+        3895
+      ],
+      [
+        2679,
+        3880
+      ],
+      [
+        2683,
+        3860
+      ],
+      [
+        2687,
+        3840
+      ],
+      [
+        2691,
+        3820
+      ],
+      [
+        2696,
+        3800
+      ],
+      [
+        2699,
+        3780
+      ],
+      [
+        2704,
+        3765
+      ],
+      [
+        2711,
+        3745
+      ],
+      [
+        2718,
+        3725
+      ],
+      [
+        2725,
+        3705
+      ],
+      [
+        2734,
+        3690
+      ],
+      [
+        2740,
+        3670
+      ],
+      [
+        2746,
+        3650
+      ],
+      [
+        2748,
+        3635
+      ]
+    ],
+    "PLAZA-UNNAMED": [
+      [
+        2748,
+        3635
+      ],
+      [
+        2750,
+        3627
+      ],
+      [
+        2757,
+        3620
+      ],
+      [
+        2766,
+        3618
+      ],
+      [
+        2777,
+        3618
+      ]
+    ],
+    "S016": [
+      [
+        2777,
+        3618
+      ],
+      [
+        2800,
+        3620
+      ],
+      [
+        2825,
+        3621
+      ],
+      [
+        2850,
+        3627
+      ],
+      [
+        2880,
+        3635
+      ],
+      [
+        2910,
+        3644
+      ],
+      [
+        2935,
+        3648
+      ],
+      [
+        2945,
+        3649
+      ]
+    ],
+    "S017": [
+      [
+        2945,
+        3649
+      ],
+      [
+        2970,
+        3662
+      ],
+      [
+        2990,
+        3674
+      ],
+      [
+        3015,
+        3686
+      ],
+      [
+        3040,
+        3700
+      ],
+      [
+        3063,
+        3712
+      ],
+      [
+        3085,
+        3724
+      ],
+      [
+        3110,
+        3740
+      ],
+      [
+        3135,
+        3754
+      ],
+      [
+        3160,
+        3770
+      ],
+      [
+        3190,
+        3786
+      ],
+      [
+        3215,
+        3800
+      ],
+      [
+        3242,
+        3810
+      ]
+    ]
+  },
+  "legacy": {
+    "1915": {
+      "S008": [
+        [
+          -499.31780126523665,
+          -1632.0849020212927
+        ],
+        [
+          -438.30437741089344,
+          -1566.1052692485728
+        ],
+        [
+          -379.4193288072825,
+          -1500.8350948927634
+        ],
+        [
+          -318.4059049529393,
+          -1436.9838373707757
+        ],
+        [
+          -258.81139793241755,
+          -1373.1325798487885
+        ],
+        [
+          -197.08851566116311,
+          -1309.2813223268013
+        ],
+        [
+          -141.04130072519663,
+          -1251.1057321401015
+        ],
+        [
+          -119.75754821786757,
+          -1229.1125212158618
+        ]
+      ],
+      "PLAZA-UNNAMED": [
+        [
+          -119.75754821786757,
+          -1229.1125212158618
+        ],
+        [
+          -108.40621354729203,
+          -1232.6598133004165
+        ],
+        [
+          -91.37921154142848,
+          -1239.0449390526153
+        ],
+        [
+          -82.15625212158618,
+          -1230.5314380496836
+        ],
+        [
+          -66.54816694954462,
+          -1220.5990202129296
+        ],
+        [
+          -54.48737386205833,
+          -1218.470644962197
+        ]
+      ],
+      "S016": [
+        [
+          -54.48737386205833,
+          -1218.470644962197
+        ],
+        [
+          -14.757702515043698,
+          -1231.2408964665944
+        ],
+        [
+          17.87738466286092,
+          -1262.4570668106771
+        ],
+        [
+          56.18813917605307,
+          -1306.4434886591573
+        ],
+        [
+          98.75564419071122,
+          -1346.1731600061719
+        ],
+        [
+          131.39073136861583,
+          -1383.7744561024533
+        ],
+        [
+          169.70148588180848,
+          -1417.1190016972687
+        ],
+        [
+          200.20819780898032,
+          -1448.3351720413514
+        ]
+      ],
+      "S017": [
+        [
+          200.20819780898032,
+          -1448.3351720413514
+        ],
+        [
+          251.99866224348125,
+          -1507.929679061873
+        ],
+        [
+          296.6945425088722,
+          -1556.8823098287298
+        ],
+        [
+          322.944503934578,
+          -1607.9633158463196
+        ],
+        [
+          347.0660901095511,
+          -1653.3686545286218
+        ],
+        [
+          386.79576145656523,
+          -1724.314496219719
+        ],
+        [
+          428.65380805431266,
+          -1795.2603379108161
+        ],
+        [
+          475.4780635704368,
+          -1873.300763771023
+        ],
+        [
+          524.4306943372937,
+          -1954.1790232988733
+        ]
+      ]
+    },
+    "1920": {
+      "S008": [
+        [
+          -472.4832352816699,
+          -1632.3249607718462
+        ],
+        [
+          -458.7166105441119,
+          -1613.5403444692015
+        ],
+        [
+          -440.6469688282827,
+          -1590.4932158379718
+        ],
+        [
+          -416.5541132071415,
+          -1559.7637109960272
+        ],
+        [
+          -392.46125758600016,
+          -1529.0342061540825
+        ],
+        [
+          -368.3684019648589,
+          -1498.3047013121381
+        ],
+        [
+          -342.55282475584846,
+          -1468.4424799639082
+        ],
+        [
+          -320.18269072257635,
+          -1436.8456916282491
+        ],
+        [
+          -298.66760583058874,
+          -1415.5331299836525
+        ],
+        [
+          -269.40658544573563,
+          -1387.4054756228911
+        ],
+        [
+          -240.14556506077804,
+          -1359.2778212621688
+        ],
+        [
+          -210.88454467582048,
+          -1331.1501669014467
+        ],
+        [
+          -182.47857343256746,
+          -1313.3067392325825
+        ],
+        [
+          -154.94027463547906,
+          -1284.3118013781457
+        ],
+        [
+          -127.40197583849503,
+          -1255.3168635236698
+        ],
+        [
+          -111.05505571032374,
+          -1231.4024513978507
+        ]
+      ],
+      "PLAZA-UNNAMED": [
+        [
+          -111.05505571032374,
+          -1231.4024513978507
+        ],
+        [
+          -100.72882482674042,
+          -1219.457562858551
+        ],
+        [
+          -82.64908446707072,
+          -1213.5590237289866
+        ],
+        [
+          -65.42439324858105,
+          -1217.9447112905243
+        ],
+        [
+          -46.47445578139382,
+          -1227.48482972162
+        ]
+      ],
+      "S016": [
+        [
+          -46.47445578139382,
+          -1227.48482972162
+        ],
+        [
+          -8.572056185559685,
+          -1250.8522139579852
+        ],
+        [
+          33.635885049269696,
+          -1274.2442332415696
+        ],
+        [
+          71.5433339667606,
+          -1306.1859122296225
+        ],
+        [
+          116.34419389708106,
+          -1345.8838725676208
+        ],
+        [
+          160.28495536414457,
+          -1387.2917648458292
+        ],
+        [
+          199.91260120867628,
+          -1415.8135799517527
+        ],
+        [
+          216.27971862442172,
+          -1426.196346830179
+        ]
+      ],
+      "S017": [
+        [
+          216.27971862442172,
+          -1426.196346830179
+        ],
+        [
+          248.1664782976403,
+          -1470.1075494039158
+        ],
+        [
+          272.29972849477235,
+          -1507.972402567917
+        ],
+        [
+          305.04658663156357,
+          -1550.1736732006088
+        ],
+        [
+          336.0732478415252,
+          -1595.7948077145554
+        ],
+        [
+          365.37466280247355,
+          -1636.2615113597788
+        ],
+        [
+          392.95335617513274,
+          -1675.8609315120834
+        ],
+        [
+          422.2598204580536,
+          -1724.9019299081594
+        ],
+        [
+          453.28648166801526,
+          -1770.5230644221062
+        ],
+        [
+          482.59294595093604,
+          -1819.564062818182
+        ],
+        [
+          520.5130181734116,
+          -1872.9414786829093
+        ],
+        [
+          551.5396793831618,
+          -1918.5626131977306
+        ],
+        [
+          589.4521776228365,
+          -1959.0785869357615
+        ]
+      ]
+    }
+  },
+  "status": "Source comparison/discussion only; shared junctions exact by construction, distinct unnamed open plaza continuation not asserted as street name. Do not apply corrections or infer surveyed road widths.",
+  "routes": {
+    "S008": {
+      "name": "Панская",
+      "length1915M": 577.559,
+      "length1920M": 565.896,
+      "compare1915to1920": {
+        "medianM": 8.95,
+        "p90M": 16.7,
+        "maxM": 28.0
+      },
+      "compare1920to1915": {
+        "medianM": 8.92,
+        "p90M": 15.34,
+        "maxM": 20.72
+      },
+      "candidateClassification": "comparison route, not automatic correction",
+      "existingLengthM": 581.697,
+      "compare1920ToExisting": {
+        "medianM": 8.93,
+        "p90M": 18.01,
+        "maxM": 20.74
+      },
+      "compare1915ToExisting": {
+        "medianM": 0.8,
+        "p90M": 4.4,
+        "maxM": 5.69
+      },
+      "toModernOSM": {
+        "1915": {
+          "medianM": 16.14,
+          "p90M": 43.79,
+          "maxM": 54.31
+        },
+        "1920": {
+          "medianM": 13.13,
+          "p90M": 25.48,
+          "maxM": 30.09
+        }
+      },
+      "registry": [
+        {
+          "id": "TOP0245",
+          "historic": "Панская",
+          "modern": "улица Станко",
+          "districtHint": "Фрунзенский",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287980/",
+          "osmIds": [
+            "88106435"
+          ]
+        }
+      ],
+      "scene3mRibbonQA": {
+        "1915": {
+          "graphicBlocks": {
+            "Q019": {
+              "ribbonM2": 509.8591,
+              "centerCrossM": 168.777
+            },
+            "Q084": {
+              "ribbonM2": 2.2719,
+              "centerCrossM": 0.0
+            },
+            "Q108": {
+              "ribbonM2": 174.8203,
+              "centerCrossM": 58.069
+            }
+          },
+          "historicLandParcels": {},
+          "conditionalMasses": {},
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {
+            "S008": "MULTIPOINT ((-340.58770464685017 -1460.197348678357), (-434.6589133460635 -1562.0645138996047))"
+          }
+        },
+        "1920": {
+          "graphicBlocks": {
+            "Q019": {
+              "ribbonM2": 464.7676,
+              "centerCrossM": 153.746
+            },
+            "Q084": {
+              "ribbonM2": 560.5346,
+              "centerCrossM": 186.845
+            },
+            "Q108": {
+              "ribbonM2": 499.4989,
+              "centerCrossM": 166.242
+            }
+          },
+          "historicLandParcels": {},
+          "conditionalMasses": {
+            "houses:1091": 52.1012,
+            "houses:1092": 53.9328
+          },
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {
+            "S008": "MULTIPOINT ((-306.5769461796009 -1423.3680190674131), (-323.99243424879825 -1442.226779628533))"
+          }
+        }
+      }
+    },
+    "S016": {
+      "name": "Часовенная",
+      "length1915M": 362.707,
+      "length1920M": 345.098,
+      "compare1915to1920": {
+        "medianM": 12.14,
+        "p90M": 21.11,
+        "maxM": 28.48
+      },
+      "compare1920to1915": {
+        "medianM": 12.12,
+        "p90M": 21.03,
+        "maxM": 28.13
+      },
+      "candidateClassification": "comparison route, not automatic correction",
+      "existingLengthM": 360.404,
+      "compare1920ToExisting": {
+        "medianM": 13.12,
+        "p90M": 22.38,
+        "maxM": 28.03
+      },
+      "compare1915ToExisting": {
+        "medianM": 1.4,
+        "p90M": 5.6,
+        "maxM": 5.8
+      },
+      "toModernOSM": {
+        "1915": {
+          "medianM": 20.21,
+          "p90M": 27.62,
+          "maxM": 30.06
+        },
+        "1920": {
+          "medianM": 8.96,
+          "p90M": 14.04,
+          "maxM": 15.66
+        }
+      },
+      "registry": [
+        {
+          "id": "TOP0235",
+          "historic": "Часовенная",
+          "modern": "улица Смирнова",
+          "districtHint": "Ленинский / Фрунзенский",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287980/",
+          "osmIds": [
+            "99994900",
+            "105194891",
+            "105194936",
+            "129755577",
+            "252867616",
+            "479800116",
+            "479800117",
+            "479800118",
+            "611272085",
+            "901331609",
+            "901331610",
+            "1054134452",
+            "1054134453",
+            "1214553671",
+            "1223468053",
+            "1223468054",
+            "1223468055",
+            "1223468056",
+            "1554294414"
+          ]
+        }
+      ],
+      "scene3mRibbonQA": {
+        "1915": {
+          "graphicBlocks": {
+            "Q151": {
+              "ribbonM2": 49.1476,
+              "centerCrossM": 16.383
+            }
+          },
+          "historicLandParcels": {},
+          "conditionalMasses": {},
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {
+            "S013": "POINT (52.827660780446415 -1302.5851616123496)",
+            "S016": "MULTIPOINT ((127.52017546435064 -1379.3149025605826), (54.09975477442937 -1304.0457139758116), (195.78658900808122 -1443.8107351288036), (60.86885747478862 -1310.8121590713106), (-53.926331169218784 -1218.6509801134669), (138.0087513971433 -1389.5345846458013))"
+          }
+        },
+        "1920": {
+          "graphicBlocks": {
+            "Q151": {
+              "ribbonM2": 0.495,
+              "centerCrossM": 0.0
+            },
+            "Q165": {
+              "ribbonM2": 606.1303,
+              "centerCrossM": 215.737
+            }
+          },
+          "historicLandParcels": {},
+          "conditionalMasses": {
+            "houses:1810": 58.7819
+          },
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {
+            "S013": "POINT (61.08263799981492 -1297.3714917895907)",
+            "S016": "POINT (6.975736666422098 -1259.4689400898587)"
+          }
+        }
+      }
+    },
+    "S017": {
+      "name": "1-я Кладбищенская",
+      "length1915M": 629.406,
+      "length1920M": 679.711,
+      "compare1915to1920": {
+        "medianM": 30.45,
+        "p90M": 40.95,
+        "maxM": 46.04
+      },
+      "compare1920to1915": {
+        "medianM": 30.88,
+        "p90M": 42.9,
+        "maxM": 68.02
+      },
+      "candidateClassification": "comparison route, not automatic correction",
+      "existingLengthM": 629.114,
+      "compare1920ToExisting": {
+        "medianM": 30.24,
+        "p90M": 42.74,
+        "maxM": 67.86
+      },
+      "compare1915ToExisting": {
+        "medianM": 0.19,
+        "p90M": 0.76,
+        "maxM": 1.01
+      },
+      "toModernOSM": {
+        "1915": {
+          "medianM": 33.86,
+          "p90M": 45.91,
+          "maxM": 51.42
+        },
+        "1920": {
+          "medianM": 6.2,
+          "p90M": 9.27,
+          "maxM": 11.41
+        }
+      },
+      "registry": [
+        {
+          "id": "TOP0234",
+          "historic": "1-я Кладбищенская",
+          "modern": "улица Смирнова",
+          "districtHint": "Ленинский / Фрунзенский",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287980/",
+          "osmIds": [
+            "99994900",
+            "105194891",
+            "105194936",
+            "129755577",
+            "252867616",
+            "479800116",
+            "479800117",
+            "479800118",
+            "611272085",
+            "901331609",
+            "901331610",
+            "1054134452",
+            "1054134453",
+            "1214553671",
+            "1223468053",
+            "1223468054",
+            "1223468055",
+            "1223468056",
+            "1554294414"
+          ]
+        }
+      ],
+      "scene3mRibbonQA": {
+        "1915": {
+          "graphicBlocks": {},
+          "historicLandParcels": {},
+          "conditionalMasses": {},
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {
+            "S017": "MULTIPOINT ((455.31461039964495 -1839.69500848637), (348.04402105151433 -1655.1149597821277), (420.3328225086495 -1781.1569725791837), (296.8276279776561 -1557.1412869571743), (294.67486235783093 -1554.6702791871132), (345.22956025303125 -1649.9116571516433))"
+          }
+        },
+        "1920": {
+          "graphicBlocks": {
+            "Q209": {
+              "ribbonM2": 703.8331,
+              "centerCrossM": 235.403
+            },
+            "Q235": {
+              "ribbonM2": 150.0943,
+              "centerCrossM": 50.031
+            },
+            "Q244": {
+              "ribbonM2": 894.7597,
+              "centerCrossM": 298.254
+            }
+          },
+          "historicLandParcels": {},
+          "conditionalMasses": {
+            "houses:2360": 14.9083,
+            "houses:2361": 35.5922,
+            "houses:2362": 61.3242,
+            "houses:2363": 18.0302,
+            "houses:2630": 41.7209,
+            "houses:2737": 50.6061,
+            "houses:2740": 46.1816
+          },
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {}
+        }
+      }
+    },
+    "PLAZA-UNNAMED": {
+      "name": "Площадной проход, имя не установлено",
+      "length1915M": 76.549,
+      "length1920M": 76.988,
+      "compare1915to1920": {
+        "medianM": 8.66,
+        "p90M": 19.58,
+        "maxM": 21.09
+      },
+      "compare1920to1915": {
+        "medianM": 9.28,
+        "p90M": 17.44,
+        "maxM": 19.14
+      },
+      "candidateClassification": "unnamed research connector only",
+      "scene3mRibbonQA": {
+        "1915": {
+          "graphicBlocks": {},
+          "historicLandParcels": {},
+          "conditionalMasses": {},
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {}
+        },
+        "1920": {
+          "graphicBlocks": {
+            "Q151": {
+              "ribbonM2": 0.4562,
+              "centerCrossM": 0.0
+            }
+          },
+          "historicLandParcels": {},
+          "conditionalMasses": {},
+          "detailedModels": {},
+          "waterM2": 0.0,
+          "railM2": 0.0,
+          "primaryIntersections": {}
+        }
+      }
+    }
+  },
+  "junctions": {
+    "S008→PLAZA-UNNAMED": {
+      "1915": {
+        "point": [
+          -119.75754821786757,
+          -1229.1125212158618
+        ],
+        "exactEndpointGapM": 0.0
+      },
+      "1920": {
+        "point": [
+          -111.05505571032374,
+          -1231.4024513978507
+        ],
+        "exactEndpointGapM": 0.0
+      }
+    },
+    "PLAZA-UNNAMED→S016": {
+      "1915": {
+        "point": [
+          -54.48737386205833,
+          -1218.470644962197
+        ],
+        "exactEndpointGapM": 0.0
+      },
+      "1920": {
+        "point": [
+          -46.47445578139382,
+          -1227.48482972162
+        ],
+        "exactEndpointGapM": 0.0
+      }
+    },
+    "S016→S017": {
+      "1915": {
+        "point": [
+          200.20819780898032,
+          -1448.3351720413514
+        ],
+        "exactEndpointGapM": 0.0
+      },
+      "1920": {
+        "point": [
+          216.27971862442172,
+          -1426.196346830179
+        ],
+        "exactEndpointGapM": 0.0
+      }
+    }
+  },
+  "objects": {
+    "CT-94": {
+      "1915": {
+        "S008": {
+          "distanceM": 200.383,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 139.175,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 31.501,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 215.111,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 190.998,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 127.8,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 22.434,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 208.362,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "CT-95": {
+      "1915": {
+        "S008": {
+          "distanceM": 213.267,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 153.127,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 33.17,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 207.948,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 203.88,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 141.582,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 22.369,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 201.044,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "CT-96": {
+      "1915": {
+        "S008": {
+          "distanceM": 223.955,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 164.598,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 33.437,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 193.631,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 214.572,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 152.946,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 22.053,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 186.447,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "CT112": {
+      "1915": {
+        "S008": {
+          "distanceM": 388.824,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 336.21,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 41.427,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 45.785,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 379.678,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 323.997,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 16.611,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 19.237,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "CT113": {
+      "1915": {
+        "S008": {
+          "distanceM": 655.739,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 611.429,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 253.684,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 40.011,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 645.534,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 598.898,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 259.56,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 16.232,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "CT118-plan": {
+      "1915": {
+        "S008": {
+          "distanceM": 34.811,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 47.613,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 91.426,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 367.063,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 21.438,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 48.572,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 91.019,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 372.862,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "CT118-actual": {
+      "1915": {
+        "S008": {
+          "distanceM": 34.59,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 47.513,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 91.259,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 366.959,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "1920": {
+        "S008": {
+          "distanceM": 21.208,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "PLAZA-UNNAMED": {
+          "distanceM": 48.481,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S016": {
+          "distanceM": 90.909,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S017": {
+          "distanceM": 372.761,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    }
+  },
+  "CT118actual": {
+    "fullProjectionM2": 220.0197,
+    "groundProjectionM2": 211.5739,
+    "planAreaM2": 211.5739,
+    "groundIoU": 1.0,
+    "fullIoU": 0.96161,
+    "conditionalMasses": {},
+    "detailedOverlaps": {},
+    "graphicBlocks": {
+      "Q108": 220.0197
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "exactTIN": {
+      "min": 19.16866,
+      "max": 19.99831,
+      "span": 0.82964,
+      "candidateLevel": 20.09831,
+      "support": 0.92964,
+      "note": "modern DSM only"
+    },
+    "sourceGraphicFrontages": {
+      "raw1915": [
+        [
+          4139,
+          4865
+        ],
+        [
+          4137,
+          4875
+        ],
+        [
+          4153,
+          4888
+        ],
+        [
+          4165,
+          4900
+        ],
+        [
+          4177,
+          4910
+        ],
+        [
+          4190,
+          4903
+        ]
+      ],
+      "raw1920": [
+        [
+          2758,
+          3628
+        ],
+        [
+          2757,
+          3639
+        ],
+        [
+          2755,
+          3649
+        ],
+        [
+          2752,
+          3655
+        ],
+        [
+          2748,
+          3660
+        ],
+        [
+          2744,
+          3670
+        ],
+        [
+          2742,
+          3680
+        ]
+      ],
+      "1915": {
+        "distanceM": 3.457,
+        "centerCrossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "1920": {
+        "distanceM": 8.244,
+        "centerCrossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "note": "Enlarged raw source visually confirms actual proxy on graphic plot side in both maps. Manual source edge/1920 low resolution, distances not cadastral; 1915 near Kokuy hachures but footprint drawn north/east of hatched band. No independent reconstructed street width."
+    }
+  },
+  "sourceOnlyPlazaExactPrimaryConnector": {
+    "points": [
+      [
+        -121.22,
+        -1222.65
+      ],
+      [
+        -119.75754821786757,
+        -1229.1125212158618
+      ],
+      [
+        -108.40621354729203,
+        -1232.6598133004165
+      ],
+      [
+        -91.37921154142848,
+        -1239.0449390526153
+      ],
+      [
+        -82.15625212158618,
+        -1230.5314380496836
+      ],
+      [
+        -66.54816694954462,
+        -1220.5990202129296
+      ],
+      [
+        -54.48737386205833,
+        -1218.470644962197
+      ],
+      [
+        -54.34,
+        -1218.47
+      ]
+    ],
+    "lengthM": 83.615,
+    "sourceStatus": "unnamed open plaza connection seen 1915 and analogous approach on 1920; optional research corridor only, no street name or legal road centerline. Exact old primary endpoints retained. Neither S008 nor S016 changed.",
+    "source1915RawInterior": [
+      [
+        4233,
+        4907
+      ],
+      [
+        4228,
+        4923
+      ],
+      [
+        4219,
+        4947
+      ],
+      [
+        4231,
+        4960
+      ],
+      [
+        4245,
+        4982
+      ],
+      [
+        4248,
+        4999
+      ]
+    ],
+    "source1920RawComparison": [
+      [
+        2748,
+        3635
+      ],
+      [
+        2750,
+        3627
+      ],
+      [
+        2757,
+        3620
+      ],
+      [
+        2766,
+        3618
+      ],
+      [
+        2777,
+        3618
+      ]
+    ],
+    "QA": {
+      "graphicBlocks": {},
+      "historicLandParcels": {},
+      "conditionalMasses": {},
+      "detailedModels": {},
+      "waterM2": 0.0,
+      "railM2": 0.0,
+      "primaryIntersections": {
+        "S008": "POINT (-121.22 -1222.65)",
+        "S016": "POINT (-54.34 -1218.47)"
+      },
+      "pilotIntersections": {}
+    }
+  },
+  "collisionFree1920DiagnosticClips": {
+    "S008": [
+      {
+        "legacyPoints": [
+          [
+            -152.44797491266843,
+            -1281.687671394287
+          ],
+          [
+            -127.40197583849503,
+            -1255.3168635236698
+          ],
+          [
+            -111.05505571032374,
+            -1231.4024513978507
+          ]
+        ],
+        "lengthM": 68.161,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      },
+      {
+        "legacyPoints": [
+          [
+            -336.3766293591546,
+            -1459.718887231797
+          ],
+          [
+            -320.18269072257635,
+            -1436.8456916282491
+          ],
+          [
+            -304.6449214898184,
+            -1421.4541806834798
+          ]
+        ],
+        "lengthM": 52.053,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      },
+      {
+        "legacyPoints": [
+          [
+            -354.7815168200426,
+            -1482.5880443362923
+          ],
+          [
+            -342.55282475584846,
+            -1468.4424799639082
+          ],
+          [
+            -342.0290029781297,
+            -1467.7026057275013
+          ]
+        ],
+        "lengthM": 20.453,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      }
+    ],
+    "PLAZA-UNNAMED": [
+      {
+        "legacyPoints": [
+          [
+            -111.05505571032374,
+            -1231.4024513978507
+          ],
+          [
+            -100.72882482674042,
+            -1219.457562858551
+          ],
+          [
+            -82.64908446707072,
+            -1213.5590237289866
+          ],
+          [
+            -65.42439324858105,
+            -1217.9447112905243
+          ],
+          [
+            -47.4786301143035,
+            -1226.979290213745
+          ]
+        ],
+        "lengthM": 75.815,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      }
+    ],
+    "S016": [
+      {
+        "legacyPoints": [
+          [
+            -45.29287134561072,
+            -1228.2132938245018
+          ],
+          [
+            -8.572056185559685,
+            -1250.8522139579852
+          ],
+          [
+            33.635885049269696,
+            -1274.2442332415696
+          ],
+          [
+            41.6843899942292,
+            -1281.0260866404944
+          ]
+        ],
+        "lengthM": 106.326,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      }
+    ],
+    "S017": [
+      {
+        "legacyPoints": [
+          [
+            405.6381824995622,
+            -1697.087529897525
+          ],
+          [
+            420.04362852905524,
+            -1721.1933875269913
+          ]
+        ],
+        "lengthM": 29.296,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      },
+      {
+        "legacyPoints": [
+          [
+            361.9943138516658,
+            -1631.593082227872
+          ],
+          [
+            365.37466280247355,
+            -1636.2615113597788
+          ],
+          [
+            377.53977712812326,
+            -1653.729034816122
+          ]
+        ],
+        "lengthM": 28.219,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      },
+      {
+        "legacyPoints": [
+          [
+            216.27971862442172,
+            -1426.196346830179
+          ],
+          [
+            228.708846696879,
+            -1443.312477982978
+          ]
+        ],
+        "lengthM": 22.067,
+        "warning": "isolated diagnostic clearance fragment, may not connect to other segments; do not promote as continuous road"
+      }
+    ]
+  }
+}

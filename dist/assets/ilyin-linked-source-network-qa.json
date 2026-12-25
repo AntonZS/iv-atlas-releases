@@ -1,0 +1,1313 @@
+{
+  "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "F": 1.043231746605853,
+  "scope": "Independent direct source 1915 axes with named and unnamed local links; no main geometry change, no current OSM alignment and no historical street width inference. Some direct historical axes conflict with actual extant building projections due unresolved source registration; retain as research, not replacement.",
+  "routes": [
+    {
+      "id": "IL-X01",
+      "label1915": null,
+      "rawSmall": [
+        [
+          416.1935,
+          -297.09
+        ],
+        [
+          436.5607,
+          -281.1356
+        ],
+        [
+          456.9279,
+          -265.5208
+        ],
+        [
+          463.0381,
+          -256.3555
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3847.927,
+          2159.086
+        ],
+        [
+          3907.927,
+          2206.086
+        ],
+        [
+          3967.927,
+          2252.086
+        ],
+        [
+          3985.927,
+          2279.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2069.2881,
+          -1502.30559
+        ],
+        [
+          -2035.9434,
+          -1459.73814
+        ],
+        [
+          -2003.30847,
+          -1417.17069
+        ],
+        [
+          -1984.15299,
+          -1404.40037
+        ]
+      ],
+      "lengthM": 136.384,
+      "note": "White alley separating church graphic cell and southwest cell; direct source reading, CT130 conflict.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {
+        "W-G193": 7.279
+      },
+      "verifiedGraphicCrossM": {
+        "W-V203": 1.415
+      },
+      "verifiedGraphicRibbonM2": {
+        "W-V203": 5.144
+      },
+      "intersections": {
+        "IL-X02": [
+          [
+            -1984.15299,
+            -1404.40037
+          ]
+        ],
+        "WV-T04": [
+          [
+            -1984.15299,
+            -1404.40037
+          ]
+        ]
+      },
+      "actualGLBConflicts": {
+        "CT130": {
+          "full": {
+            "distanceM": 0.0,
+            "crossM": 8.683,
+            "ribbonM2": 26.0436
+          },
+          "ground": {
+            "distanceM": 0.0,
+            "crossM": 8.13,
+            "ribbonM2": 24.3864
+          }
+        }
+      }
+    },
+    {
+      "id": "IL-X02",
+      "label1915": null,
+      "rawSmall": [
+        [
+          463.0381,
+          -256.3555
+        ],
+        [
+          466.0932,
+          -249.5664
+        ],
+        [
+          477.2952,
+          -230.2176
+        ],
+        [
+          490.5339,
+          -203.0613
+        ],
+        [
+          501.7358,
+          -187.4464
+        ]
+      ],
+      "rawFull1915": [
+        [
+          3985.927,
+          2279.086
+        ],
+        [
+          3994.927,
+          2299.086
+        ],
+        [
+          4027.927,
+          2356.086
+        ],
+        [
+          4066.927,
+          2436.086
+        ],
+        [
+          4099.927,
+          2482.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1984.15299,
+          -1404.40037
+        ],
+        [
+          -1969.96378,
+          -1398.01521
+        ],
+        [
+          -1929.52478,
+          -1374.60303
+        ],
+        [
+          -1872.76812,
+          -1346.93415
+        ],
+        [
+          -1840.13298,
+          -1323.52218
+        ]
+      ],
+      "lengthM": 172.752,
+      "note": "Distinct white corridor between wedge cells, CT143 conflict; ends in local open road junction before second Ilyinskaya.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {},
+      "intersections": {
+        "IL-X01": [
+          [
+            -1984.15299,
+            -1404.40037
+          ]
+        ],
+        "WV-T04": [
+          [
+            -1984.15299,
+            -1404.40037
+          ]
+        ]
+      },
+      "actualGLBConflicts": {
+        "CT143": {
+          "full": {
+            "distanceM": 0.0,
+            "crossM": 10.407,
+            "ribbonM2": 31.2225
+          },
+          "ground": {
+            "distanceM": 0.0,
+            "crossM": 9.972,
+            "ribbonM2": 29.9155
+          }
+        }
+      }
+    },
+    {
+      "id": "IL-X03",
+      "label1915": "Церковная",
+      "rawSmall": [
+        [
+          488.1577,
+          -265.5208
+        ],
+        [
+          498.6808,
+          -252.961
+        ],
+        [
+          518.0296,
+          -220.3734
+        ],
+        [
+          538.7363,
+          -186.7675
+        ],
+        [
+          550.2777,
+          -176.5839
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4059.927,
+          2252.086
+        ],
+        [
+          4090.927,
+          2289.086
+        ],
+        [
+          4147.927,
+          2385.086
+        ],
+        [
+          4208.927,
+          2484.086
+        ],
+        [
+          4242.927,
+          2514.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2003.30847,
+          -1351.90041
+        ],
+        [
+          -1977.05849,
+          -1329.90713
+        ],
+        [
+          -1908.95041,
+          -1289.46814
+        ],
+        [
+          -1838.71407,
+          -1246.19113
+        ],
+        [
+          -1817.43035,
+          -1222.06961
+        ]
+      ],
+      "lengthM": 237.984,
+      "note": "Printed name; not all modern Lermontova alignment.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {},
+      "intersections": {
+        "IL-X06": [
+          [
+            -1817.43035,
+            -1222.06961
+          ]
+        ],
+        "WV-T01": [
+          [
+            -1817.43035,
+            -1222.06961
+          ]
+        ],
+        "WV-T04": [
+          [
+            -2003.30847,
+            -1351.90041
+          ]
+        ]
+      },
+      "actualGLBConflicts": {}
+    },
+    {
+      "id": "IL-X04",
+      "label1915": null,
+      "rawSmall": [
+        [
+          506.1734,
+          -420.0015
+        ],
+        [
+          528.2379,
+          -401.671
+        ],
+        [
+          553.0181,
+          -381.3038
+        ],
+        [
+          576.1009,
+          -360.2577
+        ],
+        [
+          609.6821,
+          -315.4205
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4113.0,
+          1797.0
+        ],
+        [
+          4178.0,
+          1851.0
+        ],
+        [
+          4251.0,
+          1911.0
+        ],
+        [
+          4319.0,
+          1973.0
+        ],
+        [
+          4417.927,
+          2105.086
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2326.17314,
+          -1314.24759
+        ],
+        [
+          -2287.86239,
+          -1268.13279
+        ],
+        [
+          -2245.29494,
+          -1216.34217
+        ],
+        [
+          -2201.30859,
+          -1168.09912
+        ],
+        [
+          -2107.59884,
+          -1097.91441
+        ]
+      ],
+      "lengthM": 322.73,
+      "note": "Diagonal corridor toward Vorobyevo, printed name unknown; direct CT134 conflict.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {},
+      "intersections": {
+        "IL-X08": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ],
+        "WV-T01": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ],
+        "WV-T04": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ]
+      },
+      "actualGLBConflicts": {
+        "CT134": {
+          "full": {
+            "distanceM": 0.0,
+            "crossM": 21.776,
+            "ribbonM2": 64.8158
+          },
+          "ground": {
+            "distanceM": 0.0,
+            "crossM": 21.458,
+            "ribbonM2": 63.4825
+          }
+        }
+      }
+    },
+    {
+      "id": "IL-X05",
+      "label1915": "1-я Ильинская",
+      "rawSmall": [
+        [
+          560.4613,
+          -200.3456
+        ],
+        [
+          606.2876,
+          -179.767
+        ],
+        [
+          645.3248,
+          -161.776
+        ],
+        [
+          683.6831,
+          -152.9502
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4272.927,
+          2444.086
+        ],
+        [
+          4407.927,
+          2504.709
+        ],
+        [
+          4522.927,
+          2557.709
+        ],
+        [
+          4635.927,
+          2583.709
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1867.0923,
+          -1200.78588
+        ],
+        [
+          -1824.08303,
+          -1105.00892
+        ],
+        [
+          -1786.48184,
+          -1023.42117
+        ],
+        [
+          -1768.03592,
+          -943.25232
+        ]
+      ],
+      "lengthM": 289.069,
+      "note": "Named source segment only, modern Griboedova candidate no fit.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {},
+      "intersections": {
+        "IL-X07": [
+          [
+            -1768.03592,
+            -943.25232
+          ]
+        ],
+        "WV-T01": [
+          [
+            -1867.0923,
+            -1200.78588
+          ]
+        ]
+      },
+      "actualGLBConflicts": {}
+    },
+    {
+      "id": "IL-X06",
+      "label1915": "2-я Ильинская",
+      "rawSmall": [
+        [
+          550.2777,
+          -176.5839
+        ],
+        [
+          584.2231,
+          -160.4181
+        ],
+        [
+          626.6548,
+          -141.0693
+        ],
+        [
+          668.0682,
+          -125.115
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4242.927,
+          2514.086
+        ],
+        [
+          4342.927,
+          2561.709
+        ],
+        [
+          4467.927,
+          2618.709
+        ],
+        [
+          4589.927,
+          2665.709
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1817.43035,
+          -1222.06961
+        ],
+        [
+          -1783.64383,
+          -1151.12372
+        ],
+        [
+          -1743.20484,
+          -1062.44147
+        ],
+        [
+          -1709.86035,
+          -975.88746
+        ]
+      ],
+      "lengthM": 280.423,
+      "note": "Named source segment only, Ivanovskaya later merger not applied.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {},
+      "intersections": {
+        "IL-X03": [
+          [
+            -1817.43035,
+            -1222.06961
+          ]
+        ],
+        "IL-X07": [
+          [
+            -1709.86035,
+            -975.88746
+          ]
+        ],
+        "WV-T01": [
+          [
+            -1817.43035,
+            -1222.06961
+          ]
+        ]
+      },
+      "actualGLBConflicts": {}
+    },
+    {
+      "id": "IL-X07",
+      "label1915": "Петропавловская",
+      "rawSmall": [
+        [
+          729.8488,
+          -225.2538
+        ],
+        [
+          721.3624,
+          -213.3729
+        ],
+        [
+          717.289,
+          -205.905
+        ],
+        [
+          706.7659,
+          -187.235
+        ],
+        [
+          683.6831,
+          -152.9502
+        ],
+        [
+          668.0682,
+          -125.115
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4771.927,
+          2370.709
+        ],
+        [
+          4746.927,
+          2405.709
+        ],
+        [
+          4734.927,
+          2427.709
+        ],
+        [
+          4703.927,
+          2482.709
+        ],
+        [
+          4635.927,
+          2583.709
+        ],
+        [
+          4589.927,
+          2665.709
+        ]
+      ],
+      "legacy1915": [
+        [
+          -1919.15044,
+          -846.76601
+        ],
+        [
+          -1894.31936,
+          -864.50258
+        ],
+        [
+          -1878.71145,
+          -873.01599
+        ],
+        [
+          -1839.69115,
+          -895.00927
+        ],
+        [
+          -1768.03592,
+          -943.25232
+        ],
+        [
+          -1709.86035,
+          -975.88746
+        ]
+      ],
+      "lengthM": 256.814,
+      "note": "Printed diagonal, no assumed continuation across two modern aliases.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {},
+      "intersections": {
+        "IL-X05": [
+          [
+            -1768.03592,
+            -943.25232
+          ]
+        ],
+        "IL-X06": [
+          [
+            -1709.86035,
+            -975.88746
+          ]
+        ],
+        "IL-X08": [
+          [
+            -1878.71145,
+            -873.01599
+          ]
+        ]
+      },
+      "actualGLBConflicts": {}
+    },
+    {
+      "id": "IL-X08",
+      "label1915": "Боголюбовская",
+      "rawSmall": [
+        [
+          609.6821,
+          -315.4205
+        ],
+        [
+          629.3705,
+          -306.0438
+        ],
+        [
+          639.8935,
+          -292.8051
+        ],
+        [
+          652.1139,
+          -279.227
+        ],
+        [
+          666.0315,
+          -262.5937
+        ],
+        [
+          686.7382,
+          -241.2081
+        ],
+        [
+          707.4448,
+          -216.428
+        ],
+        [
+          711.8577,
+          -210.6573
+        ],
+        [
+          717.289,
+          -205.905
+        ]
+      ],
+      "rawFull1915": [
+        [
+          4417.927,
+          2105.086
+        ],
+        [
+          4475.927,
+          2132.709
+        ],
+        [
+          4506.927,
+          2171.709
+        ],
+        [
+          4542.927,
+          2211.709
+        ],
+        [
+          4583.927,
+          2260.709
+        ],
+        [
+          4644.927,
+          2323.709
+        ],
+        [
+          4705.927,
+          2396.709
+        ],
+        [
+          4718.927,
+          2413.709
+        ],
+        [
+          4734.927,
+          2427.709
+        ]
+      ],
+      "legacy1915": [
+        [
+          -2107.59884,
+          -1097.91441
+        ],
+        [
+          -2088.00154,
+          -1056.76565
+        ],
+        [
+          -2060.33266,
+          -1034.77258
+        ],
+        [
+          -2031.95443,
+          -1009.23195
+        ],
+        [
+          -1997.19083,
+          -980.14416
+        ],
+        [
+          -1952.49493,
+          -936.86716
+        ],
+        [
+          -1900.70452,
+          -893.59037
+        ],
+        [
+          -1888.64376,
+          -884.36741
+        ],
+        [
+          -1878.71145,
+          -873.01599
+        ]
+      ],
+      "lengthM": 338.426,
+      "note": "Printed name without ordinal; do not assign 1/2/3 modern aliases.",
+      "candidateCrossM": {},
+      "candidateRibbonM2": {},
+      "verifiedGraphicCrossM": {},
+      "verifiedGraphicRibbonM2": {
+        "W-V198": 0.005
+      },
+      "intersections": {
+        "IL-X04": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ],
+        "IL-X07": [
+          [
+            -1878.71145,
+            -873.01599
+          ]
+        ],
+        "WV-T01": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ],
+        "WV-T04": [
+          [
+            -2107.59884,
+            -1097.91441
+          ]
+        ]
+      },
+      "actualGLBConflicts": {}
+    }
+  ],
+  "source1920": "https://etomesto.com/karta11782/",
+  "source1920RawCrop": [
+    1671,
+    3810,
+    2039,
+    4291
+  ],
+  "source1920Comparison": [
+    {
+      "id": "IL20-A",
+      "rawFull1920": [
+        [
+          1725.0,
+          4200.0
+        ],
+        [
+          1733.5,
+          4150.5
+        ],
+        [
+          1747.0,
+          4113.5
+        ],
+        [
+          1776.0,
+          4060.0
+        ]
+      ],
+      "legacy1920": [
+        [
+          -2359.35487,
+          -1310.28298
+        ],
+        [
+          -2302.13686,
+          -1233.01326
+        ],
+        [
+          -2247.05648,
+          -1181.45411
+        ],
+        [
+          -2151.08229,
+          -1115.12397
+        ]
+      ],
+      "lengthM": 300.722,
+      "note": "Left approach, visually defined printed road; topology only",
+      "nearest1915ComparativeDistancesM": {
+        "IL-X04": 12.824,
+        "WV-T04": 48.785,
+        "IL-X08": 48.787
+      },
+      "actualGLBConflicts": {},
+      "sourceIntersections1920": {
+        "IL20-B": [
+          [
+            -2151.08229,
+            -1115.12397
+          ]
+        ],
+        "IL20-C": [
+          [
+            -2151.08229,
+            -1115.12397
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IL20-B",
+      "rawFull1920": [
+        [
+          1776.0,
+          4060.0
+        ],
+        [
+          1791.0,
+          4027.5
+        ],
+        [
+          1815.5,
+          3973.0
+        ],
+        [
+          1845.0,
+          3918.5
+        ],
+        [
+          1862.5,
+          3907.5
+        ]
+      ],
+      "legacy1920": [
+        [
+          -2151.08229,
+          -1115.12397
+        ],
+        [
+          -2097.28826,
+          -1072.56043
+        ],
+        [
+          -2008.20622,
+          -1000.61759
+        ],
+        [
+          -1910.51056,
+          -933.01116
+        ],
+        [
+          -1870.90185,
+          -929.37937
+        ]
+      ],
+      "lengthM": 356.455,
+      "note": "Diagonal continuation toward upper grid, no identified name",
+      "nearest1915ComparativeDistancesM": {
+        "IL-X08": 0.0,
+        "IL-X04": 12.824,
+        "WV-T01": 14.068
+      },
+      "actualGLBConflicts": {},
+      "sourceIntersections1920": {
+        "IL20-A": [
+          [
+            -2151.08229,
+            -1115.12397
+          ]
+        ],
+        "IL20-C": [
+          [
+            -2151.08229,
+            -1115.12397
+          ]
+        ],
+        "IL20-D": [
+          [
+            -1870.90185,
+            -929.37937
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IL20-C",
+      "rawFull1920": [
+        [
+          1776.0,
+          4060.0
+        ],
+        [
+          1810.5,
+          4085.5
+        ],
+        [
+          1845.0,
+          4108.0
+        ],
+        [
+          1896.0,
+          4135.5
+        ],
+        [
+          1937.5,
+          4164.0
+        ],
+        [
+          1967.5,
+          4191.0
+        ]
+      ],
+      "legacy1920": [
+        [
+          -2151.08229,
+          -1115.12397
+        ],
+        [
+          -2113.5809,
+          -1188.64852
+        ],
+        [
+          -2073.49922,
+          -1257.04326
+        ],
+        [
+          -2009.29313,
+          -1348.29785
+        ],
+        [
+          -1962.31299,
+          -1433.02318
+        ],
+        [
+          -1933.854,
+          -1505.20984
+        ]
+      ],
+      "lengthM": 467.224,
+      "note": "Diagonal along church front graphic, direct CT137 corridor",
+      "nearest1915ComparativeDistancesM": {
+        "IL-X02": 0.0,
+        "IL-X04": 0.0,
+        "WV-T04": 0.0
+      },
+      "actualGLBConflicts": {
+        "CT137": {
+          "full": {
+            "distanceM": 0.0,
+            "crossM": 33.214,
+            "ribbonM2": 102.1255
+          },
+          "ground": {
+            "distanceM": 0.0,
+            "crossM": 33.026,
+            "ribbonM2": 101.5594
+          }
+        }
+      },
+      "sourceIntersections1920": {
+        "IL20-A": [
+          [
+            -2151.08229,
+            -1115.12397
+          ]
+        ],
+        "IL20-B": [
+          [
+            -2151.08229,
+            -1115.12397
+          ]
+        ],
+        "IL20-F": [
+          [
+            -2009.29313,
+            -1348.29785
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IL20-D",
+      "rawFull1920": [
+        [
+          1829.5,
+          3905.0
+        ],
+        [
+          1862.5,
+          3907.5
+        ],
+        [
+          1921.0,
+          3912.0
+        ],
+        [
+          1960.0,
+          3916.5
+        ]
+      ],
+      "legacy1920": [
+        [
+          -1925.60142,
+          -896.48419
+        ],
+        [
+          -1870.90185,
+          -929.37937
+        ],
+        [
+          -1773.99308,
+          -987.81015
+        ],
+        [
+          -1710.67738,
+          -1029.3289
+        ]
+      ],
+      "lengthM": 263.63,
+      "note": "Transverse white corridor in upper grid",
+      "nearest1915ComparativeDistancesM": {
+        "IL-X05": 0.0,
+        "IL-X06": 0.0,
+        "IL-X08": 0.0
+      },
+      "actualGLBConflicts": {},
+      "sourceIntersections1920": {
+        "IL20-B": [
+          [
+            -1870.90185,
+            -929.37937
+          ]
+        ],
+        "IL20-E": [
+          [
+            -1773.99308,
+            -987.81015
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IL20-E",
+      "rawFull1920": [
+        [
+          1921.0,
+          3912.0
+        ],
+        [
+          1926.0,
+          3965.5
+        ],
+        [
+          1931.0,
+          4030.0
+        ],
+        [
+          1930.0,
+          4036.5
+        ]
+      ],
+      "legacy1920": [
+        [
+          -1773.99308,
+          -987.81015
+        ],
+        [
+          -1811.39474,
+          -1083.62793
+        ],
+        [
+          -1858.25749,
+          -1198.25495
+        ],
+        [
+          -1865.57085,
+          -1208.50223
+        ]
+      ],
+      "lengthM": 249.629,
+      "note": "Long parallel unlabeled grid axis",
+      "nearest1915ComparativeDistancesM": {
+        "IL-X05": 0.0,
+        "WV-T01": 0.0,
+        "IL-X07": 43.581
+      },
+      "actualGLBConflicts": {},
+      "sourceIntersections1920": {
+        "IL20-D": [
+          [
+            -1773.99308,
+            -987.81015
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IL20-F",
+      "rawFull1920": [
+        [
+          1896.0,
+          4135.5
+        ],
+        [
+          1917.5,
+          4103.0
+        ],
+        [
+          1938.5,
+          4069.5
+        ],
+        [
+          1961.0,
+          4032.0
+        ]
+      ],
+      "legacy1920": [
+        [
+          -2009.29313,
+          -1348.29785
+        ],
+        [
+          -1944.30142,
+          -1311.37166
+        ],
+        [
+          -1879.31096,
+          -1272.30189
+        ],
+        [
+          -1808.29604,
+          -1227.69332
+        ]
+      ],
+      "lengthM": 244.578,
+      "note": "Oblique white corridor east of main triangle",
+      "nearest1915ComparativeDistancesM": {
+        "IL-X03": 0.0,
+        "WV-T04": 0.0,
+        "IL-X06": 10.037
+      },
+      "actualGLBConflicts": {},
+      "sourceIntersections1920": {
+        "IL20-C": [
+          [
+            -2009.29313,
+            -1348.29785
+          ]
+        ]
+      }
+    }
+  ],
+  "comparisonWarning": "1920 geographically projected using existing global tie only (LOO≈9.08m); no modern/1915 local fit. Independent unlabeled source graph topology only. Named 1915 lines and 1920 graphic routes must not be merged or treated equal without independent source controls.",
+  "length1915M": 2034.582,
+  "length1920M": 1882.238,
+  "analogousCorridorComparisons": [
+    {
+      "1915": "IL-X04",
+      "1920Candidate": "IL20-A",
+      "1915to1920MedianM": 27.585,
+      "1915to1920P90M": 34.035,
+      "1920to1915MedianM": 28.257,
+      "1920to1915P90M": 33.733,
+      "warning": "rough analogous corridor extent; not confirmed same named segment, no warp"
+    },
+    {
+      "1915": "IL-X08",
+      "1920Candidate": "IL20-B",
+      "1915to1920MedianM": 11.749,
+      "1915to1920P90M": 38.73,
+      "1920to1915MedianM": 12.826,
+      "1920to1915P90M": 36.428,
+      "warning": "rough analogous corridor extent; not confirmed same named segment, no warp"
+    },
+    {
+      "1915": "WV-T04",
+      "1920Candidate": "IL20-C",
+      "1915to1920MedianM": 24.616,
+      "1915to1920P90M": 44.943,
+      "1920to1915MedianM": 31.565,
+      "1920to1915P90M": 65.416,
+      "warning": "rough analogous corridor extent; not confirmed same named segment, no warp"
+    },
+    {
+      "1915": "IL-X07",
+      "1920Candidate": "IL20-D",
+      "1915to1920MedianM": 45.908,
+      "1915to1920P90M": 47.307,
+      "1920to1915MedianM": 45.916,
+      "1920to1915P90M": 47.435,
+      "warning": "rough analogous corridor extent; not confirmed same named segment, no warp"
+    },
+    {
+      "1915": "IL-X05",
+      "1920Candidate": "IL20-E",
+      "1915to1920MedianM": 4.292,
+      "1915to1920P90M": 18.315,
+      "1920to1915MedianM": 3.67,
+      "1920to1915P90M": 6.708,
+      "warning": "rough analogous corridor extent; not confirmed same named segment, no warp"
+    },
+    {
+      "1915": "WV-T01",
+      "1920Candidate": "IL20-F",
+      "1915to1920MedianM": 145.525,
+      "1915to1920P90M": 251.454,
+      "1920to1915MedianM": 101.861,
+      "1920to1915P90M": 182.023,
+      "warning": "rough analogous corridor extent; not confirmed same named segment, no warp"
+    }
+  ]
+}

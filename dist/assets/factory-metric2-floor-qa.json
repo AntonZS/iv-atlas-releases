@@ -1,0 +1,97 @@
+{
+  "174": {
+    "sourcePlanM2": 340.0,
+    "physicalStructuralFloorM2": 340.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 1155,
+    "bboxMetric": [
+      [
+        -17.0,
+        0.0,
+        -5.0
+      ],
+      [
+        17.0,
+        7.5,
+        5.142499923706055
+      ]
+    ]
+  },
+  "179": {
+    "sourcePlanM2": 1364.0,
+    "physicalStructuralFloorM2": 1364.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 2886,
+    "bboxMetric": [
+      [
+        -11.0,
+        0.0,
+        0.0
+      ],
+      [
+        22.142499923706055,
+        17.610000610351562,
+        52.0
+      ]
+    ]
+  },
+  "180": {
+    "sourcePlanM2": 1442.0,
+    "physicalStructuralFloorM2": 1442.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 1573,
+    "bboxMetric": [
+      [
+        -51.5,
+        0.0,
+        -7.0
+      ],
+      [
+        51.5,
+        9.180000305175781,
+        7.142499923706055
+      ]
+    ]
+  },
+  "181": {
+    "sourcePlanM2": 429.0,
+    "physicalStructuralFloorM2": 429.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 1446,
+    "bboxMetric": [
+      [
+        -16.5,
+        0.0,
+        -6.5
+      ],
+      [
+        16.5,
+        11.930000305175781,
+        6.650000095367432
+      ]
+    ]
+  },
+  "183": {
+    "sourcePlanM2": 1120.0,
+    "physicalStructuralFloorM2": 1120.0,
+    "symmetricDifferenceM2": 0.0,
+    "allFinite": true,
+    "triangles": 871,
+    "bboxMetric": [
+      [
+        0.0,
+        0.0,
+        -0.17999999225139618
+      ],
+      [
+        38.36000061035156,
+        12.859999656677246,
+        30.0
+      ]
+    ]
+  }
+}

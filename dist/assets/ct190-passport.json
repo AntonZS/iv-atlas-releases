@@ -1,0 +1,203 @@
+{
+  "id": "CT-190",
+  "name": "Дом М. М. Китаевой — школа",
+  "date": "1890; с 1905 церковно-приходская школа",
+  "address": "ул. Станко 5",
+  "oldStreet": "Панская",
+  "status": "research-only; 1988 graphic and facade proxy, no world placement",
+  "sourceRecord": {
+    "id": "RH-003",
+    "address": "ул. Станко, 5",
+    "name": "Дом М.М. Китаевой",
+    "reportedYear": 1896,
+    "verifiedHistoricalYear": 1890,
+    "historicalStreet": "Панская",
+    "historicUse1915": "с1905 церковно-приходская школа Крестовоздвиженской церкви",
+    "floors": 1,
+    "material": "деревянный, горизонтальные венцы; каменный/оштукатуренный цоколь по фотографии",
+    "status": "verified_historic_candidate_current_photo_needed",
+    "currentCondition": "Сохранность подтверждена до мая 1988 фотографией и планом; до текущего времени OSM отображает здание и отдельный heritage-узел, жилищный реестр не аварийный; свежий датированный фасад не найден. Не утверждать обследование 2026.",
+    "geo": {
+      "osmWay": 491594221,
+      "osmNode": 6468513126,
+      "lonLat": [
+        40.9795752,
+        56.992686
+      ],
+      "note": "отдельный сосед CT118 (Станко3); был контрольной опорой CT118, но сам не моделировался"
+    },
+    "architecture": "Фото май1988: 7 прямоугольных окон лицевого фасада, группы3+2+2 разделены вертикальными лопатками, деревянные наличники и ступенчатые навершия; покатая вальмовая кровля. Боковой фасад справа минимум одно окно. 1988 шиферную кровлю/окраску не переносить на1915.",
+    "sourcePlan": {
+      "page": 7,
+      "imageSize": [
+        2550,
+        1744
+      ],
+      "dpi": 150,
+      "tracePx": [
+        [
+          2143,
+          681.83
+        ],
+        [
+          2188,
+          691.17
+        ],
+        [
+          2175.33,
+          736.67
+        ],
+        [
+          2152.5,
+          731.67
+        ],
+        [
+          2158.5,
+          711.67
+        ],
+        [
+          2135,
+          707.5
+        ]
+      ],
+      "scalePx": [
+        [
+          1315,
+          904
+        ],
+        [
+          1615,
+          904
+        ]
+      ],
+      "scaleM": 100,
+      "localMetreTrace": [
+        [
+          0,
+          0
+        ],
+        [
+          15.319,
+          0
+        ],
+        [
+          14.265,
+          15.708
+        ],
+        [
+          6.474,
+          15.622
+        ],
+        [
+          7.079,
+          8.688
+        ],
+        [
+          -0.874,
+          8.919
+        ]
+      ],
+      "diagnosticAreaM2": 189.09,
+      "localConvention": "u вдоль уличного лицевого края, v в глубину; графика не обмер1890 и историческая фаза каждой части не установлена"
+    },
+    "sources": [
+      {
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+        "claim": "паспорт1988, имя владельца, год1890, школа с1905"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+        "claim": "масштабный генплан1988, графический L-контур здания"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=66",
+        "claim": "датированное фото фасада и бокового фрагмента"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=67",
+        "claim": "подписанный оборот: ул.Станко д5, май1988"
+      },
+      {
+        "url": "https://culture37.ru/object/panskaya-ulicza/",
+        "claim": "адрес входит в достопримечательное место"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/491594221",
+        "claim": "текущий картографический контур отдельно от CT118"
+      },
+      {
+        "url": "https://dom.mingkh.ru/ivanovskaya-oblast/ivanovo/stanko-ulica",
+        "claim": "агрегатор жилфонда, 1896 не принимается вместо паспорта"
+      }
+    ],
+    "next": "найти свежий фасад, сверить 1988 L-контур с OSM и по возможности архивным планом до1917; самостоятельная модель только с паспортом"
+  },
+  "geometry": {
+    "mainStructuralFootprintM": [
+      [
+        0,
+        0
+      ],
+      [
+        15.319,
+        0
+      ],
+      [
+        14.736,
+        8.688
+      ],
+      [
+        -0.874,
+        8.919
+      ]
+    ],
+    "localOriginShiftM": [
+      7.66,
+      4.4
+    ],
+    "coordinateConvention": "GLB x along facade, y up, z inward sign as Blender export, origin shifted from local polygon; metric metres, no additional scale correction",
+    "originalFullGraphicAreaM2": 189.09,
+    "walls": "documented timber one storey and plinth, relative material",
+    "eaveM": 3.72,
+    "ridgeM": 5.55,
+    "heightConfidence": "illustrative only; no historical elevation measurement",
+    "footprintConfidence": "1988 graphic relative dimensions; front body only, exact historical seam not proven",
+    "roof": "hipped form shown 1988; slope, height, covering unknown in 1915",
+    "colour": "neutral gray, not historical",
+    "rearWing": "unmodeled because 1988 graphic shows L extension but age/1915 form not established",
+    "unknownFacade": "rear and left windows omitted, right visible only first window",
+    "qa": {
+      "glbBytes": 231968,
+      "nodes": 202,
+      "meshes": 202,
+      "vertices": 4842,
+      "triangles": 2420,
+      "localGltfBBox": [
+        [
+          -8.796536445617676,
+          0,
+          -4.664170742034912
+        ],
+        [
+          7.922021865844727,
+          5.550000190734863,
+          4.591000080108643
+        ]
+      ],
+      "structuralAreaM2": 136.05758400000002,
+      "neutralColour": true,
+      "rearWingOmitted": true,
+      "windowAssemblyRevision": "All window ensemble panels shifted 0.024m inward; 14 front vertical casings cross actual timber wall plane z=4.4 by ~0.001m. Main body geometry, window proportions, counts, outline and height unchanged.",
+      "frontCasingContactCount": 14,
+      "frontCasingMinimumGltfZ": [
+        4.39900016784668,
+        4.39900016784668
+      ]
+    }
+  },
+  "assets": {
+    "glb": "ct190.glb",
+    "preview": "ct190-preview.jpg",
+    "generator": "build.py"
+  }
+}

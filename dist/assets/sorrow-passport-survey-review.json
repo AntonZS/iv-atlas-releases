@@ -1,0 +1,205 @@
+{
+  "id": "T12",
+  "modelId": "CT-50",
+  "title": "Скорбященская церковь, архивный паспорт №3700001400",
+  "status": "SOURCE-ONLY / HOLD metric geometry and placement",
+  "card": "https://web.archive.org/web/20240320222346id_/http://nasledie-archive.ru/objs/3700001400.html",
+  "knownPdfMirror": "https://upload.wikimedia.org/wikivoyage/ru/c/ce/Passport_3700001400.pdf",
+  "pdfMirrorCurrentAccess": "download timed out; scanned archive card recovered independently as delivery copy of same document, not independent evidence",
+  "passportDate": "1974-08-25",
+  "registryDate": "1974-12-26",
+  "barcode": "D000026950",
+  "archiveCitation": "ГАИО, Ф.205, оп.1, ед. хр.269, л.95 (стр.2–3 паспорта)",
+  "attachmentsDeclared": {
+    "generalPhotos": 2,
+    "detailPhotos": 2,
+    "generalPlan": 1,
+    "measuredPlanFacadeSection": "no quantities on cover",
+    "measuredSurveyDocumentation": "marked present in registry card"
+  },
+  "recovered": {
+    "count": 10,
+    "generalPlan": false,
+    "measuredPlan": false,
+    "measuredElevation": false,
+    "measuredSection": false,
+    "photographs": 4,
+    "duplicatePhotoInCard": true
+  },
+  "conclusion": "Указанный генплан и отмеченные в карточке обмеры не входят в доступную электронную выкладку. Их существование как чертежей, сохранность, состав и масштаб сейчас не установлены. Не переносить размеры с современного храма или фотографий без масштаба; прежняя оценочная модель CT-50 и HOLD посадки остаются без изменений. Цитируемый архивный лист служит историческим источником, не является автоматически обмером.",
+  "phase": "Снимки 1974 подтверждают дошедший до предсноса кирпичный корпус, но не утраченное к тому времени завершение; для 1915–17 нужен отдельный ранний снимок. Датировка колокольни 1901 из внешних исторических источников, а не из текста паспорта.",
+  "otherLinks": [
+    {
+      "url": "https://sobory.ru/photo/376274",
+      "description": "Дореволюционный вид, верхние завершения"
+    },
+    {
+      "url": "https://sobory.ru/article/?object=51033",
+      "description": "Историческая справка 1879 / 1901 / 1976 / новый храм 1997–99"
+    },
+    {
+      "url": "https://pastvu.com/p/986064",
+      "description": "Дубликат общего фото паспорта"
+    },
+    {
+      "url": "https://pastvu.com/p/986065",
+      "description": "Дубликат общего фото паспорта"
+    },
+    {
+      "url": "sorrow-placement-review.html",
+      "description": "Диагностика положения CT-50"
+    },
+    {
+      "url": "sorrow07-passport.json",
+      "description": "Существующий паспорт CT-50 (дату 26.08 следует исправить на 25.08; словосочетание обмерно-фотографический не означает наличие чертежа в доступном файле)"
+    }
+  ],
+  "catalogueAttempt": {
+    "officialInventory": "https://ivarh.ru/nsa/opisi-1017",
+    "F205": "Бурылин Д.Г., фабрикант, оп.1; открытая опись PDF обнаружена, скачивание 503",
+    "F2": "Иваново-Вознесенская городская управа, оп.1, тома 2–4; скачивание 503",
+    "scope": "T20 F2 оп1 д3709, T21 F205 оп1 д269; отсутствующие обмеры не обнаружены. Не утверждать состав дел."
+  },
+  "scans": [
+    {
+      "scan": 1,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_001.jpg",
+      "archiveCapture": "20240321052808",
+      "replay": "https://web.archive.org/web/20240321052808id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_001.jpg",
+      "CDX_digest": "ZLMXXLL5UOBH5XRW5ESOIN6U5FMLHIF7",
+      "sha256": "6190603f9d28ee5c81798ab0847d8d6fc2ebb254c2f6a5ec3d36d620c114eaeb",
+      "imagePixels": [
+        579,
+        800
+      ],
+      "bytes": 109557,
+      "observation": "Титульный лист. Датировка 1879; адрес угол Кузнецова и Рабфаковской. Перечень: 2 общих вида, 2 фрагмента, 1 генплан; поля обмерного плана, фасада и разреза не заполнены."
+    },
+    {
+      "scan": 2,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_002.jpg",
+      "archiveCapture": "20240321052807",
+      "replay": "https://web.archive.org/web/20240321052807id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_002.jpg",
+      "CDX_digest": "RW4QCSH74MHSVUKEIHUZXPRHLUHXSNBR",
+      "sha256": "9e4864d9ee16bd3b87f9bc3a110d71146d58004cb265ac2a6107e2a2a8587f22",
+      "imagePixels": [
+        562,
+        800
+      ],
+      "bytes": 83719,
+      "observation": "Исторические сведения: построена 1879 в Дмитровской слободе; указан архив Ф.205, оп.1, ед. хр.269, л.95. Утрачены главы и первоначальное убранство интерьеров; оконные проёмы в основании колокольни заложены."
+    },
+    {
+      "scan": 3,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_003.jpg",
+      "archiveCapture": "20240321052807",
+      "replay": "https://web.archive.org/web/20240321052807id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_003.jpg",
+      "CDX_digest": "25KEL5R3SNWOJV25Q4Y2S4APDX7NWVAX",
+      "sha256": "f687e878ded723f1bf82b5fb8f2737ff730d73fd5b49e3d57ec947a40640e743",
+      "imagePixels": [
+        616,
+        800
+      ],
+      "bytes": 125026,
+      "observation": "Описание: небольшой симметричный кирпичный храм с трёхчастной апсидой и ярусной колокольней; наружный кирпич не облицован; железная кровля, декоративный шатёр, лопатки, зубчатый карниз, полуциркульные арки, западный портал на двух колоннах. Архивный шифр повторён."
+    },
+    {
+      "scan": 4,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_004.jpg",
+      "archiveCapture": "20240321052809",
+      "replay": "https://web.archive.org/web/20240321052809id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_004.jpg",
+      "CDX_digest": "4H7J5CCZF7FDR2JLKUF3LKE2TIW24KRQ",
+      "sha256": "f3b7e073528806c192ffa994fccbb8654c8dae4824e24933712209846d42bb4f",
+      "imagePixels": [
+        573,
+        800
+      ],
+      "bytes": 99542,
+      "observation": "Подписанный паспорт, 25 августа 1974 г. (не 26 августа); составитель Л.А. Шлычков. Штрихкод D000026950. Охрана и охранная зона не определены."
+    },
+    {
+      "scan": 5,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_005.jpg",
+      "archiveCapture": "20240321052807",
+      "replay": "https://web.archive.org/web/20240321052807id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_005.jpg",
+      "CDX_digest": "ZWUS3TRCG7PRKK3DITLW4NATUFHIXNQB",
+      "sha256": "eee9d64c9d9f68b6d7749d58eaff371d92b1029d0d383ad97d9f9b19eb90d5bc",
+      "imagePixels": [
+        800,
+        581
+      ],
+      "bytes": 134638,
+      "observation": "Общий предсносный боковой вид: четыре равновысоких окна трапезной, тройной оконный мотив под щипцом, три апсиды, шатёр без полноценной главы; верхушка колокольни утрачена."
+    },
+    {
+      "scan": 6,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_006.jpg",
+      "archiveCapture": "20240321052809",
+      "replay": "https://web.archive.org/web/20240321052809id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_006.jpg",
+      "CDX_digest": "OJBQ7ZM23YWSXJ2YTYIEDUYZUB4KCGYC",
+      "sha256": "8d123d942f3655fa360cdfee732738b9737c6ea24b71a0eda07b7cfe84dc513c",
+      "imagePixels": [
+        800,
+        575
+      ],
+      "bytes": 141900,
+      "observation": "Общий предсносный западный косой вид с колокольней, западом и другим боковым фасадом; утраченный верх колокольни не моделировать по обрезанному силуэту."
+    },
+    {
+      "scan": 7,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_007.jpg",
+      "archiveCapture": "20240321052809",
+      "replay": "https://web.archive.org/web/20240321052809id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_007.jpg",
+      "CDX_digest": "P7FINI5XNL25RYZ3622BYIOWBDHZ2SMO",
+      "sha256": "653cf1355b866ef12685773ff1d849355733d468e3648c15d606dfa6ede7c3a7",
+      "imagePixels": [
+        584,
+        800
+      ],
+      "bytes": 196978,
+      "observation": "Фрагмент западного портала: сложный кирпичный фронтон, арка, две приземистые круглые колонны и резные/орнаментальные капители."
+    },
+    {
+      "scan": 8,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_008.jpg",
+      "archiveCapture": "20240321052808",
+      "replay": "https://web.archive.org/web/20240321052808id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_008.jpg",
+      "CDX_digest": "MQS4X2TBYQCFPC26B7LIWSQFRTQBZMMW",
+      "sha256": "49c215d15ef5173666126ed788cfacf3c92080c346b714cd5ba3542fe91227eb",
+      "imagePixels": [
+        594,
+        800
+      ],
+      "bytes": 168403,
+      "observation": "Фрагмент бокового портала: полуциркульная глубокая ниша, крестовидные кирпичные мотивы по сторонам, цоколь; окна частично видны."
+    },
+    {
+      "scan": 9,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_009.jpg",
+      "archiveCapture": "20240321052807",
+      "replay": "https://web.archive.org/web/20240321052807id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_009.jpg",
+      "CDX_digest": "NCN2UXXNAFRCAOK2TQLW5SX3NGQQOEK7",
+      "sha256": "33bcfe35dbe7b1757bd7e9b27d80a4589d793616be187c79524ea59db8d40336",
+      "imagePixels": [
+        800,
+        564
+      ],
+      "bytes": 118699,
+      "observation": "Учетная карточка 26 декабря 1974 г.; имеется отметка «обмеры», однако чертежей среди фактических сканов нет. Хранение отмечено в республиканских и местных органах охраны."
+    },
+    {
+      "scan": 10,
+      "original": "http://nasledie-archive.ru/upload/pas/3700001400/imgpas_010.jpg",
+      "archiveCapture": "20240321052808",
+      "replay": "https://web.archive.org/web/20240321052808id_/http://nasledie-archive.ru/upload/pas/3700001400/imgpas_010.jpg",
+      "CDX_digest": "4ZZIOQ6ICC2YNA2YDJAHXUUFTPBG2DY7",
+      "sha256": "6a25829cb6772023fcdf3f40b98fcc473da91abaa3d50842b1bacbcc7ef58e03",
+      "imagePixels": [
+        800,
+        546
+      ],
+      "bytes": 115234,
+      "observation": "Оборот учётной карточки: повтор западного косого фоторакурса и сокращённое текстовое описание. Не новый ракурс и не план."
+    }
+  ]
+}

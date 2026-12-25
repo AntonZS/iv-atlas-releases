@@ -1,0 +1,422 @@
+{
+  "status": "source-only historic extension candidate; parent decides; do not treat as metric correction",
+  "baseVersion": "0.7.36",
+  "id": "S062",
+  "historicName": "1-я Грачевская",
+  "registry": "TOP0031",
+  "source1915": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+  "sourceMapSHA256": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+  "nameReference": "https://www.ivanovonews.ru/news/1287760/",
+  "modern": "улица Якова Гарелина",
+  "category": "review",
+  "note": "1915 source corridor toward Воронинский переезд; original source-only geometry not relocated to modern alignment. Seam connection uses shared existing endpoint to first newly available source vertex, visually read against 1915 raster; old prefix remains exact. Source reread deviation at previous edge 5.8m. Graphic plate red lines not legal surveyed right-of-way.",
+  "previousPrefix": [
+    [
+      180.615,
+      1756.322
+    ],
+    [
+      36.342,
+      1860.683
+    ],
+    [
+      -136.548,
+      2023.189
+    ],
+    [
+      -328.813,
+      2184.203
+    ],
+    [
+      -413.768,
+      2249.802
+    ],
+    [
+      -468.914,
+      2372.054
+    ]
+  ],
+  "independentSource1915Legacy": [
+    [
+      -420.426,
+      2251.664
+    ],
+    [
+      -454.452,
+      2347.564
+    ],
+    [
+      -490.539,
+      2450.683
+    ],
+    [
+      -533.845,
+      2554.833
+    ],
+    [
+      -582.306,
+      2638.36
+    ],
+    [
+      -643.139,
+      2716.73
+    ],
+    [
+      -695.724,
+      2818.818
+    ],
+    [
+      -707.066,
+      2897.188
+    ]
+  ],
+  "newSegment": [
+    [
+      -468.914,
+      2372.054
+    ],
+    [
+      -490.539,
+      2450.683
+    ],
+    [
+      -533.845,
+      2554.833
+    ],
+    [
+      -582.306,
+      2638.36
+    ],
+    [
+      -643.139,
+      2716.73
+    ],
+    [
+      -695.724,
+      2818.818
+    ],
+    [
+      -707.066,
+      2897.188
+    ]
+  ],
+  "mergedPoints": [
+    [
+      180.615,
+      1756.322
+    ],
+    [
+      36.342,
+      1860.683
+    ],
+    [
+      -136.548,
+      2023.189
+    ],
+    [
+      -328.813,
+      2184.203
+    ],
+    [
+      -413.768,
+      2249.802
+    ],
+    [
+      -468.914,
+      2372.054
+    ],
+    [
+      -490.539,
+      2450.683
+    ],
+    [
+      -533.845,
+      2554.833
+    ],
+    [
+      -582.306,
+      2638.36
+    ],
+    [
+      -643.139,
+      2716.73
+    ],
+    [
+      -695.724,
+      2818.818
+    ],
+    [
+      -707.066,
+      2897.188
+    ]
+  ],
+  "mergedRawPixels": [
+    [
+      1975.345,
+      779.419
+    ],
+    [
+      2025.279,
+      710.389
+    ],
+    [
+      2103.033,
+      627.666
+    ],
+    [
+      2180.073,
+      535.673
+    ],
+    [
+      2211.46,
+      495.025
+    ],
+    [
+      2269.954,
+      468.639
+    ],
+    [
+      2307.576,
+      458.292
+    ],
+    [
+      2357.408,
+      437.572
+    ],
+    [
+      2397.373,
+      414.385
+    ],
+    [
+      2434.871,
+      385.278
+    ],
+    [
+      2483.717,
+      360.118
+    ],
+    [
+      2521.214,
+      354.691
+    ]
+  ],
+  "proposedExtensionLengthM": 609.395,
+  "independentSourceClipLengthM": 611.121,
+  "prefixEndToIndependentClipM": 5.801,
+  "qa": {
+    "graphicPlotRibbonOverlapM2": {},
+    "historicLandParcelRibbonOverlapM2": {},
+    "syntheticMassRibbonOverlapM2": {},
+    "detailedModelRibbonOverlapM2": {},
+    "railSymbolRibbonOverlapM2": 0.0,
+    "railClearanceM": 35.47,
+    "waterRibbonOverlapM2": 0.0,
+    "hospitalCurrentLegalBoundaryRibbonOverlapM2": 0.0,
+    "hospitalCurrentLegalBoundaryClearanceM": 170.583,
+    "modernOSM": {
+      "medianM": 84.06,
+      "p90M": 92.98,
+      "maxM": 94.86
+    },
+    "intersections": {
+      "existingPrimaryAxesOtherThanS062": [],
+      "existingPilotAxes": [],
+      "nearestExistingPilot": {
+        "id": "HN-NU",
+        "distanceM": 43.393
+      },
+      "unpublished1915SourceLines": [
+        {
+          "id": "HN-A2",
+          "name": "unnamed candidate only",
+          "legacyPoint": [
+            -490.539,
+            2450.683
+          ],
+          "fullRasterPixel": [
+            9419.767,
+            4384.374
+          ]
+        }
+      ]
+    },
+    "previousEndpoint": [
+      -468.914,
+      2372.054
+    ],
+    "newEndpoint": [
+      -707.066,
+      2897.188
+    ],
+    "displayRibbonWidthM": 3.0,
+    "metricScaleFactor": 1.043231746605853
+  },
+  "originalRasterPixels": {
+    "dimensions": [
+      12962,
+      9371
+    ],
+    "coordinateOrder": "x-right,y-down, full raw image",
+    "newSegment": [
+      [
+        9308.937,
+        4414.855
+      ],
+      [
+        9419.767,
+        4384.374
+      ],
+      [
+        9566.569,
+        4323.333
+      ],
+      [
+        9684.303,
+        4255.026
+      ],
+      [
+        9794.767,
+        4169.28
+      ],
+      [
+        9938.663,
+        4095.16
+      ],
+      [
+        10049.127,
+        4079.174
+      ]
+    ],
+    "independentSource": [
+      [
+        9139.245,
+        4483.2
+      ],
+      [
+        9274.418,
+        4435.24
+      ],
+      [
+        9419.767,
+        4384.374
+      ],
+      [
+        9566.569,
+        4323.333
+      ],
+      [
+        9684.303,
+        4255.026
+      ],
+      [
+        9794.767,
+        4169.28
+      ],
+      [
+        9938.663,
+        4095.16
+      ],
+      [
+        10049.127,
+        4079.174
+      ]
+    ],
+    "previousPrefix": [
+      [
+        8441.047,
+        5330.383
+      ],
+      [
+        8588.147,
+        5127.026
+      ],
+      [
+        8817.203,
+        4883.333
+      ],
+      [
+        9044.157,
+        4612.331
+      ],
+      [
+        9136.62,
+        4492.585
+      ],
+      [
+        9308.937,
+        4414.855
+      ]
+    ],
+    "merged": [
+      [
+        8441.047,
+        5330.383
+      ],
+      [
+        8588.147,
+        5127.026
+      ],
+      [
+        8817.203,
+        4883.333
+      ],
+      [
+        9044.157,
+        4612.331
+      ],
+      [
+        9136.62,
+        4492.585
+      ],
+      [
+        9308.937,
+        4414.855
+      ],
+      [
+        9419.767,
+        4384.374
+      ],
+      [
+        9566.569,
+        4323.333
+      ],
+      [
+        9684.303,
+        4255.026
+      ],
+      [
+        9794.767,
+        4169.28
+      ],
+      [
+        9938.663,
+        4095.16
+      ],
+      [
+        10049.127,
+        4079.174
+      ]
+    ]
+  },
+  "nameVerification": {
+    "graphic": "Existing S062 attribution to 1-я Грачевская; uninterrupted street row on original source; adjacent parallel rows explicitly labeled 2-я Грачевская ул. and 3-я Грачевская ул. New strip contains partial suffix СКАЯ. Historical-name continuity corroborated by TOP0031, not independent metric confirmation.",
+    "source": "https://www.ivanovonews.ru/news/1287760/",
+    "registry": "TOP0031",
+    "modernName": "улица Якова Гарелина"
+  },
+  "adopted": {
+    "scope": "Direct graphic 1915, no physical/red-line width claim",
+    "newModernComparatorId": "S062-87983033-north",
+    "oldPrefixUnchanged": true,
+    "noNewSharedGraphNodes": true,
+    "metricWholeRoute": {
+      "medianM": 72.51,
+      "p90M": 91.59,
+      "maxM": 94.86,
+      "within25": 0.0,
+      "within50": 0.096,
+      "sampleCount": 157
+    },
+    "totalRouteLengthM": 1556.2
+  }
+}

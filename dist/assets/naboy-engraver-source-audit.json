@@ -1,0 +1,232 @@
+{
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf",
+  "sourceType": "2025 GIKЭ expert textual reconstruction, contemporary graphics/photos; annex 1975 original inventory passport/card and 2023 signed protection order. Neither is original 1917 construction drawing.",
+  "CT174": {
+    "name": "Набойный корпус, 1820-е гг. (нейтральное имя)",
+    "evidence": [
+      {
+        "page": 58,
+        "claim": "34×10m expert-described rectangle, two production levels plus drying loft, gabled metal roof, external stair to second level, original lime mortar red brick; later RC floors not historical"
+      },
+      {
+        "page": 59,
+        "claim": "seven cells, each 2 sazhen (~4.267m column spacing); two second-floor windows per module, one drying-floor pier; 14-window rhythm valid only for described seven cells, NOT full legal 58m footprint. Simple floor belt and cornice."
+      },
+      {
+        "pages": [
+          100,
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "claim": "Original 1975 passport two-storey block, inventory #218, early XIXc, attribution И.Е.Грачёв. Loft above part only. East lost intermediate flooring by 1975. p104 obmer marked as held but drawings not included; 1975 card photo shows open loft at right side of image, approximately one third image width, perspective/clipping means no physical length, cardinal direction or 1917 seam ascertainable; at least nine visible smaller windows in lower-roof portion; blocked fenestration and pink plaster reported 1975, not historical color."
+      },
+      {
+        "pages": [
+          88,
+          93
+        ],
+        "claim": "2025 proposed subject of protection calls it Garelin manufactory 1820s; p93 arrow points to blue elongated rectangle next to sports school, consistent 2023 legal 1.1 location; conflicting 1975 attribution."
+      },
+      {
+        "pages": [
+          112,
+          113,
+          114
+        ],
+        "claim": "2023 order 40-o, two-storey block identified legal 1.1 as 58×9 graphic; legal title dates XVIII century (contradicts 1975 early XIX and 2025 1820s), outline not historical obmer."
+      }
+    ],
+    "legalGraphicReview": {
+      "raster": "p113 869×1228 at 105dpi",
+      "fitMethod": "manual pixel points matched to tabulated MSK-37 N,E legal territory; 9 controls, affine",
+      "pixelControls": [
+        [
+          160,
+          513
+        ],
+        [
+          386,
+          534
+        ],
+        [
+          412,
+          538
+        ],
+        [
+          730,
+          560
+        ],
+        [
+          719,
+          744
+        ],
+        [
+          359,
+          790
+        ],
+        [
+          288,
+          848
+        ],
+        [
+          145,
+          804
+        ],
+        [
+          150,
+          634
+        ]
+      ],
+      "sourceLegalNE": [
+        [
+          305370.08,
+          2216859.51
+        ],
+        [
+          305362.54,
+          2216935.55
+        ],
+        [
+          305361.43,
+          2216945.16
+        ],
+        [
+          305353.79,
+          2217055.03
+        ],
+        [
+          305290.44,
+          2217050.76
+        ],
+        [
+          305274.98,
+          2216927.35
+        ],
+        [
+          305254.67,
+          2216903.03
+        ],
+        [
+          305270.03,
+          2216853.7
+        ],
+        [
+          305328.53,
+          2216855.47
+        ]
+      ],
+      "affineNEfromPixel": [
+        [
+          -0.0003011020861047052,
+          0.34329069259085354
+        ],
+        [
+          -0.34375446873724513,
+          0.0003846080239782168
+        ],
+        [
+          305546.44375521055,
+          2216803.731698176
+        ]
+      ],
+      "rmsM": 0.4333,
+      "looRmsM": 0.6555,
+      "looMaxM": 1.1965,
+      "orange1_1OutlinePixels": [
+        [
+          445,
+          694
+        ],
+        [
+          615,
+          705
+        ],
+        [
+          614,
+          732
+        ],
+        [
+          445,
+          721
+        ]
+      ],
+      "derivedEdgeLengthsM": [
+        9.28,
+        58.49,
+        9.29,
+        58.15
+      ],
+      "caveat": "legal-orange symbol graphic extents, not exact measured walls nor historic phase. 34m may refer to only one section or report error; cannot select either explanation without actual original measurements. p93 independent visual ratio vs 287m factory similarly suggests >50m. No world alignment recommendation."
+    },
+    "decision": "HOLD full reconstruction/exact length and ownership; 34×10 source-bound demonstrator only, if needed roof seam separate hypothesis. Do not invent long third story; distinguish photo-observed partial loft from pre-1917 phase."
+  },
+  "engraver": {
+    "pages": [
+      60,
+      61,
+      62,
+      91,
+      92
+    ],
+    "historicalPhase": "Western small block 1890s, east single-span hall late 1900s. Both prior 1917 in modern expert account.",
+    "dimensions": {
+      "textLengthM": 103,
+      "structuralSpanM": 14,
+      "roofLanternLengthM": 57,
+      "heightM": null,
+      "pitchDeg": null
+    },
+    "planDigitization": {
+      "source": "p60 Fig21 render 220 dpi crop 250,1620,1600,2090; graphic modern, scale bar ~277px=25m",
+      "hallOuterPixels": [
+        [
+          137,
+          85
+        ],
+        [
+          1245,
+          85
+        ],
+        [
+          1245,
+          267
+        ],
+        [
+          137,
+          267
+        ]
+      ],
+      "localOuterLengthM": 100.0,
+      "localOuterWidthM": 16.4,
+      "internalClearWidthM": 14.4,
+      "westernCrossbarWidthM": 7.6,
+      "westernCrossbarLengthM": 25.5,
+      "westEntryProjectionM": 3.2,
+      "westEntryWidthM": 6.8,
+      "caveat": "3m discrepancy text vs graphic length and 14m structural span is NOT external width. Preserve both with uncertainty; avoid rescaling all."
+    },
+    "architecture": {
+      "west": "p61 photo68 one-storey older block with small brick segmental windows, trims, symmetric entrance attenuated attic/stepped gable cornice; low metal roof visible, modern roof unknown phase; no actual eave measurement",
+      "east": "p61–62 photo69 shows high segmental windows and upper shallow rectangular or segmental openings over some bays; physically one-storey high hall; brick pilasters and stepped decorative tongues, multi-stepped corbel cornice. Metal gable roof with central 57m glass side-frame lantern historically described; exact lantern placement unmeasured, central symmetric 23m setbacks an explicit hypothesis if adopting 103m; do not model second full floor. Interior gallery 14 iron columns and photo70 1999 stair support local gallery not full floor."
+    },
+    "decision": "Standalone source-bound local plan acceptable with dimensional uncertainty; west block approximated from graphic separately, east span 14m not outer width, heights/window pitch/lantern section and roof angles inferred."
+  },
+  "forge": {
+    "pages": [
+      59,
+      60,
+      92
+    ],
+    "date": "early XX / 1900s",
+    "dimensionM": [
+      14,
+      14
+    ],
+    "levels": 1,
+    "architecture": "Current gabled metal timber roof (2025), original historic pitch/height unproven. Photo66 east shows four primary segmental square-ish window bays in apparent older brick run (several infilled/partially covered), stepped pilasters and corbel cornice. Photo67 west reveals partially concealed large arched windows; attached shed roof and later volumes not dated, omit. No chimney historical geometry documented.",
+    "decision": "Standalone 14×14 square historical core with provisional roof only; no exact fenestration of all faces or original height."
+  }
+}

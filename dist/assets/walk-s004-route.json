@@ -1,0 +1,712 @@
+{
+  "versionScope": "0.7.72 actual source geometry; .73 disables rendering generic houses, retained as research data. Central camera/navigation pilot, no historic width, grade or pavement claim.",
+  "coordinateSystem": {
+    "type": "legacy x,n",
+    "F": 1.043231746605853,
+    "viewerWorld": "x*F,y(DSM)+eyeHeight,-n*F; eye height in physical metres, never F again",
+    "baseElevM": 105
+  },
+  "sources": [
+    "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+    "https://etomesto.com/map-ivanovo_1920/",
+    "https://ivarh.ru/virtualnye-vystavki/maket-vystavki-%C2%ABdvorec-na-pokrovskoy-gore%C2%BB-1136"
+  ],
+  "topology": {
+    "S004": [
+      [
+        91.96,
+        -1003.2
+      ],
+      [
+        35.53,
+        -794.2
+      ],
+      [
+        -20.9,
+        -585.2
+      ]
+    ],
+    "S004S020Cross": [
+      84.03676907494935,
+      -973.8547002775903
+    ],
+    "isExplicitSharedVertex": false,
+    "S001DistanceM": 213.81810526726215,
+    "S010DistanceM": 213.81810526726215,
+    "S004S067SharedVertex": [
+      -20.9,
+      -585.2
+    ],
+    "throughRoute": "HOLD: S001 blocked by actual GLB and foundation; S020 disputed (generic proxy crossings diagnostic only in .73), S004/S001 no verified connecting route. S067 marked discrepancy; only its beginning is in ROI."
+  },
+  "strictDemo": {
+    "id": "WALK-S004-01",
+    "routeId": "S004",
+    "pointsLegacyXN": [
+      [
+        34.659643341422694,
+        -790.9764568200841
+      ],
+      [
+        -15.481695085606578,
+        -605.267795979235
+      ]
+    ],
+    "lengthPhysicalM": 200.6746783465746,
+    "durationAt1p35msSeconds": 148.64790988635156,
+    "minimumClearanceLowerBoundPhysicalM": {
+      "actualGLBProjection": 10.084,
+      "technicalFoundation": 10.394,
+      "water": 252.05292299300788,
+      "symbolicRail": 1564.9644078809029,
+      "kokuyAllResearchMasks": 2.0000000000000395,
+      "proxyRoofDiagnosticOnly": 12.884
+    },
+    "DSM": {
+      "minM": 123.51996746785737,
+      "maxM": 125.16428766778358,
+      "startM": 123.51996746785737,
+      "endM": 124.72676166937254,
+      "netGradePercent": 0.6013684494019561,
+      "maxAbsSampleGradePercent": 2.7236014194904827,
+      "gridResolutionM": 30,
+      "method": "same piecewise triangular TIN as viewer; sample spacing <1m; not street-level or historical survey"
+    },
+    "cameraTrack": [
+      {
+        "distanceM": 0.0,
+        "legacyXN": [
+          34.659643341422694,
+          -790.9764568200841
+        ],
+        "groundY": 18.51996746785737
+      },
+      {
+        "distanceM": 4.894504349916454,
+        "legacyXN": [
+          33.43668386759271,
+          -786.4469772873805
+        ],
+        "groundY": 18.6504552967187
+      },
+      {
+        "distanceM": 9.789008699832907,
+        "legacyXN": [
+          32.21372439376273,
+          -781.9174977546768
+        ],
+        "groundY": 18.783762086669764
+      },
+      {
+        "distanceM": 14.683513049749362,
+        "legacyXN": [
+          30.990764919932747,
+          -777.3880182219732
+        ],
+        "groundY": 18.917068876620796
+      },
+      {
+        "distanceM": 19.578017399665814,
+        "legacyXN": [
+          29.767805446102766,
+          -772.8585386892695
+        ],
+        "groundY": 19.050375666571842
+      },
+      {
+        "distanceM": 24.47252174958227,
+        "legacyXN": [
+          28.544845972272782,
+          -768.3290591565659
+        ],
+        "groundY": 19.131799336903864
+      },
+      {
+        "distanceM": 29.367026099498723,
+        "legacyXN": [
+          27.3218864984428,
+          -763.7995796238623
+        ],
+        "groundY": 19.227649324024693
+      },
+      {
+        "distanceM": 34.261530449415176,
+        "legacyXN": [
+          26.09892702461282,
+          -759.2701000911586
+        ],
+        "groundY": 19.331379598134134
+      },
+      {
+        "distanceM": 39.15603479933163,
+        "legacyXN": [
+          24.87596755078284,
+          -754.740620558455
+        ],
+        "groundY": 19.435109872243572
+      },
+      {
+        "distanceM": 44.05053914924809,
+        "legacyXN": [
+          23.653008076952855,
+          -750.2111410257513
+        ],
+        "groundY": 19.53903127525332
+      },
+      {
+        "distanceM": 48.94504349916454,
+        "legacyXN": [
+          22.43004860312287,
+          -745.6816614930477
+        ],
+        "groundY": 19.645336876382228
+      },
+      {
+        "distanceM": 53.839547849080994,
+        "legacyXN": [
+          21.20708912929289,
+          -741.152181960344
+        ],
+        "groundY": 19.746159384589458
+      },
+      {
+        "distanceM": 58.734052198997446,
+        "legacyXN": [
+          19.984129655462908,
+          -736.6227024276404
+        ],
+        "groundY": 19.804595958960235
+      },
+      {
+        "distanceM": 63.6285565489139,
+        "legacyXN": [
+          18.761170181632927,
+          -732.0932228949368
+        ],
+        "groundY": 19.85039452423413
+      },
+      {
+        "distanceM": 68.52306089883035,
+        "legacyXN": [
+          17.538210707802946,
+          -727.5637433622331
+        ],
+        "groundY": 19.896193089507957
+      },
+      {
+        "distanceM": 73.4175652487468,
+        "legacyXN": [
+          16.315251233972965,
+          -723.0342638295296
+        ],
+        "groundY": 19.941991654781777
+      },
+      {
+        "distanceM": 78.31206959866326,
+        "legacyXN": [
+          15.092291760142981,
+          -718.5047842968258
+        ],
+        "groundY": 19.986281926310472
+      },
+      {
+        "distanceM": 83.20657394857973,
+        "legacyXN": [
+          13.869332286312996,
+          -713.9753047641223
+        ],
+        "groundY": 20.011286683388718
+      },
+      {
+        "distanceM": 88.10107829849618,
+        "legacyXN": [
+          12.646372812483015,
+          -709.4458252314187
+        ],
+        "groundY": 20.036291440466986
+      },
+      {
+        "distanceM": 92.99558264841262,
+        "legacyXN": [
+          11.423413338653035,
+          -704.916345698715
+        ],
+        "groundY": 20.069346790654325
+      },
+      {
+        "distanceM": 97.89008699832908,
+        "legacyXN": [
+          10.20045386482305,
+          -700.3868661660114
+        ],
+        "groundY": 20.11223019807676
+      },
+      {
+        "distanceM": 102.78459134824554,
+        "legacyXN": [
+          8.97749439099307,
+          -695.8573866333077
+        ],
+        "groundY": 20.155113605499196
+      },
+      {
+        "distanceM": 107.67909569816199,
+        "legacyXN": [
+          7.754534917163085,
+          -691.3279071006041
+        ],
+        "groundY": 20.149183584165787
+      },
+      {
+        "distanceM": 112.57360004807843,
+        "legacyXN": [
+          6.531575443333107,
+          -686.7984275679005
+        ],
+        "groundY": 20.1296855670014
+      },
+      {
+        "distanceM": 117.46810439799489,
+        "legacyXN": [
+          5.308615969503123,
+          -682.2689480351968
+        ],
+        "groundY": 20.110187549837097
+      },
+      {
+        "distanceM": 122.36260874791135,
+        "legacyXN": [
+          4.085656495673142,
+          -677.7394685024932
+        ],
+        "groundY": 20.090689532672783
+      },
+      {
+        "distanceM": 127.2571130978278,
+        "legacyXN": [
+          2.8626970218431573,
+          -673.2099889697895
+        ],
+        "groundY": 20.080794952063325
+      },
+      {
+        "distanceM": 132.15161744774426,
+        "legacyXN": [
+          1.63973754801318,
+          -668.6805094370859
+        ],
+        "groundY": 20.06187011483133
+      },
+      {
+        "distanceM": 137.0461217976607,
+        "legacyXN": [
+          0.416778074183199,
+          -664.1510299043823
+        ],
+        "groundY": 19.98825831532244
+      },
+      {
+        "distanceM": 141.94062614757718,
+        "legacyXN": [
+          -0.806181399646789,
+          -659.6215503716786
+        ],
+        "groundY": 19.927209268556307
+      },
+      {
+        "distanceM": 146.8351304974936,
+        "legacyXN": [
+          -2.029140873476763,
+          -655.092070838975
+        ],
+        "groundY": 19.872654888991445
+      },
+      {
+        "distanceM": 151.72963484741007,
+        "legacyXN": [
+          -3.252100347306751,
+          -650.5625913062713
+        ],
+        "groundY": 19.818100509426564
+      },
+      {
+        "distanceM": 156.6241391973265,
+        "legacyXN": [
+          -4.475059821136732,
+          -646.0331117735677
+        ],
+        "groundY": 19.7746431772579
+      },
+      {
+        "distanceM": 161.518643547243,
+        "legacyXN": [
+          -5.69801929496672,
+          -641.503632240864
+        ],
+        "groundY": 19.774908837481377
+      },
+      {
+        "distanceM": 166.41314789715946,
+        "legacyXN": [
+          -6.920978768796701,
+          -636.9741527081604
+        ],
+        "groundY": 19.727731941218657
+      },
+      {
+        "distanceM": 171.30765224707588,
+        "legacyXN": [
+          -8.143938242626682,
+          -632.4446731754567
+        ],
+        "groundY": 19.675736931205325
+      },
+      {
+        "distanceM": 176.20215659699235,
+        "legacyXN": [
+          -9.366897716456663,
+          -627.9151936427531
+        ],
+        "groundY": 19.623741921192014
+      },
+      {
+        "distanceM": 181.0966609469088,
+        "legacyXN": [
+          -10.589857190286644,
+          -623.3857141100495
+        ],
+        "groundY": 19.5717469111787
+      },
+      {
+        "distanceM": 185.99116529682524,
+        "legacyXN": [
+          -11.812816664116625,
+          -618.8562345773458
+        ],
+        "groundY": 19.614612271404845
+      },
+      {
+        "distanceM": 190.8856696467417,
+        "legacyXN": [
+          -13.035776137946606,
+          -614.3267550446423
+        ],
+        "groundY": 19.666586302369435
+      },
+      {
+        "distanceM": 195.78017399665816,
+        "legacyXN": [
+          -14.258735611776594,
+          -609.7972755119386
+        ],
+        "groundY": 19.71856033333402
+      },
+      {
+        "distanceM": 200.6746783465746,
+        "legacyXN": [
+          -15.481695085606578,
+          -605.267795979235
+        ],
+        "groundY": 19.72676166937253
+      }
+    ],
+    "status": "PASS conservative planar projection; only on exact existing S004 line; no crossing water or research masks; no clearance certification of interactive free walk"
+  },
+  "wholeS004": {
+    "points": [
+      [
+        91.96,
+        -1003.2
+      ],
+      [
+        35.53,
+        -794.2
+      ],
+      [
+        -20.9,
+        -585.2
+      ]
+    ],
+    "lengthM": 451.686,
+    "elevRangeDSM": [
+      121.32230868602524,
+      125.16312194885151
+    ],
+    "netGradePct": 0.537,
+    "maxSampleGradePct": 2.724,
+    "clearanceM": {
+      "GLB": 10.084,
+      "kokuy research": 0.0,
+      "house": 12.884,
+      "foundation": 10.394
+    },
+    "intersections": {
+      "kokuy research": [
+        [
+          "lowerHistoricGraphicMask",
+          223.641
+        ]
+      ]
+    },
+    "safe2mSegments": [
+      {
+        "points": [
+          [
+            91.96,
+            -1003.2
+          ],
+          [
+            35.53,
+            -794.2
+          ],
+          [
+            -20.9,
+            -585.2
+          ]
+        ],
+        "lengthM": 451.686,
+        "elevRangeDSM": [
+          121.32230868602524,
+          125.16312194885151
+        ],
+        "netGradePct": 0.537,
+        "maxSampleGradePct": 2.724,
+        "clearanceM": {
+          "GLB": 10.084,
+          "kokuy research": 0.0,
+          "house": 12.884,
+          "foundation": 10.394
+        },
+        "intersections": {
+          "kokuy research": [
+            [
+              "lowerHistoricGraphicMask",
+              223.641
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "S001": {
+    "points": [
+      [
+        -118.339,
+        -1010.599
+      ],
+      [
+        -189.284,
+        -775.769
+      ],
+      [
+        -270.872,
+        -599.823
+      ],
+      [
+        -282.15,
+        -418.0
+      ]
+    ],
+    "lengthM": 648.293,
+    "elevRangeDSM": [
+      112.33460953143774,
+      129.47037500635912
+    ],
+    "netGradePct": -2.131,
+    "maxSampleGradePct": 9.37,
+    "clearanceM": {
+      "GLB": 0.0,
+      "kokuy research": 39.301,
+      "house": 0.0,
+      "foundation": 0.0
+    },
+    "intersections": {
+      "house": [
+        [
+          "1365",
+          4.398
+        ]
+      ],
+      "GLB": [
+        [
+          "center07/0 CT-01 Георгиевская / Рождественская, ",
+          12.009
+        ],
+        [
+          "center07/1 CT-01 Георгиевская / Рождественска",
+          12.049
+        ],
+        [
+          "center07/2 CT-01 Георгиевская / Рождественска.001",
+          12.522
+        ],
+        [
+          "center07/3 CT-01 Георгиевская / Рождественска.002",
+          12.249
+        ],
+        [
+          "center07/6 CT-01 Георгиевская / Рождественска.005",
+          0.035
+        ]
+      ],
+      "foundation": [
+        [
+          "center07/CT-01",
+          12.049
+        ],
+        [
+          "center07/CT-01",
+          0.16
+        ]
+      ]
+    },
+    "safe2mSegments": [
+      {
+        "points": [
+          [
+            -133.6899007936189,
+            -959.7870747992738
+          ],
+          [
+            -189.284,
+            -775.769
+          ],
+          [
+            -270.872,
+            -599.823
+          ],
+          [
+            -276.0571187904573,
+            -516.2289359959813
+          ]
+        ],
+        "lengthM": 490.245,
+        "elevRangeDSM": [
+          116.0851241677724,
+          129.4709125863715
+        ],
+        "netGradePct": -2.356,
+        "maxSampleGradePct": 9.37,
+        "clearanceM": {
+          "GLB": 1.998,
+          "kokuy research": 39.301,
+          "house": 2.0,
+          "foundation": 2.16
+        },
+        "intersections": {}
+      },
+      {
+        "points": [
+          [
+            -276.9300228559751,
+            -502.1560475490369
+          ],
+          [
+            -282.15,
+            -418.0
+          ]
+        ],
+        "lengthM": 87.963,
+        "elevRangeDSM": [
+          112.33460953143774,
+          115.26749423055082
+        ],
+        "netGradePct": -3.334,
+        "maxSampleGradePct": 4.499,
+        "clearanceM": {
+          "GLB": 176.734,
+          "kokuy research": 47.504,
+          "house": 1.999,
+          "foundation": 189.477
+        },
+        "intersections": {}
+      },
+      {
+        "points": [
+          [
+            -127.42370531833691,
+            -980.5283628880816
+          ],
+          [
+            -132.87287585129576,
+            -962.4914509668083
+          ]
+        ],
+        "lengthM": 19.657,
+        "elevRangeDSM": [
+          126.77919350165631,
+          127.52951129003232
+        ],
+        "netGradePct": 3.817,
+        "maxSampleGradePct": 3.949,
+        "clearanceM": {
+          "GLB": 2.0,
+          "kokuy research": 107.334,
+          "house": 35.935,
+          "foundation": 2.068
+        },
+        "intersections": {}
+      },
+      {
+        "points": [
+          [
+            -118.339,
+            -1010.599
+          ],
+          [
+            -122.83985412359273,
+            -995.7010427959225
+          ]
+        ],
+        "lengthM": 16.236,
+        "elevRangeDSM": [
+          126.1420590942892,
+          126.39262251360353
+        ],
+        "netGradePct": 1.49,
+        "maxSampleGradePct": 2.514,
+        "clearanceM": {
+          "GLB": 2.0,
+          "kokuy research": 107.519,
+          "house": 38.471,
+          "foundation": 2.061
+        },
+        "intersections": {}
+      }
+    ]
+  },
+  "S020CollisionInCheckedROI": {
+    "house": [
+      [
+        "1951",
+        5.602
+      ],
+      [
+        "2326",
+        16.667
+      ],
+      [
+        "2327",
+        16.925
+      ]
+    ],
+    "kokuy research": [
+      [
+        "rawMask",
+        7.777
+      ],
+      [
+        "lowerHistoricGraphicMask",
+        51.981
+      ]
+    ]
+  },
+  "limitations": [
+    "All GLB triangles projected regardless of elevation, including roof and trim; conditional building roof envelope includes +1 width/depth; foundation polygons included. ROI [-480,-1240,310,-410] only; full S004 inside ROI.",
+    "No asserted historical street clearance, no automatic mask/road editing. Current DSM 30m source cannot identify steps, curb, footbridge, original hill slope. Kokuy buried, masks are research not road obstacles.",
+    "Use fixed route only, clamp/autostop at both ends. No safety claim for free movement or interpolation outside route.",
+    "Near Pokrovskaya gora relief modified after 1917. The demo does not traverse hill precinct or market square.",
+    "In .73 generic houses are not rendered. House/proxy contacts are diagnostic only, not visible-scene blockers; independent detailed GLB/foundation conflicts remain blockers."
+  ],
+  "validation": "S004 exact published axis; clearance values across entire S004 conservative for subset. All coordinates are existing legacy or clipped by 2m mask buffer."
+}

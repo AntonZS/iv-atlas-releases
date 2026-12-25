@@ -1,0 +1,90 @@
+{
+  "id": "CT-132",
+  "name": "Главный дом усадьбы И.А. Соколова",
+  "address": "Станко, 14А",
+  "oldStreet": "Панская",
+  "date": "Перестройка 1903; два этажа добавлены в 1930-е, исключены",
+  "originalUse": "Жилой дом торгового дома",
+  "status": "preserved historic lower volume, research only",
+  "geometry": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      -203.53492072235,
+      -1305.55349053282
+    ],
+    "structuralPlanLegacy": [
+      [
+        -217.477251,
+        -1300.276892
+      ],
+      [
+        -209.014532,
+        -1291.70521
+      ],
+      [
+        -189.592608,
+        -1310.83006
+      ],
+      [
+        -198.05529,
+        -1319.40179
+      ]
+    ],
+    "floorAreaM2": 357.32816850657036,
+    "structuralPlanM2": 357.3292221618851,
+    "structuralFloorAreaM2": 357.32816850657036,
+    "floorPlanSymDiffM2": 0.0013981750399934896,
+    "fullProjectionM2": 381.3210939575243,
+    "bboxGLTFMeter": [
+      [
+        -14.753222465515137,
+        0.0,
+        -14.655547142028809
+      ],
+      [
+        14.753222465515137,
+        6.699999809265137,
+        14.655547142028809
+      ]
+    ],
+    "nodesWithGeometry": 212,
+    "vertices": 5078,
+    "triangles": 2538,
+    "allFinite": true,
+    "researchOnly": true
+  },
+  "OSMWay": 120776117,
+  "originalPlanDimensionsM": [
+    12.566,
+    28.436
+  ],
+  "clearanceToCT125M": 2.558,
+  "phaseCaution": "Современное здание надстроено двумя этажами. В модели только исходный одноэтажный объём с подвалом, историческая кровля не известна, оценочная. Уличные 5 оконных осей подтверждены описанием и фото нижнего этажа.",
+  "sources": [
+    {
+      "title": "Официальное описание Панской",
+      "url": "https://culture37.ru/object/panskaya-ulicza/"
+    },
+    {
+      "title": "Паспорт 1988, план и фазы",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7"
+    },
+    {
+      "title": "Паспорт 1988, фото нижней фазы, с.26",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=26"
+    },
+    {
+      "title": "OSM современный контур",
+      "url": "https://www.openstreetmap.org/way/120776117"
+    }
+  ],
+  "independentActualQA": {
+    "source": "sokolov132-pan-preserved-control-qa.json",
+    "full1915DirectCrossM": 13.152,
+    "full1915MidpointCrossM": 13.212,
+    "fullExistingS008CrossM": 13.158,
+    "full1920ClearM": 2.975,
+    "fullModernClearM": 8.641,
+    "status": "HOLD; independent preserved anchor, no movement"
+  }
+}

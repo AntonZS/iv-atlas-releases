@@ -1,0 +1,612 @@
+{
+  "title": "Усадьба И. Д. Бурылина",
+  "scope": "Research only, географическая посадка HOLD; фактические площади относятся к моделям и траекториям источника, не историческим измерениям.",
+  "archive": {
+    "1910 approval": "ГАИО Ф.2 Оп.1 Д.4579 Л.12/12об, GIKЭ p157–158; approved plan not as-built",
+    "1910 factory plan": "ГАИО Ф.108 Оп.1 Д.2111 Л.7, GIKЭ p159",
+    "1906 neighboring estate": "ГАИО Ф.1157 Оп.2 Д.7357, GIKЭ p160"
+  },
+  "geoQA": {
+    "main1915CrossM": 29.054,
+    "main1920ClearM": 24.662,
+    "B1LegalVsGrossOSMOverlapM2": 47.887
+  },
+  "components": [
+    {
+      "id": "CT-184",
+      "name": "Дом-особняк И. Д. Бурылина",
+      "address": "Батурина, 13",
+      "date": "1910–1913, А. А. Галецкий",
+      "dimensions": "892,47 м²",
+      "note": "Графический охранный контур 892,47 м², не инструментальный обмер исторических стен. Высота и сложная кровля условны. Парадные фасады и скошенный угол подтверждаются фото 1910-х.",
+      "evidence": "Фото и охранные планы, стр. 5–9, 128–140, 148, 158–159, 164.",
+      "model": "CT184-local-msk-metric.glb",
+      "preview": "CT184-preview.jpg",
+      "qa": {
+        "sha256": "d4c9150ed41c0ef136d17d7f0f9ce3d920d839732bdfb767c299a79fd9e46cce",
+        "nodes": 468,
+        "boundsM": [
+          [
+            -16.48489761352539,
+            0.0,
+            -19.38480567932129
+          ],
+          [
+            18.030324935913086,
+            11.240000076591969,
+            14.114082336425781
+          ]
+        ],
+        "fullM2": 911.611767,
+        "groundM2": 898.851127,
+        "bodyM2": 892.473325,
+        "bodyBoundsM": [
+          [
+            -16.35543441772461,
+            0.0,
+            -19.255434036254883
+          ],
+          [
+            17.900964736938477,
+            7.900000095367432,
+            13.984664916992188
+          ]
+        ],
+        "roofM2": 893.2599,
+        "roofGapM2": 0.0,
+        "roofExtrusionM2": 0.786575,
+        "roofGroups": {
+          "70": {
+            "name": "Schematic hipped roof, inferred geometry",
+            "areaM2": 893.2599,
+            "boundsM": [
+              [
+                -16.35543441772461,
+                7.900000095367432,
+                -19.255434036254883
+              ],
+              [
+                17.900964736938477,
+                10.399999618530273,
+                13.984664916992188
+              ]
+            ]
+          },
+          "458": {
+            "name": "Roof bridge lower rail",
+            "areaM2": 0.518,
+            "boundsM": [
+              [
+                -1.850000023841858,
+                10.479999542236328,
+                -3.1399998664855957
+              ],
+              [
+                1.850000023841858,
+                10.619999885559082,
+                -3.0
+              ]
+            ]
+          },
+          "459": {
+            "name": "Roof bridge upper rail",
+            "areaM2": 0.518,
+            "boundsM": [
+              [
+                -1.850000023841858,
+                11.0,
+                -3.1399998664855957
+              ],
+              [
+                1.850000023841858,
+                11.140000343322754,
+                -3.0
+              ]
+            ]
+          },
+          "460": {
+            "name": "Roof bridge upright",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                -1.4988888502120972,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                -1.3788889646530151,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "461": {
+            "name": "Roof bridge upright.001",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                -1.0877777338027954,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                -0.9677777886390686,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "462": {
+            "name": "Roof bridge upright.002",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                -0.6766666769981384,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                -0.5566666722297668,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "463": {
+            "name": "Roof bridge upright.003",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                -0.26555556058883667,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                -0.1455555558204651,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "464": {
+            "name": "Roof bridge upright.004",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                0.1455555558204651,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                0.26555556058883667,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "465": {
+            "name": "Roof bridge upright.005",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                0.5566666722297668,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                0.6766666769981384,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "466": {
+            "name": "Roof bridge upright.006",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                0.9677777886390686,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                1.0877777338027954,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          },
+          "467": {
+            "name": "Roof bridge upright.007",
+            "areaM2": 0.00144,
+            "boundsM": [
+              [
+                1.3788889646530151,
+                10.619999885559082,
+                -3.052000045776367
+              ],
+              [
+                1.4988888502120972,
+                11.0,
+                -3.0399999618530273
+              ]
+            ]
+          }
+        },
+        "phase": "1900s/1913; completed 1913; one tall main storey above high masonry plinth/basement",
+        "excluded": "No modern stairs, modern signage, club additions, post-1917 theatre; site held due historical street conflict.",
+        "planM2": 892.473325,
+        "bodyIoUPlan": 1.0,
+        "bodySymDiffPlanM2": 2.9e-05,
+        "AABBSupportedCount": 468,
+        "AABBDetachedGroups": []
+      },
+      "sources": [
+        {
+          "title": "ГИКЭ 20.10.2026, источник",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c8f/9re4va5u34nrc4tg0mt8xgtarr817hmr/%D0%98%D0%92%D0%90%D0%9D%20%D0%91%D0%A3%D0%A0%D0%AB%D0%9B%D0%98%D0%9D%20_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "Приказ 17.12.2026 №84-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c76/98z27chqyaek8kbbid0pwe0dr8bph8dk/4.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%2084-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+        },
+        {
+          "title": "Перечень 23.12.2026, №326",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "id": "CT-185",
+      "name": "Служебная постройка Б1",
+      "address": "Батурина, 13А",
+      "date": "начало XX в.; ансамбль 1913",
+      "dimensions": "180,18 м²",
+      "note": "Прямой технический обмер 6,6×27,3 м; карниз 3,1–3,7 м. Локальная мансарда; позднее примыкание исключено. Графический охранный контур даёт другой размер, не принят вместо обмера.",
+      "evidence": "Отдельная ГИКЭ, стр. 8–12, 29–31.",
+      "model": "CT185-B1-local-metric.glb",
+      "preview": "CT185-B1-preview.jpg",
+      "qa": {
+        "sha256": "2b81e36ba72a7152905f4115d64a7e4ad09b8fb3571702b71b890e15ea7a9236",
+        "nodes": 273,
+        "boundsM": [
+          [
+            -13.710000038146973,
+            0.0,
+            -4.5
+          ],
+          [
+            13.759999923408031,
+            6.050000190734863,
+            3.359999895095825
+          ]
+        ],
+        "fullM2": 188.240639,
+        "groundM2": 182.2176,
+        "bodyM2": 180.179992,
+        "bodyBoundsM": [
+          [
+            -13.649999618530273,
+            0.0,
+            -3.299999952316284
+          ],
+          [
+            13.649999618530273,
+            3.4000000953674316,
+            3.299999952316284
+          ]
+        ],
+        "roofM2": 182.217694,
+        "roofGapM2": 0.0,
+        "roofExtrusionM2": 2.037702,
+        "roofGroups": {
+          "8": {
+            "name": "South low hipped roof",
+            "areaM2": 37.584994,
+            "boundsM": [
+              [
+                8.116994857788086,
+                3.4000000953674316,
+                -3.359999895095825
+              ],
+              [
+                13.710000038146973,
+                4.949999809265137,
+                3.359999895095825
+              ]
+            ]
+          },
+          "9": {
+            "name": "North low hipped roof",
+            "areaM2": 32.174078,
+            "boundsM": [
+              [
+                -13.710000038146973,
+                3.4000000953674316,
+                -3.359999895095825
+              ],
+              [
+                -8.92219066619873,
+                4.949999809265137,
+                3.359999895095825
+              ]
+            ]
+          },
+          "10": {
+            "name": "Central mansard roof, inferred section",
+            "areaM2": 113.118619,
+            "boundsM": [
+              [
+                -8.972190856933594,
+                3.4000000953674316,
+                -3.299999952316284
+              ],
+              [
+                8.166994094848633,
+                6.050000190734863,
+                3.299999952316284
+              ]
+            ]
+          }
+        },
+        "phase": "One storey, local mansard in axes2–3",
+        "excluded": "No joined western garage from D.G. Buryлин estate, no later gym, no modern shared roof. Measured exact physical size not legal graphic; current OSM gross fails independent placement (≈47.9m² overlap).",
+        "planM2": 180.18,
+        "bodyIoUPlan": 1.0,
+        "bodySymDiffPlanM2": 8e-06,
+        "AABBSupportedCount": 273,
+        "AABBDetachedGroups": []
+      },
+      "sources": [
+        {
+          "title": "ГИКЭ 20.10.2026, источник",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c8f/9re4va5u34nrc4tg0mt8xgtarr817hmr/%D0%98%D0%92%D0%90%D0%9D%20%D0%91%D0%A3%D0%A0%D0%AB%D0%9B%D0%98%D0%9D%20_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "Приказ 17.12.2026 №84-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c76/98z27chqyaek8kbbid0pwe0dr8bph8dk/4.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%2084-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+        },
+        {
+          "title": "Перечень 23.12.2026, №327",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=50"
+        },
+        {
+          "title": "Отдельная ГИКЭ Б1, обмеры",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d5c/yyfyzxqp6sudlfojiz9ae9kev9lx8wa4/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%B3.%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.pdf#page=29"
+        }
+      ]
+    },
+    {
+      "id": "CT-186",
+      "name": "Конюшня и каретный сарай",
+      "address": "Батурина, 13А",
+      "date": "1913",
+      "dimensions": "299,94 м²",
+      "note": "Одноэтажная фаза подтверждена архивными фото; поздний второй этаж и пристройка спортивного зала 1927 исключены. Графическое пятно около 24×12,6 м; высота и кровля оценочные.",
+      "evidence": "ГИКЭ, стр. 7–9, 13, 148, 150, 158–159, 164.",
+      "model": "CT186-local-msk-metric.glb",
+      "preview": "CT186-preview.jpg",
+      "qa": {
+        "sha256": "e727e09a1edcf16397c501f04baa89d573fcbd33eaabca988b5e786db660cf8f",
+        "nodes": 50,
+        "boundsM": [
+          [
+            -14.030994415283203,
+            0.0,
+            -9.603394508361816
+          ],
+          [
+            11.25819206237793,
+            6.300000190734863,
+            6.20217227935791
+          ]
+        ],
+        "fullM2": 309.321603,
+        "groundM2": 303.551133,
+        "bodyM2": 299.944596,
+        "bodyBoundsM": [
+          [
+            -13.901900291442871,
+            0.0,
+            -9.47445011138916
+          ],
+          [
+            11.12909984588623,
+            4.099999904632568,
+            6.073050022125244
+          ]
+        ],
+        "roofM2": 299.944596,
+        "roofGapM2": 0.0,
+        "roofExtrusionM2": 0.0,
+        "roofGroups": {
+          "19": {
+            "name": "Historic hipped roof, ridge estimated",
+            "areaM2": 299.944596,
+            "boundsM": [
+              [
+                -13.901900291442871,
+                4.099999904632568,
+                -9.47445011138916
+              ],
+              [
+                11.12909984588623,
+                6.300000190734863,
+                6.073050022125244
+              ]
+            ]
+          }
+        },
+        "phase": "Original one storey, hip roof, chamfered SE, current second floor later",
+        "excluded": "Exclude blue 1927 gym addition north, all second-floor modern extension, unknown door opening locations beyond shown façade.",
+        "planM2": 299.944592,
+        "bodyIoUPlan": 1.0,
+        "bodySymDiffPlanM2": 9e-06,
+        "AABBSupportedCount": 50,
+        "AABBDetachedGroups": []
+      },
+      "sources": [
+        {
+          "title": "ГИКЭ 20.10.2026, источник",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c8f/9re4va5u34nrc4tg0mt8xgtarr817hmr/%D0%98%D0%92%D0%90%D0%9D%20%D0%91%D0%A3%D0%A0%D0%AB%D0%9B%D0%98%D0%9D%20_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "Приказ 17.12.2026 №84-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c76/98z27chqyaek8kbbid0pwe0dr8bph8dk/4.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%2084-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+        },
+        {
+          "title": "Перечень 23.12.2026, №328",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        }
+      ]
+    },
+    {
+      "id": "CT-187",
+      "name": "Кухня и ледник",
+      "address": "Батурина, 13В",
+      "date": "1913",
+      "dimensions": "112,21 м²",
+      "note": "Одноэтажная фаза над подвалом; современный второй этаж исключён. Пятно по охранной графике около 16,92×6,64 м, высота оценочная.",
+      "evidence": "ГИКЭ, стр. 7–9, 14, 148, 150, 164.",
+      "model": "CT187-local-msk-metric.glb",
+      "preview": "CT187-preview.jpg",
+      "qa": {
+        "sha256": "2964d12202d97238982920091532abeb15abc7da1e11fe8316a914cc7b7996bf",
+        "nodes": 76,
+        "boundsM": [
+          [
+            -4.181621074676514,
+            0.0,
+            -10.561820030212402
+          ],
+          [
+            4.806692600250244,
+            5.349999904632568,
+            7.735405921936035
+          ]
+        ],
+        "fullM2": 119.771835,
+        "groundM2": 114.549671,
+        "bodyM2": 112.21206,
+        "bodyBoundsM": [
+          [
+            -4.05265998840332,
+            0.0,
+            -10.432820320129395
+          ],
+          [
+            4.677740097045898,
+            3.5999999046325684,
+            7.092480182647705
+          ]
+        ],
+        "roofM2": 112.21206,
+        "roofGapM2": 0.0,
+        "roofExtrusionM2": 0.0,
+        "roofGroups": {
+          "16": {
+            "name": "Hip roof inferred from period photo",
+            "areaM2": 112.21206,
+            "boundsM": [
+              [
+                -4.05265998840332,
+                3.5999999046325684,
+                -10.432820320129395
+              ],
+              [
+                4.677740097045898,
+                5.349999904632568,
+                7.092480182647705
+              ]
+            ]
+          }
+        },
+        "phase": "Original one storey over cellar; second floor modern",
+        "excluded": "Exclude modern second floor, A/C, rear and enlarged modern roof.",
+        "planM2": 112.212057,
+        "bodyIoUPlan": 1.0,
+        "bodySymDiffPlanM2": 3e-06,
+        "AABBSupportedCount": 76,
+        "AABBDetachedGroups": []
+      },
+      "sources": [
+        {
+          "title": "ГИКЭ 20.10.2026, источник",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c8f/9re4va5u34nrc4tg0mt8xgtarr817hmr/%D0%98%D0%92%D0%90%D0%9D%20%D0%91%D0%A3%D0%A0%D0%AB%D0%9B%D0%98%D0%9D%20_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "Приказ 17.12.2026 №84-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c76/98z27chqyaek8kbbid0pwe0dr8bph8dk/4.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%2084-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+        },
+        {
+          "title": "Перечень 23.12.2026, №329",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        }
+      ]
+    },
+    {
+      "id": "CT-188",
+      "name": "Ограда с воротами и решёткой",
+      "address": "Батурина, 13, вдоль улицы",
+      "date": "1913",
+      "dimensions": "79,72 м",
+      "note": "79,72 м по прямому отрезку охранной границы. Два портала и центральные ворота поддерживаются источниками; детали, шаг столбов, высота условны. Не отдельное здание и не исторически измеренный профиль.",
+      "evidence": "ГИКЭ, стр. 148, 158, 164; приказ 84-о.",
+      "model": "CT188-fence-local-metric.glb",
+      "preview": "CT188-fence-gate-preview.jpg",
+      "qa": {
+        "sha256": "621efa159eaf94fd4f09f9bb08868509aed2a25382f8136347bed40650d711a1",
+        "nodes": 514,
+        "boundsM": [
+          [
+            -40.13500061631203,
+            0.0,
+            -0.47999998927116394
+          ],
+          [
+            40.13500061631203,
+            4.019999980926514,
+            0.5200000070035458
+          ]
+        ],
+        "fullM2": 38.821175,
+        "groundM2": 30.341616,
+        "bodyM2": 0.6972,
+        "bodyBoundsM": [
+          [
+            -19.467965990304947,
+            0.0,
+            -0.41499999165534973
+          ],
+          [
+            -18.62796601653099,
+            3.0,
+            0.41499999165534973
+          ]
+        ],
+        "roofM2": 0.0,
+        "roofGapM2": 0.6972,
+        "roofExtrusionM2": 0.0,
+        "roofGroups": {},
+        "phase": "Solid low masonry wall, iron lattice between square posts, central double gate between two pedestrian portal pylons",
+        "excluded": "Exclude park belonging D.G., do not adopt road alignment or gate position as historic survey; no ancillary garden walls included.",
+        "AABBSupportedCount": 514,
+        "AABBDetachedGroups": []
+      },
+      "sources": [
+        {
+          "title": "ГИКЭ 20.10.2026, источник",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c8f/9re4va5u34nrc4tg0mt8xgtarr817hmr/%D0%98%D0%92%D0%90%D0%9D%20%D0%91%D0%A3%D0%A0%D0%AB%D0%9B%D0%98%D0%9D%20_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "Приказ 17.12.2026 №84-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c76/98z27chqyaek8kbbid0pwe0dr8bph8dk/4.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%2084-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+        },
+        {
+          "title": "Перечень 23.12.2026, №330",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        }
+      ]
+    }
+  ]
+}

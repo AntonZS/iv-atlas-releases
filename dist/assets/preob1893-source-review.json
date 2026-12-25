@@ -1,0 +1,576 @@
+{
+  "id": "T-07 / CT-76",
+  "status": "1893 primary evidence / read-only review; palette proposal, no GLB or live scene changes",
+  "currentModel": {
+    "sha256": "f2fc03ed11620ec6b1d75b747dcee8680acd63b5fe7dea9353fd483e4167beab",
+    "nodeCount": 284,
+    "meshCount": 284,
+    "materialCount": 7
+  },
+  "primarySource": {
+    "title": "Владимирские епархиальные ведомости, отдел неофициальный, №19, 1 октября 1893 г. «Освящение новопостроенного храма... в гор. Иванове-Вознесенске»",
+    "issueStartViewer": "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/557/",
+    "architectureAndColorViewer": "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/558/",
+    "insideDimsFootnote2Viewer": "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/559/",
+    "readingMethod": "Original-volume digital viewer text/OCR, corroborated by published modern transcription; direct raster extraction unavailable. Bibliographic reference link to page itself.",
+    "architecturalFacts": [
+      "white-painted external plaster",
+      "light-blue roof",
+      "five larger heads and bell tower head of white iron",
+      "gilded crosses on heads and four corner towers",
+      "cruciform roof lines crossing beneath an octagonal tribune",
+      "major semicircular east apse",
+      "stone porches at west/south/north doors",
+      "twelve bells; largest 319 poods, second 160 poods; total 638 poods",
+      "west gate and low stone fence with iron grille; two-story stone clergy house and outbuildings west of church"
+    ]
+  },
+  "historicInternalDimensions": {
+    "arshinM": 0.7112,
+    "vershokM": 0.04445,
+    "reported": {
+      "length": "41 арш. 4 верш.",
+      "width": "27 арш.",
+      "height": "25 арш. 4 верш."
+    },
+    "convertedM": [
+      29.337000000000003,
+      19.2024,
+      17.957800000000002
+    ],
+    "interpretation": "Internal dimensions explicitly in text; exact internal measurement section and datum unknown. Not comparable with exterior footprint or top of cross."
+  },
+  "modelLocalUnrotatedExtents": [
+    {
+      "index": 0,
+      "name": "CT-76 цоколь OSM прокси",
+      "min": [
+        -27.429012298583984,
+        0,
+        -10.838088989257812
+      ],
+      "max": [
+        20.83074188232422,
+        0.699999988079071,
+        11.18059253692627
+      ],
+      "span": [
+        48.2597541809082,
+        0.699999988079071,
+        22.018681526184082
+      ],
+      "material": 0
+    },
+    {
+      "index": 1,
+      "name": "CT-76 двусветный четверик",
+      "min": [
+        -22.799999237060547,
+        0.699999988079071,
+        -10.850000381469727
+      ],
+      "max": [
+        0.20000000298023224,
+        14.800000190734863,
+        11.149999618530273
+      ],
+      "span": [
+        22.99999924004078,
+        14.100000202655792,
+        22.0
+      ],
+      "material": 1
+    },
+    {
+      "index": 2,
+      "name": "CT-76 восьмерик",
+      "min": [
+        -21.92461395263672,
+        14.800000190734863,
+        -10.474615097045898
+      ],
+      "max": [
+        -0.6753853559494019,
+        17.299999237060547,
+        10.774614334106445
+      ],
+      "span": [
+        21.249228596687317,
+        2.4999990463256836,
+        21.249229431152344
+      ],
+      "material": 1
+    },
+    {
+      "index": 3,
+      "name": "CT-76 кровля восьмерика",
+      "min": [
+        -19.799692153930664,
+        17.299999237060547,
+        -8.349691390991211
+      ],
+      "max": [
+        -2.8003082275390625,
+        19.149999618530273,
+        8.649691581726074
+      ],
+      "span": [
+        16.9993839263916,
+        1.8500003814697266,
+        16.999382972717285
+      ],
+      "material": 2
+    },
+    {
+      "index": 73,
+      "name": "CT-76 пониженная апсида",
+      "min": [
+        -27.43000030517578,
+        0.699999988079071,
+        -2.809999942779541
+      ],
+      "max": [
+        -23,
+        6.699999809265137,
+        3.430000066757202
+      ],
+      "span": [
+        4.430000305175781,
+        5.999999821186066,
+        6.240000009536743
+      ],
+      "material": 1
+    },
+    {
+      "index": 74,
+      "name": "CT-76 кровля апсиды",
+      "min": [
+        -27.399999618530273,
+        6.699999809265137,
+        -2.8499999046325684
+      ],
+      "max": [
+        -23,
+        8.5,
+        3.450000047683716
+      ],
+      "span": [
+        4.399999618530273,
+        1.8000001907348633,
+        6.299999952316284
+      ],
+      "material": 2
+    },
+    {
+      "index": 75,
+      "name": "CT-76 притвор",
+      "min": [
+        0.17499999701976776,
+        0.699999988079071,
+        -3.549999952316284
+      ],
+      "max": [
+        10.524999618530273,
+        8.199999809265137,
+        3.1500000953674316
+      ],
+      "span": [
+        10.349999621510506,
+        7.499999821186066,
+        6.700000047683716
+      ],
+      "material": 1
+    },
+    {
+      "index": 76,
+      "name": "CT-76 кровля притвора",
+      "min": [
+        0.125,
+        8.199999809265137,
+        -3.5999999046325684
+      ],
+      "max": [
+        10.574999809265137,
+        10.050000190734863,
+        3.200000047683716
+      ],
+      "span": [
+        10.449999809265137,
+        1.8500003814697266,
+        6.799999952316284
+      ],
+      "material": 2
+    },
+    {
+      "index": 77,
+      "name": "CT-76 нижний ярус колокольни",
+      "min": [
+        10.625,
+        0.699999988079071,
+        -7.425000190734863
+      ],
+      "max": [
+        15.375,
+        8.399999618530273,
+        7.224999904632568
+      ],
+      "span": [
+        4.75,
+        7.699999630451202,
+        14.650000095367432
+      ],
+      "material": 1
+    },
+    {
+      "index": 78,
+      "name": "CT-76 западное крыльцо",
+      "min": [
+        15.425000190734863,
+        0.699999988079071,
+        -3.8299999237060547
+      ],
+      "max": [
+        20.774999618530273,
+        5.800000190734863,
+        3.509999990463257
+      ],
+      "span": [
+        5.34999942779541,
+        5.100000202655792,
+        7.3399999141693115
+      ],
+      "material": 1
+    },
+    {
+      "index": 80,
+      "name": "CT-76 квадратный ярус башни",
+      "min": [
+        9.625,
+        8.399999618530273,
+        -3.619999885559082
+      ],
+      "max": [
+        16.375,
+        16,
+        3.380000114440918
+      ],
+      "span": [
+        6.75,
+        7.600000381469727,
+        7.0
+      ],
+      "material": 1
+    },
+    {
+      "index": 81,
+      "name": "CT-76 верхний квадратный ярус звона",
+      "min": [
+        9.574999809265137,
+        16,
+        -3.6449999809265137
+      ],
+      "max": [
+        16.424999237060547,
+        22.649999618530273,
+        3.4049999713897705
+      ],
+      "span": [
+        6.84999942779541,
+        6.649999618530273,
+        7.049999952316284
+      ],
+      "material": 1
+    },
+    {
+      "index": 110,
+      "name": "CT-76 шатёр колокольни",
+      "min": [
+        9.461541175842285,
+        22.649999618530273,
+        -3.658458709716797
+      ],
+      "max": [
+        16.5384578704834,
+        30.5,
+        3.4184587001800537
+      ],
+      "span": [
+        7.076916694641113,
+        7.850000381469727,
+        7.076917409896851
+      ],
+      "material": 2
+    },
+    {
+      "index": 128,
+      "name": "CT-76 глава колокольни глава",
+      "min": [
+        11.949999809265137,
+        32.599998474121094,
+        -1.1699999570846558
+      ],
+      "max": [
+        14.050000190734863,
+        35.099998474121094,
+        0.9300000071525574
+      ],
+      "span": [
+        2.1000003814697266,
+        2.5,
+        2.099999964237213
+      ],
+      "material": 2
+    },
+    {
+      "index": 131,
+      "name": "CT-76 глава колокольни перекладина",
+      "min": [
+        12.609999656677246,
+        35.93000030517578,
+        -0.1574999988079071
+      ],
+      "max": [
+        13.390000343322754,
+        36.02000045776367,
+        -0.08250000327825546
+      ],
+      "span": [
+        0.7800006866455078,
+        0.09000015258789062,
+        0.07499999552965164
+      ],
+      "material": 4
+    }
+  ],
+  "scaleComparison": {
+    "modelMainVolumeOuterLxW_m": [
+      23.0,
+      22.0
+    ],
+    "modelApsePlusMainOuterLength_m": 27.63,
+    "modelApseMainVestibuleExtent_m": 37.95,
+    "modelTotalBaseExtents_m": [
+      48.26,
+      22.36
+    ],
+    "modelHighestCrossY_m": 36.48,
+    "modelOctagonTopY_m": 17.3,
+    "modelOctagonRoofTopY_m": 19.15,
+    "diagnostic": "Main+apse outer length 27.63m is shorter than source internal length 29.337m. Reported interior likely includes part or all of vestibule, or reconstruction split/scale requires future measured plan; no automatic uniform resizing. Width 19.20m internal <22m external compatible. Internal height 17.96m below outer roof top19.15m and above octagon top17.3m is plausible but no vault model or measurement datum. Cross36.48m not independently confirmed."
+  },
+  "materialInstructions": {
+    "preserveOriginalBinary": true,
+    "splitMaterial2": [
+      {
+        "name": "white iron documented for six domes",
+        "nodes": [
+          {
+            "index": 9,
+            "name": "CT-76 центральная главка глава",
+            "mesh": 9
+          },
+          {
+            "index": 18,
+            "name": "CT-76 боковая главка глава",
+            "mesh": 18
+          },
+          {
+            "index": 27,
+            "name": "CT-76 боковая главка глава.001",
+            "mesh": 27
+          },
+          {
+            "index": 36,
+            "name": "CT-76 боковая главка глава.002",
+            "mesh": 36
+          },
+          {
+            "index": 45,
+            "name": "CT-76 боковая главка глава.003",
+            "mesh": 45
+          },
+          {
+            "index": 128,
+            "name": "CT-76 глава колокольни глава",
+            "mesh": 128
+          }
+        ],
+        "color": {
+          "sRGB": "#CED2D3",
+          "baseColorFactor": [
+            0.6172065624196511,
+            0.6444796819705821,
+            0.6514056374198242,
+            1
+          ],
+          "metallicFactor": 0.58,
+          "roughnessFactor": 0.42
+        },
+        "rank": "documented material, color swatch illustrative"
+      },
+      {
+        "name": "light-blue roof",
+        "nodes": [
+          {
+            "index": 3,
+            "name": "CT-76 кровля восьмерика",
+            "mesh": 3
+          },
+          {
+            "index": 74,
+            "name": "CT-76 кровля апсиды",
+            "mesh": 74
+          },
+          {
+            "index": 76,
+            "name": "CT-76 кровля притвора",
+            "mesh": 76
+          },
+          {
+            "index": 79,
+            "name": "CT-76 кровля западного крыльца",
+            "mesh": 79
+          },
+          {
+            "index": 110,
+            "name": "CT-76 шатёр колокольни",
+            "mesh": 110
+          },
+          {
+            "index": 264,
+            "name": "CT-76 шатровый навес входа",
+            "mesh": 264
+          },
+          {
+            "index": 267,
+            "name": "CT-76 шатровый навес входа.001",
+            "mesh": 267
+          }
+        ],
+        "color": {
+          "sRGB": "#91B5CB",
+          "baseColorFactor": [
+            0.2831487404299921,
+            0.4620769996544071,
+            0.5972017883637634,
+            1
+          ],
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.58
+        },
+        "rank": "documented general roof color, exact shade illustrative"
+      },
+      {
+        "name": "corner towers roofs and miniature heads",
+        "nodes": [
+          {
+            "index": 49,
+            "name": "CT-76 угловая башенка",
+            "mesh": 49
+          },
+          {
+            "index": 55,
+            "name": "CT-76 угловая башенка.001",
+            "mesh": 55
+          },
+          {
+            "index": 61,
+            "name": "CT-76 угловая башенка.002",
+            "mesh": 61
+          },
+          {
+            "index": 67,
+            "name": "CT-76 угловая башенка.003",
+            "mesh": 67
+          },
+          {
+            "index": 51,
+            "name": "CT-76 угловая малая главка глава",
+            "mesh": 51
+          },
+          {
+            "index": 57,
+            "name": "CT-76 угловая малая главка глава.001",
+            "mesh": 57
+          },
+          {
+            "index": 63,
+            "name": "CT-76 угловая малая главка глава.002",
+            "mesh": 63
+          },
+          {
+            "index": 69,
+            "name": "CT-76 угловая малая главка глава.003",
+            "mesh": 69
+          }
+        ],
+        "color": {
+          "sRGB": "#91B5CB",
+          "baseColorFactor": [
+            0.2831487404299921,
+            0.4620769996544071,
+            0.5972017883637634,
+            1
+          ],
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.58
+        },
+        "rank": "inferred roof continuity; miniature head cladding not established"
+      }
+    ],
+    "replaceMaterial1": {
+      "oldIndex": 1,
+      "oldName": "Штукатурка светлая (условно)",
+      "color": {
+        "sRGB": "#EAE8E2",
+        "baseColorFactor": [
+          0.8227857543962835,
+          0.8069522576692516,
+          0.7605245046752924,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.72
+      },
+      "rank": "documented white plaster; exact shade illustrative"
+    },
+    "replaceMaterial5": {
+      "oldIndex": 5,
+      "oldName": "Наличники и ширинки",
+      "color": {
+        "sRGB": "#F0EEE8",
+        "baseColorFactor": [
+          0.8713671191987972,
+          0.8549926081242338,
+          0.8069522576692516,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.72
+      },
+      "rank": "white plaster trim continuity inferred"
+    },
+    "retainMaterial4": {
+      "oldIndex": 4,
+      "note": "Gilding documented for crosses. Current material already subdued gilded; finial globes not explicitly described; keep unchanged."
+    },
+    "retainMaterial0_3_6": "Plinth, dark window recesses and glass: historical coloring not established."
+  },
+  "newOfficialSource2016": {
+    "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/1-Akt-gos.istoriko-kulturnoj-ekspertizy-IvanovoKolotilova44-s-podpisyu.pdf#page=6",
+    "facts": "Lower expanded square bell-tower tier and upper two octagonal tiers; current mesh nodes 80,81 square despite three-level vertical hierarchy. Future correction may chamfer upper tier corners in source-linked geometry, not guessed metric size. Northern outbuilding late-XIX archaeology confirms existence but modern regeneration project 10.1×8.6m, h5.5m, not historical size; exclude modern project."
+  },
+  "historicLand": {
+    "source": "https://azbyka.ru/otechnik/bibliog/istoriko-statisticheskoe-opisanie-tserkvej-i-prihodov-vladimirskij-eparhii/6",
+    "historicSazhenSq": 1400,
+    "historicAreaM2": 6373.148544,
+    "official2014ProtectionAreaM2": 4446.16525,
+    "note": "Historic donated estate land differs from present protected monument boundary; not comparable extent or error."
+  },
+  "recommendations": [
+    "Recolor only, preserve exact geometry and georeferencing.",
+    "Do not infer exterior or tower height from interior reported dimensions.",
+    "Review actual upper bell-tower octagonal topology in future using historic photos and official geometry.",
+    "Keep previous 1899/1915/1920 placement evidence unchanged."
+  ]
+}

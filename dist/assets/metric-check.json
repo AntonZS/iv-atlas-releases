@@ -1,0 +1,61 @@
+{
+  "scaleFactor": 1.043231746605853,
+  "rawPixelMetricM": 2.1803543504062324,
+  "mapTransformFitRMSM": 13.259592854965076,
+  "mapTransformLeaveOneOutRMSM": 18.205209690776616,
+  "verticalExaggerationDefault": 1,
+  "method": "Horizontal map and model scene units share F. Source size is compared with minimum oriented rectangle of exported floor support projections, including small projections. Sampled examples do not certify all features or exact historical coordinates. Modern data and historical estimates not conflated.",
+  "examples": [
+    {
+      "modelId": "CT-24",
+      "name": "Ткацкий корпус Ямановских",
+      "documentedM": [
+        127.4,
+        22
+      ],
+      "modelGroundEnvelopeM": [
+        127.82,
+        22.42
+      ],
+      "differenceM": [
+        0.42,
+        0.42
+      ],
+      "sourcePassport": "yamanovsky07.html"
+    },
+    {
+      "modelId": "CT-22",
+      "name": "Заводоуправление Куваевской мануфактуры",
+      "documentedM": [
+        22,
+        22
+      ],
+      "modelGroundEnvelopeM": [
+        22.26,
+        22.26
+      ],
+      "differenceM": [
+        0.26,
+        0.26
+      ],
+      "sourcePassport": "kuvaev07.html"
+    },
+    {
+      "modelId": "CT-48",
+      "name": "Деревянная часть усадьбы Сакина",
+      "documentedM": [
+        12.5,
+        10.5
+      ],
+      "modelGroundEnvelopeM": [
+        12.52,
+        10.5
+      ],
+      "differenceM": [
+        0.02,
+        0.0
+      ],
+      "sourcePassport": "sakin07.html"
+    }
+  ]
+}

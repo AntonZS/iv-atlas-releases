@@ -1,0 +1,383 @@
+{
+  "id": "CT-137",
+  "name": "Кирпичная часть дома Э. Я. Гарелиной",
+  "address": "ул. Кольцова, 25 (сохранившаяся кирпичная часть)",
+  "date": "1907 по паспорту; 1910-е по ГИКЭ",
+  "historicalUse": "Жилой дом усадьбы Э. Я. Гарелиной",
+  "status": "partial",
+  "modelState": "research_not_placed",
+  "phaseEvidence": "Кирпичная одноэтажная часть в стиле модерн, примыкавшая к деревянному жилому дому CT136; современная замена дерева и поздняя тыльная пристройка исключены. Схема первоначальной границы тыльной части — консервативная интерпретация современной стены и материалов ГИКЭ. Фото показывают центральный ритм, повышенные боковые крыши, заострённый аттик и квадратные столбики. Высоты, узоры, точный цвет и задние фасады оценочные. Разница дат 1907 / 1910-е не разрешена, обе относятся к дореволюционной фазе. Контур кирпичной и утраченной деревянной части при прямом сопоставлении пересекается; объединение и автоматический перенос в сцену запрещены до независимого обмера шва.",
+  "modelGeometry": {
+    "asset": "garelin-ey-ct137",
+    "name": "Кирпичная часть дома Э. Я. Гарелиной",
+    "anchor": [
+      -2042.898984,
+      -1300.165754
+    ],
+    "plan": [
+      [
+        -2053.992215,
+        -1285.461512
+      ],
+      [
+        -2052.779196,
+        -1287.676336
+      ],
+      [
+        -2047.813105,
+        -1284.955637
+      ],
+      [
+        -2046.491245,
+        -1287.354885
+      ],
+      [
+        -2043.638273,
+        -1285.789323
+      ],
+      [
+        -2029.796419,
+        -1310.957027
+      ],
+      [
+        -2040.46498,
+        -1316.798803
+      ],
+      [
+        -2051.542697,
+        -1296.651856
+      ],
+      [
+        -2056.839785,
+        -1287.020521
+      ]
+    ],
+    "modernWay": 211102773,
+    "sourceRedPlan": [
+      [
+        -2044.058492,
+        -1285.399619
+      ],
+      [
+        -2027.868315,
+        -1310.779719
+      ],
+      [
+        -2029.571248,
+        -1312.398842
+      ],
+      [
+        -2029.655107,
+        -1313.306182
+      ],
+      [
+        -2037.808317,
+        -1318.051155
+      ],
+      [
+        -2054.42056,
+        -1289.955026
+      ]
+    ],
+    "phase": "1907 by passport, 1910s by expert report; one-storey historic brick; conservative present shape, historic rear cut uncertain; separate from wood CT136; overlap HOLD",
+    "mainBody": [
+      [
+        -2046.491245,
+        -1287.354885
+      ],
+      [
+        -2043.638273,
+        -1285.789323
+      ],
+      [
+        -2029.796419,
+        -1310.957027
+      ],
+      [
+        -2040.46498,
+        -1316.798803
+      ],
+      [
+        -2051.542697,
+        -1296.651856
+      ],
+      [
+        -2054.3046844561504,
+        -1291.6299219758753
+      ],
+      [
+        -2046.4926680987917,
+        -1287.352301998071
+      ]
+    ],
+    "lowerBody": [
+      [
+        -2052.779196,
+        -1287.676336
+      ],
+      [
+        -2047.813105,
+        -1284.955637
+      ],
+      [
+        -2046.4926680987917,
+        -1287.352301998071
+      ],
+      [
+        -2054.3046844561504,
+        -1291.6299219758753
+      ],
+      [
+        -2056.839785,
+        -1287.020521
+      ],
+      [
+        -2053.992215,
+        -1285.461512
+      ]
+    ],
+    "roofQuad": [
+      [
+        -2043.638273,
+        -1285.789323
+      ],
+      [
+        -2029.796419,
+        -1310.957027
+      ],
+      [
+        -2040.46498,
+        -1316.798803
+      ],
+      [
+        -2054.306834,
+        -1291.6310989999997
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "ГИКЭ 23.07.2026, с.19–20,40,175 — описание и исторические контуры",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/309/71z4xbiye8bap1p9vjpvifcu9vs3w7u4/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_04.pdf#page=19"
+    },
+    {
+      "title": "ГИКЭ, с.115–116 — фасадные фотографии",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/309/71z4xbiye8bap1p9vjpvifcu9vs3w7u4/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_04.pdf#page=115"
+    },
+    {
+      "title": "Архитектурный паспорт 3700022000, с.20–22 — фото кирпичного фасада",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/f/fc/Passport_3700022000.pdf#page=20"
+    },
+    {
+      "title": "OSM, современная геометрия (включает поздние части)",
+      "url": "https://www.openstreetmap.org/way/211102773"
+    }
+  ],
+  "independentActualGLBQA": {
+    "asset": "garelin-ey-ct137",
+    "phase": "1907 by passport, 1910s by expert report; one-storey historic brick; conservative present shape, historic rear cut uncertain; separate from wood CT136; overlap HOLD",
+    "anchorLegacy": [
+      -2042.898984,
+      -1300.165754
+    ],
+    "fullM2": 424.6849,
+    "groundM2": 415.9187,
+    "sourcePlanM2": 415.6022,
+    "floorIoU": 0.99923,
+    "floorSymDifferenceM2": 0.3201,
+    "actualBoundsMetric": [
+      [
+        -14.543607711791992,
+        0.0,
+        -15.86764144897461
+      ],
+      [
+        13.846420288085938,
+        7.650000095367432,
+        17.516592025756836
+      ]
+    ],
+    "exactTIN": {
+      "min": 26.77892,
+      "max": 27.24994,
+      "span": 0.47102,
+      "technicalLevel": 27.34994,
+      "support": 0.57102
+    },
+    "sourceGraphicOverlapM2": {
+      "W-V193": 4.7958
+    },
+    "draftGraphicOverlapM2": {
+      "W-G184": 270.9579
+    },
+    "sourceRoutes": {
+      "WV-T04": {
+        "distanceM": 5.264,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T01": {
+        "distanceM": 154.912,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T03": {
+        "distanceM": 155.648,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T02": {
+        "distanceM": 160.119,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "roughRoutes": {
+      "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+        "distanceM": 10.328,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Церковная": {
+        "distanceM": 32.785,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Воробьевская": {
+        "distanceM": 151.886,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Дорога к Воробьево": {
+        "distanceM": 156.203,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "OSM": {
+      "way": 211102773,
+      "currentAreaM2": 898.9391,
+      "fullOverlapCurrentM2": 415.6118,
+      "floorOverlapCurrentM2": 415.5811,
+      "fullOutsideCurrentM2": 9.0731,
+      "floorOutsideCurrentM2": 0.3376,
+      "floorIoU": 0.46213,
+      "otherCurrentBuildingOverlapsM2": {},
+      "currentRoads": {
+        "112243132 улица Кольцова": {
+          "distanceM": 2.06,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "481025976 ": {
+          "distanceM": 2.19,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "112243070 2-я Воробьёвская улица": {
+          "distanceM": 20.241,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "1223752622 ": {
+          "distanceM": 21.575,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "historicRedPlanDiagnostic": {
+      "areaM2": 406.7777,
+      "floorIoU": 0.75172,
+      "groundOutsideRedPlanM2": 62.8734,
+      "redPlanOutsideGroundM2": 53.7325
+    },
+    "otherNewAssetOverlapsM2": {},
+    "direct1920IlyinCorridor": {
+      "rawFull": [
+        [
+          1787.333,
+          4064.667
+        ],
+        [
+          1820.667,
+          4085.667
+        ],
+        [
+          1854.0,
+          4107.333
+        ],
+        [
+          1870.667,
+          4120.0
+        ],
+        [
+          1894.0,
+          4133.333
+        ]
+      ],
+      "legacy": [
+        [
+          -2135.5719,
+          -1132.93287
+        ],
+        [
+          -2096.20992,
+          -1197.75089
+        ],
+        [
+          -2057.42133,
+          -1263.70886
+        ],
+        [
+          -2039.60388,
+          -1299.82272
+        ],
+        [
+          -2010.87503,
+          -1342.85843
+        ]
+      ],
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 30.225,
+        "ribbonM2": 92.8064
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 30.034,
+        "ribbonM2": 92.2372
+      },
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 30.034,
+        "ribbonM2": 92.2372
+      },
+      "note": "Visible white-space corridor (Ilyin direction), model clearly lies across printed road corridor; 1920 names not legible so no official name assertion; source scale and line quality limit certainty. No local adjustment."
+    },
+    "GLBSha256": "8bfef375be89abf7a0daec3563e492abd28112a38e6eb46745b75baa03f83911"
+  },
+  "structuralFloorQA": {
+    "sourcePlanM2": 415.60219691057137,
+    "physicalStructuralFloorM2": 415.603093782884,
+    "symmetricDifferenceM2": 0.004662346298332164,
+    "allFinite": true,
+    "triangles": 2578,
+    "bboxMetric": [
+      [
+        -14.543607711791992,
+        0.0,
+        -15.86764144897461
+      ],
+      [
+        13.846420288085938,
+        7.650000095367432,
+        17.516592025756836
+      ]
+    ]
+  },
+  "conflictSummary": "Полный объём CT137 и отдельная модель утраченного дерева CT136 перекрываются на 16,08 м² (проекция пола 14,40 м²). Графический проезд на плане 1920 пересекает CT137 на 30,23 м. Современная и историческая геометрия не совпадают; ни одна часть не подрезана и не передвинута.",
+  "licenseNote": "Original 3D geometry and own renders; sources linked, not reproduced. Modern geometry OpenStreetMap contributors, ODbL."
+}

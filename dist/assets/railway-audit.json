@@ -1,0 +1,70 @@
+{
+  "routeLengthM": {
+    "RW-01": 3511,
+    "RW-02": 1985,
+    "RW-03": 470,
+    "RW-04": 445
+  },
+  "removedConditionalHouses": [
+    {
+      "index": 4172,
+      "overlapM2": 4.62,
+      "house": {
+        "c": [
+          1419.07,
+          -19.97
+        ],
+        "a": 2.1724,
+        "w": 8.89,
+        "d": 7.25,
+        "h": 4.63,
+        "roof": 1.84,
+        "style": "suburb",
+        "block": "Q406",
+        "color": 1
+      }
+    },
+    {
+      "index": 4173,
+      "overlapM2": 18.86,
+      "house": {
+        "c": [
+          1398.39,
+          8.68
+        ],
+        "a": 2.1724,
+        "w": 12.69,
+        "d": 8.16,
+        "h": 4.93,
+        "roof": 2.6,
+        "style": "suburb",
+        "block": "Q406",
+        "color": 2
+      }
+    },
+    {
+      "index": 4174,
+      "overlapM2": 8.57,
+      "house": {
+        "c": [
+          1387.12,
+          25.15
+        ],
+        "a": 2.1724,
+        "w": 9.42,
+        "d": 9.57,
+        "h": 4.94,
+        "roof": 1.72,
+        "style": "suburb",
+        "block": "Q406",
+        "color": 3
+      }
+    }
+  ],
+  "factoryConflicts": [],
+  "remainingConditionalHouses": 4306,
+  "totalLengthM": 6411,
+  "method": "5m symbol corridor; actual intersection of rectangular footprints >2m²; not historic land ownership.",
+  "previousCoverageNote": "This baseline audit describes the earlier Talka coverage; 0.7.33 extensions appear separately in north-extension-audit.json.",
+  "extensionAudit": "north-extension-audit.json"
+}

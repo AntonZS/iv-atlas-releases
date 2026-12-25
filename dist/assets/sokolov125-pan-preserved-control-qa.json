@@ -1,0 +1,112 @@
+{
+  "id": "CT125",
+  "baseVersion": "0.7.46",
+  "sourceCurrentOSM": "https://www.openstreetmap.org/way/491352115",
+  "sourceHistoricRedline": "https://culture37.ru/object/panskaya-ulicza/",
+  "sourceArchivePassport": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=28",
+  "sourceArchivePlan": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+  "anchorLegacy": [
+    -190.07503092665,
+    -1302.1393421293
+  ],
+  "outlineLegacy": [
+    [
+      -192.810369,
+      -1294.714339
+    ],
+    [
+      -197.559197,
+      -1299.544112
+    ],
+    [
+      -187.343359,
+      -1309.56308
+    ],
+    [
+      -182.589035,
+      -1304.735194
+    ],
+    [
+      -192.810369,
+      -1294.714339
+    ]
+  ],
+  "fullProjectionM2": 117.7272,
+  "groundProjectionM2": 105.5183,
+  "proxyM2": 105.5184,
+  "groundIoU": 0.99998,
+  "fullIoU": 0.8963,
+  "axes": {
+    "source1915-direct": {
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 7.068,
+        "ribbonOverlapM2": 21.2031
+      },
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 7.623,
+        "ribbonOverlapM2": 22.8681
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 7.068,
+        "ribbonOverlapM2": 21.2031
+      }
+    },
+    "source1920-direct": {
+      "proxy": {
+        "distanceM": 6.007,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "full": {
+        "distanceM": 5.737,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "ground": {
+        "distanceM": 6.007,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      }
+    },
+    "primaryS008": {
+      "proxy": {
+        "distanceM": 0.0,
+        "crossM": 7.07,
+        "ribbonOverlapM2": 21.2101
+      },
+      "full": {
+        "distanceM": 0.0,
+        "crossM": 7.625,
+        "ribbonOverlapM2": 22.8756
+      },
+      "ground": {
+        "distanceM": 0.0,
+        "crossM": 7.07,
+        "ribbonOverlapM2": 21.21
+      }
+    },
+    "modernOSM88106435": {
+      "proxy": {
+        "distanceM": 8.2,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "full": {
+        "distanceM": 7.923,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      },
+      "ground": {
+        "distanceM": 8.2,
+        "crossM": 0.0,
+        "ribbonOverlapM2": 0.0
+      }
+    }
+  },
+  "conditionalMasses": {},
+  "graphicBlocks": {},
+  "warning": "Sokolov surviving 1910 fligel on historic red line, documented in official history and 1988 passport. Strong independent preserved control for future Pan local registration. 1915 painted centerline conflict is not evidence to move surviving structure. No single-point warp. Research HOLD; 1920 and OSM modern alignment compare independently."
+}

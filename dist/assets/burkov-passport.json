@@ -1,0 +1,257 @@
+{
+  "group": "burkov79-82",
+  "name": "Усадьба К. Д. Буркова",
+  "modernAddress": "Пушкина, 29/12",
+  "historicPhase": "1899–1917",
+  "status": "Research only; neither buildings nor gates placed",
+  "sources": [
+    {
+      "title": "ГИКЭ 20.10.2026 — история усадьбы",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=5"
+    },
+    {
+      "title": "ГАИО ф.2 оп.1 д.4365: архивный план, вероятно 1908; дата на листе не прочитана",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=19"
+    },
+    {
+      "title": "Обмерный план главного дома",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=34"
+    },
+    {
+      "title": "Обмерный план флигеля",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=44"
+    },
+    {
+      "title": "Фотографии фасадов",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=71"
+    },
+    {
+      "title": "План охранных границ и ограды",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=80"
+    }
+  ],
+  "CT79": {
+    "floorPlan": {
+      "metrics": "GLB coordinates already metres; do not apply F twice",
+      "anchorLegacy": [
+        391.9168,
+        -958.5487
+      ],
+      "structuralPlanLegacy": [
+        [
+          394.9815,
+          -946.9195
+        ],
+        [
+          380.4916,
+          -954.7326
+        ],
+        [
+          388.8538,
+          -970.173
+        ],
+        [
+          403.3402,
+          -962.3699
+        ]
+      ],
+      "floorAreaM2": 323.2249189358553,
+      "structuralPlanM2": 314.58740180716325,
+      "structuralFloorAreaM2": 314.58714076936656,
+      "floorPlanSymDiffM2": 0.0009173988360890486,
+      "fullProjectionM2": 332.18189539521524,
+      "bboxGLTFMeter": [
+        [
+          -12.157718658447266,
+          0.0,
+          -12.370802879333496
+        ],
+        [
+          12.076757431030273,
+          8.699999809265137,
+          12.365645408630371
+        ]
+      ],
+      "nodesWithGeometry": 217,
+      "vertices": 5120,
+      "triangles": 2664,
+      "allFinite": true,
+      "researchOnly": true
+    },
+    "upperOutlineLegacy": [
+      [
+        394.9815,
+        -946.9195
+      ],
+      [
+        380.4916,
+        -954.7326
+      ],
+      [
+        388.8538,
+        -970.173
+      ],
+      [
+        399.3063,
+        -964.5428
+      ],
+      [
+        396.2503,
+        -958.8941
+      ],
+      [
+        400.2842,
+        -956.7212
+      ]
+    ],
+    "kitchenOutlineLegacy": [
+      [
+        403.3402,
+        -962.3699
+      ],
+      [
+        400.2842,
+        -956.7212
+      ],
+      [
+        396.2503,
+        -958.8941
+      ],
+      [
+        399.3063,
+        -964.5428
+      ]
+    ],
+    "evidence": "Существующий нижний объем; верх поздней деревянной надстройки исключён. Граница нижней кухни и кровельный шов интерпретированы; высота, цвета и дворовые проёмы не обмерены.",
+    "historic1915Conflict": "Независимый прямой отсчёт по Никитскому переулку: графическая ось пересекает паспортный контур около 17,25 м, лента 3 м около 40,36 м². Прямой отсчёт 1920 и современная ось не пересекаются. Не переносить дом.",
+    "modernRoadClearanceM": {
+      "Ноздрина": 8.29,
+      "Пушкина": 15.04
+    },
+    "proxyOverlapsM2": [
+      2.65
+    ]
+  },
+  "CT80": {
+    "floorPlan": {
+      "metrics": "GLB coordinates already metres; do not apply F twice",
+      "anchorLegacy": [
+        419.0209,
+        -938.4732
+      ],
+      "structuralPlanLegacy": [
+        [
+          427.166,
+          -931.3708
+        ],
+        [
+          408.228,
+          -939.254
+        ],
+        [
+          410.8759,
+          -945.5756
+        ],
+        [
+          429.8138,
+          -937.6923
+        ]
+      ],
+      "floorAreaM2": 158.2652756193722,
+      "structuralPlanM2": 153.00960037632404,
+      "structuralFloorAreaM2": 153.01006278241252,
+      "floorPlanSymDiffM2": 0.0007140091467553939,
+      "fullProjectionM2": 163.86546055353344,
+      "bboxGLTFMeter": [
+        [
+          -11.435721397399902,
+          0.0,
+          -7.585906982421875
+        ],
+        [
+          11.435721397399902,
+          7.699999809265137,
+          7.585843563079834
+        ]
+      ],
+      "nodesWithGeometry": 214,
+      "vertices": 5071,
+      "triangles": 2617,
+      "allFinite": true,
+      "researchOnly": true
+    },
+    "measuredCoreM": [
+      21.4,
+      7.15
+    ],
+    "evidence": "Набойный корпус, жилой флигель с 1899. Схема проёмов уличного фасада основана на фото и описании, дворовые проёмы и высотные отметки интерпретированы.",
+    "modernRoadClearanceM": {
+      "Ноздрина": 7.34,
+      "Пушкина": 47.52
+    },
+    "proxyOverlapsM2": [
+      29.57,
+      61.26
+    ]
+  },
+  "CT81": {
+    "status": "research points only",
+    "spanLegacy": [
+      [
+        394.9815,
+        -946.9195
+      ],
+      [
+        408.228,
+        -939.254
+      ]
+    ],
+    "pillarsLegacy": [
+      [
+        399.4853,
+        -944.3132
+      ],
+      [
+        403.4593,
+        -942.0136
+      ]
+    ],
+    "note": "Плановый пролёт около 15,97 м; обмер с.34 16,30 м. Позиции столбов приблизительные."
+  },
+  "CT82": {
+    "status": "research points only",
+    "spanLegacy": [
+      [
+        388.8538,
+        -970.173
+      ],
+      [
+        392.293,
+        -975.2558
+      ]
+    ],
+    "fenceEndLegacy": [
+      398.875,
+      -987.2881
+    ],
+    "pillarsLegacy": [
+      [
+        390.0919,
+        -972.0028
+      ],
+      [
+        391.6739,
+        -974.3409
+      ]
+    ],
+    "note": "Сведения о контуре по охранной схеме, не доказанное положение в 1915. Металлические ворота не реконструированы."
+  },
+  "scale": "GLB stand-alone models already metric; legacy map coordinates x,n multiplied by F once on export. For future scene integration reverse F on horizontal model dimensions before the atlas parent scale; no double scaling. No historical grade reconstructed.",
+  "independentQA": {
+    "directSource": "burkov_ct79_80_direct_source_review.json",
+    "actualGeometry": "burkov_glb_projection_source_qa.json",
+    "CT79": "1915 Никитский переулок: фактическая полная проекция пересечена осью 17,70 м, лента 44,734 м². 1899 линия также пересекает, но вне оболочки опор; RMS holdout 15,47 м. 1920 и OSM не пересекают. Не размещать.",
+    "CT80": "Фактические просветы 1915 12,573 м, 1920 11,814 м, 1899 5,649 м (экстраполяция), OSM 7,151 м. Две условные массы, полные перекрытия 64,405 и 31,697 м². Не удалять автоматически.",
+    "1899Sensitivity": "Локальная 1899→1915 аффинная подгонка по 6 перекрёсткам: LOO RMS 24,295 м, CT79 зазор 3,167 м, CT80 18,067 м. Глобальная экстраполяция дала пересечение CT79; 1899 подтверждает топологию, а не точный метрический вердикт. HOLD по прямому чтению 1915."
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "checked": "2026-12-24",
+  "scope": "facades V2/V3/B5, architecture evidence and archival case availability; not new geometry",
+  "primaryPre1917ImageOrSurveyFound": false,
+  "officialGAVO": {
+    "fund": 40,
+    "inventory": 1,
+    "catalogue": "https://www.vlarhiv.ru/ZagolovkiDel?id_inventory=39109",
+    "subjectIndex": "https://www.vlarhiv.ru/view/media/files/40-F.pdf#page=45",
+    "subjectIndexPrintedPage": 195,
+    "guide": "https://vlarhiv.ru/view/media/files/sFond2016.pdf#page=11",
+    "caseCatalogueExamined": "public case headings; exact pre-1917 scans not obtained",
+    "digitizedAvailability": {
+      "18182": 0,
+      "18416": 0,
+      "18859": 0,
+      "21309": 0,
+      "22650": 0
+    },
+    "caseRecords": [
+      {
+        "case": "18182",
+        "officialHeading": "Дело по прошению поверенного правления Товарищества Иваново-Вознесенской ткацкой мануфактуры инженера-технолога Свирского о разрешении постройки трехэтажного каменного корпуса при фабрике",
+        "years": [
+          "1887 г.",
+          "1888 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen",
+        "printedInventoryPDF": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-14.pdf#page=15",
+        "exactDates": "14.03.1887–03.09.1888",
+        "physicalLeaves": 15,
+        "atlasRelevance": "direct B5 construction permission; confirms three-storey design"
+      },
+      {
+        "case": "22650",
+        "officialHeading": "Дело по прошению Товарищества Иваново-Вознесенской ткацкой мануфактуры о разрешении пристройки к забору для прохода рабочих с фабрики в городе Иваново-Вознесенске",
+        "years": [
+          "1915 г.",
+          "1915 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen",
+        "atlasRelevance": "1915 worker passage fence addition, not main factory"
+      },
+      {
+        "case": "18224",
+        "officialHeading": "Дело по прошению наследников умершего потомственного гражданина Николая Федоровича Зубкова о разрешении им производства некоторых прикладок для размещения фабричных помещений при вновь устраиваемой им ткацкой фабрике в Дмитриевской Слободе г. Иваново-Вознесенска",
+        "years": [
+          "1888 г.",
+          "1888 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen"
+      },
+      {
+        "case": "18415",
+        "officialHeading": "Дело по прошению наследников потомственного почетного гражданина Зубкова Николая Федоровича о разрешении ему построить новый паровой котел на ситцепечатной фабрике в Иваново-Вознесенске, в Дмитриевской слободе",
+        "years": [
+          "1891 г.",
+          "1891 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen",
+        "printedInventoryPDF": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-14.pdf#page=39",
+        "exactDates": "18.05.1891",
+        "physicalLeaves": 23,
+        "atlasRelevance": "heirs of Zubkov separate calico factory boiler, not V3 proven"
+      },
+      {
+        "case": "18731",
+        "officialHeading": "Дело по прошению Товарищества мануфактур Зубкова о разрешении постройки при фабрике в Дмитриевской слободе в городе Иваново-Вознесенске каменного трехэтажного здания",
+        "years": [
+          "1894 г.",
+          "1895 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen"
+      },
+      {
+        "case": "18859",
+        "officialHeading": "Дело о пристройке четырехэтажного корпуса на ткацкой фабрике в Дмитриевской слободе в городе Иваново-Вознесенске",
+        "years": [
+          "1895 г.",
+          "1895 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen",
+        "printedInventoryPDF": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-14.pdf#page=87",
+        "exactDates": "20.02–08.03.1895",
+        "physicalLeaves": 12,
+        "atlasRelevance": "likely 1896 east spinning body; four-storey design permission"
+      },
+      {
+        "case": "17440",
+        "officialHeading": "Дело по прошению купца Зубкова и Зилина о разрешении постройки фабричного корпуса в Вознесенском посаде",
+        "years": [
+          "1871 г.",
+          "1872 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen"
+      },
+      {
+        "case": "17664",
+        "officialHeading": "Дело по прошению иваново-вознесенского купца Зубкова о разрешении ему построек при ситцепечатной фабрике в городе Иваново-Вознесенске",
+        "years": [
+          "1875 г.",
+          "1875 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen"
+      },
+      {
+        "case": "18196",
+        "officialHeading": "Дело по прошению опекуна над имением умершего купца Зубкова, потомственного гражданина Николая Гарелина, о разрешении ему возвести накладку для бассейна на корпусе ситцепечатной фабрики в городе Иваново-Вознесенске",
+        "years": [
+          "1887 г.",
+          "1887 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen"
+      },
+      {
+        "case": "18275",
+        "officialHeading": "Дело по прошению Зубкова о разрешении доверителям его строительства 2-го этажа при ситцевой фабрике в городе Иваново-Вознесенске",
+        "years": [
+          "1889 г.",
+          "1889 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen"
+      },
+      {
+        "case": "21309",
+        "officialHeading": "Дело по прошению доверенного Товарищества Зубкова о разрешении постройки водонапорной башни на ситцепечатной фабрике в городе Иваново-Вознесенске",
+        "years": [
+          "1910 г.",
+          "1910 г."
+        ],
+        "scanned": false,
+        "pagesDigitized": "0",
+        "note": "case heading verified from official electronic catalogue; archival leaves not seen",
+        "atlasRelevance": "1910 permission to build water tower at heirs Zubkov calico factory, corresponds to 1911 tower of group I, not seven-storey tower of spinning mill"
+      },
+      {
+        "case": "18416",
+        "officialHeading": "Дело по прошению правления Товарищества о разрешении постройки каменного помещения под установку электрического освещения при ткацкой фабрике в г. Иваново-Вознесенске",
+        "exactDates": "05.09.1891",
+        "physicalLeaves": 11,
+        "printedInventoryPDF": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-14.pdf#page=39",
+        "scanned": false,
+        "atlasRelevance": "not assigned to V3 without actual drawing"
+      }
+    ]
+  },
+  "GAIO": {
+    "guide": "https://ivarh.ru/files/catalog/docs/putevoditel-gaio-chast-1-fondy-perioda-do-1917-goda_e35b01df680cdf2f507ca2f4.pdf#page=115",
+    "funds": [
+      {
+        "fund": 125,
+        "inventory": 1,
+        "years": "1879–1919",
+        "units": 2218,
+        "evidence": "plan, inventory and valuation of factory buildings of Ivanovo-Voznesensk weaving manufactory"
+      },
+      {
+        "fund": 191,
+        "inventory": [
+          1,
+          2
+        ],
+        "years": "1834–1920",
+        "units": 1265,
+        "evidence": "plan, inventory and valuation heirs of Zubkov factory"
+      },
+      {
+        "fund": "Р-149",
+        "evidence": "successor Balashov factory"
+      },
+      {
+        "fund": "Р-277",
+        "evidence": "successor Fatex"
+      }
+    ],
+    "officialReaderStatus": "HTTP 503 / protocol errors; no plan verified",
+    "caseReferencesFrom2017GIKELiteratureP3": [
+      "Ф.2 Оп.1 Д.5141",
+      "Ф.205 Оп.1 Д.263",
+      "Ф.Р-805 Оп.2 Д.15",
+      "Ф.Р-805 Оп.2 Д.20",
+      "Ф.Р-769 Оп.1 Д.344"
+    ],
+    "caseContents": "titles and scans not verified; listed by expert. R-769 344 also cited in 2022 report."
+  },
+  "modernPhotographicEvidence": [
+    {
+      "object": "В2",
+      "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=65",
+      "date": "26.12.2016",
+      "author": "А.М. Тихомиров",
+      "visuallyInspected": true,
+      "details": "Four storeys, low/flat roof edge; five south window axes, flat pilasters, horizontal bands, segmental openings. Lower section obscured by latter extensions and bridge. No exact height. 2017 act p7 confirms historical four-storey flat-roof preparatory volume with five axes."
+    },
+    {
+      "object": "В3",
+      "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=66",
+      "date": "26.12.2016",
+      "author": "А.М. Тихомиров",
+      "visuallyInspected": true,
+      "details": "Four tall lower arched recesses visible with infill and segmental current openings; seven small upper windows bricked in; elaborate stepped corbel cornice. Do not treat infill or pipes as historical. 2017 p7 confirms double-height hall and original arched lower openings."
+    },
+    {
+      "object": "Б5",
+      "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=67",
+      "date": "26.12.2016",
+      "author": "А.М. Тихомиров",
+      "visuallyInspected": true,
+      "details": "South façade, three storeys, square shallow upper flank tower, segmental openings, later grey vertical concrete box not historic."
+    },
+    {
+      "object": "Б5",
+      "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=68",
+      "date": "26.12.2016",
+      "author": "А.М. Тихомиров",
+      "visuallyInspected": true,
+      "details": "West façade fragment with pilasters between individual openings and corbel cornice; north façade three storeys, tower end. Modern ventilation and canopies excluded."
+    },
+    {
+      "object": "Б5",
+      "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=69",
+      "date": "26.12.2016",
+      "author": "А.М. Тихомиров",
+      "visuallyInspected": true,
+      "details": "Southwest end tower with additional low rectangular top storey; not a spire. Adjacent later concrete works excluded."
+    },
+    {
+      "object": "Б5, spinning body",
+      "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=30",
+      "date": "10.03.2010",
+      "visuallyInspected": true,
+      "details": "Protection description: square flank towers, metal roof, fan-like segmental window masonry, horizontal floor bands, north/south pilasters every 4 axes, frequent strong west pilasters and cornice. No metric elevation."
+    }
+  ],
+  "negativeSearches": {
+    "2017Appendices": "Visually inspected pages 21–39,61–74; passport 1972, protection 2010 and photos 2016. No original pre-1917 elevations or plans among these relevant pages. Private ownership pages not inspected.",
+    "webSearch": "PastVu, factory-specific queries, museums, local historical photo albums, Factorypeople and 1961 book title, no verified identifiable early external photograph of exact V2/V3/B5. 1960s Faбpика Балашова photo lead does not establish historical phase.",
+    "GAIO": "Electronic reader returned 503, no source scan inspected.",
+    "conclusion": "Archive case leads exact but scanned originals not available. Do not invent metric heights. Modern photos can support proportions/architectural detail only; historical appearance still marked conditional."
+  }
+}

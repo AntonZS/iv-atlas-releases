@@ -1,0 +1,137 @@
+{
+  "CT": "CT120",
+  "tender": "0373100115420000007",
+  "official": "https://zakupki.gov.ru/epz/order/notice/oku504/view/documents.html?regNumber=0373100115420000007",
+  "indexMirror": "https://poisktenderov.ru/item/0373100115420000007/",
+  "evidence": "20 filenames and exact sizes/official download URLs observed on mirror; not downloaded/read. Official host returned connection timeout. No metric data derived.",
+  "archiveTotalBytes": 1004235059,
+  "parts": [
+    {
+      "title": "ПД.part01.rar",
+      "part": 1,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F65C5E211120140E0530A86121F1B46"
+    },
+    {
+      "title": "ПД.part02.rar",
+      "part": 2,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F78F57E09D00106E0530A86121F63AD"
+    },
+    {
+      "title": "ПД.part03.rar",
+      "part": 3,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F772B1778690090E0530A86121F49A5"
+    },
+    {
+      "title": "ПД.part04.rar",
+      "part": 4,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F773E6648DE0044E0530A86121F71DF"
+    },
+    {
+      "title": "ПД.part05.rar",
+      "part": 5,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F750F53DF2F01B2E0530A86121F65E9"
+    },
+    {
+      "title": "ПД.part06.rar",
+      "part": 6,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F78F57E09DE0106E0530A86121F63AD"
+    },
+    {
+      "title": "ПД.part07.rar",
+      "part": 7,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F76E93FBA7C01FEE0530A86121F0010"
+    },
+    {
+      "title": "ПД.part08.rar",
+      "part": 8,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F766A6A71C300B0E0530A86121F9444"
+    },
+    {
+      "title": "ПД.part09.rar",
+      "part": 9,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F76A022EE30007AE0530A86121F81F2"
+    },
+    {
+      "title": "ПД.part10.rar",
+      "part": 10,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F75D9CD8B550168E0530A86121FEFE0"
+    },
+    {
+      "title": "ПД.part11.rar",
+      "part": 11,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F76E610F0FD01CEE0530A86121F2832"
+    },
+    {
+      "title": "ПД.part12.rar",
+      "part": 12,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F75729FA5E901FAE0530A86121F8AD5"
+    },
+    {
+      "title": "ПД.part13.rar",
+      "part": 13,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F64E8262E3A01CAE0530A86121FD74A"
+    },
+    {
+      "title": "ПД.part14.rar",
+      "part": 14,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F76A022EE4F007AE0530A86121F81F2"
+    },
+    {
+      "title": "ПД.part15.rar",
+      "part": 15,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F75D9CD8B6E0168E0530A86121FEFE0"
+    },
+    {
+      "title": "ПД.part16.rar",
+      "part": 16,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F75DAE12B2C0024E0530A86121FFA75"
+    },
+    {
+      "title": "ПД.part17.rar",
+      "part": 17,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F750B95BA18017AE0530A86121F1307"
+    },
+    {
+      "title": "ПД.part18.rar",
+      "part": 18,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F78F57E09FB0106E0530A86121F63AD"
+    },
+    {
+      "title": "ПД.part19.rar",
+      "part": 19,
+      "bytes": 52428800,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F78F57E09FF0106E0530A86121F63AD"
+    },
+    {
+      "title": "ПД.part20.rar",
+      "part": 20,
+      "bytes": 8087859,
+      "url": "https://zakupki.gov.ru/44fz/filestore/public/1.0/download/priz/file.html?uid=9F7680BE311A002EE0530A86121F2401"
+    }
+  ],
+  "preFireTender": "0173100007715000094",
+  "preFireIndex": "https://zakupki.kontur.ru/category-region/restavracionnye-raboty-rekonstrukciya/ivanovo",
+  "recoveryTarget": [
+    "19000023-151.1-НИ-ОЧ",
+    "19000023-151.1-П-АР"
+  ],
+  "next": "Retrieve lawful public files in connected environment where official host available; identify sheets and phase. No third-party communication undertaken."
+}

@@ -1,0 +1,324 @@
+{
+  "scope": "Actual projected GLB triangles, hierarchical transforms, x,-z /F once. Former direct source traces recovered from earlier raw numerical script, not newly reread maps. Historical map graphics not surveyed parcel or exact road width. Roof rise provisional; no scene placement.",
+  "CT175": {
+    "asset": "konstantinov-house-ct175",
+    "phase": "research; historic roof and lost attic unknown; inventory height not explicitly eave or ridge",
+    "anchorLegacy": [
+      567.145142,
+      -1476.122921
+    ],
+    "planM2": 211.2525,
+    "actualNamedFloorM2": 211.2525,
+    "allGroundM2": 211.2525,
+    "fullM2": 220.0266,
+    "floorIoUPlan": 0.999998,
+    "floorSymDiffPlanM2": 0.0004,
+    "roofM2": 211.2525,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Приблизительная вальма из фото 1913": 211.2525
+    },
+    "roofGroupHeightBoundsM": {
+      "Приблизительная вальма из фото 1913": [
+        8.53439998626709,
+        10.704400062561035
+      ]
+    },
+    "planMinRectM": [
+      12.5046,
+      16.9094
+    ],
+    "actualMetricBounds": [
+      [
+        -10.617257118225098,
+        0.0,
+        -10.23442554473877
+      ],
+      [
+        10.617257118225098,
+        11.554400444030762,
+        10.23442554473877
+      ]
+    ],
+    "heightM": 11.554400444030762,
+    "namedFloorGroupsM2": {
+      "CT175 structural floor": 211.2525
+    },
+    "directRoads": {
+      "1915": {
+        "A": {
+          "full": {
+            "distanceM": 0.0,
+            "crossM": 12.834,
+            "ribbonM2": 38.4784
+          },
+          "floor": {
+            "distanceM": 0.0,
+            "crossM": 12.525,
+            "ribbonM2": 37.5749
+          }
+        },
+        "B": {
+          "full": {
+            "distanceM": 0.0,
+            "crossM": 17.209,
+            "ribbonM2": 51.6588
+          },
+          "floor": {
+            "distanceM": 0.0,
+            "crossM": 16.923,
+            "ribbonM2": 50.7686
+          }
+        },
+        "C": {
+          "full": {
+            "distanceM": 100.166,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 100.295,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "D": {
+          "full": {
+            "distanceM": 103.219,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 103.354,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "1920": {
+        "A": {
+          "full": {
+            "distanceM": 12.7,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 12.872,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "B": {
+          "full": {
+            "distanceM": 23.722,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 23.892,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "C": {
+          "full": {
+            "distanceM": 67.155,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 67.289,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "D": {
+          "full": {
+            "distanceM": 123.51,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 123.606,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      }
+    },
+    "directPlots": {
+      "1915": {},
+      "1920": {
+        "middle": {
+          "full": 139.4271,
+          "floor": 134.782
+        }
+      }
+    },
+    "sha256": "986b3662e1c0203a55f9894871e0080d85db457492da6c28c55b9fa7715d81ef"
+  },
+  "CT176": {
+    "asset": "konstantinov-factory-ct176",
+    "phase": "research; 8.5344m wall height supported 216 sq sazhen external wall area. Historical graphic shape not surveyed world tie; dimensions differ, retain both alternatives separately",
+    "anchorLegacy": [
+      581.941267,
+      -1532.029651
+    ],
+    "planM2": 665.2941,
+    "actualNamedFloorM2": 665.2932,
+    "allGroundM2": 665.5767,
+    "fullM2": 681.3779,
+    "floorIoUPlan": 0.999995,
+    "floorSymDiffPlanM2": 0.0033,
+    "roofM2": 665.2932,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Приблизительная железная кровля, ": 665.2932
+    },
+    "roofGroupHeightBoundsM": {
+      "Приблизительная железная кровля, ": [
+        8.53439998626709,
+        10.600000381469727
+      ]
+    },
+    "planMinRectM": [
+      17.6202,
+      37.7793
+    ],
+    "actualMetricBounds": [
+      [
+        -18.708797454833984,
+        0.0,
+        -20.38313865661621
+      ],
+      [
+        18.73231315612793,
+        10.600000381469727,
+        20.383014678955078
+      ]
+    ],
+    "heightM": 10.600000381469727,
+    "namedFloorGroupsM2": {
+      "CT176 structural floor": 665.2932
+    },
+    "directRoads": {
+      "1915": {
+        "A": {
+          "full": {
+            "distanceM": 38.091,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 38.225,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "B": {
+          "full": {
+            "distanceM": 9.898,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 10.032,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "C": {
+          "full": {
+            "distanceM": 38.662,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 38.817,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "D": {
+          "full": {
+            "distanceM": 54.619,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 54.783,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "1920": {
+        "A": {
+          "full": {
+            "distanceM": 32.975,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 33.11,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "B": {
+          "full": {
+            "distanceM": 70.302,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 70.437,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "C": {
+          "full": {
+            "distanceM": 12.09,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 12.253,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "D": {
+          "full": {
+            "distanceM": 101.864,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "floor": {
+            "distanceM": 101.999,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      }
+    },
+    "directPlots": {
+      "1915": {
+        "green": {
+          "full": 566.8429,
+          "floor": 555.0554
+        }
+      },
+      "1920": {
+        "middle": {
+          "full": 681.3779,
+          "floor": 665.2932
+        }
+      }
+    },
+    "sha256": "0ab91659229209ba8761c61d478308979a9a7ebd286d3c5b48ed8e018d38d6df"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "checked": "2026-12-24",
+  "scope": "Independent archive lookup and source audit; no live map or geometry edits",
+  "archiveAvailability": [
+    {
+      "archive": "ГАВО",
+      "fund": 379,
+      "inventory": 107,
+      "url": "https://www.vlarhiv.ru/DigitizedDocuments",
+      "query": "фонд 379, опись 107, фильтр 'Дела доступные для просмотра в личном кабинете' выключен",
+      "visibleDigitizedCaseNumbers": [
+        61,
+        246,
+        566,
+        602,
+        655,
+        744,
+        933,
+        1319,
+        1415,
+        1419
+      ],
+      "matchingCityPlanCasesFromPreviousInventory": 0,
+      "status": "public catalogue inspected; no match; not evidence of absence in physical archive"
+    },
+    {
+      "archive": "ГАИО",
+      "url": "https://af.ivarh.ru",
+      "status": "electronic reading room could not be opened, HTTP/2 protocol error; no scan verified",
+      "fundLeads": [
+        "Ф.6",
+        "Ф.103"
+      ],
+      "inventoryCatalogue": "https://ivarh.ru/nsa/opisi-1017",
+      "inventoryPdfLinks": [
+        {
+          "fund": 81,
+          "inventory": 1,
+          "url": "https://af.ivarh.ru/pub_data/opisi/do1917/%D0%A4.81.%20%D0%9E%D0%BF.1.pdf",
+          "status": "official inventory link exists but PDF not accessible"
+        },
+        {
+          "fund": 101,
+          "inventory": 1,
+          "url": "https://af.ivarh.ru/pub_data/opisi/do1917/%D0%A4.101.%20%D0%9E%D0%BF.1.pdf",
+          "status": "official inventory link exists but PDF not accessible"
+        },
+        {
+          "fund": 1157,
+          "inventory": 1,
+          "url": "https://af.ivarh.ru/pub_data/opisi/do1917/%D0%A4.1157.%20%D0%9E%D0%BF.1.pdf",
+          "status": "official cartographic inventory link exists but PDF not accessible"
+        }
+      ]
+    }
+  ],
+  "primaryDrawingThroughPublication": {
+    "object": "CT-24, ткацкий корпус Ямановских",
+    "bibliography": "А. В. Снитко. Две реновации на сменах двух эпох. Этапы архитектурного преобразования текстильного предприятия Ямановских в г. Иваново. Архитектура, градостроительство и дизайн, №42, 2024",
+    "url": "https://aud.susu.ru/images/AGD42/AGD42_3-13.pdf#page=6",
+    "inspectedPrintedPages": [
+      7,
+      8,
+      9
+    ],
+    "printedPage": 8,
+    "pdfPageOneBased": 6,
+    "figure": 6,
+    "description": "Ткацкий корпус, архивный чертёж обследования 1920-х гг., ГАИО; точный фонд, опись, дело и лист подпись не указывает.",
+    "status": "actual drawing visually inspected through article, archival original not inspected",
+    "screenshotSize": [
+      677,
+      1024
+    ],
+    "visualReview": {
+      "mainBlockBoundingPxApprox": [
+        43,
+        781,
+        621,
+        901
+      ],
+      "leftEndRearProjectionPxApprox": [
+        43,
+        760,
+        87,
+        782
+      ],
+      "rightEndRearProjectionPxApprox": [
+        591,
+        764,
+        621,
+        790
+      ],
+      "centralTransitionZonePxApprox": [
+        285,
+        781,
+        359,
+        901
+      ],
+      "rearBoilerLinkPxApprox": [
+        376,
+        736,
+        418,
+        793
+      ],
+      "note": "Approximate pixel reads from web PDF screenshot; not georeferenced or surveyed. Drawing not guaranteed uniformly scaled; printed ruler unit unreadable at screenshot resolution. The far-right narrow outline may be addition; exact outline and orientation not settled."
+    },
+    "modernTextualDimensionsM": [
+      127.4,
+      52.2
+    ],
+    "existingCT24MainM": [
+      127.4,
+      22.0
+    ],
+    "comparison": {
+      "confirmed": "Both sources distinguish elongated main factory and later rear boiler block. Existing length 127.4m is supported as whole longitudinal extent; 1920s plan has two long machine halls, shorter central zone, and terminal stairs.",
+      "improvementCandidate": "End stair projections beyond rear longitudinal wall and central stair zone are explicitly drawn. Modern author states three stairs in main volume, central one three storeys. Approx central transition zone is around 42–55% longitudinal length, but which block was third-storey and when it arose not established. Candidate only pending original higher-resolution drawing and 1887 project.",
+      "excluded": "1920s reconstructed rear boiler block, 1970s appendages, modern facade additions; historic boiler existence is not disproven by excluding its later footprint.",
+      "scaleCheck": "If 578px main length is normalized to 127.4m, isotropic 120px main depth yields 26.45m instead of 22m. Calibration separately to modern 22m main depth and 52.2m full T depth yields vertical scale around 0.185–0.19m/px vs horizontal 0.2204m/px. This could reflect scan stretch, historical fabric discrepancy, or approximate pixel boundaries. Do not use raw isotropic measurements for model changes.",
+      "historicalPhase": "1860s–1882 base; 1887 project for second floor; 1920s rear utility block rebuilding. Phase of end projections and third floor still unconfirmed."
+    },
+    "otherFigures": {
+      "4": "printed p7: modern parcel overlay, north machine factory and south manufactory buildings. Not cadastral/historical survey.",
+      "5": "printed p8: contemporary photograph of employee house, confirms eight street axes in text and morphology of CT-25; not direct historical photo.",
+      "7": "printed p9: modern façade photograph, supports window rhythm and extant stair locations in conjunction with figure 6."
+    },
+    "additionalArchiveLeads": [
+      {
+        "citation": "ГАИО, Ф.141, Оп.1, Д.612: Планы и чертежи фабрики Ясюнинских",
+        "source": "article printed p11 reference 1; not a Yamanovsky archive code, not scanned"
+      },
+      {
+        "citation": "ГАИО, Ф.141, Оп.1, Д.1049: Материалы к истории фабрики Ясюнинских",
+        "source": "article printed p11 reference 2; separate factory, not scanned"
+      }
+    ]
+  },
+  "relatedReviewedSources": [
+    {
+      "url": "https://marhi.ru/AMIT/2023/1kvart23/PDF/02_snitko.pdf#page=6",
+      "bibliography": "А.В. Снитко, Производственные здания текстильных предприятий доиндустриальной эпохи («набойные» корпуса), AMIT №1(62), 2023, DOI 10.24412/1998-4839-2023-1-45-61",
+      "printedPage": 50,
+      "figure": "3б, 3в",
+      "subject": "Набойный корпус мануфактуры М.И. Гарелина 1820-х, ныне территория ХБК Самойлова",
+      "visualEvidence": "Photo 1929: characteristic drying loft open horizontal apertures and shallow pitched roof; published schematic plan: six axial columns and a terminal exterior staircase, plan body proportions approx 3.1:1, stair projection about one-quarter body length. Absolute scale and exact 1917 phase not established. Drawing is not labeled archival."
+    },
+    {
+      "url": "https://marhi.ru/AMIT/2023/1kvart23/PDF/02_snitko.pdf#page=12",
+      "printedPage": 56,
+      "figure": "7",
+      "subject": "Карта сохранившихся зданий набойных корпусов в центральном историческом ядре Иванова",
+      "visualEvidence": "Actual map inspected, categories by survival and degree of alteration. Red: two buildings retain drying lofts; green: lost lofts/minimal facade alteration; blue: substantial alteration. Modern analytical map; dots not surveyed historical footprint."
+    },
+    {
+      "url": "https://grad.samgtu.ru/2542-0151/article/download/469067/730687#page=2",
+      "printedPage": 137,
+      "figure": "1",
+      "subject": "А.В. Снитко, Релокация текстильных предприятий как фактор градостроительного развития, 2026",
+      "visualEvidence": "Published drawn plan of 1774 settlement showing Uvod, Kokuy and industrial parcels; not a 1915 geometry source. Exact primary original not inspected."
+    }
+  ]
+}

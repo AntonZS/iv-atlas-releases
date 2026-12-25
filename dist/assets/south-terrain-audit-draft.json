@@ -1,0 +1,53 @@
+{
+  "status": "draft only, no main scene edits; southern graphic context and hydrology still under review",
+  "oldNx": 244,
+  "oldNy": 230,
+  "newNx": 244,
+  "newNy": 291,
+  "oldSampleCount": 56120,
+  "newSampleCount": 14884,
+  "gridSpacingLegacyM": 23.96111111111111,
+  "gridSpacingMetricM": 24.99699179506135,
+  "oldBounds": [
+    -2896.74,
+    2872.996229508197,
+    -2372.1499999999996,
+    3114.9444444444443
+  ],
+  "newBounds": [
+    -2896.74,
+    2872.996229508197,
+    -3833.7777777777774,
+    3114.9444444444443
+  ],
+  "oldRawBounds": [
+    0,
+    -693.0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "newRawBounds": [
+    -699.3434343434344,
+    -693.0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "baseElevUnchanged": 105,
+  "originalGridBitIdentical": true,
+  "overlapResampleRmsM": 0.10435553844152806,
+  "seamDeltaMaxM": 2.13,
+  "newSeamAdjustmentMaxM": 1.5975,
+  "minElev": 105.52,
+  "maxElev": 153.78,
+  "tiles": [
+    "Copernicus_DSM_COG_10_N56_00_E040_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N56_00_E041_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N57_00_E040_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N57_00_E041_00_DEM.tif"
+  ],
+  "scaleFactor": 1.043231746605853,
+  "newAreaKm2": 43.6337460283402,
+  "oldAreaKm2": 34.45561324306864,
+  "source": "https://registry.opendata.aws/copernicus-dem/",
+  "method": "Original grid all preserved. Extend local N negative only, same metric factor, reconcile first three new rows only. No historical terrain elevations inferred."
+}

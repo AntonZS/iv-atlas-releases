@@ -1,0 +1,900 @@
+{
+  "status": "Independent preserved-building horizontal proxy controls for GIS; no street edit or model relocation.",
+  "siteVersion": "0.7.24",
+  "sourceOSM": "https://api.openstreetmap.org/api/0.6/map?bbox=40.970,56.985,40.990,56.999",
+  "sourceDate": "24 декабря 2026",
+  "license": "© OpenStreetMap contributors; ODbL",
+  "objects": [
+    {
+      "way": "120776134",
+      "name": "Низшее механико-техническое училище",
+      "phase": "1893–1894, достроено/сдано 1899; старый дом сер. XIX",
+      "source": "https://culture37.ru/object/uchilishhe-nizshee-mehaniko-tehnicheskoe/",
+      "osmNodes": [
+        {
+          "id": "1353442545",
+          "lonlat": [
+            40.9797324,
+            56.9888848
+          ],
+          "legacy": [
+            -265.28658131778167,
+            -1695.5723212476676
+          ]
+        },
+        {
+          "id": "1353442599",
+          "lonlat": [
+            40.9790636,
+            56.9889774
+          ],
+          "legacy": [
+            -298.8913874476247,
+            -1673.515693495904
+          ]
+        },
+        {
+          "id": "1353442554",
+          "lonlat": [
+            40.9787954,
+            56.9884125
+          ],
+          "legacy": [
+            -333.3353716763994,
+            -1725.4025352801166
+          ]
+        },
+        {
+          "id": "1353442495",
+          "lonlat": [
+            40.9798437,
+            56.9882648
+          ],
+          "legacy": [
+            -280.7501839959747,
+            -1760.2330375238068
+          ]
+        },
+        {
+          "id": "4819834415",
+          "lonlat": [
+            40.9799675,
+            56.9885254
+          ],
+          "legacy": [
+            -264.8566823665695,
+            -1736.2977630207474
+          ]
+        },
+        {
+          "id": "4819834416",
+          "lonlat": [
+            40.9798907,
+            56.9885362
+          ],
+          "legacy": [
+            -268.709873702169,
+            -1733.7481611603482
+          ]
+        },
+        {
+          "id": "1353442449",
+          "lonlat": [
+            40.9799927,
+            56.9887509
+          ],
+          "legacy": [
+            -255.615492278,
+            -1714.0287304044448
+          ]
+        },
+        {
+          "id": "1353442424",
+          "lonlat": [
+            40.9797734,
+            56.9887818
+          ],
+          "legacy": [
+            -266.61595668809144,
+            -1706.74229440042
+          ]
+        },
+        {
+          "id": "1353442574",
+          "lonlat": [
+            40.9796723,
+            56.988569
+          ],
+          "legacy": [
+            -279.5946620225948,
+            -1726.2871259734736
+          ]
+        },
+        {
+          "id": "1353442512",
+          "lonlat": [
+            40.9796015,
+            56.988579
+          ],
+          "legacy": [
+            -283.1452843613345,
+            -1723.9322848567633
+          ]
+        },
+        {
+          "id": "1353442466",
+          "lonlat": [
+            40.9795413,
+            56.9884522
+          ],
+          "legacy": [
+            -290.8765682079289,
+            -1735.5791331598543
+          ]
+        },
+        {
+          "id": "1353442442",
+          "lonlat": [
+            40.9791502,
+            56.9885074
+          ],
+          "legacy": [
+            -310.4916407385792,
+            -1722.5749085089521
+          ]
+        },
+        {
+          "id": "1353442592",
+          "lonlat": [
+            40.9792997,
+            56.9888221
+          ],
+          "legacy": [
+            -291.2984920899651,
+            -1693.6708820202864
+          ]
+        },
+        {
+          "id": "1353442528",
+          "lonlat": [
+            40.9796781,
+            56.9887661
+          ],
+          "legacy": [
+            -272.4108076404454,
+            -1706.5142504441978
+          ]
+        }
+      ],
+      "faceControls": [
+        {
+          "indices": [
+            2,
+            3
+          ],
+          "role": "уличный южный фасад",
+          "legacy": [
+            [
+              -333.3353716763994,
+              -1725.4025352801166
+            ],
+            [
+              -280.7501839959747,
+              -1760.2330375238068
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9787954,
+              56.9884125
+            ],
+            [
+              40.9798437,
+              56.9882648
+            ]
+          ],
+          "lengthM": 65.8,
+          "distanceToModernMoscowM": 12.35,
+          "distanceToModernMayakovskyM": 6.37,
+          "midpointDistanceHistoricalMoscowM": 14.94,
+          "midpointDistanceModernMoscowM": 45.24
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "role": "уличный восточный фасад основного корпуса",
+          "legacy": [
+            [
+              -280.7501839959747,
+              -1760.2330375238068
+            ],
+            [
+              -264.8566823665695,
+              -1736.2977630207474
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9798437,
+              56.9882648
+            ],
+            [
+              40.9799675,
+              56.9885254
+            ]
+          ],
+          "lengthM": 29.97,
+          "distanceToModernMoscowM": 12.18,
+          "distanceToModernMayakovskyM": 6.37,
+          "midpointDistanceHistoricalMoscowM": 17.43,
+          "midpointDistanceModernMoscowM": 12.42
+        },
+        {
+          "indices": [
+            5,
+            6
+          ],
+          "role": "уличный восточный фасад старого дома",
+          "legacy": [
+            [
+              -268.709873702169,
+              -1733.7481611603482
+            ],
+            [
+              -255.615492278,
+              -1714.0287304044448
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9798907,
+              56.9885362
+            ],
+            [
+              40.9799927,
+              56.9887509
+            ]
+          ],
+          "lengthM": 24.69,
+          "distanceToModernMoscowM": 16.61,
+          "distanceToModernMayakovskyM": 36.72,
+          "midpointDistanceHistoricalMoscowM": 11.68,
+          "midpointDistanceModernMoscowM": 16.8
+        }
+      ],
+      "referenceFootprintLegacy": [
+        [
+          -265.28658131778167,
+          -1695.5723212476676
+        ],
+        [
+          -298.8913874476247,
+          -1673.515693495904
+        ],
+        [
+          -333.3353716763994,
+          -1725.4025352801166
+        ],
+        [
+          -280.7501839959747,
+          -1760.2330375238068
+        ],
+        [
+          -264.8566823665695,
+          -1736.2977630207474
+        ],
+        [
+          -268.709873702169,
+          -1733.7481611603482
+        ],
+        [
+          -255.615492278,
+          -1714.0287304044448
+        ],
+        [
+          -266.61595668809144,
+          -1706.74229440042
+        ],
+        [
+          -279.5946620225948,
+          -1726.2871259734736
+        ],
+        [
+          -283.1452843613345,
+          -1723.9322848567633
+        ],
+        [
+          -290.8765682079289,
+          -1735.5791331598543
+        ],
+        [
+          -310.4916407385792,
+          -1722.5749085089521
+        ],
+        [
+          -291.2984920899651,
+          -1693.6708820202864
+        ],
+        [
+          -272.4108076404454,
+          -1706.5142504441978
+        ]
+      ],
+      "historicalAxisCrossM": 54.7,
+      "historicalAxisDistanceM": 0.0,
+      "modernMoscowDistanceM": 12.18,
+      "modernMayakovskyDistanceM": 6.37,
+      "historicalAppearanceUncertainty": "OSM current building geometry is a registration proxy only. Source confirms surviving earlier phase; no direct historical survey. Faces are proxies from existing corners and source descriptions, not identified 1915 map building corners."
+    },
+    {
+      "way": "682526931",
+      "name": "Старый дом Витовых / Кошелева, 32",
+      "phase": "сер. XIX; красная линия Московской",
+      "source": "https://culture37.ru/object/usadba-kosheleva-e-m/",
+      "osmNodes": [
+        {
+          "id": "6391871275",
+          "lonlat": [
+            40.9808486,
+            56.9908367
+          ],
+          "legacy": [
+            -135.84279323185189,
+            -1519.8869134971767
+          ]
+        },
+        {
+          "id": "6391871276",
+          "lonlat": [
+            40.9808305,
+            56.9907944
+          ],
+          "legacy": [
+            -138.31260975990753,
+            -1523.810020834521
+          ]
+        },
+        {
+          "id": "6391871277",
+          "lonlat": [
+            40.9807699,
+            56.9908021
+          ],
+          "legacy": [
+            -141.38146537981117,
+            -1521.8812461326916
+          ]
+        },
+        {
+          "id": "6391871278",
+          "lonlat": [
+            40.9807491,
+            56.9907534
+          ],
+          "legacy": [
+            -144.22285025826173,
+            -1526.398649213741
+          ]
+        },
+        {
+          "id": "6391871279",
+          "lonlat": [
+            40.9808073,
+            56.9907461
+          ],
+          "legacy": [
+            -141.2722197863968,
+            -1528.2414507124317
+          ]
+        },
+        {
+          "id": "6391871280",
+          "lonlat": [
+            40.9807992,
+            56.9907273
+          ],
+          "legacy": [
+            -142.3729771540543,
+            -1529.983996891391
+          ]
+        },
+        {
+          "id": "6391871274",
+          "lonlat": [
+            40.9810449,
+            56.9906946
+          ],
+          "legacy": [
+            -129.981958771859,
+            -1537.9534883079953
+          ]
+        },
+        {
+          "id": "6391871281",
+          "lonlat": [
+            40.9810969,
+            56.9908052
+          ],
+          "legacy": [
+            -123.2668459234109,
+            -1527.7847521526883
+          ]
+        }
+      ],
+      "faceControls": [
+        {
+          "indices": [
+            6,
+            7
+          ],
+          "role": "главный уличный фасад по фото/описанию",
+          "legacy": [
+            [
+              -129.981958771859,
+              -1537.9534883079953
+            ],
+            [
+              -123.2668459234109,
+              -1527.7847521526883
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9810449,
+              56.9906946
+            ],
+            [
+              40.9810969,
+              56.9908052
+            ]
+          ],
+          "lengthM": 12.71,
+          "distanceToModernMoscowM": 8.57,
+          "distanceToModernMayakovskyM": 284.81,
+          "midpointDistanceHistoricalMoscowM": 5.62,
+          "midpointDistanceModernMoscowM": 8.71
+        }
+      ],
+      "referenceFootprintLegacy": [
+        [
+          -135.84279323185189,
+          -1519.8869134971767
+        ],
+        [
+          -138.31260975990753,
+          -1523.810020834521
+        ],
+        [
+          -141.38146537981117,
+          -1521.8812461326916
+        ],
+        [
+          -144.22285025826173,
+          -1526.398649213741
+        ],
+        [
+          -141.2722197863968,
+          -1528.2414507124317
+        ],
+        [
+          -142.3729771540543,
+          -1529.983996891391
+        ],
+        [
+          -129.981958771859,
+          -1537.9534883079953
+        ],
+        [
+          -123.2668459234109,
+          -1527.7847521526883
+        ]
+      ],
+      "historicalAxisCrossM": 12.71,
+      "historicalAxisDistanceM": 0.0,
+      "modernMoscowDistanceM": 8.57,
+      "modernMayakovskyDistanceM": 284.81,
+      "historicalAppearanceUncertainty": "OSM current building geometry is a registration proxy only. Source confirms surviving earlier phase; no direct historical survey. Faces are proxies from existing corners and source descriptions, not identified 1915 map building corners."
+    },
+    {
+      "way": "365190817",
+      "name": "Дом Кошелева, 32А",
+      "phase": "1913; в глубине парадного двора",
+      "source": "https://culture37.ru/object/usadba-kosheleva-e-m/",
+      "osmNodes": [
+        {
+          "id": "3692367825",
+          "lonlat": [
+            40.9806418,
+            56.9909966
+          ],
+          "legacy": [
+            -141.66182818537632,
+            -1499.825084614595
+          ]
+        },
+        {
+          "id": "3692367795",
+          "lonlat": [
+            40.980589,
+            56.9908999
+          ],
+          "legacy": [
+            -147.93696638050625,
+            -1508.5763547413703
+          ]
+        },
+        {
+          "id": "3692367773",
+          "lonlat": [
+            40.9809569,
+            56.9908402
+          ],
+          "legacy": [
+            -129.75723691599646,
+            -1521.5926073231847
+          ]
+        },
+        {
+          "id": "3692367808",
+          "lonlat": [
+            40.9810184,
+            56.9909528
+          ],
+          "legacy": [
+            -122.44934474882966,
+            -1511.4027096176694
+          ]
+        },
+        {
+          "id": "3692367816",
+          "lonlat": [
+            40.9809002,
+            56.9909719
+          ],
+          "legacy": [
+            -128.29298426461654,
+            -1507.22896111696
+          ]
+        },
+        {
+          "id": "3692367809",
+          "lonlat": [
+            40.9808915,
+            56.9909562
+          ],
+          "legacy": [
+            -129.3188172968107,
+            -1508.6473785802723
+          ]
+        }
+      ],
+      "faceControls": [
+        {
+          "indices": [
+            2,
+            3
+          ],
+          "role": "фасад в сторону Московской, отступ",
+          "legacy": [
+            [
+              -129.75723691599646,
+              -1521.5926073231847
+            ],
+            [
+              -122.44934474882966,
+              -1511.4027096176694
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9809569,
+              56.9908402
+            ],
+            [
+              40.9810184,
+              56.9909528
+            ]
+          ],
+          "lengthM": 13.08,
+          "distanceToModernMoscowM": 17.86,
+          "distanceToModernMayakovskyM": 299.59,
+          "midpointDistanceHistoricalMoscowM": 4.43,
+          "midpointDistanceModernMoscowM": 17.98
+        }
+      ],
+      "referenceFootprintLegacy": [
+        [
+          -141.66182818537632,
+          -1499.825084614595
+        ],
+        [
+          -147.93696638050625,
+          -1508.5763547413703
+        ],
+        [
+          -129.75723691599646,
+          -1521.5926073231847
+        ],
+        [
+          -122.44934474882966,
+          -1511.4027096176694
+        ],
+        [
+          -128.29298426461654,
+          -1507.22896111696
+        ],
+        [
+          -129.3188172968107,
+          -1508.6473785802723
+        ]
+      ],
+      "historicalAxisCrossM": 0.0,
+      "historicalAxisDistanceM": 4.18,
+      "modernMoscowDistanceM": 17.86,
+      "modernMayakovskyDistanceM": 299.59,
+      "historicalAppearanceUncertainty": "OSM current building geometry is a registration proxy only. Source confirms surviving earlier phase; no direct historical survey. Faces are proxies from existing corners and source descriptions, not identified 1915 map building corners."
+    },
+    {
+      "way": "365190579",
+      "name": "Служебный корпус Кошелева, 32Б",
+      "phase": "сер. XIX; надстройка 1913",
+      "source": "https://culture37.ru/object/usadba-kosheleva-e-m/",
+      "osmNodes": [
+        {
+          "id": "3692367772",
+          "lonlat": [
+            40.9802928,
+            56.9908448
+          ],
+          "legacy": [
+            -166.16643194070193,
+            -1508.5039501348438
+          ]
+        },
+        {
+          "id": "3692367759",
+          "lonlat": [
+            40.9804449,
+            56.9908073
+          ],
+          "legacy": [
+            -159.0968683722993,
+            -1515.178378656096
+          ]
+        },
+        {
+          "id": "3692367821",
+          "lonlat": [
+            40.9805905,
+            56.9909826
+          ],
+          "legacy": [
+            -144.9742690754045,
+            -1500.262175945189
+          ]
+        },
+        {
+          "id": "3692367832",
+          "lonlat": [
+            40.9804384,
+            56.9910201
+          ],
+          "legacy": [
+            -152.04380802496422,
+            -1493.5877762223242
+          ]
+        }
+      ],
+      "faceControls": [
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "role": "восточный фасад внутреннего двора",
+          "legacy": [
+            [
+              -159.0968683722993,
+              -1515.178378656096
+            ],
+            [
+              -144.9742690754045,
+              -1500.262175945189
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9804449,
+              56.9908073
+            ],
+            [
+              40.9805905,
+              56.9909826
+            ]
+          ],
+          "lengthM": 21.43,
+          "distanceToModernMoscowM": 43.8,
+          "distanceToModernMayakovskyM": 291.14,
+          "midpointDistanceHistoricalMoscowM": 31.41,
+          "midpointDistanceModernMoscowM": 45.43
+        }
+      ],
+      "referenceFootprintLegacy": [
+        [
+          -166.16643194070193,
+          -1508.5039501348438
+        ],
+        [
+          -159.0968683722993,
+          -1515.178378656096
+        ],
+        [
+          -144.9742690754045,
+          -1500.262175945189
+        ],
+        [
+          -152.04380802496422,
+          -1493.5877762223242
+        ]
+      ],
+      "historicalAxisCrossM": 0.0,
+      "historicalAxisDistanceM": 30.36,
+      "modernMoscowDistanceM": 43.8,
+      "modernMayakovskyDistanceM": 291.14,
+      "historicalAppearanceUncertainty": "OSM current building geometry is a registration proxy only. Source confirms surviving earlier phase; no direct historical survey. Faces are proxies from existing corners and source descriptions, not identified 1915 map building corners."
+    },
+    {
+      "way": "489768604",
+      "name": "Дом Л.И. Постникова, 46",
+      "phase": "первая половина XIX; фасад переделан в 1915",
+      "source": "https://culture37.ru/object/moskovskaya-ulicza/",
+      "osmNodes": [
+        {
+          "id": "4819834410",
+          "lonlat": [
+            40.9798507,
+            56.9890375
+          ],
+          "legacy": [
+            -253.45386725989405,
+            -1682.4172618242487
+          ]
+        },
+        {
+          "id": "4819834409",
+          "lonlat": [
+            40.9798319,
+            56.9889931
+          ],
+          "legacy": [
+            -256.03547544304143,
+            -1686.5388499095898
+          ]
+        },
+        {
+          "id": "4819834408",
+          "lonlat": [
+            40.9796075,
+            56.9890212
+          ],
+          "legacy": [
+            -267.41421030209034,
+            -1679.4379150757445
+          ]
+        },
+        {
+          "id": "4819834407",
+          "lonlat": [
+            40.9795747,
+            56.9889436
+          ],
+          "legacy": [
+            -271.923062913945,
+            -1686.6424900616094
+          ]
+        },
+        {
+          "id": "4819834406",
+          "lonlat": [
+            40.9801311,
+            56.9888738
+          ],
+          "legacy": [
+            -243.71375337875355,
+            -1704.2619516635684
+          ]
+        },
+        {
+          "id": "4819834405",
+          "lonlat": [
+            40.9801827,
+            56.9889958
+          ],
+          "legacy": [
+            -236.62336598277807,
+            -1692.9357401683806
+          ]
+        }
+      ],
+      "faceControls": [
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "role": "вероятная лицевая стена со стороны Московской; дополнительная проверка",
+          "legacy": [
+            [
+              -271.923062913945,
+              -1686.6424900616094
+            ],
+            [
+              -243.71375337875355,
+              -1704.2619516635684
+            ]
+          ],
+          "WGS84": [
+            [
+              40.9795747,
+              56.9889436
+            ],
+            [
+              40.9801311,
+              56.9888738
+            ]
+          ],
+          "lengthM": 34.7,
+          "distanceToModernMoscowM": 12.05,
+          "distanceToModernMayakovskyM": 75.51,
+          "midpointDistanceHistoricalMoscowM": 1.88,
+          "midpointDistanceModernMoscowM": 29.38
+        }
+      ],
+      "referenceFootprintLegacy": [
+        [
+          -253.45386725989405,
+          -1682.4172618242487
+        ],
+        [
+          -256.03547544304143,
+          -1686.5388499095898
+        ],
+        [
+          -267.41421030209034,
+          -1679.4379150757445
+        ],
+        [
+          -271.923062913945,
+          -1686.6424900616094
+        ],
+        [
+          -243.71375337875355,
+          -1704.2619516635684
+        ],
+        [
+          -236.62336598277807,
+          -1692.9357401683806
+        ]
+      ],
+      "historicalAxisCrossM": 13.97,
+      "historicalAxisDistanceM": 0.0,
+      "modernMoscowDistanceM": 12.05,
+      "modernMayakovskyDistanceM": 75.51,
+      "historicalAppearanceUncertainty": "OSM current building geometry is a registration proxy only. Source confirms surviving earlier phase; no direct historical survey. Faces are proxies from existing corners and source descriptions, not identified 1915 map building corners."
+    }
+  ],
+  "moscowMayakovskyJunction": {
+    "legacy": [
+      -273.32984362590804,
+      -1770.3027930299183
+    ],
+    "lonLat": [
+      40.9800205,
+      56.98819829999999
+    ],
+    "historicalS013DistanceM": 30.34
+  },
+  "officialTopographicSource": "2016 №95-о, p2 map, p5–6 legal old local coordinates (moscow-2016-registration-draft.json). Approx map fit separate from OSM, not used to move buildings."
+}

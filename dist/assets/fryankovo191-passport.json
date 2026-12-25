@@ -1,0 +1,175 @@
+{
+  "footprintLocalXY_m": [
+    [
+      -11.81,
+      0
+    ],
+    [
+      -3.23,
+      0
+    ],
+    [
+      -3.23,
+      -1.03
+    ],
+    [
+      3.19,
+      -1.03
+    ],
+    [
+      3.19,
+      0
+    ],
+    [
+      11.81,
+      0
+    ],
+    [
+      11.81,
+      8.12
+    ],
+    [
+      11.46,
+      8.12
+    ],
+    [
+      11.46,
+      23.57
+    ],
+    [
+      4.16,
+      23.57
+    ],
+    [
+      4.16,
+      19.47
+    ],
+    [
+      -4.14,
+      19.47
+    ],
+    [
+      -4.14,
+      23.57
+    ],
+    [
+      -11.43,
+      23.57
+    ],
+    [
+      -11.43,
+      8.12
+    ],
+    [
+      -11.81,
+      8.12
+    ]
+  ],
+  "frontWidth_m": 23.62,
+  "bodyDepthExcludingRisalit_m": 23.57,
+  "frontRisalitDepthEstimated_m": 1.03,
+  "mainEaves_m": 9.17,
+  "roofTopEstimated_m": 11.06,
+  "phaseExcluded": [
+    "1977 NW single-storey annex",
+    "1960 shed"
+  ],
+  "footprintArea_m2": 518.0275,
+  "id": "CT-191",
+  "title": "Фряньковское земское училище",
+  "address": "Иваново, 7-я Завокзальная ул., 29",
+  "phase": "Opened autumn 1912; formal acceptance 3 March 1914; school for 400 pupils male/female, eight classes and water heating",
+  "status": "standalone review; outside verified pre-1917 city boundary; no scene anchor or placement",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/43d/8tyvfum6xwu71wrxucihjcdlidfsjp3w/%D0%A4%D0%A0%D0%AF%D0%9D%D0%AC%D0%9A%D0%9E%D0%92%D0%A1%D0%9A%D0%90%D0%AF%20%D0%A8%D0%9A%D0%9E%D0%9B%D0%90_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf",
+    "date": 2026,
+    "expert": "А.М. Тихомиров",
+    "pages": {
+      "history": "4–5",
+      "architectureAndProtection": "5–9",
+      "firstFloorPlan": "42; measured 30.07.2004, from technical passport 2007",
+      "secondFloorPlan": "43; same survey",
+      "photos": "82–84; 12.07.2026"
+    }
+  },
+  "measuredPlan": {
+    "frontWidthBreakdown_m": [
+      8.58,
+      6.42,
+      8.62
+    ],
+    "sideLengthBreakdown_m": [
+      8.12,
+      15.45
+    ],
+    "courtyardGap_m": [
+      8.3,
+      4.1
+    ],
+    "sideSetbacks_m": [
+      0.38,
+      0.35
+    ],
+    "rightWingWidth_m": 7.3,
+    "leftWidthInferred_m": 7.29,
+    "risalitProjection_m": {
+      "value": 1.03,
+      "rank": "graphical estimate from plan; uncertainty ±0.2m"
+    },
+    "insideFloorHeights_m": [
+      4.0,
+      4.0
+    ],
+    "modelFootprintUncertainty": "Conservative ±0.2m on unlabelled projection/boundary or reconstructed width; source dimensions are 2004, not 1912 survey. Main labelled dimensions are documented; historic core preserved by phase comparison."
+  },
+  "facade": {
+    "documented": "Symmetric front, three axes each side; central elevated risalit with stepped attic and triangular semi-pediment, semicircular fanlight, tripartite upper window, arched main portal flanked by slender lights, cornices on white stone corner consoles; back central recess four attic fanlights, large rectangular windows, dark mullions, metal hipped roofs. Red unplastered face brick.",
+    "modeledApprox": "Window dimensions/positions and exact cornice/brick mouldings are interpretive, side facade counts derived 2004 floor plans/2026 photos. Flat dark glass relief (not through apertures). Roof pitches estimated; 2018–24 roof replacement means historical geometry/colour unresolved. Decorative brick motifs, wedge lintels simplified."
+  },
+  "model": {
+    "file": "fryankovo191.glb",
+    "unit": "m",
+    "coordinateConvention": "Blender local XY plane; front y=-1.03, rear y=23.57, x from -11.81 to +11.81; glTF Y-up, glTF X=model X and glTF Z=-model Y. No geographic transform attached.",
+    "estimatedEaves_m": 9.17,
+    "estimatedRidge_m": 11.06,
+    "verticalUncertainty": "rough ±0.7–1.0 m, NOT measured; internal H4m each floor.",
+    "vertexBoundsMainShellGltf": {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 100,
+      "max": [
+        11.8100004196167,
+        8.979999542236328,
+        1.0299999713897705
+      ],
+      "min": [
+        -11.8100004196167,
+        0.41999998688697815,
+        -23.56999969482422
+      ],
+      "type": "VEC3"
+    },
+    "nodeCount": 619,
+    "meshCount": 619,
+    "sha256": "7c3da0e9667042bbab804d845d0587953e65069990631307813025efcd06411e"
+  },
+  "excluded": [
+    "NW single-story A1 annex 1977, shed V 1960",
+    "modern fences (phase uncertain), modern signage, replacement roof material/color, unmeasured chimneys, exact cast iron canopy (known surviving feature; exact phase and metric evidence not yet established)"
+  ],
+  "qa": {
+    "actualGLBParsed": true,
+    "mainShellBoundsMatch": true,
+    "renderSlabExcluded": true,
+    "laterAnnexExcluded": true,
+    "modelNotPlaced": true,
+    "sourcePlansAndPhotosViewed": true,
+    "frontAndRearOwnRenderReviewed": true,
+    "noProtectedSourceImagesPublished": true,
+    "noLiveEdits": true,
+    "blindNicheWallGapCorrected": true,
+    "blindNicheMeshes": 8,
+    "blindNicheMinimumWallPenetrationM": 0.008000450134277842,
+    "blindNicheShiftInwardM": 0.014
+  }
+}

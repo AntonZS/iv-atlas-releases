@@ -1,0 +1,79 @@
+{
+  "sourcePlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "method": "Extant anchors: modern map/footprint and source photos; historical plan graphic symbol is generalized, not a survey. A single local translation 0,-10 raw pixels (~22 m) fits the existing station mass on historical side of railway and preserves modern relative station–tower vector. No change to the global georeference, terrain or track axes. Tower is not a precisely identified symbol on 1915 map.",
+  "rawOffset": [
+    0,
+    -10
+  ],
+  "station": {
+    "id": "CT-12",
+    "title": "Старый железнодорожный вокзал",
+    "date": "1894 (confirmed)",
+    "currentSurvival": "Photographed November 2025",
+    "modernRawCenter": [
+      1636.8575,
+      1146.79
+    ],
+    "placedRawCenter": [
+      1636.8575,
+      1136.79
+    ],
+    "sizeM": [
+      58.52,
+      14.96
+    ],
+    "sizeBasis": "Modern envelope from OSM way 110310091, which contains named heritage node 6343639505. Adjacent way 110310060 is not identified as the old station and is not modeled. The approx 59x15m envelope is consistent with the width/height ratio in 2018 facade photograph. Not an archival footprint. Heights estimated from photo; 6.45m wing eaves, 10.2m ends; central pavilion up to 15.1m.",
+    "sources": [
+      "https://www.openstreetmap.org/way/110310091",
+      "https://www.openstreetmap.org/node/6343639505",
+      "https://upload.wikimedia.org/wikivoyage/ru/9/9c/Passport_3700012000.pdf#page=17",
+      "https://culture37.ru/object/zdanie-starogo-zheleznodorozhnogo-vok/",
+      "https://culture37.ru/object/vokzal-zheleznodorozhnyj-1933-g-arhitekto/",
+      "https://commons.wikimedia.org/wiki/Category:Old_railway_station_in_Ivanovo",
+      "https://ivarh.ru/kalendar-pamyatnyh-dat/2024-god/v-2024-godu-1477"
+    ],
+    "evidence": "Documented composition as brick central portion, symmetrical timber side wings and two-story ends. Photos verify the retained facade and roofline. A later passport photo shows old facade. Detailed decoration, dormers, paint and original floor plan remain approximate; no 1933 terminal."
+  },
+  "tower": {
+    "id": "CT-13",
+    "title": "Водоёмное здание станции Иваново",
+    "date": "early XX c., probable; 1906 registry date unproved; EGRN says 1930, disputed by 27 Nov 2026 heritage expert",
+    "currentSurvival": "Field inspection by expert November 2026",
+    "modernRawCenter": [
+      1660.48188055,
+      1197.77857015
+    ],
+    "placedRawCenter": [
+      1660.48188055,
+      1187.77857015
+    ],
+    "sizeM": [
+      8.3,
+      8.3,
+      26.15
+    ],
+    "sizeBasis": "Approximate measured graphic footprint from official expert page 16 boundary map backed by page 21 EGRN octagon; height from source photo proportions, not survey. Can improve with surveyed height.",
+    "officialMsk37Zone2BoundaryXY": [
+      [
+        307390.27,
+        2215817.53
+      ],
+      [
+        307375.79,
+        2215811.32
+      ],
+      [
+        307366.83,
+        2215832.22
+      ],
+      [
+        307381.3,
+        2215838.43
+      ]
+    ],
+    "placement": "Project local CRS using public approximate Pulkovo transformation (not a survey). Four boundary points register p16 raster, trace the center of tower within the boundary, and project to model coordinates. Then same 0,-10 raw px shift as station; tower chronology and registration are both uncertain.",
+    "mskSource": "https://terraingis.ru/msk-37.html",
+    "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/285/0tid5wksnp94t0ndyd88h6rzcpnvvotb/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%92%D0%BE%D0%B4%D0%BE%D0%B5%D0%BC%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5.pdf",
+    "evidence": "Octagonal brick base, tall brick shaft with two rows of arched niches, wood upper tier, shallow pyramidal roof; current appearance retained. Exact builder/date and historic colour unknown. No attribution to Shukhov."
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "version": "0.7.58",
+  "id": "CT168",
+  "F": 1.043231746605853,
+  "anchorLegacy": [
+    314.56977,
+    -1407.687876
+  ],
+  "modernWay": 491599741,
+  "proxyAreaM2": 126.668,
+  "proxyLegacy": [
+    [
+      315.320065,
+      -1399.88803
+    ],
+    [
+      306.936179,
+      -1409.503756
+    ],
+    [
+      313.817469,
+      -1415.491293
+    ],
+    [
+      322.20482,
+      -1405.865463
+    ],
+    [
+      315.320065,
+      -1399.88803
+    ]
+  ],
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "source1915Crop": [
+    3571,
+    5109,
+    4391,
+    5929
+  ],
+  "source1920Crop": [
+    2776,
+    3407,
+    3196,
+    3827
+  ],
+  "existingAxes": {
+    "S015 Федоровская": {
+      "distanceM": 47.91,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S017 1-я Кладбищенская": {
+      "distanceM": 109.922,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S016 Часовенная": {
+      "distanceM": 118.072,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S011 Негорелая": {
+      "distanceM": 208.579,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S019 Черкасская": {
+      "distanceM": 242.094,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "modernAxes": {
+    "265563278 Красногвардейская улица": {
+      "distanceM": 7.284,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "265563280 улица Марии Рябининой": {
+      "distanceM": 44.894,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "536468679 улица Марии Рябининой": {
+      "distanceM": 51.244,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "88106605 Красногвардейская улица": {
+      "distanceM": 57.892,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "118499293 Рыночный переулок": {
+      "distanceM": 61.556,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "oldGraphicOverlapM2": {},
+  "conditionalMassOverlapM2": {},
+  "detailOverlapM2": {},
+  "direct1915WhiteCorridor": {
+    "rawFull": [
+      [
+        4006.4363636363632,
+        5449.931818181818
+      ],
+      [
+        4004.0,
+        5479.0
+      ],
+      [
+        3983.0,
+        5510.0
+      ],
+      [
+        3964.0,
+        5532.0
+      ],
+      [
+        3922.0,
+        5559.0
+      ],
+      [
+        3871.0,
+        5589.0
+      ],
+      [
+        3820.0,
+        5619.0
+      ],
+      [
+        3766.0,
+        5649.0
+      ],
+      [
+        3732.0,
+        5666.0
+      ]
+    ],
+    "legacy": [
+      [
+        265.43,
+        -1389.85
+      ],
+      [
+        286.05267,
+        -1391.5785
+      ],
+      [
+        308.04588,
+        -1406.47713
+      ],
+      [
+        323.65396,
+        -1419.95684
+      ],
+      [
+        342.80934,
+        -1449.75409
+      ],
+      [
+        364.09309,
+        -1485.93647
+      ],
+      [
+        385.37684,
+        -1522.11885
+      ],
+      [
+        406.6606,
+        -1560.4296
+      ],
+      [
+        418.72139,
+        -1584.55119
+      ]
+    ],
+    "proxy": {
+      "distanceM": 0.0,
+      "crossM": 9.515,
+      "ribbonM2": 28.545
+    },
+    "note": "Visible irregular broad white corridor at Барашенкъ locality label, direct continuation from existing S015 endpoint; no claim official street name or surveyed width."
+  },
+  "direct1920WhiteCorridor": {
+    "rawFull": [
+      [
+        2969,
+        3600
+      ],
+      [
+        2996,
+        3612
+      ],
+      [
+        3026,
+        3625
+      ],
+      [
+        3056,
+        3642
+      ],
+      [
+        3082,
+        3659
+      ]
+    ],
+    "legacy": [
+      [
+        299.76986,
+        -1363.22449
+      ],
+      [
+        335.96216,
+        -1407.16032
+      ],
+      [
+        376.46253,
+        -1455.40794
+      ],
+      [
+        413.5225,
+        -1510.49529
+      ],
+      [
+        443.69159,
+        -1562.1135
+      ]
+    ],
+    "proxy": {
+      "distanceM": 10.219,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "note": "Direct analogous printed road space near modern footprint, source coarse and names not verified. Not a precisely identified homologous route."
+  },
+  "sourceGraphicBlocks": {
+    "1915-west": {
+      "rawFull": [
+        [
+          3667,
+          5585
+        ],
+        [
+          3926,
+          5396
+        ],
+        [
+          3983,
+          5442
+        ],
+        [
+          3988,
+          5482
+        ],
+        [
+          3978,
+          5508
+        ],
+        [
+          3731,
+          5647
+        ]
+      ],
+      "legacy": [
+        [
+          361.25526,
+          -1630.66599
+        ],
+        [
+          227.16762,
+          -1446.91626
+        ],
+        [
+          259.8027,
+          -1406.47713
+        ],
+        [
+          288.18104,
+          -1402.92983
+        ],
+        [
+          306.62696,
+          -1410.02442
+        ],
+        [
+          405.24168,
+          -1585.26065
+        ]
+      ],
+      "areaM2": 18506.596,
+      "proxyInsideM2": 0.0
+    },
+    "1915-east": {
+      "rawFull": [
+        [
+          3928,
+          5616
+        ],
+        [
+          3989,
+          5541
+        ],
+        [
+          4030,
+          5500
+        ],
+        [
+          4089,
+          5578
+        ],
+        [
+          4003,
+          5675
+        ]
+      ],
+      "legacy": [
+        [
+          383.24847,
+          -1445.49734
+        ],
+        [
+          330.03909,
+          -1402.22037
+        ],
+        [
+          300.95129,
+          -1373.13258
+        ],
+        [
+          356.28905,
+          -1331.27453
+        ],
+        [
+          425.10652,
+          -1392.28796
+        ]
+      ],
+      "areaM2": 7593.215,
+      "proxyInsideM2": 0.0
+    },
+    "1920-candidate": {
+      "rawFull": [
+        [
+          2970,
+          3608
+        ],
+        [
+          3077,
+          3670
+        ],
+        [
+          3064,
+          3700
+        ],
+        [
+          2964,
+          3640
+        ]
+      ],
+      "legacy": [
+        [
+          294.6118,
+          -1377.77122
+        ],
+        [
+          425.6169,
+          -1576.58634
+        ],
+        [
+          377.41857,
+          -1616.60961
+        ],
+        [
+          256.75231,
+          -1427.28535
+        ]
+      ],
+      "areaM2": 15219.357,
+      "proxyInsideM2": 61.23
+    }
+  },
+  "independentCadastralSource": {
+    "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/b04/x9ex2th53l1oci31owl7ex2lori9zusa/%D0%94%D0%9E%D0%9C%20%D0%9C%D0%AF%D0%9A%D0%9E%D0%A2%D0%98%D0%9D%D0%90_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf",
+    "p13": {
+      "archive": "ГАИО Ф.1157 Оп.2 Д.7437 Л.1, block139 parcel3",
+      "renderDimensions": [
+        1447,
+        2047
+      ],
+      "authorHighlightApproxPx": [
+        [
+          365.0,
+          730.0
+        ],
+        [
+          411.0,
+          710.0
+        ],
+        [
+          477.0,
+          963.0
+        ],
+        [
+          432.0,
+          966.0
+        ]
+      ],
+      "pinkHouseApproxPx": [
+        [
+          387.0,
+          721.0
+        ],
+        [
+          411.0,
+          710.0
+        ],
+        [
+          424.0,
+          748.0
+        ],
+        [
+          397.0,
+          756.0
+        ]
+      ],
+      "textDimensionsM": [
+        15,
+        74
+      ],
+      "relativeOnlyNormalizedHouseM": [
+        [
+          7.095,
+          0.246
+        ],
+        [
+          15.393,
+          -1.074
+        ],
+        [
+          16.217,
+          10.613
+        ],
+        [
+          7.247,
+          10.864
+        ]
+      ],
+      "approxHouseWidthDepthRelativeM": [
+        8.402,
+        11.716
+      ],
+      "normalizedFrontLineResidualRmsM": 1.26,
+      "note": "Author red highlight, not original ink. Four-point conceptual affine to known text rectangle for relative position only; no world coordinates, no independent holdout. House adjacent to Fedorovskaya/front edge, eastern side; old wooden dwelling at opposite Chasovennaya frontage."
+    },
+    "p14": {
+      "archive": "ГАИО Ф.2 Оп.1 Д.4173, general plot plan 1906 and facade proposal",
+      "note": "Source handwritten upper street Малая Голява (alias 2-я Кладбищенская TOP0118), opposite Улица Кладбищенская. p13 labels Fedorovskaya/Chasovennaya; do not silently equate two street names/whole modern extents. Colored proposed stone house A at upper red line beside side boundary. Document explicitly states realized facade differs materially from proposal; existing stone volume on high slope plinth, front gate pillars by red line."
+    },
+    "actualCurrentFrontageM": 9.512,
+    "actualCurrentDepthM": 13.309,
+    "warning": "Archive plans provide relative parcel depth, two street frontages and building position at street edge, not absolute geographic tie. Existing house cannot be relocated to one map symbol."
+  },
+  "source1899": {
+    "source": "https://etomesto.com/karta3605/",
+    "searchCrop": [
+      5941,
+      5413,
+      6901,
+      6373
+    ],
+    "observation": "Topologically related ravine and street grid; extrapolated prior downtown transform only locates search crop. Modern house built 1906, no individually identified structure in 1899. No source-side metric comparison or fit."
+  }
+}

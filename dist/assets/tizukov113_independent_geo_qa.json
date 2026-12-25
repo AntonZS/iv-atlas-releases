@@ -1,0 +1,122 @@
+{
+  "id": "CT113",
+  "baseVersion": "0.7.44",
+  "anchorLegacy": [
+    380.28717481273486,
+    -1620.8917071942797
+  ],
+  "fullProjectionM2": 139.1884,
+  "groundProjectionM2": 128.6075,
+  "structuralPlanM2": 128.6075,
+  "fullIoU": 0.924,
+  "groundIoU": 1.0,
+  "raw1915LocalTransverse": [
+    [
+      3618,
+      5524
+    ],
+    [
+      3640,
+      5555
+    ],
+    [
+      3662,
+      5580
+    ],
+    [
+      3684,
+      5610
+    ],
+    [
+      3710,
+      5637
+    ],
+    [
+      3740,
+      5665
+    ]
+  ],
+  "raw1920LocalTransverse": [
+    [
+      3090,
+      3658
+    ],
+    [
+      3078,
+      3680
+    ],
+    [
+      3068,
+      3702
+    ],
+    [
+      3058,
+      3723
+    ],
+    [
+      3048,
+      3745
+    ]
+  ],
+  "sourceDirectAxis": {
+    "1915": {
+      "distanceM": 0.0,
+      "crossM": 11.158,
+      "3mRibbonOverlapM2": 33.5998
+    },
+    "1920": {
+      "distanceM": 0.0,
+      "crossM": 11.14,
+      "3mRibbonOverlapM2": 33.5459
+    }
+  },
+  "warning": "Both source raster depictions show projected modern-derived preloss point at or near a graphic road edge/junction; exact source registration and preloss outline not established by them. Hold positional placement; standalone model only.",
+  "primaryAxes": {
+    "S017 1-я Кладбищенская": {
+      "distanceM": 39.641,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "S018 2-я Кладбищенская": {
+      "distanceM": 82.347,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "S019 Черкасская": {
+      "distanceM": 118.208,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "S016 Часовенная": {
+      "distanceM": 253.101,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    }
+  },
+  "OSM": {
+    "487951114 улица Бубнова": {
+      "distanceM": 4.892,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "479800118 улица Смирнова": {
+      "distanceM": 10.662,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "477935827 улица Бубнова": {
+      "distanceM": 12.326,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "479800117 улица Смирнова": {
+      "distanceM": 12.952,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    }
+  },
+  "conditionalMasses": {},
+  "graphicBlocks": {
+    "Q209": 43.7468
+  }
+}

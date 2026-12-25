@@ -1,0 +1,101 @@
+{
+  "oldVersion": "0.7.49",
+  "newVersion": "0.7.50",
+  "oldSamplesExactlyPreserved": 42090,
+  "newSamples": 14030,
+  "maxPriorXGridDeltaM": 9.094947017729282e-13,
+  "scaleFactor": 1.043231746605853,
+  "oldBounds": [
+    -1448.37,
+    2872.996229508197,
+    -2372.1499999999996,
+    3114.9444444444443
+  ],
+  "newBounds": [
+    -2896.74,
+    2872.996229508197,
+    -2372.1499999999996,
+    3114.9444444444443
+  ],
+  "oldRawBounds": [
+    0,
+    0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "newRawBounds": [
+    0,
+    -693.0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "oldImagePixels": [
+    2625,
+    2068
+  ],
+  "newImagePixels": [
+    2625,
+    2761
+  ],
+  "oldImageTranslationPixels": [
+    0,
+    693
+  ],
+  "oldStreetTextureTranslationPixels": [
+    0,
+    1040
+  ],
+  "newPilotRouteCount": 16,
+  "newPilotParcelCount": 11,
+  "oldPilotRouteCount": 14,
+  "oldPilotParcelCount": 14,
+  "newSourceOnlyStreetNames": 9,
+  "newPilotLengthM": 5125.412,
+  "railGraphicExtensionM": 1789.174,
+  "mainLandmarksUnchanged": 40,
+  "conditionalHousesUnchanged": 4295,
+  "blocksUnchanged": 564,
+  "scope": "Modern DSM with verified source-only graphic pilots. No synthetic mass, no legal border or historical grade in expanded strip.",
+  "priorFoundationUnitsIdentical": 102,
+  "priorDrapedFenceGroupsIdentical": 2,
+  "textureQA": {
+    "src/schematic.jpg": {
+      "oldSize": [
+        2625,
+        2068
+      ],
+      "newSize": [
+        2625,
+        2761
+      ],
+      "oldImageYShiftPixels": 693,
+      "meanAbsRGBCompressionDelta": 0.662
+    },
+    "dist/assets/streets-all.jpg": {
+      "oldSize": [
+        3938,
+        3102
+      ],
+      "newSize": [
+        3938,
+        4142
+      ],
+      "oldImageYShiftPixels": 1040,
+      "meanAbsRGBCompressionDelta": 0.012
+    },
+    "dist/assets/streets-main.jpg": {
+      "oldSize": [
+        3938,
+        3102
+      ],
+      "newSize": [
+        3938,
+        4142
+      ],
+      "oldImageYShiftPixels": 1040,
+      "meanAbsRGBCompressionDelta": 0.012
+    }
+  },
+  "maxPriorTriangulatedGroundDeltaM": 2.2026824808563106e-13,
+  "remainingUnverifiedColorFragments": 344
+}

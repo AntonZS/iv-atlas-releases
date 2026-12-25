@@ -1,0 +1,97 @@
+{
+  "status": "SOURCE_ONLY / HOLD quantitative terrain adjustment",
+  "records": [
+    {
+      "id": "K01",
+      "title": "Дело о заключении ручья Кокуй в трубу",
+      "fund": "ГАИО Ф.2 Иваново-Вознесенская городская управа",
+      "opis": null,
+      "delo": null,
+      "date": "1912–1916; opening petition 19.05.1912, as reported, calendar style not verified",
+      "source": "https://ivgazeta.ru/article/2026/12/20/bulvar_kokuy_v_ivanove_zasypannaya_istoriya",
+      "sourceLocation": "paras 23–27",
+      "evidence": "Archival researchers report opening petition, stream map and estimate; proposed lower-boulevard to Prikazny crossing scope, project postponed 1916.",
+      "scanViewed": false,
+      "metricUse": "Obtain map, all fold-outs, title legend, surveyed versus proposed works, scale and vertical datum. Not evidence that collector was completed by 1917."
+    },
+    {
+      "id": "K02",
+      "title": "ГАИО Ф.2 inventory access",
+      "source": "https://ivarh.ru/nsa/opisi-1017",
+      "sourceLocation": "lines 127–141; official inventory listing read",
+      "evidence": "6 volumes of Op.1 and separate Op.2. Direct linked PDF volumes 3–6 and Op.2 returned HTTP 503 to normal HTTPS requests. Exact case and leaf unknown.",
+      "inventoryLinks": [
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.1-1.pdf",
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.1-2.pdf",
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.1-3.pdf",
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.1-4.pdf",
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.1-5.pdf",
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.1-6.pdf",
+        "https://af.ivarh.ru/pub_data/opisi/do1917/Ф.2. Оп.2.pdf"
+      ],
+      "scanViewed": false
+    },
+    {
+      "id": "K03",
+      "title": "Decision on cement-concrete pipes",
+      "source": "https://ivarh.ru/iyul%2C-2018-69",
+      "sourceLocation": "official archive calendar 27 July 1913; bibliog Ивановский архив 2001 №3 с89",
+      "date": "27.07.1913 (as printed, calendar style not verified)",
+      "evidence": "Official archive chronology records decision; actual commissioning not shown. Almanac catalog https://rusneb.ru/catalog/000199_000009_010693206/ ; full text page unavailable.",
+      "scanViewed": false
+    },
+    {
+      "id": "K04",
+      "title": "Бульвар на ручье Кокуй в Иванове",
+      "fund": "ГАИО Р-238 ООО «Ивановогражданпроект»",
+      "opis": null,
+      "delo": null,
+      "date": "1956; underlying survey dated 1952 reported",
+      "source": "https://ivgazeta.ru/article/2026/12/20/bulvar_kokuy_v_ivanove_zasypannaya_istoriya",
+      "sourceLocation": "paras 36–42",
+      "evidence": "Reported 1956 Oblproekt scheme and 1952 survey; design dimensions 515m length, 35–100m width; a single approximate 10m ravine depth reported for 1952, not a surveyed profile of 1915.",
+      "scanViewed": false,
+      "metricUse": "Find original survey sheets separately from future project; obtain existing contours, level marks/cross sections, survey scale+datum, and establish location of the reported depth. Never treat boulevard dimensions as historic ravine width."
+    },
+    {
+      "id": "K05",
+      "title": "Official archival catalogue confirmation of R-238",
+      "source": "https://ivarh.ru/files/catalog/docs/spisok-fondov-perioda-posle-1917-goda_0a4c10ee83652afe881d19b7.xls",
+      "sourceLocation": "worksheet Фонд, Excel row 215 (zero-index 214), inspected XLS successfully downloaded HTTP200",
+      "evidence": "R-238 ООО «Ивановогражданпроект» category NTD, span 1932–2011, 4534 units, 5 inventories. Website public selected inventory page lacks this fund inventory.",
+      "scanViewed": false
+    },
+    {
+      "id": "K06",
+      "title": "TV report archival exhibit corroboration",
+      "source": "https://ivteleradio.ru/news/2026/12/03/gosarhiv_ivanovskoy_oblasti_pokazal_istoricheskie_dokumenty_o_rekonstrukcii_ruchya_kokuy",
+      "mirror": "https://news-ivanovo.ru/society/2026/12/03/35931.html",
+      "sourceLocation": "indexed text only, direct official TV page HTTP403",
+      "evidence": "Reported 1956 plan attributed to Nikolai Kadnikov and 1930s photos by Nikolai Kiselev. No video frame or plan inspected, no numerical evidence.",
+      "scanViewed": false
+    },
+    {
+      "id": "K07",
+      "title": "GAIO reading-room access route",
+      "source": "https://ivarh.ru/rabota-v-chitalnyh-zalah-966",
+      "sourceLocation": "official reading room instructions, lines 103–126",
+      "evidence": "Separate requests for prerevolutionary and Soviet fonds; max five sets of inventory per request; normal pre-order 2–10 working days. Kukonkovykh 1 (prerevolutionary reference; confirm location) and Pushkina 22 (technical materials; official exhibition mentions institute records). No request or external correspondence made."
+    },
+    {
+      "id": "K08",
+      "title": "ГИКЭ «Кокуй и Покровская улицы», March 14 2023",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BE%D1%82%2014.03.2023.pdf",
+      "sourceLocation": "p7 Fig2, p43–44 and appendix p62",
+      "evidence": "Official modern preservation assessment confirms curvature of street dictated by relief; current regulatory/cadastral boundaries, not historical topography. p62 lists seven historic small forms including old garden fence between 10 Avgusta 12 and16, useful for future street scene but not a historical valley contour.",
+      "documentViewed": true
+    }
+  ],
+  "chronology": {
+    "1912–1917": "Some earlier pipe segments probable; broad proposed scheme not completed, exact extent of those segments unknown. Map and decision are different temporal objects.",
+    "1931–1933": "Reported 47.5m brick channel and 587m collector. Do not geometrically extrapolate to 1915.",
+    "1952": "Reported depth only approximate and location unknown; later terrain than 1917.",
+    "1956": "Proposed improvement scheme, not as-built.",
+    "1980s": "Major subsequent infill. Current DSM measures modern surface; it cannot recover buried contours."
+  },
+  "hold": "No historical elevations or coordinates read. Do not lower terrain by 10m, infer slope or valley width, excavate all present street or replace modern DTM. Need independent registered historical profiles before numerical terrain revisions."
+}

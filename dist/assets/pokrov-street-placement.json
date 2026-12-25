@@ -1,0 +1,144 @@
+{
+  "scope": "Покровская улица, дома на краю исторического торгового центра",
+  "origin_raw": [
+    650.0,
+    756.0
+  ],
+  "source_plan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "scale_factor": 1.043231746605853,
+  "placement_method": "Use modern OSM frontage endpoints for relative building positions and individual axis angle; historical map supports coarse placement. CT10 models only street-facing block, not all current extension. No global redraw.",
+  "records": [
+    {
+      "id": "CT-08",
+      "name": "Гостиница «Покровские номера», ныне 10 Августа 29",
+      "date": "1900",
+      "evidence_status": "confirmed pre-1915",
+      "source": "https://culture37.ru/object/gostinicza-pokrovskie-nomera-n-v-dunyu/",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:10_Августа,_29.jpg",
+      "visual_observation": "Современное фото MeAllegro 2016 и паспорт: 9 фасадных осей, кирпичный двухцветный декор, арочные верхние и прямоугольные нижние окна, высокий цоколь, двускатная крыша, фигурный центральный аттик и угловые тумбы. Первоначальные входы позднее заложены; их конкретные оси не установлены.",
+      "second_source": null,
+      "osm_source": "https://www.openstreetmap.org/way/105191298",
+      "front_raw": [
+        [
+          675.643,
+          738.014
+        ],
+        [
+          684.373,
+          734.069
+        ]
+      ],
+      "historic_raw_center": [
+        681.6898583225086,
+        739.76333063299
+      ],
+      "front_angle_deg": -24.32,
+      "width_m": 20.89,
+      "depth_m": 17.81,
+      "eave_height_m": 8.3,
+      "ridge_height_m": 11.05,
+      "geometry_rank": "interpreted L2/L3 facades; dimensions proxied, non-survey",
+      "height_note": "Estimated proportion; historical grade, palette and unseen façades uncertain.",
+      "footprint_note": "Contemporary street edge geometry proxy; CT10 only front part, rear phase unresolved; modern footprint not historic survey."
+    },
+    {
+      "id": "CT-09",
+      "name": "Усадьба Гандуриных, ныне 10 Августа 31",
+      "date": "1-я половина XIX века, усадьба",
+      "evidence_status": "confirmed pre-1915; exact phase verify",
+      "source": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_31_-_2023-01-04_-_f1.jpg",
+      "visual_observation": "Фото Сигачёва 2023: двухэтажный оштукатуренный особняк, верхний фасад с пилястрами, подоконными тягами, развитым карнизом с зубчиками, прямоугольные окна. Вальмовая крыша по официальному описанию. Современные вывески и оформление магазина не переносить. Усадьба Гандуриных XIX в. подтверждена, отдельная строительная фаза уточняется.",
+      "second_source": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/",
+      "osm_source": "https://www.openstreetmap.org/way/105191263",
+      "front_raw": [
+        [
+          650.054,
+          751.517
+        ],
+        [
+          657.458,
+          747.504
+        ]
+      ],
+      "historic_raw_center": [
+        655.581970762408,
+        752.8794227216803
+      ],
+      "front_angle_deg": -28.46,
+      "width_m": 18.39,
+      "depth_m": 16.71,
+      "eave_height_m": 7.7,
+      "ridge_height_m": 10.45,
+      "geometry_rank": "interpreted L2/L3 facades; dimensions proxied, non-survey",
+      "height_note": "Estimated proportion; historical grade, palette and unseen façades uncertain.",
+      "footprint_note": "Contemporary street edge geometry proxy; CT10 only front part, rear phase unresolved; modern footprint not historic survey."
+    },
+    {
+      "id": "CT-10",
+      "name": "Усадьба Гандуриных, ныне 10 Августа 31А",
+      "date": "усадьба XIX века; контур фазы уточнить",
+      "evidence_status": "date/geometry to verify",
+      "source": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_31A_-_2023-01-04_-_f1.jpg",
+      "visual_observation": "Фото Сигачёва 2023: одноэтажный дом на высоком цоколе, симметричные семь осей, центральный выступ с дугообразным завершением и над ним аттик с круглой нишей. Сохраняем только уличный объём; глубина задних частей и надстройки не доказаны. Нынешние наружные лестницы, вывески и коммерческий вход не переносить буквально.",
+      "second_source": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/",
+      "osm_source": "https://www.openstreetmap.org/way/688256121",
+      "front_raw": [
+        [
+          638.515,
+          758.062
+        ],
+        [
+          644.863,
+          754.46
+        ]
+      ],
+      "historic_raw_center": [
+        643.6695108003023,
+        759.7513614271246
+      ],
+      "front_angle_deg": -29.57,
+      "width_m": 16.0,
+      "depth_m": 17.5,
+      "eave_height_m": 5.1,
+      "ridge_height_m": 8.0,
+      "geometry_rank": "interpreted L2/L3 facades; dimensions proxied, non-survey",
+      "height_note": "Estimated proportion; historical grade, palette and unseen façades uncertain.",
+      "footprint_note": "Contemporary street edge geometry proxy; CT10 only front part, rear phase unresolved; modern footprint not historic survey."
+    },
+    {
+      "id": "CT-11",
+      "name": "Дом с мезонином, ныне 10 Августа 33",
+      "date": "XIX век, в нач. XX в. полицейское управление",
+      "evidence_status": "confirmed pre-1915",
+      "source": "https://culture37.ru/object/dom-s-mezoninom/",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Дом_с_мезонином_(Ивановская_область,_Иваново,_10_Августа_улица,_33).JPG",
+      "visual_observation": "Фото Зуйкова 2013: уличный мезонин в три окна, двускатная кровля мезонина, современная коммерческая облицовка и наружные лестницы закрывают нижний объём. Паспорт подтверждает пять осей на главном фасаде и семь восточного, сандрики, полуподвал. Не переносить поздние пристройки/облицовку. Наличие на 2026 не проверено.",
+      "second_source": null,
+      "osm_source": "https://www.openstreetmap.org/way/105191294",
+      "front_raw": [
+        [
+          621.714,
+          769.675
+        ],
+        [
+          626.274,
+          766.246
+        ]
+      ],
+      "historic_raw_center": [
+        626.1330253199527,
+        770.8050463370729
+      ],
+      "front_angle_deg": -36.94,
+      "width_m": 12.89,
+      "depth_m": 15.52,
+      "eave_height_m": 4.55,
+      "ridge_height_m": 8.0,
+      "geometry_rank": "interpreted L2/L3 facades; dimensions proxied, non-survey",
+      "height_note": "Estimated proportion; historical grade, palette and unseen façades uncertain.",
+      "footprint_note": "Contemporary street edge geometry proxy; CT10 only front part, rear phase unresolved; modern footprint not historic survey."
+    }
+  ]
+}

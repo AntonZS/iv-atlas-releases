@@ -1,0 +1,158 @@
+{
+  "stage": "0.6 · spatial review, interim 0.5.2",
+  "review_date": "2026-12-24",
+  "basis": "Historical city before 1917, map of 1915, 1914 plan corroboration, archival photographs. The 1915 map's church symbols identify places, not individual church footprints. All geometry remains approximate unless a measurable source is explicitly stated.",
+  "ensembles": [
+    {
+      "id": "PK",
+      "name": "Покровская гора",
+      "sources": [
+        {
+          "title": "Расположение и граница участка на плане 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+          "observation": "Один условный церковный знак и U-образная полоска территории. Контуры двух храмов отдельно не показаны."
+        },
+        {
+          "title": "План Кирьянова 1914 г.",
+          "url": "https://etomesto.com/map-ivanovo_1914/",
+          "observation": "Подтверждает форму участка и подход улиц, не даёт раздельных обмерных контуров храмов."
+        },
+        {
+          "title": "ГАИО — дореволюционная открытка, Покровская улица",
+          "url": "https://ivarh.ru/files/file/886-f3ccdd27d2000e3f9255a7e3e2c48800.jpg",
+          "observation": "Вид на Покровский собор и более стройную шатровую колокольню слева от него."
+        },
+        {
+          "title": "ГАИО — два собора, начало XX в.",
+          "url": "https://ivarh.ru/files/file/85-156005c5baf40ff51a327f1c34f2975b.jpg",
+          "observation": "Между соборами видны трёхчастные ворота с арками и фронтонами, низкая каменная ограда с прямоугольными полями и столбами; более узкий силуэт колокольни."
+        },
+        {
+          "title": "ГАИО — некрополь, начало XX в.",
+          "url": "https://ivarh.ru/files/file/832-799bad5a3b514f096e69bbc4a7896cd9.jpg",
+          "observation": "Подтверждает кладбище и отдельные мемориальные сооружения; точное размещение могил неизвестно, в модели не выдумывается."
+        },
+        {
+          "title": "ГАИО — склон у Троицкого собора, конец 1920-х",
+          "url": "https://ivarh.ru/files/file/127-9679ccb5a92f650b83fcf29e0a6a6775.jpeg",
+          "observation": "Ограда по верхней бровке, выраженный склон, каменное основание у его низа; высота не измерена."
+        },
+        {
+          "title": "ГАИО — ворота при разрушении, 1931",
+          "url": "https://ivarh.ru/files/file/408-ddf9c9a45551e218c4018d5c53e9f6bb.jpeg",
+          "observation": "Крупный план центральной и боковой арок, подтверждает архитектуру ворот. Фотография поздняя — для облика ранее существовавшей детали."
+        },
+        {
+          "title": "ГАИО — строительная площадка, 1932",
+          "url": "https://ivarh.ru/files/file/330-18e2999891374a475d0687ca9f989d83.jpg",
+          "observation": "Земляные работы; подтверждает невозможность прямой подстановки современной DSM."
+        },
+        {
+          "title": "Описание храмового ансамбля",
+          "url": "https://sobory.ru/article/?object=35048",
+          "observation": "Четыре паперти Покровского, западная пристройка Троицкого 1866–1872 гг.; ограда с башнями и тремя воротами, богадельня 1855 г. Точное положение всех элементов не установлено."
+        }
+      ],
+      "corrections": [
+        {
+          "id": "PK-04",
+          "confidence": "supported form, inferred position/dimensions",
+          "change": "Добавлены физические проёмы трёхчастных ворот и прямоугольные поля ограды по двум историческим изображениям. Другие ворота комплекса, башни и детали некрополя оставлены для проверки."
+        },
+        {
+          "id": "PK-02",
+          "confidence": "inferred ratio",
+          "change": "Сужен силуэт шатровой колокольни на 15% относительно исходного оценочного объёма по пропорции ранних фотографий; высота остаётся оценочной (около 43 м в модели, не исторические обмеры)."
+        },
+        {
+          "id": "PK-01/03/05",
+          "confidence": "inferred geometry, supported identity",
+          "change": "Сохранены положения, проверена общая композиция. Нельзя точно определить отдельные фундаменты из одного церковного знака. Часть местоположения Троицкого у зелёной полосы плана нуждается в отдельной архивной привязке. Служебный корпус не отождествляется без доказательства с богадельней."
+        }
+      ],
+      "pending": "Исторические высотные отметки, точный план ограды с тремя воротами и башнями, раздельные контуры соборов и западное расширение Троицкого."
+    },
+    {
+      "id": "GP",
+      "name": "Георгиевская площадь",
+      "sources": [
+        {
+          "title": "1915 г., подпись городской управы у П-образного контура",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+          "observation": "Короткий поперечный корпус и два продольных крыла с открытым двором обращённым вниз листа; прежняя длинная полоса накладывалась поперёк формы."
+        },
+        {
+          "title": "Историческая открытка 762",
+          "url": "http://xn--80aaxucapghcr.xn--p1ai/file/ivanovo/762_Ivanovo-Voznesensk._Vozdvij._Cerkov_i_Gorodskaya_Uprava..jpg",
+          "observation": "13 арочных окон второго этажа длинного фасада; первый этаж с витринами и воротами. Здание двухэтажное."
+        },
+        {
+          "title": "Охранный реестр, бывшая Городская управа, пл. Революции 4",
+          "url": "https://culture37.ru/object/zdanie-byvshej-gorodskoj-upravy/",
+          "observation": "Здание сохранилось. Приказ №131 от 30.12.2014, схема 1:500 — компактный, не узкий вытянутый объём; описание 46–54 м относится к границам территории памятника, а не обмерам здания."
+        },
+        {
+          "title": "Паспорт памятника (1970-е)",
+          "url": "https://www.qrcode.37.ru/heritage/qr_code/gorodskaya-uprava/pasport.pdf",
+          "observation": "Два этажа, кирпич, прямоугольные окна первого и арочные второго этажа."
+        },
+        {
+          "title": "Современный контур (© OpenStreetMap contributors; ODbL)",
+          "url": "https://www.openstreetmap.org/relation/9506561",
+          "observation": "Ориентировочный современный охват порядка 30–44 м по сторонам, имеется внутренний двор. Использован только как независимая проверка масштаба; современный внутренний контур не переносится в 1915."
+        },
+        {
+          "title": "Фото Ludvig14, 2018",
+          "url": "https://commons.wikimedia.org/wiki/File:Ivanovo_RevolutionSquare4_001_7449.jpg",
+          "observation": "Похожая двухэтажная структура, девять окон на видимом современном фасаде. Не отождествлён автоматически с 13-оконным историческим фасадом; поздние изменения не реконструированы по современному фото."
+        }
+      ],
+      "corrections": [
+        {
+          "id": "GP-05",
+          "confidence": "supported plan and long facade, inferred other elevations",
+          "change": "Прежний 55×14 м прямоугольник заменён П-образным объёмом ориентировочно 41×27,5 исходных м (43×29 м в масштабе 0.5); продольная ось по карте. 13 верхних арочных окон вместо 16 на предполагаемом главном фасаде; боковые и дворовые фасады упрощены. Открытый двор по плану 1915."
+        }
+      ],
+      "pending": "Уточнить какие фасады сфотографированы, точную историческую глубину и размеры обоих крыльев, границу соседнего П-образного строения. Прочие храмовые контуры согласуются с условными знаками, но обмеры не найдены."
+    },
+    {
+      "id": "VP",
+      "name": "Вознесенская площадь",
+      "sources": [
+        {
+          "title": "План Власова 1915",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+          "observation": "Пять вытянутых торговых рядов и мелкие корпуса видимы на листе; проверка проекции GLB подтверждает общую конфигурацию."
+        },
+        {
+          "title": "Торговые ряды, 1890-е",
+          "url": "https://pastvu.com/p/1300833",
+          "observation": "Низкие торговые галереи и навесы; индивидуальные лавки и размеры не определены."
+        }
+      ],
+      "corrections": [
+        {
+          "id": "VP",
+          "confidence": "supported overall placement",
+          "change": "Плановые контуры пяти рядов и общий участок храма перепроверены. Преждевременных изменений не внесено, так как точные размеры храма и колокольни пока не найдены."
+        }
+      ],
+      "pending": "Раздельный план основания храма, башни, богадельни и часовни; точные высоты."
+    }
+  ],
+  "qa": {
+    "procedural_house_conflicts": 0,
+    "method": "Ground footprint projection from exported GLB (0.5 m raster); compare rotated provisional house masses. No model–procedural overlaps >2 square legacy metres found after previous removals.",
+    "known_open_issue": "GP-01 and GP-04 floor projection overlaps about 39 m². Whether this represents a documented adjacent connection or placement error remains to be checked; not eliminated without evidence.",
+    "historical_plan_limit": "Georg and Pokrov church symbols are generalized and do not establish individual foundation outlines.",
+    "glb_nodes_before_after": {
+      "pokrov": [
+        1004,
+        30
+      ]
+    },
+    "gp04_display_height_m": 64,
+    "note": "Preview images are original reconstruction renders, not archival photographs."
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "scope": "Standalone physical local metres; no map coordinates, no F horizontal factor, no world placement. Actual triangles across transforms, separate named floor/roof/low support/full; source rectangular dimensions are not measured historic wall survey.",
+  "CT174": {
+    "name": "Набойный корпус 1820-х (восточный комплекс)",
+    "phase": "34×10, 2 work floors + documented drying loft but exact original seam/extent uncertain; omit loft volume. 1975 passport attributes Grachev, 2025 Garelin; neutral label.",
+    "sourcePages": [
+      58,
+      59,
+      101,
+      102,
+      104,
+      105
+    ],
+    "planM2": 340.0,
+    "actualNamedFloorM2": 340.0,
+    "allGroundM2": 340.126,
+    "fullM2": 344.769,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 4.769,
+    "roofM2": 340.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Условная двускатная кровля, сушил": 340.0
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      10.0,
+      34.0
+    ],
+    "actualMetricBounds": [
+      [
+        -17.0,
+        0.0,
+        -5.0
+      ],
+      [
+        17.0,
+        7.5,
+        5.142499923706055
+      ]
+    ],
+    "heightM": 7.5,
+    "namedFloorGroupsM2": {
+      "CT174 structural floor": 340.0
+    },
+    "sha256": "7f30d100b69eede39a8338c93c4660fd249fe6e4a3203e4d9a63a97fe534e277"
+  },
+  "CT179": {
+    "name": "Староткацкий корпус фабрики Гарелиных",
+    "phase": "N22×32 4 floors [3.27,4.23,4.11,3.8] height sum15.41; S33×20 3 floors due grade, levels and exact heights uncertain. Unified metal hip roof with break approximate. Side towers excluded as dimensions phase not secure.",
+    "sourcePages": [
+      20,
+      21,
+      22
+    ],
+    "planM2": 1364.0,
+    "actualNamedFloorM2": 1364.0,
+    "allGroundM2": 1364.2633,
+    "fullM2": 1371.1888,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 7.1888,
+    "roofM2": 1364.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Приблизительная вальма N": 704.0,
+      "Приблизительная вальма S": 660.0
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      33.0,
+      52.0
+    ],
+    "actualMetricBounds": [
+      [
+        -11.0,
+        0.0,
+        0.0
+      ],
+      [
+        22.142499923706055,
+        17.610000610351562,
+        52.0
+      ]
+    ],
+    "heightM": 17.61,
+    "namedFloorGroupsM2": {
+      "CT179 structural floor N": 704.0,
+      "CT179 structural floor S": 660.0
+    },
+    "sha256": "d397c5c78c4d9989d5dd83a29b09f2999593522b23676623f6dedcc682a1ca61",
+    "separatePlanPartsM2": {
+      "N": 704.0,
+      "S": 660.0
+    }
+  },
+  "CT180": {
+    "name": "Длинный производственный зал старой граверной",
+    "phase": "103m length, 14m structural span not outer width; 57m roof lantern; omit smaller cross-wing 1890s, exact outer width and height uncertain.",
+    "sourcePages": [
+      60,
+      61,
+      62
+    ],
+    "planM2": 1442.0,
+    "actualNamedFloorM2": 1442.0,
+    "allGroundM2": 1442.6912,
+    "fullM2": 1456.2106,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 14.2106,
+    "roofM2": 1442.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Кровля фонаря": 91.2,
+      "Условная двускатная крыша длинног": 1442.0
+    },
+    "roofPairOverlapM2": {
+      "Кровля фонаря / Условная двускатная крыша длинног": 91.2
+    },
+    "planMinRectM": [
+      14.0,
+      103.0
+    ],
+    "actualMetricBounds": [
+      [
+        -51.5,
+        0.0,
+        -7.0
+      ],
+      [
+        51.5,
+        9.180000305175781,
+        7.142499923706055
+      ]
+    ],
+    "heightM": 9.18,
+    "namedFloorGroupsM2": {
+      "CT180 structural floor": 1442.0
+    },
+    "sha256": "5b78f4b692bc5700d1ee72db6205e430e33e75b6d5694b9822d3856da523c974"
+  },
+  "CT181": {
+    "name": "Набойный корпус И. Е. Грачёва (позднее административный)",
+    "phase": "33×13, 3 floors 3.60/3.34/3.09; roof rise estimated, external stair documented but depth and exact shape unknown, omitted. Not world placed.",
+    "sourcePages": [
+      31,
+      32,
+      33
+    ],
+    "planM2": 429.0,
+    "actualNamedFloorM2": 429.0,
+    "allGroundM2": 429.108,
+    "fullM2": 433.6049,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 4.6049,
+    "roofM2": 429.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Приблизительная вальмовая кровля": 429.0
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      13.0,
+      33.0
+    ],
+    "actualMetricBounds": [
+      [
+        -16.5,
+        0.0,
+        -6.5
+      ],
+      [
+        16.5,
+        11.930000305175781,
+        6.650000095367432
+      ]
+    ],
+    "heightM": 11.93,
+    "namedFloorGroupsM2": {
+      "CT181 structural floor": 429.0
+    },
+    "sha256": "03e33176eabff9423d3cb40c95062364d6af7f3e808c9bc7a799248b53cc00bf"
+  },
+  "CT183": {
+    "name": "Крахмальный корпус фабрики Гарелиных",
+    "phase": "38×30 normalized graphic outline, central core24.5×28.5, 2 floors5.45/5.21. Auxiliary 3f partition uncertain; no extra speculative level; turrets approximate based on early photo, old chimney not modeled.",
+    "sourcePages": [
+      23,
+      24,
+      25,
+      26
+    ],
+    "planM2": 1120.0,
+    "actualNamedFloorM2": 1120.0,
+    "allGroundM2": 1120.1485,
+    "fullM2": 1127.9767,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 7.9767,
+    "roofM2": 1120.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Основная приблизительная вальма": 990.0,
+      "Приблизительная крыша бокового об": 130.0
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      30.0,
+      38.0
+    ],
+    "actualMetricBounds": [
+      [
+        0.0,
+        0.0,
+        -0.17999999225139618
+      ],
+      [
+        38.36000061035156,
+        12.859999656677246,
+        30.0
+      ]
+    ],
+    "heightM": 12.86,
+    "namedFloorGroupsM2": {
+      "CT183 structural floor": 1120.0
+    },
+    "sha256": "b5779d92440a6c837d49b55ee9ccec3ec146fa9974f22023bcdb6945b0cd55fe"
+  }
+}

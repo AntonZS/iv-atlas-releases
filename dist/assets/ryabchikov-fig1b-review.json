@@ -1,0 +1,278 @@
+{
+  "status": "REVIEW ONLY, NO placement change; poor independent controls",
+  "source": "https://naukaru.ru/ru/nauka/publications/article/6a9c14ac32807fdbab86114a/istoriko-arhitekturnyy-analiz-kompleksa-dorevolyucionnoy-promyshlennoy-usad-by-ryabchikovyh-v-g-ivanovo/pdf#page=3",
+  "figure": "Fig.1b p91 (PDF page3), modern author plan, not 1900 survey",
+  "rasterSizePixels": [
+    1085,
+    1536
+  ],
+  "digitizingUncertaintyPixelsApprox": 2,
+  "barPixels": [
+    [
+      635,
+      612
+    ],
+    [
+      701,
+      612
+    ]
+  ],
+  "barMetres": 20,
+  "fixedScaleMetresPerPixel": 0.30303030303030304,
+  "fitRmsM": 3.151720444047011,
+  "freeScaleRmsM": 3.147025677929794,
+  "freeScaleMetresPerPixel": 0.3011147364861904,
+  "transform": {
+    "format": "row vector [px,py] × rotationMatrix × scale + translation; outputs [MSK37 X north, Y east], not UTM",
+    "rotationMatrix": [
+      [
+        -0.7488840869139421,
+        0.6627010067647937
+      ],
+      [
+        -0.6627010067647936,
+        -0.7488840869139421
+      ]
+    ],
+    "translation": [
+      304936.6329683862,
+      2215040.4528779075
+    ]
+  },
+  "controlPointOrdering": {
+    "CT-31": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "CT-32": [
+      1,
+      2,
+      3,
+      0
+    ]
+  },
+  "residualM": [
+    4.11579261926774,
+    2.6661348574423624,
+    2.0554540217723964,
+    1.070304173281966,
+    2.113590462914906,
+    1.7663913673682983,
+    4.422815068208861,
+    4.785349684435247
+  ],
+  "holdouts": {
+    "CT-31 fit / CT-32 test": {
+      "vertexRmsM": 5.892657936182252,
+      "centroidErrorM": 4.59797247750391
+    },
+    "CT-32 fit / CT-31 test": {
+      "vertexRmsM": 3.883026865705997,
+      "centroidErrorM": 2.9647523765778105
+    }
+  },
+  "objects": {
+    "CT-31": {
+      "pixels": [
+        [
+          657.0,
+          516.0
+        ],
+        [
+          708.0,
+          522.0
+        ],
+        [
+          700.0,
+          589.0
+        ],
+        [
+          647.0,
+          582.0
+        ]
+      ],
+      "derivedMSK37": [
+        [
+          304683.91461547924,
+          2215055.292384755
+        ],
+        [
+          304671.1360413964,
+          2215064.172520156
+        ],
+        [
+          304659.4966793486,
+          2215047.361355951
+        ],
+        [
+          304672.9299410618,
+          2215038.3065181477
+        ]
+      ],
+      "edgeLengthsM": [
+        15.56,
+        20.45,
+        16.2,
+        20.23
+      ],
+      "areaM2": 322.91092745638207,
+      "centroidMSK37": [
+        304671.86931932153,
+        2215051.2831947524
+      ],
+      "centroidDifferenceVsExistingAnchorM": 1.3735205979226106
+    },
+    "CT-32": {
+      "pixels": [
+        [
+          647.0,
+          348.0
+        ],
+        [
+          676.0,
+          352.0
+        ],
+        [
+          662.0,
+          470.0
+        ],
+        [
+          632.0,
+          465.0
+        ]
+      ],
+      "derivedMSK37": [
+        [
+          304719.9214669961,
+          2215091.409207947
+        ],
+        [
+          304712.53709046653,
+          2215096.32520578
+        ],
+        [
+          304692.0175930176,
+          2215066.735467492
+        ],
+        [
+          304699.8297226059,
+          2215061.845585744
+        ]
+      ],
+      "edgeLengthsM": [
+        8.87,
+        36.01,
+        9.22,
+        35.74
+      ],
+      "areaM2": 324.2883379247016,
+      "centroidMSK37": [
+        304706.0764682715,
+        2215079.0788667407
+      ],
+      "centroidDifferenceVsExistingAnchorM": 1.3735205989577692
+    },
+    "CT-33": {
+      "pixels": [
+        [
+          703.0,
+          370.0
+        ],
+        [
+          735.0,
+          374.0
+        ],
+        [
+          727.0,
+          436.0
+        ],
+        [
+          696.0,
+          432.0
+        ]
+      ],
+      "derivedMSK37": [
+        [
+          304702.79512426397,
+          2215097.662482634
+        ],
+        [
+          304694.729944019,
+          2215103.1809359277
+        ],
+        [
+          304684.09467440564,
+          2215087.5044445815
+        ],
+        [
+          304691.9329200788,
+          2215082.1868097745
+        ]
+      ],
+      "edgeLengthsM": [
+        9.77,
+        18.94,
+        9.47,
+        18.91
+      ],
+      "areaM2": 182.09366391184574,
+      "centroidMSK37": [
+        304693.38816569187,
+        2215092.6336682294
+      ],
+      "centroidDifferenceVsExistingAnchorM": 1.6034266354639815
+    },
+    "CT-33-annex": {
+      "pixels": [
+        [
+          730.0,
+          414.0
+        ],
+        [
+          745.0,
+          416.0
+        ],
+        [
+          742.0,
+          438.0
+        ],
+        [
+          727.0,
+          436.0
+        ]
+      ],
+      "derivedMSK37": [
+        [
+          304687.83187740203,
+          2215093.0994606214
+        ],
+        [
+          304684.02622185135,
+          2215095.657868781
+        ],
+        [
+          304680.28901885496,
+          2215090.062852741
+        ],
+        [
+          304684.09467440564,
+          2215087.5044445815
+        ]
+      ],
+      "edgeLengthsM": [
+        4.59,
+        6.73,
+        4.59,
+        6.73
+      ],
+      "areaM2": 30.85399449035813,
+      "centroidMSK37": [
+        304684.0604481285,
+        2215091.5811566813
+      ]
+    }
+  },
+  "warning": "Contours visually digitized from PDF screenshot ±2 px, source scheme is demonstrably not precise in dimensions; R2 controls RMS 3.15m, cross-holdout centroid ~3–4.6m. CT33 body scale area ~182m² agrees with modern protection tracing ~178m² but contradicts article textual 113.75m². Neither graphic can settle historically correct 2-storey body dimensions; one-storey 1900 wing rough location supported, exact geometry not proven; no production mesh changes."
+}

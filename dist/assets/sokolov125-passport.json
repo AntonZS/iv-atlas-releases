@@ -1,0 +1,119 @@
+{
+  "id": "CT-125",
+  "name": "Флигель торгового дома И.А. Соколова",
+  "oldStreet": "Панская",
+  "address": "ул. Станко, 12",
+  "date": "1910",
+  "originalUse": "Одноэтажный флигель торгового дома",
+  "status": "preserved; research only due direct 1915 axis overlap",
+  "geometry": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      -190.07503092665,
+      -1302.1393421293
+    ],
+    "structuralPlanLegacy": [
+      [
+        -192.810369,
+        -1294.714339
+      ],
+      [
+        -197.559197,
+        -1299.544112
+      ],
+      [
+        -187.343359,
+        -1309.56308
+      ],
+      [
+        -182.589035,
+        -1304.735194
+      ]
+    ],
+    "floorAreaM2": 105.51831539860274,
+    "structuralPlanM2": 105.51838346344465,
+    "structuralFloorAreaM2": 105.51831539860274,
+    "floorPlanSymDiffM2": 0.0022896468658951947,
+    "fullProjectionM2": 117.7272414517473,
+    "bboxGLTFMeter": [
+      [
+        -8.005597114562988,
+        0.0,
+        -7.943944931030273
+      ],
+      [
+        8.007364273071289,
+        6.050000190734863,
+        7.942925930023193
+      ]
+    ],
+    "nodesWithGeometry": 214,
+    "vertices": 5126,
+    "triangles": 2562,
+    "allFinite": true,
+    "researchOnly": true
+  },
+  "OSMWay": 491352115,
+  "UTM": [
+    [
+      620213.532506,
+      6318309.514055
+    ],
+    [
+      620210.679993,
+      6318303.049245
+    ],
+    [
+      620224.344766,
+      6318297.040707
+    ],
+    [
+      620227.203337,
+      6318303.505702
+    ]
+  ],
+  "planMeters": [
+    7.066,
+    14.927
+  ],
+  "sourceGraphicDiagnostics": {
+    "primaryS008insideM": 7.07,
+    "direct1915CrossM": 7.068,
+    "direct1920ClearM": 6.007,
+    "modernOSMClearM": 8.203,
+    "recommendation": "Preserved building is fixed control, do not move it to fit drawn street. Historical 1915 graphic trace conflict, actual metric independently checked, leave as research for street correction."
+  },
+  "limitations": "Высота карниза около 4,45 м и конёк 6,05 м оценены по фото, не обмер. Три высоких окна, пилястры, парапет с металлической решёткой документированы; мотив решётки упрощён. Боковые и дворовые проёмы не реконструированы, исторический цвет неизвестен.",
+  "sources": [
+    {
+      "title": "Официальное описание Панской и здания 1910",
+      "url": "https://culture37.ru/object/panskaya-ulicza/"
+    },
+    {
+      "title": "Паспорт 1988, план застройки",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7"
+    },
+    {
+      "title": "Паспорт 1988, фотография с.28/29",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=28"
+    },
+    {
+      "title": "ГИКЭ 23.05.2026",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf"
+    },
+    {
+      "title": "OSM way491352115",
+      "url": "https://www.openstreetmap.org/way/491352115"
+    }
+  ],
+  "independentActualGLB": {
+    "source": "sokolov125-pan-preserved-control-qa.json",
+    "groundIoU": 0.99998,
+    "direct1915CrossFullM": 7.623,
+    "existingS008CrossFullM": 7.625,
+    "direct1920ClearFullM": 5.737,
+    "OSMClearFullM": 7.923,
+    "ribbon1915M2": 22.8681,
+    "status": "HOLD; no relocation or deletion"
+  }
+}

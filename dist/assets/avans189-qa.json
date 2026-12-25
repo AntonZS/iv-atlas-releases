@@ -1,0 +1,81 @@
+{
+  "scope": "Standalone exact triangle projection and constituent components after merge-by-material; local true metres, no F/geo. Coincident positions rounded 1e-5m only for connectivity diagnosis, AABB broad-phase positive separations prove gap but graph edges alone not actual physical contact. Source1988 plan graphic relative, not measured 1912 wall.",
+  "sha256": "bb5f141191e209707cfcb4e16edd2442170f45f100865564afc590d3d18879c7",
+  "nodes": 9,
+  "sourcePlanM2": 375.664931,
+  "actualCoreM2": 375.664937,
+  "coreFloorM2": 375.664937,
+  "coreTopM2": 375.664937,
+  "coreIoUPlan": 1.0,
+  "coreSymDiffPlanM2": 9e-06,
+  "coreBoundsM": [
+    [
+      -10.541666984558105,
+      0.0,
+      -9.375
+    ],
+    [
+      10.541666984558105,
+      8.649999618530273,
+      9.375
+    ]
+  ],
+  "groundM2": 381.813247,
+  "fullM2": 400.731463,
+  "allBoundsM": [
+    [
+      -10.791654293328916,
+      0.0,
+      -9.624970761096213
+    ],
+    [
+      11.116391424004547,
+      11.384999990463257,
+      9.907874035155869
+    ]
+  ],
+  "roofM2": 356.138987,
+  "roofGapCoreProjectionM2": 21.082134,
+  "roofOutsideCoreM2": 1.556184,
+  "roofParts": [
+    {
+      "node": 4,
+      "name": "CT189 Sheet iron roof, approximate dark finish",
+      "triangles": 7,
+      "projectionM2": 353.463167,
+      "boundsM": [
+        [
+          -10.177667617797852,
+          8.579999923706055,
+          -9.05875015258789
+        ],
+        [
+          10.273167610168457,
+          10.850000381469727,
+          9.12874984741211
+        ]
+      ]
+    },
+    {
+      "node": 4,
+      "name": "CT189 Sheet iron roof, approximate dark finish",
+      "triangles": 150,
+      "projectionM2": 8.952364,
+      "boundsM": [
+        [
+          6.6287312507629395,
+          8.739999771118164,
+          5.425074100494385
+        ],
+        [
+          10.639296531677246,
+          10.619999885559082,
+          9.461092948913574
+        ]
+      ]
+    }
+  ],
+  "modelComponents": 557,
+  "AABBContactGroupCount": 557,
+  "AABBDetachedGroups": []
+}

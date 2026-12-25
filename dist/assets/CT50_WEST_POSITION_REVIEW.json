@@ -1,0 +1,534 @@
+{
+  "status": "diagnostic only; no placement edits; published source CT50 shape unchanged",
+  "id": "CT-50",
+  "phase": "1899 is prior to bell tower 1901; building footprint is graphical, not survey",
+  "scaleFactor": 1.043231746605853,
+  "CRS": "legacy atlas as in CT50; horizontal scale F converts to metric; north up +n",
+  "sources": {
+    "1899": "https://etomesto.com/karta3605/",
+    "1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+    "1920": "https://etomesto.com/map-ivanovo_1920/",
+    "osm": "https://api.openstreetmap.org/api/0.6/map?bbox=40.942,57.001,40.964,57.012",
+    "osmAttribution": "© OpenStreetMap contributors, ODbL",
+    "streetHistory": "https://old.iv-obdu.ru/content/view/188/38/",
+    "source1899PlanPixelSize": [
+      9183,
+      8066
+    ]
+  },
+  "controls": [
+    {
+      "id": "A",
+      "name": "Корнaуховская × Дмитриевская / Кузнецова × Рабфаковская",
+      "osmNode": "662755127",
+      "role": "fit-candidate",
+      "pixel1915": [
+        6865,
+        3290
+      ],
+      "pixel1920": [
+        1758,
+        2996
+      ],
+      "pixel1899": [
+        3322,
+        3641
+      ],
+      "legacy1915": [
+        -1266.9518083629068,
+        638.182032093813
+      ],
+      "legacy1920": [
+        -1266.946509610053,
+        719.8547175672029
+      ],
+      "legacyModern": [
+        -1269.0721749091515,
+        708.0703165339925
+      ],
+      "vector1915ToModernM": [
+        -2.212033695483445,
+        72.90967704381514
+      ],
+      "vector1920ToModernM": [
+        -2.2175615226779812,
+        -12.293861272579933
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Дмитриевская (излом к нынешней Наговицыной-Икрянистовой) / Рабфаковская × Наговицыной-Икрянистовой",
+      "osmNode": "662755141",
+      "role": "fit-candidate",
+      "pixel1915": [
+        7198,
+        3693
+      ],
+      "pixel1920": [
+        1830,
+        2824
+      ],
+      "pixel1899": [
+        3604,
+        3200
+      ],
+      "legacy1915": [
+        -981.0400663477857,
+        874.431684925166
+      ],
+      "legacy1920": [
+        -994.9736195618284,
+        951.5185998442604
+      ],
+      "legacyModern": [
+        -991.2617795304936,
+        927.8304493785857
+      ],
+      "vector1915ToModernM": [
+        -10.663615696900495,
+        55.707286307335615
+      ],
+      "vector1920ToModernM": [
+        3.872309359010885,
+        -24.712230584168015
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Нынешние Наговицыной-Икрянистовой × Слесарный переулок (графический излом у перехода в Уводскую)",
+      "osmNode": "1023777116",
+      "role": "fit-candidate",
+      "pixel1915": [
+        6987,
+        3930
+      ],
+      "pixel1920": [
+        1960,
+        2878
+      ],
+      "pixel1899": [
+        3944,
+        3383
+      ],
+      "legacy1915": [
+        -812.8984215398858,
+        724.7359589569508
+      ],
+      "legacy1920": [
+        -817.4651301576182,
+        746.4354208567888
+      ],
+      "legacyModern": [
+        -813.196293303688,
+        744.2795530724894
+      ],
+      "vector1915ToModernM": [
+        -0.3107492804158971,
+        20.388497824109272
+      ],
+      "vector1920ToModernM": [
+        4.453386127101062,
+        -2.2490697140659566
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Вероятное боковое примыкание к Корноуховской северо-западнее храма / Кузнецова × Ясной Поляны; не подтверждено по названию",
+      "osmNode": "662755138",
+      "role": "holdout-uncertain-identity",
+      "pixel1915": [
+        7110,
+        3127
+      ],
+      "pixel1920": [
+        1637,
+        2943
+      ],
+      "pixel1899": [
+        3078,
+        3474
+      ],
+      "legacy1915": [
+        -1382.593530319395,
+        811.9993442370009
+      ],
+      "legacy1920": [
+        -1429.8106031864907,
+        915.4224131700022
+      ],
+      "legacyModern": [
+        -1418.9170038164536,
+        900.9607701498935
+      ],
+      "vector1915ToModernM": [
+        -37.89380069912781,
+        92.80738373565418
+      ],
+      "vector1920ToModernM": [
+        11.364548697628129,
+        -15.086845106658322
+      ]
+    }
+  ],
+  "noteControlQualification": "A strong named topology; B and C inferred from comparable topological bends plus modern street nomenclature, no legal cadastral equivalence claimed; fourth D not confirmed by name and held out. Plan 1920 inferred graphical centers, not geodetic independent of website georeferencing. Local shift only, do not apply warp.",
+  "1915ModernTranslation": {
+    "vectorM": [
+      -4.395466224266612,
+      49.668487058420006
+    ],
+    "raw": {
+      "RMSM": 54.63062619630436,
+      "eachM": [
+        72.94322518029607,
+        56.71873101065154,
+        20.390865813863513
+      ]
+    },
+    "afterTranslation": {
+      "RMSM": 22.32098986602593,
+      "eachM": [
+        23.343527787054395,
+        8.703837899454705,
+        29.563536359385893
+      ]
+    },
+    "churchCandidateMeanShift": [
+      -1181.0639065794649,
+      691.4679137654803
+    ],
+    "churchCandidateNearestA": [
+      -1178.970955961458,
+      713.7459838692805
+    ]
+  },
+  "1920Modern": {
+    "RMSM": 16.397527119345973,
+    "eachM": [
+      12.492261768643122,
+      25.013778607339045,
+      4.989084342420452
+    ]
+  },
+  "1899SimilarityToModern": {
+    "coef": [
+      [
+        0.6414816526852114,
+        -0.21157820160533447
+      ],
+      [
+        -0.21157820160533447,
+        -0.6414816526852114
+      ],
+      [
+        -2627.7534264069072,
+        3746.1812624954823
+      ]
+    ],
+    "fit": {
+      "RMSM": 2.924139877899008,
+      "eachM": [
+        2.0887920526816592,
+        3.642806903963117,
+        2.8317287471878845
+      ]
+    },
+    "DholdoutM": 48.14275879942538,
+    "looM": [
+      12.280677743498664,
+      7.041762780622514,
+      9.058700307153881
+    ],
+    "unitsMPerPixel": 0.7046750879265574
+  },
+  "1899SimilarityTo1920": {
+    "coef": [
+      [
+        0.6425002734588252,
+        -0.21823033631699218
+      ],
+      [
+        -0.21823033631699218,
+        -0.6425002734588252
+      ],
+      [
+        -2610.7254244396904,
+        3786.298429960037
+      ]
+    ],
+    "fit": {
+      "RMSM": 6.585547917894813,
+      "eachM": [
+        4.704234656950688,
+        8.204080660557295,
+        6.3774258869923335
+      ]
+    }
+  },
+  "church": {
+    "center1899Pixels": [
+      3430,
+      3633
+    ],
+    "footprint1899Pixels": [
+      [
+        3404,
+        3625
+      ],
+      [
+        3413,
+        3624
+      ],
+      [
+        3414,
+        3617
+      ],
+      [
+        3441,
+        3615
+      ],
+      [
+        3443,
+        3621
+      ],
+      [
+        3455,
+        3619
+      ],
+      [
+        3458,
+        3638
+      ],
+      [
+        3448,
+        3641
+      ],
+      [
+        3446,
+        3648
+      ],
+      [
+        3416,
+        3651
+      ],
+      [
+        3412,
+        3642
+      ],
+      [
+        3405,
+        3644
+      ]
+    ],
+    "parcel1899Pixels": [
+      [
+        3431,
+        3533
+      ],
+      [
+        3516,
+        3588
+      ],
+      [
+        3444,
+        3693
+      ],
+      [
+        3355,
+        3637
+      ]
+    ],
+    "adjacentUnknownBuildingsPixels": [
+      [
+        [
+          3445,
+          3689
+        ],
+        [
+          3462,
+          3669
+        ],
+        [
+          3477,
+          3678
+        ],
+        [
+          3460,
+          3706
+        ]
+      ],
+      [
+        [
+          3470,
+          3710
+        ],
+        [
+          3490,
+          3690
+        ],
+        [
+          3506,
+          3704
+        ],
+        [
+          3488,
+          3724
+        ]
+      ]
+    ],
+    "center1899ModernFit": [
+      -1196.134964128812,
+      689.965186783812
+    ],
+    "center1899Fit1920": [
+      -1199.7802983155525,
+      703.5648829168417
+    ],
+    "1899ModernFitFootprint": [
+      [
+        -1211.120861485785,
+        700.5980732470325
+      ],
+      [
+        -1205.135948410013,
+        699.3353510852698
+      ],
+      [
+        -1203.0134193460904,
+        703.614144452461
+      ],
+      [
+        -1185.270258320379,
+        699.1844963144872
+      ],
+      [
+        -1185.2567642246404,
+        694.9124499951654
+      ],
+      [
+        -1177.1358279892074,
+        693.6564748812716
+      ],
+      [
+        -1179.2313688616532,
+        680.8335888754368
+      ],
+      [
+        -1186.2809199933213,
+        681.0249259334341
+      ],
+      [
+        -1189.0449307099288,
+        676.9577107678483
+      ],
+      [
+        -1208.924114895301,
+        681.3806118579528
+      ],
+      [
+        -1209.585837691594,
+        688.0002595385413
+      ],
+      [
+        -1214.499365663601,
+        688.1983436444079
+      ]
+    ],
+    "1899ModernFitParcel": [
+      [
+        -1174.3356623155937,
+        753.9017738507277
+      ],
+      [
+        -1131.4465229256439,
+        700.6361358165877
+      ],
+      [
+        -1199.8489130875396,
+        648.5141928002249
+      ],
+      [
+        -1245.0924008866245,
+        703.2676252934712
+      ]
+    ],
+    "adjacentUnknownBuildingsModernFit": [
+      [
+        [
+          -1198.361118628433,
+          650.86854120936
+        ],
+        [
+          -1183.2243665006777,
+          660.101344835774
+        ],
+        [
+          -1175.5063455248473,
+          651.1543369375268
+        ],
+        [
+          -1192.3357232654453,
+          636.7896800896315
+        ]
+      ],
+      [
+        [
+          -1186.7672195450145,
+          632.1079714628372
+        ],
+        [
+          -1169.7060224592037,
+          640.7060404844351
+        ],
+        [
+          -1162.4044108387147,
+          628.3400461211568
+        ],
+        [
+          -1178.1826446191553,
+          619.3188206963482
+        ]
+      ]
+    ],
+    "source1915": [
+      -1176.8505894152133,
+      643.857699429101
+    ],
+    "source1920": [
+      -1188.5740383333869,
+      699.6854817926508
+    ],
+    "modernCenter": [
+      -1192.6098120063125,
+      695.8982363486243
+    ],
+    "distance1899To1915M": 52.13850070068821,
+    "distance1899To1920M": 12.84708166325903,
+    "distance1899ToModernM": 7.199642625710475,
+    "distance1899To1915LocalNearestAM": 30.595863357182054,
+    "area1899ParcelGraphicalM2": 6553.9392795154545,
+    "area1899FootprintGraphicalM2": 723.0015222165066,
+    "Q014CurrentOverlap1899FootprintPercent": 8.45498359708933,
+    "Q014CurrentOverlap1899ParcelPercent": 28.64256629645453,
+    "warning": "Outline pre-1901; not 1915 exact footprint, cannot be used for foundations or exact building scale. Modern church may occupy overlapping but not identical foundations."
+  },
+  "photoReferences": [
+    {
+      "url": "https://pastvu.com/p/1300271",
+      "observed": "1906 western tower, single original central spire, fence posts and metal lattice; independent view compared 1910, no exact camera location."
+    },
+    {
+      "url": "https://pastvu.com/p/1444641",
+      "observed": "1890–1900 S.E. Sokolov: church without 1901 tower, 7-bay 2-storey hipped school, fence in same view, high-resolution source; same event as small earlier copy, not independent."
+    },
+    {
+      "url": "https://pastvu.com/p/1301243",
+      "observed": "1975 school ruin, 7-bay side, three openings visible on lateral side; clear common identity, no survey position or dimensions."
+    },
+    {
+      "url": "https://pastvu.com/p/1301256",
+      "observed": "1976 pre-demolition independent angle, church details; no survey."
+    }
+  ],
+  "archiveHold": "Archive cadastral quarter number not verified for church; 1920 map blue parcel no legible number. Nearby 42 label applies opposite block, not church. No open measured site survey after 1901 found. GAIO F.289 church fund lead and historical technical inventories should be checked before exact pose. 1899 two unlabeled neighboring outlines are not assigned to school. Preserved V.P.Durdenevsky/A.D.Vitov and Zubkov estates seen in 1899 nearby, but no exact footprints linked in this pass; separate preserved stream.",
+  "conclusion": "Independent 1899 plan and marked 1920 phase support church near present site; street control shows map 1915 shift beyond one glyph. Relative shift varies by junction; globe registration and local cartographic distortion cannot be separated without surveyed controls. Preserve CT50 research, do not move model alone across Q014."
+}

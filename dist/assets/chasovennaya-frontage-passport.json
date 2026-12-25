@@ -1,0 +1,208 @@
+{
+  "status": "Historical facade reconstruction; independently re-exported current GLB using previously verified metric plan reading; not bit-identical to interrupted working model.",
+  "anchorLegacy": [
+    85.49143766501882,
+    -1280.4554221689502
+  ],
+  "scaleFactor": 1.043231746605853,
+  "basisAlongStreet": [
+    0.7171918954700395,
+    -0.6968757314414757
+  ],
+  "basisIntoPlot": [
+    0.6968757314414757,
+    0.7171918954700395
+  ],
+  "sourcePlanScale": "Passport plan reproduced at 2000px, scale bar 100 m / 220px; approximate graphic tracing. Not historical survey.",
+  "localGeorefResidualM": [
+    2.28,
+    4.04,
+    1.79
+  ],
+  "objects": [
+    {
+      "id": "CT-94",
+      "name": "Дом Балуева / Е. П. Боровецкой",
+      "address": "Смирнова, 7",
+      "phase": "Дом дореволюционной застройки; с 1910-х Е. П. Боровецкая",
+      "function": "Жилой дом; производство минеральных вод по исторической справке",
+      "sourcePage": 58,
+      "center": [
+        77.22069910540334,
+        -1272.8263417187989
+      ],
+      "w": 14.545454545454545,
+      "d": 15,
+      "heightEave": 6.7,
+      "roofRise": 1.7,
+      "status": "lost",
+      "note": "Двухэтажный оштукатуренный фасад с семью верхними осями и центральными лучковыми сандриками; фасад по снимку 1988. Поздние/недатированные дворовые фрагменты и слуховой проём исключены.",
+      "outlineLegacy": [
+        [
+          67.21092986884625,
+          -1273.1242161645107
+        ],
+        [
+          77.21051255971805,
+          -1282.8405369230486
+        ],
+        [
+          87.23046834196043,
+          -1272.528467273087
+        ],
+        [
+          77.23088565108863,
+          -1262.812146514549
+        ]
+      ],
+      "qa": {
+        "areaM2": 218.18,
+        "inQ165Percent": 100.0,
+        "s013ClearanceM": 15.64,
+        "axisCrossings": {},
+        "priorDetailedOverlaps": {},
+        "conditionalOverlapM2": 0.0,
+        "factoriesOverlapM2": 0.0,
+        "railOverlapM2": 0.0
+      },
+      "actualModelFootprintM2": 219.12,
+      "technicalDSM": {
+        "gradeSpan": 0.392,
+        "maxSupport": 1.178,
+        "minClearance": 0.1
+      }
+    },
+    {
+      "id": "CT-95",
+      "name": "Дом благотворительного общества (бывшая усадьба Скобенниковых)",
+      "address": "Смирнова, 9",
+      "phase": "Дореволюционный дом бывшей усадьбы Скобенниковых",
+      "function": "Дом благотворительного общества",
+      "sourcePage": 56,
+      "center": [
+        84.91669679552662,
+        -1279.9988052339577
+      ],
+      "w": 7.2727272727272725,
+      "d": 14.545454545454545,
+      "heightEave": 5.55,
+      "roofRise": 1.15,
+      "status": "lost",
+      "note": "Каменный низ и деревянный верх, четыре оси каждого этажа, сдержанная реконструкция наличников. Задний фасад нейтральный, не доказательство отсутствия проёмов.",
+      "outlineLegacy": [
+        [
+          77.55864074353963,
+          -1282.569516389759
+        ],
+        [
+          82.55843208897554,
+          -1287.427676769028
+        ],
+        [
+          92.27475284751361,
+          -1277.4280940781564
+        ],
+        [
+          87.2749615020777,
+          -1272.5699336988873
+        ]
+      ],
+      "qa": {
+        "areaM2": 105.79,
+        "inQ165Percent": 100.0,
+        "s013ClearanceM": 16.1,
+        "axisCrossings": {},
+        "priorDetailedOverlaps": {},
+        "conditionalOverlapM2": 0.0,
+        "factoriesOverlapM2": 0.0,
+        "railOverlapM2": 0.0
+      },
+      "actualModelFootprintM2": 106.24,
+      "technicalDSM": {
+        "gradeSpan": 0.269,
+        "maxSupport": 0.743,
+        "minClearance": 0.1
+      }
+    },
+    {
+      "id": "CT-96",
+      "name": "Магазин П. В. Троицкого",
+      "address": "Смирнова, 9А",
+      "phase": "Перестройка 1876 г.",
+      "function": "Магазин; торговое здание",
+      "sourcePage": 54,
+      "center": [
+        94.33691509412081,
+        -1288.5411199589066
+      ],
+      "w": 10,
+      "d": 14.545454545454545,
+      "heightEave": 6.65,
+      "roofRise": 1.25,
+      "status": "partial",
+      "note": "Трёхосный двухэтажный штукатурный фасад, карниз и арочные головки проёмов. Объём существенно перестроен: не заявляется физический снос или сохранность первоначального фасада.",
+      "outlineLegacy": [
+        [
+          86.0413981648646,
+          -1290.200926043595
+        ],
+        [
+          92.91611126483896,
+          -1296.88089656509
+        ],
+        [
+          102.63243202337702,
+          -1286.8813138742182
+        ],
+        [
+          95.75771892340266,
+          -1280.2013433527231
+        ]
+      ],
+      "qa": {
+        "areaM2": 145.45,
+        "inQ165Percent": 100.0,
+        "s013ClearanceM": 20.32,
+        "axisCrossings": {},
+        "priorDetailedOverlaps": {},
+        "conditionalOverlapM2": 0.0,
+        "factoriesOverlapM2": 0.0,
+        "railOverlapM2": 0.0
+      },
+      "actualModelFootprintM2": 145.91,
+      "technicalDSM": {
+        "gradeSpan": 0.316,
+        "maxSupport": 1.068,
+        "minClearance": 0.1
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passport 3700001464 (1988), plot plan and scale bar",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=7"
+    },
+    {
+      "title": "Official regional historic building description",
+      "url": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/"
+    },
+    {
+      "title": "CT-94 — фото 1988, паспорт, стр. 58",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=58"
+    },
+    {
+      "title": "CT-95 — фото 1988, паспорт, стр. 56",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=56"
+    },
+    {
+      "title": "CT-96 — фото 1988, паспорт, стр. 54",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=54"
+    },
+    {
+      "title": "Общий вид 1988, паспорт стр. 52",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=52"
+    }
+  ],
+  "limitations": "Photographs 1988 confirm facade morphology in later state and cannot alone prove every feature in 1915. Heights/roofs/colors estimated by window scaling; undated courtyard extensions and rooftop details excluded. Only frontage bodies, not full estates.",
+  "qaFinal": "Actual model floors: no overlap with other detailed groups or one another. No conditional mass removed. Current modern DSM, not historical plinth."
+}

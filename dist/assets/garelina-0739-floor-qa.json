@@ -1,0 +1,35 @@
+{
+  "CT-58": {
+    "actualFloorM2": 1130.06,
+    "currentLegalBoundaryOutsideM2": 0.0,
+    "graphicPlotOutsideM2": 0.0,
+    "axisCrossM": 0.0,
+    "axisRibbonOverlapM2": 0.0,
+    "railOverlapM2": 0.0,
+    "existingDetailedOverlap": {},
+    "conditionalOverlapM2": 0.0,
+    "factoryOverlapM2": 0.0
+  },
+  "CT-58-A1": {
+    "actualFloorM2": 156.14,
+    "currentLegalBoundaryOutsideM2": 0.0,
+    "graphicPlotOutsideM2": 0.0,
+    "axisCrossM": 0.0,
+    "axisRibbonOverlapM2": 0.0,
+    "railOverlapM2": 0.0,
+    "existingDetailedOverlap": {},
+    "conditionalOverlapM2": 0.0,
+    "factoryOverlapM2": 0.0
+  },
+  "CT-61": {
+    "actualFloorM2": 30.47,
+    "currentLegalBoundaryOutsideM2": 0.0,
+    "graphicPlotOutsideM2": 0.0,
+    "axisCrossM": 0.0,
+    "axisRibbonOverlapM2": 0.0,
+    "railOverlapM2": 0.0,
+    "existingDetailedOverlap": {},
+    "conditionalOverlapM2": 0.0,
+    "factoryOverlapM2": 0.0
+  }
+}

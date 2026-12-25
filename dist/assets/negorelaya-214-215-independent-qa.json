@@ -1,0 +1,145 @@
+{
+  "CT214": {
+    "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+    "sha256": "9b4d4a0781ec117b0715d612a7bf9740a2b1eed90f3277687c68e4da4060e15f",
+    "nodes": 366,
+    "planM2": 371.225,
+    "bodyM2": 371.225013,
+    "floorM2": 330.93251,
+    "baseM2": 356.617013,
+    "bodyIoUPlan": 1.0,
+    "bodySymdiffPlanM2": 1.4e-05,
+    "roofM2": 371.225013,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 0.0,
+    "roofBottomY": 7.449999809265137,
+    "wallTopY": 7.449999809265137,
+    "fullM2": 398.994248,
+    "boundsM": [
+      [
+        -16.0,
+        0.0,
+        -8.805000305175781
+      ],
+      [
+        16.0,
+        9.260000228881836,
+        6.635000228881836
+      ]
+    ],
+    "AABBConnectedCount": 366,
+    "detached": [],
+    "structuralGroundM2": 330.93251,
+    "sourceFrame": "historical local building frame; no absolute world anchor",
+    "roofNodes": [
+      "Documented low main metal roof, inferred ridge",
+      "Rear stair risalit gable roof approximation",
+      "Shallow central front risalit cap"
+    ],
+    "archExpectedOpeningM": [
+      3.55,
+      11.35,
+      2.51,
+      2.91
+    ],
+    "groundBodyVoidM2": 40.292504,
+    "archRayTests": [
+      {
+        "x": -13.15,
+        "y": 0.5,
+        "zIntersections": []
+      },
+      {
+        "x": -13.15,
+        "y": 1.5,
+        "zIntersections": []
+      },
+      {
+        "x": -13.15,
+        "y": 2.5,
+        "zIntersections": []
+      },
+      {
+        "x": -13.15,
+        "y": 2.8,
+        "zIntersections": []
+      },
+      {
+        "x": -13.15,
+        "y": 2.95,
+        "zIntersections": [
+          -5.755,
+          -5.675,
+          -5.663,
+          5.663,
+          5.675,
+          5.755
+        ]
+      },
+      {
+        "x": -14.8,
+        "y": 1.0,
+        "zIntersections": []
+      },
+      {
+        "x": -11.5,
+        "y": 1.0,
+        "zIntersections": []
+      },
+      {
+        "x": -15.1,
+        "y": 1.0,
+        "zIntersections": [
+          -5.675,
+          5.675
+        ]
+      },
+      {
+        "x": -11.2,
+        "y": 1.0,
+        "zIntersections": [
+          -5.675,
+          5.663,
+          5.675,
+          5.711
+        ]
+      }
+    ]
+  },
+  "CT215": {
+    "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+    "sha256": "94b87cb567a3a39e030201394b7ec7f1137b85f13418b1d6014b9f950da7d88c",
+    "nodes": 834,
+    "planM2": 702.888471,
+    "bodyM2": 702.888451,
+    "floorM2": 706.179773,
+    "baseM2": 702.888451,
+    "bodyIoUPlan": 1.0,
+    "bodySymdiffPlanM2": 3.4e-05,
+    "roofM2": 702.888451,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 0.0,
+    "roofBottomY": 8.449999809265137,
+    "wallTopY": 8.449999809265137,
+    "fullM2": 743.128695,
+    "boundsM": [
+      [
+        -16.965736389160156,
+        0.0,
+        -12.441147804260254
+      ],
+      [
+        17.767375946044922,
+        12.320000149309635,
+        12.506721496582031
+      ]
+    ],
+    "AABBConnectedCount": 834,
+    "detached": [],
+    "structuralGroundM2": 702.888451,
+    "sourceFrame": "local only, plan pixel x right/y inverted, center arbitrary",
+    "roofNodes": [
+      "Low continuous roof coverage; pitch unmeasured, parapet conceal"
+    ]
+  }
+}

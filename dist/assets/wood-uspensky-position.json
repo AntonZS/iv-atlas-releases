@@ -1,0 +1,196 @@
+{
+  "version": "0.7.44",
+  "modernOSMWay": 675662389,
+  "modernOSMWayVersion": "3",
+  "modernOSMDate": "2019-05-11T22:26:50Z",
+  "modernOSMCenterWGS84LonLat": [
+    40.96665365,
+    57.02799215
+  ],
+  "modernOSMFootprintWGS84": [
+    [
+      40.966427,
+      57.0280396
+    ],
+    [
+      40.9668961,
+      57.0279997
+    ],
+    [
+      40.9668803,
+      57.0279447
+    ],
+    [
+      40.9664112,
+      57.0279846
+    ]
+  ],
+  "modernOSMApproxMetricEdges": [
+    6.198121649287082,
+    28.824750513698685,
+    6.198122289556754,
+    28.824791999264114
+  ],
+  "modernCenterLegacy": [
+    377.23772435013944,
+    2497.9887845592416
+  ],
+  "1905PhotographHeightRatioMainCross": 0.589,
+  "1905PhotographHeightRatioBellCross": 0.517,
+  "relativeProjectionOnly": "Approx pixels, south side 1905; perspective/uneven bottom, no metric claim. Cross-height includes cross in silhouette; not measured.",
+  "modernCenterProjected1915FullPx": [
+    9486.445750919625,
+    5607.527699328676
+  ],
+  "churchGlyph1915FullPxApprox": [
+    9575,
+    5513
+  ],
+  "churchGlyphLegacy": [
+    310.1742524301805,
+    2560.8143419225426
+  ],
+  "modernCenterToGlyphM": 95.86703719360813,
+  "1915CemeteryOutlineFullPxApprox": [
+    [
+      9489,
+      5183
+    ],
+    [
+      9943,
+      5421
+    ],
+    [
+      9826,
+      5650
+    ],
+    [
+      9322,
+      5503
+    ]
+  ],
+  "1915CemeteryOutlineLegacyApprox": [
+    [
+      76.05297484956014,
+      2499.8009180681997
+    ],
+    [
+      244.90407807437126,
+      2821.8950393457803
+    ],
+    [
+      407.37005554698356,
+      2738.8884045671966
+    ],
+    [
+      303.07966826107094,
+      2381.3213624440673
+    ]
+  ],
+  "1920CemeteryOutlineFullPxApprox": [
+    [
+      2019,
+      1657
+    ],
+    [
+      2111,
+      1657
+    ],
+    [
+      2119,
+      1829
+    ],
+    [
+      2000,
+      1827
+    ]
+  ],
+  "1920CemeteryOutlineLegacyApprox": [
+    [
+      334.35566742754395,
+      2783.0925944915657
+    ],
+    [
+      492.8460535176741,
+      2703.3025130703677
+    ],
+    [
+      358.69089050441903,
+      2402.255951296962
+    ],
+    [
+      155.40721846687376,
+      2508.8825509294225
+    ]
+  ],
+  "modernCenterProjected1920Px": [
+    2105.2865257232747,
+    1779.9691810659374
+  ],
+  "1920IndividualChurch": "not visually separable from grave crosses",
+  "insideCurrentTerrain": true,
+  "modernCenterDistanceTo1915CemeteryM": 40.19035245088567,
+  "modernCenterDistanceTo1920CemeteryM": 0.0,
+  "legalTerritoryNotHistoricFootprint": true,
+  "sources": [
+    {
+      "title": "ГИКЭ 2019, с. 11–13 — перенос и переделки",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=11"
+    },
+    {
+      "title": "ГИКЭ 2019, с. 17–18 — проект воссоздания начала XX в.",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=17"
+    },
+    {
+      "title": "ГИКЭ 2019, с. 28–29 — перечень томов",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=28"
+    },
+    {
+      "title": "Соборы.ру: историческая фотография 1905",
+      "url": "https://sobory.ru/photo/601695"
+    },
+    {
+      "title": "Соборы.ру: А.Д. Корнилов, 1929",
+      "url": "https://sobory.ru/photo/551434"
+    },
+    {
+      "title": "Соборы.ру: каталог и история объекта",
+      "url": "https://sobory.ru/article/?object=01820"
+    },
+    {
+      "title": "План 1915 г.",
+      "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+    },
+    {
+      "title": "План 1920 г.",
+      "url": "https://etomesto.com/map-ivanovo_1920/"
+    },
+    {
+      "title": "OSM, контур 675662389 v3 (2019)",
+      "url": "https://www.openstreetmap.org/way/675662389/history"
+    },
+    {
+      "title": "Ополовников 1986, научное издание, библиография",
+      "url": "https://www.booksite.ru/folk/st-246.html"
+    },
+    {
+      "title": "Приказ 23.10.2018 №69-о — границы территории, не план храма",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/707/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2023.10.2018%20%E2%84%96%2069-%D0%BE.PDF"
+    },
+    {
+      "title": "Современное воссоздание — региональная туристическая карточка",
+      "url": "https://media.visitivanovo.ru/ivanovo/uspenskaya-czerkov"
+    }
+  ],
+  "phase": {
+    "confirmed": "1904–1905 перенос в новое место, добавлены западный притвор и трехъярусная колокольня, изменены окна, кирпичный цоколь, освящение январь 1906 по ГИКЭ. В 1915–1917 именно эта фаза.",
+    "exclude": "До переноса: старый Покровский монастырь и старое Успенское кладбище; не переносить на 1915. После 1935 кладбище уничтожено; после 1960/1980-е работы по реставрации; пожар 2015, современное воссоздание.",
+    "photo1905": "Вид с юга: западная колокольня (слева), низкий переход, новый притвор с крыльцом, трапезная, высокий двухсветный центральный четверик, восточное алтарное завершение. На южной стене центрального объёма два нижних окна и одно верхнее. Точный оттенок по ч/б фото неизвестен.",
+    "photo1929": "Вид с юго-востока на гранёную апсиду, центральную кровлю и колокольню. Наблюдаемая ограда с арочными воротами фиксирована в 1929, к 1915 фазу не доказали.",
+    "documentedDimensions": "Не получены. ГИКЭ ссылается на обмеры 1960 и 2013, материалы Ополовникова и том 2019 19000023-151.1-НИ-ОЧ; проект 19000023-151.1-П-АР. Ополовников: Русское деревянное зодчество, М., Искусство, 1986, с. 136–143, ил. 175–179. Изображения чертежей и их масштаб не проверены (доступны библиография и OCR подписей)."
+  },
+  "status": "research",
+  "id": "CT120",
+  "templeId": "T-19",
+  "scenePlacementAllowed": false
+}

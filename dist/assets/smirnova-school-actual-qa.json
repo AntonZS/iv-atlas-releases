@@ -1,0 +1,683 @@
+{
+  "version": "0.7.57",
+  "F": 1.043231746605853,
+  "method": "Actual GLB indexed triangles, node transforms, metric x,-z /F once. Separate named structural floor, low-level full support (all horizontal triangles<=0.5m), all roof surfaces and projected full detail. Exact modern DSM triangular support not historic grade.",
+  "CT158": {
+    "name": "Сухаревское 1-е женское приходское училище",
+    "phase": "1914; later obmer 2002 fit OSM IoU .9643, exclude northern house, mansard and modern annex; modern geometry as proxy",
+    "anchorLegacy": [
+      316.117586,
+      -1662.956328
+    ],
+    "fullM2": 705.7763,
+    "allGroundM2": 692.0487,
+    "namedStructuralFloorM2": 691.6701,
+    "proxyPlanM2": 691.6704,
+    "structuralFloorIoU": 0.999997,
+    "structuralFloorSymDiffM2": 0.002,
+    "allGroundOutsideProxyM2": 0.3794,
+    "fullOutsideProxyM2": 14.1059,
+    "roofM2": 691.6067,
+    "roofGapAgainstNamedFloorM2": 0.0633,
+    "roofExtrusionOutsideNamedFloorM2": 0.0,
+    "roofGroupsM2": {
+      "Нейтральный шов между вальмами": 0.236,
+      "Приблизительная вальма восточног": 340.3049,
+      "Приблизительная вальма северного ": 109.3638,
+      "Приблизительная центральная валь": 241.7021
+    },
+    "roofPairOverlapM2": {},
+    "actualMetricBounds": [
+      [
+        -20.24607276916504,
+        0.0,
+        -16.3906192779541
+      ],
+      [
+        21.75995445251465,
+        10.100000381469727,
+        18.079458236694336
+      ]
+    ],
+    "exactTIN": {
+      "min": 19.84823,
+      "max": 20.41764,
+      "span": 0.56942,
+      "technicalLevel": 20.51764,
+      "support": 0.66942
+    },
+    "mainGraphicOverlapFullM2": {},
+    "directSourceGraphicOverlapFullM2": {
+      "SC15-SCHOOL": 128.5037,
+      "SC20-SCHOOL-CANDIDATE": 359.8731
+    },
+    "directSourceGraphicOverlapFloorM2": {
+      "SC15-SCHOOL": 123.6998,
+      "SC20-SCHOOL-CANDIDATE": 355.2522
+    },
+    "primaryAxes": {
+      "S017 1-я Кладбищенская": {
+        "distanceM": 13.985,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S019 Черкасская": {
+        "distanceM": 31.649,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S018 2-я Кладбищенская": {
+        "distanceM": 126.001,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S016 Часовенная": {
+        "distanceM": 236.211,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "pilotAxes": {
+      "MC-P-S013 Московская (пилот по листу 1920)": {
+        "distanceM": 435.301,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "PILOT-PLAZA-S008-S016 Неназванный проход на открытой площади (1915/1920, исследовательский)": {
+        "distanceM": 586.204,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "CG-P-S005 Напалковская (локальный пилот)": {
+        "distanceM": 813.314,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R07 Южная графическая линия SO-R07 (имя не доказано)": {
+        "distanceM": 959.107,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "modernRoads": {
+      "479800119 улица Бубнова": {
+        "distanceM": 9.337,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "83944502 улица Пророкова": {
+        "distanceM": 10.826,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1217735416 улица Бубнова": {
+        "distanceM": 14.002,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "479800118 улица Смирнова": {
+        "distanceM": 44.241,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "directSourceAxisAll": {
+      "C15-S017": {
+        "full": {
+          "distanceM": 17.071,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 17.093,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-S016": {
+        "full": {
+          "distanceM": 236.672,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 236.804,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-S019": {
+        "full": {
+          "distanceM": 38.483,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 38.625,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-X01": {
+        "full": {
+          "distanceM": 0.0,
+          "crossM": 28.846,
+          "ribbonM2": 86.527
+        },
+        "floor": {
+          "distanceM": 0.0,
+          "crossM": 28.703,
+          "ribbonM2": 86.1085
+        }
+      },
+      "C15-X02": {
+        "full": {
+          "distanceM": 207.284,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 207.416,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-S017": {
+        "full": {
+          "distanceM": 35.039,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 35.057,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-S019": {
+        "full": {
+          "distanceM": 4.85,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 4.993,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-X01": {
+        "full": {
+          "distanceM": 8.225,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 8.359,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "conditionalMassOverlapM2": {},
+    "currentDetailedSceneOverlapM2": {},
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "sha256": "d7064334e9e8f0dab8e0c42ded02e964531150353e5cd7cfb8571a39fc8917ec",
+    "northHouse244813325": {
+      "modernAdjacentAreaM2": 352.3135,
+      "sourceProxyOverlapM2": 0.0,
+      "sharedBoundaryM": 11.9174,
+      "actualFullOverlapM2": 0.0001,
+      "allGroundOverlapM2": 0.0001,
+      "namedFloorOverlapM2": 0.0001,
+      "roofOverlapM2": 0.0001,
+      "individualComponentNeighborOverlapM2": {}
+    },
+    "mutualOtherAssetOverlapM2": {}
+  },
+  "CT159": {
+    "name": "Главный дом усадьбы Селиванова",
+    "phase": "1896, 1906 extension; current OSM footprint proxy; facade observed",
+    "anchorLegacy": [
+      326.752818,
+      -1529.894676
+    ],
+    "fullM2": 260.6366,
+    "allGroundM2": 251.7099,
+    "namedStructuralFloorM2": 251.7099,
+    "proxyPlanM2": 251.7093,
+    "structuralFloorIoU": 0.999994,
+    "structuralFloorSymDiffM2": 0.0016,
+    "allGroundOutsideProxyM2": 0.0011,
+    "fullOutsideProxyM2": 8.9274,
+    "roofM2": 251.7099,
+    "roofGapAgainstNamedFloorM2": 0.0,
+    "roofExtrusionOutsideNamedFloorM2": 0.0,
+    "roofGroupsM2": {
+      "Оценочная вальмовая кровля": 251.7099
+    },
+    "roofPairOverlapM2": {},
+    "actualMetricBounds": [
+      [
+        -12.10239028930664,
+        0.0,
+        -10.647177696228027
+      ],
+      [
+        12.103960990905762,
+        8.5,
+        10.646556854248047
+      ]
+    ],
+    "exactTIN": {
+      "min": 19.6284,
+      "max": 20.07295,
+      "span": 0.44455,
+      "technicalLevel": 20.17295,
+      "support": 0.54455
+    },
+    "mainGraphicOverlapFullM2": {
+      "Q209": 260.6366
+    },
+    "directSourceGraphicOverlapFullM2": {
+      "SC15-SELV": 260.6366,
+      "SC20-OPPOSITE-CANDIDATE": 196.0198
+    },
+    "directSourceGraphicOverlapFloorM2": {
+      "SC15-SELV": 251.7099,
+      "SC20-OPPOSITE-CANDIDATE": 190.1169
+    },
+    "primaryAxes": {
+      "S017 1-я Кладбищенская": {
+        "distanceM": 31.021,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S019 Черкасская": {
+        "distanceM": 144.659,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S016 Часовенная": {
+        "distanceM": 146.655,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S015 Федоровская": {
+        "distanceM": 152.286,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "pilotAxes": {
+      "MC-P-S013 Московская (пилот по листу 1920)": {
+        "distanceM": 374.354,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "PILOT-PLAZA-S008-S016 Неназванный проход на открытой площади (1915/1920, исследовательский)": {
+        "distanceM": 504.124,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "CG-P-S005 Напалковская (локальный пилот)": {
+        "distanceM": 724.592,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "KR-P-S067 Крутицкая — независимый штрих 1920, не ось 1915": {
+        "distanceM": 1039.299,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "modernRoads": {
+      "479800117 улица Смирнова": {
+        "distanceM": 12.302,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "129755577 улица Смирнова": {
+        "distanceM": 58.373,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "265563278 Красногвардейская улица": {
+        "distanceM": 60.91,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "118499293 Рыночный переулок": {
+        "distanceM": 74.79,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "directSourceAxisAll": {
+      "C15-S017": {
+        "full": {
+          "distanceM": 35.055,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 35.19,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-S016": {
+        "full": {
+          "distanceM": 145.362,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 145.487,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-S019": {
+        "full": {
+          "distanceM": 142.032,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 142.164,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-X01": {
+        "full": {
+          "distanceM": 114.23,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 114.365,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-X02": {
+        "full": {
+          "distanceM": 145.135,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 145.257,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-S017": {
+        "full": {
+          "distanceM": 11.478,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 11.613,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-S019": {
+        "full": {
+          "distanceM": 113.95,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 114.08,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-X01": {
+        "full": {
+          "distanceM": 118.522,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 118.656,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "conditionalMassOverlapM2": {},
+    "currentDetailedSceneOverlapM2": {
+      "selivanov159-scene": 251.7009
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "sha256": "197df4d1e4ab508f29e88c4bbac7efbc14fcf9f3b30f59cfd436d4090a5b4967",
+    "mutualOtherAssetOverlapM2": {}
+  },
+  "CT160": {
+    "name": "Дом Малахова",
+    "phase": "1908; current OSM footprint proxy and surviving facade; later cement coating date unknown",
+    "anchorLegacy": [
+      326.117343,
+      -1608.195845
+    ],
+    "fullM2": 160.2214,
+    "allGroundM2": 153.3522,
+    "namedStructuralFloorM2": 153.2314,
+    "proxyPlanM2": 153.2307,
+    "structuralFloorIoU": 0.999992,
+    "structuralFloorSymDiffM2": 0.0012,
+    "allGroundOutsideProxyM2": 0.1217,
+    "fullOutsideProxyM2": 6.9906,
+    "roofM2": 153.2314,
+    "roofGapAgainstNamedFloorM2": 0.0,
+    "roofExtrusionOutsideNamedFloorM2": 0.0,
+    "roofGroupsM2": {
+      "Приблизительная вальма": 153.2314
+    },
+    "roofPairOverlapM2": {},
+    "actualMetricBounds": [
+      [
+        -9.019791603088379,
+        0.0,
+        -8.64731216430664
+      ],
+      [
+        9.019791603088379,
+        5.699999809265137,
+        8.647439956665039
+      ]
+    ],
+    "exactTIN": {
+      "min": 19.55533,
+      "max": 19.85738,
+      "span": 0.30205,
+      "technicalLevel": 19.95738,
+      "support": 0.40205
+    },
+    "mainGraphicOverlapFullM2": {},
+    "directSourceGraphicOverlapFullM2": {
+      "SC20-SCHOOL-CANDIDATE": 160.2214
+    },
+    "directSourceGraphicOverlapFloorM2": {
+      "SC20-SCHOOL-CANDIDATE": 153.2314
+    },
+    "primaryAxes": {
+      "S017 1-я Кладбищенская": {
+        "distanceM": 0.0,
+        "crossM": 11.273,
+        "ribbonM2": 33.7785
+      },
+      "S019 Черкасская": {
+        "distanceM": 83.56,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S018 2-я Кладбищенская": {
+        "distanceM": 138.868,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S016 Часовенная": {
+        "distanceM": 206.291,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "pilotAxes": {
+      "MC-P-S013 Московская (пилот по листу 1920)": {
+        "distanceM": 423.168,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "PILOT-PLAZA-S008-S016 Неназванный проход на открытой площади (1915/1920, исследовательский)": {
+        "distanceM": 561.711,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "CG-P-S005 Напалковская (локальный пилот)": {
+        "distanceM": 786.878,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R07 Южная графическая линия SO-R07 (имя не доказано)": {
+        "distanceM": 1022.884,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "modernRoads": {
+      "479800117 улица Смирнова": {
+        "distanceM": 15.584,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "479800118 улица Смирнова": {
+        "distanceM": 28.534,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "479800119 улица Бубнова": {
+        "distanceM": 53.832,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "487951114 улица Бубнова": {
+        "distanceM": 54.461,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "directSourceAxisAll": {
+      "C15-S017": {
+        "full": {
+          "distanceM": 0.0,
+          "crossM": 11.158,
+          "ribbonM2": 33.5121
+        },
+        "floor": {
+          "distanceM": 0.0,
+          "crossM": 10.887,
+          "ribbonM2": 32.6606
+        }
+      },
+      "C15-S016": {
+        "full": {
+          "distanceM": 206.197,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 206.332,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-S019": {
+        "full": {
+          "distanceM": 89.47,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 89.604,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-X01": {
+        "full": {
+          "distanceM": 44.859,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 45.03,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C15-X02": {
+        "full": {
+          "distanceM": 192.452,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 192.58,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-S017": {
+        "full": {
+          "distanceM": 15.744,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 15.874,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-S019": {
+        "full": {
+          "distanceM": 57.707,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 57.84,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "C20-X01": {
+        "full": {
+          "distanceM": 49.552,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "floor": {
+          "distanceM": 49.719,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "conditionalMassOverlapM2": {},
+    "currentDetailedSceneOverlapM2": {},
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "sha256": "94d9d9f0822233c672f7e35a3b317ad78b05fa3dfb011425bc0ad2db7c0b877d",
+    "mutualOtherAssetOverlapM2": {}
+  }
+}

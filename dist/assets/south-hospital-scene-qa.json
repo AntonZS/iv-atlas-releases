@@ -1,0 +1,272 @@
+{
+  "scope": "Actual metric standalone /F once vs wrapper direct legacy XY; independent exact triangle projection. Current DSM TIN only. Main geometry not edited. Legal 2019 graph approximate no accepted world transform.",
+  "version": "0.7.67",
+  "sourceSha256": "819396369efe1e3d3c52e8e293067afe05d80945e188136ff745b6519936f3ae",
+  "wrapperSha256": "d81ca7b0106256ca6ed0fda877f6e60679cc397051420018e9dd18ae8585a671",
+  "wrapperRoot": {
+    "name": "CT-151 scene legacy wrapper",
+    "scale": [
+      0.9585597862157597,
+      1,
+      0.9585597862157597
+    ],
+    "children": [
+      280
+    ]
+  },
+  "fullM2": 682.7113,
+  "wrapperFullM2": 682.7113,
+  "fullSymDiffM2": 0.0,
+  "allGroundM2": 669.168,
+  "wrapperGroundM2": 669.168,
+  "groundSymDiffM2": 0.0,
+  "actualGroundVsLegalM2": 640.1264,
+  "actualGroundFractionLegal": 0.9566003186647412,
+  "actualFullVsLegalM2": 650.6649,
+  "actualFullFractionLegal": 0.953060068846802,
+  "planVsLegalM2": 636.5167,
+  "actualGroundCentroidToLegalM": 1.1783677624074786,
+  "currentConditionalHouse2381": {
+    "areaM2": 326.0681,
+    "fullOverlapM2": 151.1342,
+    "groundOverlapM2": 149.3076,
+    "retained": {
+      "c": [
+        308.44,
+        -2181.6
+      ],
+      "a": -2.2717,
+      "w": 19.23,
+      "d": 15.58,
+      "h": 6.59,
+      "roof": 1.82,
+      "style": "city",
+      "block": "Q212",
+      "color": 2
+    }
+  },
+  "allHouseFactoryCollisions": {
+    "houses:2381": 151.1342
+  },
+  "otherDetailCollisions": {},
+  "oldBlocks": {
+    "Q212": 682.7113
+  },
+  "waterM2": 0.0,
+  "railM2": 0.0,
+  "primaryAxes": {
+    "S019 Черкасская": {
+      "distanceM": 230.153,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S017 1-я Кладбищенская": {
+      "distanceM": 305.836,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S018 2-я Кладбищенская": {
+      "distanceM": 388.185,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "SO-R06 Южная графическая линия SO-R06 (имя не доказано)": {
+      "distanceM": 437.261,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "SO-R07 Южная графическая линия SO-R07 (имя не доказано)": {
+      "distanceM": 438.022,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "modernAxes": {
+    "494241124 Плетневая улица": {
+      "distanceM": 15.375,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "493485084 улица Постышева": {
+      "distanceM": 23.234,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "493485081 2-я Газетная улица": {
+      "distanceM": 28.339,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "493485089 улица Постышева": {
+      "distanceM": 28.339,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "1218989206 улица Постышева": {
+      "distanceM": 105.64,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "exactTIN": {
+    "min": 24.9815,
+    "max": 25.76399,
+    "span": 0.78249,
+    "technicalLevel": 25.86399,
+    "support": 0.88249
+  },
+  "foundationLayout": {
+    "units": [
+      {
+        "prefix": "CT-151",
+        "group": "CT-151",
+        "level": 25.864,
+        "gradeMin": 24.982,
+        "gradeMax": 25.764,
+        "gradeSpan": 0.782,
+        "maxSupport": 0.882,
+        "minClearance": 0.1,
+        "floorArea": 660.45,
+        "layers": [
+          {
+            "localTop": 0.0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -4.662,
+                    -3.5
+                  ],
+                  [
+                    -23.072,
+                    11.22
+                  ],
+                  [
+                    -13.903,
+                    23.953
+                  ],
+                  [
+                    -7.63,
+                    18.936
+                  ],
+                  [
+                    -11.207,
+                    14.462
+                  ],
+                  [
+                    1.649,
+                    4.183
+                  ],
+                  [
+                    2.143,
+                    4.8
+                  ],
+                  [
+                    5.238,
+                    5.192
+                  ],
+                  [
+                    7.552,
+                    3.342
+                  ],
+                  [
+                    7.491,
+                    0.524
+                  ],
+                  [
+                    6.997,
+                    -0.093
+                  ],
+                  [
+                    24.996,
+                    -14.484
+                  ],
+                  [
+                    18.705,
+                    -22.352
+                  ],
+                  [
+                    0.707,
+                    -7.961
+                  ],
+                  [
+                    0.172,
+                    -8.63
+                  ],
+                  [
+                    -5.279,
+                    -4.271
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "drape": {},
+    "notes": "Technical terrain interface. No historic elevation source; no claim of historic plinth height."
+  },
+  "modelLandmark": [
+    {
+      "name": "Земская больница — главный корпус (пробная посадка)",
+      "old": "1910, Земская больница у Варгина ручья",
+      "modern": "Постышева, 57/3, литера А (главный фасад по Плетневой)",
+      "pos": [
+        306.718335,
+        -2191.787099
+      ],
+      "px": [
+        43.149019377990385,
+        419.87759210526315
+      ],
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/f44/01_%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B.pdf#page=43",
+      "description": "Дореволюционный двухэтажный корпус; показан контур верхнего этажа по позднему обмеру, современное местоположение как проверяемая опора. Независимая 2019 графика поддерживает 96,4% контура модели; 1915 обозначен весь участок, а не отдельное здание. Не исторический геодезический обмер. Включается только пробным слоем; условный дом скрывается только в этом режиме после загрузки модели. DSM современный; высоты фасада оценочные.",
+      "asset": "assets/zemstvo151-scene.glb",
+      "preview": "assets/zemstvo-main-ct151-preview.jpg",
+      "previewKind": "model",
+      "experimentalPlacement": true,
+      "reconstructed": true,
+      "labelHeight": 13,
+      "camera": [
+        60,
+        39,
+        52
+      ],
+      "suppressedHouseIndices": [
+        2381
+      ],
+      "references": [
+        {
+          "title": "Независимая сверка охранной графики и текущих контуров",
+          "url": "assets/south-hospital-fit.html"
+        },
+        {
+          "title": "Обмерный паспорт",
+          "url": "assets/zemstvo-main-ct151-review.html"
+        },
+        {
+          "title": "Предмет охраны 2021",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/98b/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2024.02.2021%20%E2%84%96%2006-%D0%BE%20%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9E.PDF#page=2"
+        },
+        {
+          "title": "Фактическая метрическая QA",
+          "url": "assets/south-hospital-independent-qa.json"
+        }
+      ]
+    }
+  ],
+  "actualStructuralFloorM2": 660.4478,
+  "actualStructuralFloorVsLegalM2": 636.5167,
+  "actualStructuralFloorFractionLegal": 0.9637653731270308,
+  "foundationActualStructuralFloorSymdiffM2": 0.0269,
+  "foundationActualStructuralFloorIoU": 0.9999592976305615,
+  "foundationExactTIN": {
+    "min": 24.9815,
+    "max": 25.76399,
+    "span": 0.78249,
+    "technicalLevel": 25.86399,
+    "support": 0.88249
+  }
+}

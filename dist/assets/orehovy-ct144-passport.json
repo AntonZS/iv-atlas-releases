@@ -1,0 +1,192 @@
+{
+  "id": "CT-144",
+  "name": "Деревянный дом с мезонином",
+  "address": "Ореховый переулок, 3",
+  "date": "начало XX в. (стилистическая датировка)",
+  "historicalUse": "Деревянный жилой дом с мезонином",
+  "status": "review",
+  "modelState": "research_not_placed",
+  "phaseEvidence": "Одноэтажный деревянный дом с четырьмя окнами и центральным мезонином, резными наличниками и карнизом. Передан современный наружный контур; этап тыльной застройки и время существования отдельно взятого дома к 1917 ещё не установлены. Не добавлен полноценный второй этаж, современная ограда и поздние пристройки не моделировались. Цвет по современному фото принят условно, высоты и профили оценочные. Только исследовательский кандидат.",
+  "modelGeometry": {
+    "asset": "orehovy-ct144",
+    "name": "Деревянный дом с мезонином",
+    "anchor": [
+      -2001.340356,
+      -1447.908069
+    ],
+    "plan": [
+      [
+        -2002.819524,
+        -1438.227593
+      ],
+      [
+        -2010.219057,
+        -1443.743055
+      ],
+      [
+        -1999.864891,
+        -1457.58704
+      ],
+      [
+        -1992.45986,
+        -1452.073459
+      ]
+    ],
+    "modernWay": 481231211,
+    "phase": "early XX broad, 1 storey, 4 front windows and central mezzanine; modern rear phase uncertain; 1917 individual existence not proved"
+  },
+  "sources": [
+    {
+      "title": "ГИКЭ 02.11.2026, с.147–148 — фотография и характеристика",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=147"
+    },
+    {
+      "title": "Приказ 25.11.2026 №69-о, №19 списка, с.4",
+      "url": "https://ivgazeta.ru/document/2026/11/26/prikaz_komiteta_ivanovskoy_oblasti_po_gosudarstvennoy_ohrane_obektov_kulturnogo_naslediya_ot_25_11_2026_69_o#page=4"
+    },
+    {
+      "title": "Современный контур OSM 481231211",
+      "url": "https://www.openstreetmap.org/way/481231211"
+    }
+  ],
+  "independentActualGLBQA": {
+    "asset": "orehovy-ct144",
+    "phase": "early XX broad, 1 storey, 4 front windows and central mezzanine; modern rear phase uncertain; 1917 individual existence not proved",
+    "anchorLegacy": [
+      -2001.340356,
+      -1447.908069
+    ],
+    "fullM2": 185.7313,
+    "groundM2": 173.9228,
+    "sourcePlanM2": 173.6951,
+    "floorIoU": 0.99869,
+    "floorSymDifferenceM2": 0.2285,
+    "actualBoundsMetric": [
+      [
+        -9.436802864074707,
+        0.0,
+        -10.273433685302734
+      ],
+      [
+        9.43856143951416,
+        6.590000152587891,
+        10.271846771240234
+      ]
+    ],
+    "exactTIN": {
+      "min": 26.19947,
+      "max": 26.43789,
+      "span": 0.23842,
+      "technicalLevel": 26.53789,
+      "support": 0.33842
+    },
+    "sourceGraphicOverlapM2": {
+      "W-V203": 185.7313
+    },
+    "draftGraphicOverlapM2": {
+      "W-G203": 185.7313
+    },
+    "sourceRoutes": {
+      "WV-T04": {
+        "distanceM": 31.963,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T01": {
+        "distanceM": 284.118,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T03": {
+        "distanceM": 295.056,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "WV-T07": {
+        "distanceM": 301.829,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "roughRoutes": {
+      "Ильинская (улица вдоль храма, подпись по ГИКЭ)": {
+        "distanceM": 22.142,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Церковная": {
+        "distanceM": 110.719,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "Воробьевская": {
+        "distanceM": 274.778,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "1-я Ильинская": {
+        "distanceM": 282.329,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "OSM": {
+      "way": 481231211,
+      "currentAreaM2": 173.6951,
+      "fullOverlapCurrentM2": 173.6951,
+      "floorOverlapCurrentM2": 173.6826,
+      "fullOutsideCurrentM2": 12.0362,
+      "floorOutsideCurrentM2": 0.2402,
+      "floorIoU": 0.99855,
+      "otherCurrentBuildingOverlapsM2": {},
+      "currentRoads": {
+        "527489299 Ореховый переулок": {
+          "distanceM": 11.268,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "1223752626 ": {
+          "distanceM": 12.476,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "112243038 Ореховый переулок": {
+          "distanceM": 14.638,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "1223752624 ": {
+          "distanceM": 31.698,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      }
+    },
+    "otherNewAssetOverlapsM2": {},
+    "sourceObservation": "1915 actual GLB within yellow cell W-V203. 1920 also yellow graphic on opposite side of grey parcel, no independently identified structure. Architectural style alone does not establish pre-1917 date.",
+    "GLBSha256": "07056bd3c2864d7051b6d818f92b98dc6c6983bed1461197a8e5427cd4de309d"
+  },
+  "structuralFloorQA": {
+    "sourcePlanM2": 173.69511341741907,
+    "physicalStructuralFloorM2": 173.69601426441233,
+    "symmetricDifferenceM2": 0.0016849612673616446,
+    "allFinite": true,
+    "triangles": 4280,
+    "bboxMetric": [
+      [
+        -9.436802864074707,
+        0.0,
+        -10.273433685302734
+      ],
+      [
+        9.43856143951416,
+        6.590000152587891,
+        10.271846771240234
+      ]
+    ]
+  },
+  "conflictSummary": "Контур модели находится в графическом участке W-V203 по 1915, без пересечения проверенных улиц. Это лишь совместимость, не подтверждение существования конкретного дома к 1917.",
+  "licenseNote": "Original 3D geometry and own renders; sources linked, not reproduced. Modern geometry OpenStreetMap contributors, ODbL."
+}

@@ -1,0 +1,27 @@
+{
+  "version": "0.7.26",
+  "actualModel": "koshelev07",
+  "metrics": {
+    "CT-36": {
+      "source1915CrossM": 12.761,
+      "pilot1920CrossM": 0.0,
+      "pilot1920ClearanceM": 1.751
+    },
+    "CT-37": {
+      "source1915CrossM": 0.0,
+      "pilot1920CrossM": 0.0,
+      "pilot1920ClearanceM": 9.95
+    },
+    "CT-38": {
+      "source1915CrossM": 0.0,
+      "pilot1920CrossM": 0.0,
+      "pilot1920ClearanceM": 36.558
+    },
+    "CT-39": {
+      "source1915CrossM": 0.0,
+      "pilot1920CrossM": 0.0,
+      "pilot1920ClearanceM": 1.455
+    }
+  },
+  "note": "No historical alignment changed. Pilot has narrow clearance, not historical road width."
+}

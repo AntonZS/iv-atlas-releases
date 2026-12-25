@@ -1,0 +1,143 @@
+{
+  "origin_raw": [
+    675.0,
+    650.0
+  ],
+  "scope": "Георгиевская улица, первая связная группа с двух сторон у Нижнего базара",
+  "source_report": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf",
+  "plan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "scale_factor": 1.043231746605853,
+  "placement_method": "The graphic street width on the 1915 plan is broader than the distance between surviving opposing buildings. A single translation (-1,-9 raw px) preserves present inter-building distances as a better proxy for historic relative placement; angle follows historic frontage. Local schematic redlines adjusted under this evidence, original plan untouched. Absolute positions inferred; no global adjustment.",
+  "records": [
+    {
+      "id": "CT-01",
+      "name": "Георгиевская / Рождественская, ныне пр. Ленина 1/2",
+      "date": "1860–1870-е",
+      "evidence_status": "confirmed pre-1915",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=29",
+      "visual_observation": "Фото 41 (современное), 42 (архивное, дата не установлена): два этажа, на проспекте 9 осей, на поперечной улице 7, угловой дом, фигурные аттики с центральной круглой нишей, вальмовая крыша. На фото 42 виден старый широкий арочный магазинный вход; советские вывески не переносить.",
+      "osm_source": "https://www.openstreetmap.org/way/495444243",
+      "historic_raw_center": [
+        660.9326869106749,
+        629.8502999629701
+      ],
+      "offset_raw_px": [
+        -1.0,
+        -9.0
+      ],
+      "width_m": 11.97,
+      "depth_m": 16.55,
+      "eave_height_m": 7.4,
+      "roof_ridge_m": 9.8,
+      "front_angle_raw_deg": -21.41,
+      "geometry_rank": "interpreted L2/L3 facades",
+      "height_note": "Estimated from image proportions and typical 3–4m storeys (shop higher); no archive measurement.",
+      "footprint_note": "Rectangular proxy from contemporary OSM, translated to 1915 street line; not historical measured footprint. Color, roof rear and blind faces estimated."
+    },
+    {
+      "id": "CT-02",
+      "name": "Магазин братьев Куражёвых, ныне пр. Ленина 5",
+      "date": "1912",
+      "evidence_status": "confirmed pre-1915",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=30",
+      "visual_observation": "Фото 44 и 48 рассмотрены: две широкие торговые секции, три вертикальных ризалита, высокие узкие окна/металлические козырьки в аттиках; крупные витрины внизу, трёхчастные окна наверху. Два торговых этажа; чердак не отдельный жилой этаж. Банк лишь с 1916 г.",
+      "osm_source": "https://www.openstreetmap.org/relation/7273284",
+      "historic_raw_center": [
+        678.6391440761147,
+        622.8424911864066
+      ],
+      "offset_raw_px": [
+        -1.0,
+        -9.0
+      ],
+      "width_m": 28.22,
+      "depth_m": 15.11,
+      "eave_height_m": 11.8,
+      "roof_ridge_m": 14.0,
+      "front_angle_raw_deg": -21.41,
+      "geometry_rank": "interpreted L2/L3 facades",
+      "height_note": "Estimated from image proportions and typical 3–4m storeys (shop higher); no archive measurement.",
+      "footprint_note": "Rectangular proxy from contemporary OSM, translated to 1915 street line; not historical measured footprint. Color, roof rear and blind faces estimated."
+    },
+    {
+      "id": "CT-03",
+      "name": "Дом братьев Куражёвых, ныне пр. Ленина 6",
+      "date": "1901",
+      "evidence_status": "confirmed pre-1915",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=92",
+      "visual_observation": "Фото 22–23 (стр.19) и паспорт: два этажа, пять нижних крупных лучковых витринных осей, семь верхних окон (2+3+2), руст, пилястры, центральный аттик с круглой люкарной. Изначально парапетные столбики, вазы и решётки, зафиксированы в паспорте. Вальмовая кровля.",
+      "osm_source": "https://www.openstreetmap.org/way/105191267",
+      "historic_raw_center": [
+        691.2395002739281,
+        648.300499436958
+      ],
+      "offset_raw_px": [
+        -1.0,
+        -9.0
+      ],
+      "width_m": 24.83,
+      "depth_m": 28.77,
+      "eave_height_m": 9.9,
+      "roof_ridge_m": 13.0,
+      "front_angle_raw_deg": -21.41,
+      "geometry_rank": "interpreted L2/L3 facades",
+      "height_note": "Estimated from image proportions and typical 3–4m storeys (shop higher); no archive measurement.",
+      "footprint_note": "Rectangular proxy from contemporary OSM, translated to 1915 street line; not historical measured footprint. Color, roof rear and blind faces estimated."
+    },
+    {
+      "id": "CT-04",
+      "name": "Дом, ныне пр. Ленина 2",
+      "date": "XIX век вероятно; точный год требуется",
+      "evidence_status": "date to verify",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=16",
+      "visual_observation": "Фото 14–15: 2-этажный классицистический квадратный дом, семь осей фасада, пилястры верхнего этажа, скруглённый верхний угол, вальмовая крыша, профилированный карниз. Архивное фото позднее; искать дату строительства.",
+      "osm_source": "https://www.openstreetmap.org/way/105191199",
+      "historic_raw_center": [
+        675.5335001283855,
+        652.3110001851497
+      ],
+      "offset_raw_px": [
+        -1.0,
+        -9.0
+      ],
+      "width_m": 19.97,
+      "depth_m": 20.43,
+      "eave_height_m": 7.7,
+      "roof_ridge_m": 10.0,
+      "front_angle_raw_deg": -21.41,
+      "geometry_rank": "inferred L2 context; date requires evidence",
+      "height_note": "Estimated from image proportions and typical 3–4m storeys (shop higher); no archive measurement.",
+      "footprint_note": "Rectangular proxy from contemporary OSM, translated to 1915 street line; not historical measured footprint. Color, roof rear and blind faces estimated."
+    },
+    {
+      "id": "CT-05",
+      "name": "Дом, ныне пр. Ленина 4",
+      "date": "XIX век вероятно; точный год требуется",
+      "evidence_status": "date to verify",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=18",
+      "visual_observation": "Архивное фото 21: шесть окон по фасаду, вальмовая крыша, крупные консоли. Фото 22 показывает соседство №6; дата архивного снимка не указана.",
+      "osm_source": "https://www.openstreetmap.org/way/105191318",
+      "historic_raw_center": [
+        682.7049994582765,
+        649.8070000461414
+      ],
+      "offset_raw_px": [
+        -1.0,
+        -9.0
+      ],
+      "width_m": 9.08,
+      "depth_m": 20.95,
+      "eave_height_m": 7.1,
+      "roof_ridge_m": 9.8,
+      "front_angle_raw_deg": -21.41,
+      "geometry_rank": "inferred L2 context; date requires evidence",
+      "height_note": "Estimated from image proportions and typical 3–4m storeys (shop higher); no archive measurement.",
+      "footprint_note": "Rectangular proxy from contemporary OSM, translated to 1915 street line; not historical measured footprint. Color, roof rear and blind faces estimated."
+    }
+  ],
+  "not_modeled": [
+    "CT-06",
+    "CT-07"
+  ],
+  "excluded_later": "Советские здания 7, 9, 11 и гостиница Центральная не воспроизведены."
+}

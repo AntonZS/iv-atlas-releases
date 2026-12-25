@@ -1,0 +1,56 @@
+{
+  "145": {
+    "sourceSurveyYear": "1988",
+    "modelFirstCoreM2": 410.4422715008907,
+    "surveyFirstCoreM2": 410.44227109406495,
+    "firstSymDifferenceM2": 1.1404778749516626e-06,
+    "modelSecondCoreM2": 409.26696816721636,
+    "surveySecondCoreM2": 409.266978143301,
+    "secondSymDifferenceM2": 2.2201932806804587e-05,
+    "groundToUpperPlanIoU": 0.9840037273451865,
+    "fullProjectionM2": 456.5644567213852,
+    "bboxGLTFMetric": [
+      [
+        -16.873455047607422,
+        0.0,
+        -8.958754539489746
+      ],
+      [
+        14.008251190185547,
+        9.149999618530273,
+        13.365158081054688
+      ]
+    ],
+    "actualTriangles": 4878,
+    "allFinite": true,
+    "coordinates": "standalone physical local metres, no global anchor or 1915 phase claim",
+    "roofGeometry": "neutral geometric envelope, not documented shape"
+  },
+  "146": {
+    "sourceSurveyYear": "1989",
+    "modelFirstCoreM2": 493.9331952205684,
+    "surveyFirstCoreM2": 493.9331890714612,
+    "firstSymDifferenceM2": 2.3853123342409542e-05,
+    "modelSecondCoreM2": 450.85486300681316,
+    "surveySecondCoreM2": 450.85486302767345,
+    "secondSymDifferenceM2": 1.942228260571987e-05,
+    "groundToUpperPlanIoU": 0.8824271901107662,
+    "fullProjectionM2": 625.0314741492796,
+    "bboxGLTFMetric": [
+      [
+        -13.56877326965332,
+        0.0,
+        -17.695167541503906
+      ],
+      [
+        17.294071197509766,
+        9.050000190734863,
+        15.6583833694458
+      ]
+    ],
+    "actualTriangles": 8843,
+    "allFinite": true,
+    "coordinates": "standalone physical local metres, no global anchor or 1915 phase claim",
+    "roofGeometry": "neutral geometric envelope, not documented shape"
+  }
+}

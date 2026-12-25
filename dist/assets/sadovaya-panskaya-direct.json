@@ -1,0 +1,325 @@
+{
+  "status": "diagnostic only; newly digitized graphic source; do not apply correction or remove volumes. Raw reading +/-3–6 px ~6–12m; source georef LOO RMS9.08m separately. The total local error is unresolved.",
+  "baseVersion": "0.7.36",
+  "source": "https://etomesto.com/map/base/37/ivanovo-1920.jpg",
+  "sourceSHA256": "f9d43fb3268ab855d8b1a1a3454722d9eb9d9dcad5e8c8a195331e3e5a61c866",
+  "sourceSize": [
+    4722,
+    6283
+  ],
+  "globalGeoResidualRMSM": 6.677743028777026,
+  "globalGeoLooRMSM": 9.07842643828466,
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "method": "Manual direct reading of street-space centerline; 1920 source global transfer as previously determined; no OSM fitting. 1920 is an independent cartographic record, but 1915 graph may differ after wartime and early postrevolutionary changes.",
+  "records": [
+    {
+      "id": "S014",
+      "name": "Садовая",
+      "sourceRaw1920": [
+        [
+          3058,
+          3337
+        ],
+        [
+          3080,
+          3350
+        ],
+        [
+          3100,
+          3363
+        ],
+        [
+          3120,
+          3376
+        ],
+        [
+          3140,
+          3388
+        ],
+        [
+          3155,
+          3397
+        ],
+        [
+          3167,
+          3404
+        ],
+        [
+          3185,
+          3415
+        ],
+        [
+          3200,
+          3424
+        ],
+        [
+          3220,
+          3435
+        ],
+        [
+          3240,
+          3447
+        ],
+        [
+          3260,
+          3459
+        ],
+        [
+          3280,
+          3470
+        ]
+      ],
+      "legacyPoints": [
+        [
+          679.2979786639805,
+          -990.7006160772393
+        ],
+        [
+          706.016573573383,
+          -1032.0099681697538
+        ],
+        [
+          729.2897253070468,
+          -1071.5847532748394
+        ],
+        [
+          752.5628770406064,
+          -1111.1595383798856
+        ],
+        [
+          776.6961272377384,
+          -1149.0243915438866
+        ],
+        [
+          794.7960648856136,
+          -1177.4230314168972
+        ],
+        [
+          809.4480346965021,
+          -1199.799956927431
+        ],
+        [
+          830.9959401810482,
+          -1234.2203111637539
+        ],
+        [
+          849.0958778289237,
+          -1262.6189510367647
+        ],
+        [
+          874.0892264896281,
+          -1298.7738722597207
+        ],
+        [
+          898.2224766867603,
+          -1336.638725423722
+        ],
+        [
+          922.3557268835768,
+          -1374.5035785885584
+        ],
+        [
+          947.3490755442815,
+          -1410.6584998115143
+        ]
+      ],
+      "lengthM": 519.88,
+      "to1915": {
+        "medianM": 13.56,
+        "p90M": 31.73,
+        "maxM": 37.86,
+        "sampleCount": 105
+      },
+      "modernName": "Садовая улица",
+      "note": "Short section at current Bubnova intersection; source 1920 has center of crossing obscured by old letters; read from neighboring block corners; no precise width.",
+      "toOSM": {
+        "medianM": 16.72,
+        "p90M": 20.65,
+        "maxM": 27.14,
+        "sampleCount": 105
+      },
+      "CT97": {
+        "1915 S014": {
+          "axisClearanceM": 1.589,
+          "axisCrossM": 0.0,
+          "symbolRibbonOverlapM2": 0.0,
+          "nearestPointOfLine": [
+            790.6949774716538,
+            -1190.9226553938743
+          ]
+        },
+        "1920 local manual": {
+          "axisClearanceM": 13.433,
+          "axisCrossM": 0.0,
+          "symbolRibbonOverlapM2": 0.0,
+          "nearestPointOfLine": [
+            799.1897770070831,
+            -1184.1332396773446
+          ]
+        },
+        "current OSM": {
+          "axisClearanceM": 24.296,
+          "axisCrossM": 0.0,
+          "symbolRibbonOverlapM2": 0.0,
+          "nearestPointOfLine": [
+            809.5410088555111,
+            -1180.311849568437
+          ]
+        }
+      },
+      "otherHistoricalAxisIntersections": {}
+    },
+    {
+      "id": "S008",
+      "name": "Панская",
+      "sourceRaw1920": [
+        [
+          2748,
+          3635
+        ],
+        [
+          2746,
+          3650
+        ],
+        [
+          2740,
+          3670
+        ],
+        [
+          2734,
+          3690
+        ],
+        [
+          2725,
+          3705
+        ],
+        [
+          2718,
+          3725
+        ],
+        [
+          2711,
+          3745
+        ],
+        [
+          2704,
+          3765
+        ],
+        [
+          2699,
+          3780
+        ],
+        [
+          2696,
+          3800
+        ],
+        [
+          2691,
+          3820
+        ],
+        [
+          2687,
+          3840
+        ],
+        [
+          2683,
+          3860
+        ],
+        [
+          2679,
+          3880
+        ],
+        [
+          2676,
+          3895
+        ],
+        [
+          2674,
+          3907
+        ]
+      ],
+      "legacyPoints": [
+        [
+          -111.05505571032374,
+          -1231.4024513978507
+        ],
+        [
+          -127.40197583849503,
+          -1255.3168635236698
+        ],
+        [
+          -154.94027463547906,
+          -1284.3118013781457
+        ],
+        [
+          -182.47857343256746,
+          -1313.3067392325825
+        ],
+        [
+          -210.88454467582048,
+          -1331.1501669014467
+        ],
+        [
+          -240.14556506077804,
+          -1359.2778212621688
+        ],
+        [
+          -269.40658544573563,
+          -1387.4054756228911
+        ],
+        [
+          -298.66760583058874,
+          -1415.5331299836525
+        ],
+        [
+          -320.18269072257635,
+          -1436.8456916282491
+        ],
+        [
+          -342.55282475584846,
+          -1468.4424799639082
+        ],
+        [
+          -368.3684019648589,
+          -1498.3047013121381
+        ],
+        [
+          -392.46125758600016,
+          -1529.0342061540825
+        ],
+        [
+          -416.5541132071415,
+          -1559.7637109960272
+        ],
+        [
+          -440.6469688282827,
+          -1590.4932158379718
+        ],
+        [
+          -458.7166105441119,
+          -1613.5403444692015
+        ],
+        [
+          -472.4832352816699,
+          -1632.3249607718462
+        ]
+      ],
+      "lengthM": 565.9,
+      "to1915": {
+        "medianM": 9.01,
+        "p90M": 17.96,
+        "maxM": 20.74,
+        "sampleCount": 114
+      },
+      "modernName": "улица Станко",
+      "note": "Whole local corridor between upper and lower crossings; a gentle curve visible on plan; south terminal at lower crossing, not entire street.",
+      "toOSM": {
+        "medianM": 13.08,
+        "p90M": 25.48,
+        "maxM": 30.09,
+        "sampleCount": 114
+      },
+      "otherHistoricalAxisIntersections": {}
+    }
+  ]
+}

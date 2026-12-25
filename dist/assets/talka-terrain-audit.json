@@ -1,0 +1,42 @@
+{
+  "oldNx": 123,
+  "newNx": 183,
+  "ny": 199,
+  "oldWidthM": 4949.4043754221475,
+  "oldDepthM": 3021.971129663038,
+  "newDepthM": 4508.186439333385,
+  "areaKm2": 22.31283768805545,
+  "rawBounds": [
+    0,
+    0,
+    2270.0,
+    2067.6393442622953
+  ],
+  "metricBoundsLegacy": [
+    -1448.37,
+    2872.996229508197,
+    -2372.1499999999996,
+    2372.1499999999996
+  ],
+  "originalGridBitIdentical": true,
+  "oldSampleCount": 24477,
+  "newSampleCount": 11940,
+  "overlappingIndependentResampleRmsM": 0.05953411615051848,
+  "seamDeltaMaxM": 1.9799999999999986,
+  "newSeamAdjustmentMaxM": 1.484999999999999,
+  "minElev": 105.52,
+  "maxElev": 152.68,
+  "originRaw": [
+    1135,
+    693
+  ],
+  "scaleFactor": 1.043231746605853,
+  "tiles": [
+    "Copernicus_DSM_COG_10_N56_00_E040_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N56_00_E041_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N57_00_E040_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N57_00_E041_00_DEM.tif"
+  ],
+  "source": "https://registry.opendata.aws/copernicus-dem/",
+  "method": "Original central grid exactly preserved; extra 60 columns extend only the eastward local X axis; interpolate and smooth same modern GLO-30 DSM. Reconcile edge filtering differences over first three new columns; not historical grades. No old positions changed."
+}

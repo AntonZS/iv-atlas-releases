@@ -1,0 +1,92 @@
+{
+  "id": "T03 / PK-01+PK-02",
+  "title": "Покровский собор и шатровая колокольня — R2",
+  "status": "Standalone R2; independent actual QA passed; absolute placement and historical elevations HOLD",
+  "targetPhase": "1907 survey, 1915–17 retained major volumes supported by 1929 photo, exact hidden changes unknown",
+  "dimensions": {
+    "allIncludingExteriorStepsM": [
+      48.99,
+      24.17
+    ],
+    "mainCornerPorchesExtentM": [
+      31.48,
+      24.17
+    ],
+    "westStepsM": [
+      3.27,
+      3.65
+    ],
+    "refectoryInteriorRectangleM": [
+      10.71,
+      9.23
+    ],
+    "chancelInteriorWidthM": 8.4,
+    "bellTowerGroundBayAxisOffsetM": -4.68
+  },
+  "source": {
+    "title": "Известия Императорской археологической комиссии, вып.28 (Вопросы реставрации, вып.2), 1908, стр.30–33, рис.4–7",
+    "libraryCatalogue": "https://lit.ionb.ru/_html/4veka/18-19.htm",
+    "pdf": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf",
+    "primaryPlan": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=3",
+    "southPhoto": "pdf#page=3 fig5",
+    "eastPhoto": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=4",
+    "westPhoto": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=5",
+    "commissionDecision": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=6",
+    "archiveLead": "ИАК, дело 1907 г. №150 (с.32). Original attachments not accessed.",
+    "acquisition": "Web PDF screenshots of pp30–33 directly viewed; direct PDF download incomplete; no hash claimed."
+  },
+  "latePhoto": {
+    "url": "https://sobory.ru/photo/551480",
+    "imageUrl": "https://sobory.ru/pic/35000/35048_20240812_1105040.jpg",
+    "date": "1929-05-10",
+    "author": "А.Д. Корнилов",
+    "review": "Visually checked E/side oblique: same corner classical porticoes, eastern classic projection with icon panel, high two-level quad, five onion heads and western tiered tent belfry. Does not certify 1915 interior walls or exact roof pitch."
+  },
+  "plan": "pokrov1908-review.json",
+  "meshGeometry": {
+    "asset": "pokrov1908-r2.glb",
+    "coordinates": "local builder x east, y north, z up, converted glTF y up; origin source px516,412. No scene transform committed.",
+    "towerCenterM": [
+      -4.6809428264758495,
+      0
+    ],
+    "quadCenterM": [
+      16.25505488372093,
+      0
+    ],
+    "axisCentreSeparationM": 20.93599771019678,
+    "previousReference": "old generator PK01 center (16,-7), PK02 (-3,-4.5); if centering on old quad, diagnostic shift (-.25,-7) only, no verified GIS tie.",
+    "meshQA": "bounds [-16.92834151 -12.38327618   0.        ] [32.56125152 12.19090863 40.40999866] triangles 28387 nodes 671\ndone",
+    "contactQA": {
+      "sha256": "815fde4d67dc9581fd2274e9d38d7ca8a01b80a906dc4acd33d8c4542bb4dacc",
+      "nodes": 671,
+      "allBoundsXYZ": [
+        [
+          -16.928341507911682,
+          0.0,
+          -12.190908625721931
+        ],
+        [
+          32.561251521110535,
+          40.409998655319214,
+          12.383276179432869
+        ]
+      ],
+      "groups": 1,
+      "groundedNodes": 671,
+      "detachedNodes": 0,
+      "detachedComponents": [],
+      "groundedSeparate": []
+    },
+    "contactCorrection": "Back-extruded window masks and frames into masonry 0.20m; mullions repositioned 0.075m from face into mask; backed fronton cornices 0.08m and archivolts 0.14m; pavilion lantern cap overlaps heads, tower neck overlaps tent; west entrance block extends 0.641m internally inside documented tower bay to form continuous masonry. Source exterior bounds unchanged; no new room. AABB 671/671 grounded, one component, no separated nodes. AABB overlaps are conservative; not physical boolean-union/watertight guarantee."
+  },
+  "certainty": {
+    "plan": "published existing floor plan with scale; manually traced major base dimensions, ±0.2–0.5m scan uncertainty; open porches and rounded aisles separated in major mass; simplified fine wall geometry; not a full architectural survey",
+    "vertical": "approximate proportional interpretation of figs5–7 and 1929 foto: height, tier spans, eaves, stair level variation unknown; no elevation drawing or independent height established; do not quote model height as documented",
+    "materials": "light plaster surfaces and dark roofs shown in monochrome photos; hue, crosses and dome color hypothetical.",
+    "facades": "Simplified visible details: 2-tier 3-window bays, classical porches, east icon field, west portal, octagonal bell arcade real openings and three tiers of dormers; detailed reverse walls and ornament symmetry inferred. No interior detailing.",
+    "position": "HOLD; 1915 graphic cross is shared ensemble mark; no building absolute placement or angle verified. GAIO exhibit describes 1932 cut of hill: current DSM cannot prove historical base height."
+  },
+  "preserved": "No Trinity, fence, ancillary masses, or underlying terrain included. Never replace complete old pokrov.glb with this component without retaining PK03–05; no global scale or shift.",
+  "independentQA": "pokrov1908-r2-independent-qa.json"
+}

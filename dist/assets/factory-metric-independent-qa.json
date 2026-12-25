@@ -1,0 +1,279 @@
+{
+  "scope": "Standalone physical local metres; no map coordinates, no F horizontal factor, no world placement. Actual triangles across transforms, separate named floor/roof/low support/full; source rectangular dimensions are not measured historic wall survey.",
+  "CT164": {
+    "name": "Главный прядильный корпус фабрики Гарелиных и ленточное отделение",
+    "phase": "5 and 2 floors; heights 17/7 m estimated; later one-storey eastern 1870s end and 1910 tower not modeled because precise coordinates absent. Measured graphic seam relative only.",
+    "sourcePages": [
+      9,
+      12,
+      13,
+      14,
+      18,
+      19
+    ],
+    "planM2": 2660.97,
+    "actualNamedFloorM2": 2660.97,
+    "allGroundM2": 2666.2112,
+    "fullM2": 2685.2984,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0001,
+    "fullOutsidePlanM2": 24.3284,
+    "roofM2": 2660.97,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Нейтральная вальмовая крыша": 1716.0,
+      "Приблизительная кровля по контуру": 944.97
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      61.0,
+      78.0
+    ],
+    "actualMetricBounds": [
+      [
+        0.0,
+        0.0,
+        -39.14250183105469
+      ],
+      [
+        78.0,
+        19.5,
+        22.142499923706055
+      ]
+    ],
+    "heightM": 19.5,
+    "namedFloorGroupsM2": {
+      "CT164 structural floor main": 1716.0,
+      "CT164 structural floor ribbon": 944.97
+    },
+    "sha256": "39e57ffe9abc7206eb07eb39287ac231c0fa2af9dfe7637329ea2eccab4a6bb0",
+    "separatePlanPartsM2": {
+      "main": 1716.0,
+      "ribbon": 944.97
+    }
+  },
+  "CT169": {
+    "name": "Первоначальный отделочный корпус Покровской мануфактуры",
+    "phase": "83×24 envelope; two floors h5.88 and 7.4, central 3rd floor approximate; 1910 tower not modeled; rectangular size envelope not exact historic footprint.",
+    "sourcePages": [
+      35,
+      36,
+      39,
+      40,
+      41
+    ],
+    "planM2": 1992.0,
+    "actualNamedFloorM2": 1992.0,
+    "allGroundM2": 1992.7499,
+    "fullM2": 2007.6804,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 15.6804,
+    "roofM2": 1992.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Низкая крыша восточного крыла": 885.3333,
+      "Низкая крыша западного крыла": 885.3333,
+      "Условная крыша третьего этажа": 221.3333
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      24.0,
+      83.0
+    ],
+    "actualMetricBounds": [
+      [
+        -41.505001068115234,
+        0.0,
+        -12.0
+      ],
+      [
+        41.5,
+        18.68000030517578,
+        12.3149995803833
+      ]
+    ],
+    "heightM": 18.68,
+    "namedFloorGroupsM2": {
+      "CT169 structural floor": 1992.0
+    },
+    "sha256": "17917afa793e8416fef1aecd3c49430a5d93a1a6086ee827b0ae5ec148ea2c50"
+  },
+  "CT170": {
+    "name": "Электростанция отделочного производства",
+    "phase": "20.1×20.1×12m, 2 physical floors, three facade tiers; 12m height definition uncertain, represented total peak.",
+    "sourcePages": [
+      36,
+      45,
+      46
+    ],
+    "planM2": 404.01,
+    "actualNamedFloorM2": 404.01,
+    "allGroundM2": 404.3124,
+    "fullM2": 411.3968,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 7.3868,
+    "roofM2": 404.01,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Схематическая двускатная кровля": 404.01
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      20.1,
+      20.1
+    ],
+    "actualMetricBounds": [
+      [
+        -10.260000228881836,
+        0.0,
+        -10.050000190734863
+      ],
+      [
+        10.050000190734863,
+        12.0,
+        10.207499504089355
+      ]
+    ],
+    "heightM": 12.0,
+    "namedFloorGroupsM2": {
+      "CT170 structural floor": 404.01
+    },
+    "sha256": "2cca00a772b9ef69429a6f506e31ef184fd860ff7ca69578b875810fd74a3b9f"
+  },
+  "CT171": {
+    "name": "Контрольная палатка",
+    "phase": "37×32, two floors 5.25/6.24, basement 2.71 not projected above ground; small south projection omitted pending dimensions.",
+    "sourcePages": [
+      52,
+      53
+    ],
+    "planM2": 1184.0,
+    "actualNamedFloorM2": 1184.0,
+    "allGroundM2": 1184.2228,
+    "fullM2": 1189.8275,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 5.8275,
+    "roofM2": 1184.0,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Условная вальма": 1184.0
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      32.0,
+      37.0
+    ],
+    "actualMetricBounds": [
+      [
+        -18.5,
+        0.0,
+        -16.0
+      ],
+      [
+        18.5,
+        13.890000343322754,
+        16.157499313354492
+      ]
+    ],
+    "heightM": 13.89,
+    "namedFloorGroupsM2": {
+      "CT171 structural floor": 1184.0
+    },
+    "sha256": "fedd6d4307bd589de812a24bfe19f5757b29360a8f0fad4fc142a443deb961b0"
+  },
+  "CT172": {
+    "name": "Палилка",
+    "phase": "22.1×14.3, 2 floors 3.56+3.62m. Dated medallion silhouette, roof rise estimated. Historical connection to warehouse only relative.",
+    "sourcePages": [
+      54,
+      55,
+      56
+    ],
+    "planM2": 316.03,
+    "actualNamedFloorM2": 316.03,
+    "allGroundM2": 316.144,
+    "fullM2": 319.651,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 3.621,
+    "roofM2": 316.03,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Оценочная вальма": 316.03
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      14.3,
+      22.1
+    ],
+    "actualMetricBounds": [
+      [
+        -11.050000190734863,
+        0.0,
+        -7.150000095367432
+      ],
+      [
+        11.050000190734863,
+        9.079999923706055,
+        7.619999885559082
+      ]
+    ],
+    "heightM": 9.08,
+    "namedFloorGroupsM2": {
+      "CT172 structural floor": 316.03
+    },
+    "sha256": "339e977161684106b7a874283f1308cd819c3f56831ece277d148c86eda6c62f"
+  },
+  "CT173": {
+    "name": "Склад товара",
+    "phase": "25×14.3 four floors 3.9/4.05/3.53/3.65, roof type ambiguous (hip text vs gable visible); simplified gable as later photographic candidate, no world placement.",
+    "sourcePages": [
+      54,
+      55,
+      56
+    ],
+    "planM2": 357.5,
+    "actualNamedFloorM2": 357.5,
+    "allGroundM2": 357.7508,
+    "fullM2": 361.8125,
+    "floorIoUPlan": 1.0,
+    "floorSymDifferencePlanM2": 0.0,
+    "fullOutsidePlanM2": 4.3125,
+    "roofM2": 357.5,
+    "roofGapM2": 0.0,
+    "roofExtrusionM2": 0.0,
+    "roofGroupM2": {
+      "Оценочная кровля по видимому щипц": 357.5
+    },
+    "roofPairOverlapM2": {},
+    "planMinRectM": [
+      14.3,
+      25.0
+    ],
+    "actualMetricBounds": [
+      [
+        -12.5,
+        0.0,
+        -7.150000095367432
+      ],
+      [
+        12.5,
+        17.229999542236328,
+        7.322499752044678
+      ]
+    ],
+    "heightM": 17.23,
+    "namedFloorGroupsM2": {
+      "CT173 structural floor": 357.5
+    },
+    "sha256": "fb29e609d4cf7fae45eaacb1209766fdcd5bcd2502d50151db8c2bc8f5a32289"
+  }
+}

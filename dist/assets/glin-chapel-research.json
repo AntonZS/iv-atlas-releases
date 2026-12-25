@@ -1,0 +1,69 @@
+{
+  "id": "T-29",
+  "title": "Часовня в Глинищеве",
+  "status": "research candidate; no geometry, no point installation",
+  "phase": "Вторичный список утраченных культовых зданий упоминает часовню на 3-й Линии. Точная дата сооружения, освящение, архитектура и момент утраты не найдены. Глинищево вошло в городской состав в 1917 году.",
+  "sources": [
+    {
+      "url": "https://www.ivanovonews.ru/news/1287761/",
+      "note": "Топонимический справочник: бывшая Часовенная улица соответствует 3-й линии; ряд 2–7 совпадает с графикой плана."
+    },
+    {
+      "url": "https://avialine.com/country/3/photo/141/347/510/",
+      "note": "Вторичный список: утраченная часовня Глинищево (3-я линия). Не доказательство точной фазы или геометрии."
+    },
+    {
+      "url": "https://ivgazeta.ru/article/2024/12/01/imya_na_karte",
+      "note": "Глинищево включено в город после революции 1917."
+    },
+    {
+      "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "note": "План Власова 1915: Часовенная улица. Возможная чёрная отметка в надписи, не читается знак креста."
+    },
+    {
+      "url": "https://etomesto.com/karta1018/",
+      "note": "Другой, чёрно-белый экземпляр плана 1915 Власова, не независимый план. Чёрная отметка на том же месте не различима."
+    },
+    {
+      "url": "https://etomesto.com/karta1017/",
+      "note": "Кирьянов 1914: улица под номером 3, отдельная часовня не различена."
+    },
+    {
+      "url": "https://etomesto.com/map-ivanovo_1920/",
+      "note": "1920: графика массива улиц и кварталов; отдельный знак не различим."
+    }
+  ],
+  "graphicCandidate": {
+    "rawFull1915Approx": [
+      5599,
+      2692
+    ],
+    "colorScanSize": [
+      12962,
+      9371
+    ],
+    "rawMarkerApproxWidthHeightPx": [
+      16,
+      17
+    ],
+    "appearance": "Чёрная квадратная плашка со слабым светлым центром между И и Ц надписи «УЛИЦА» у Т-образного примыкания с южной стороны графики. Нельзя уверенно отличить заполненный условный знак от дефекта/пометы экземпляра. Легенда ясно показывает квадрат с крестом для часовни; здесь крест не читается.",
+    "blackWhiteScanComparison": "1915 low-resolution variant (3596×2512), same segment between ули and ца has empty gap; mark not visible. Not independent survey and could be an omission at small scale.",
+    "annotationNotAnchor": true,
+    "legacyGraphicCandidateOnly": [
+      -1691.20794168,
+      -259.99232372
+    ],
+    "modernGlobalProjectionLonLatDiagnostic": [
+      40.94854790094,
+      56.99723594465
+    ],
+    "noModernGeoreferenceClaim": true
+  },
+  "crossReference": "Not T20 Vladimir church, not T26 Bogolyubovsky pillar, not T27 Ikonnikovo chapel, not T21 Ilyin church. Distinct old Часовенная streets in central Ivanovo (T16 old Kazan chapel) and Sosnevo. Name alone does not establish chapel. Modern 3-я линия OSM way 88106601 identifies road only.",
+  "decision": "No model and no map pin (even in research layer) until independent primary source confirms the object or a clearer map symbol and date. Keep text catalogue entry as unconfirmed.",
+  "archiveExclusion": {
+    "url": "https://vlarhiv.ru/ZagolovkiDel?id_inventory=58495",
+    "record": "ГАВО Ф556 Оп1 Д1660, 1854–55, о старообрядческой часовне в деревне Глинищах",
+    "note": "Уезд в заголовке отсутствует, оригинал недоступен. Существует одноимённое село Глинищи Суздальского уезда (https://www.gavposad-kraeved.ru/glinischi.html). Не отождествлять с городским Глинищевом. Поисковые варианты в Ф40 Оп1 дали только Су́здальские Глинищи."
+  }
+}

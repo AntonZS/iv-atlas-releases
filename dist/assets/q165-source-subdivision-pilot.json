@@ -1,0 +1,1383 @@
+{
+  "baseVersion": "0.7.45",
+  "id": "Q165",
+  "status": "standalone source-native graphic subdivision pilot; not replacement, no cadastral assertions",
+  "raw1915": {
+    "A-between-CH-FED": [
+      [
+        3954,
+        5377
+      ],
+      [
+        3968,
+        5359
+      ],
+      [
+        3962,
+        5352
+      ],
+      [
+        4168,
+        5139
+      ],
+      [
+        4238,
+        5209
+      ],
+      [
+        4013,
+        5426
+      ]
+    ],
+    "B-square-side": [
+      [
+        4178,
+        5130
+      ],
+      [
+        4231,
+        5078
+      ],
+      [
+        4290,
+        5157
+      ],
+      [
+        4242,
+        5201
+      ]
+    ],
+    "C-east-of-FED": [
+      [
+        4052,
+        5461
+      ],
+      [
+        4287,
+        5213
+      ],
+      [
+        4296,
+        5235
+      ],
+      [
+        4287,
+        5246
+      ],
+      [
+        4297,
+        5302
+      ],
+      [
+        4291,
+        5330
+      ],
+      [
+        4262,
+        5356
+      ],
+      [
+        4274,
+        5378
+      ],
+      [
+        4122,
+        5544
+      ],
+      [
+        4077,
+        5493
+      ]
+    ],
+    "D-small-Kokuy-island": [
+      [
+        4303,
+        5258
+      ],
+      [
+        4327,
+        5235
+      ],
+      [
+        4345,
+        5285
+      ],
+      [
+        4315,
+        5307
+      ],
+      [
+        4305,
+        5282
+      ],
+      [
+        4310,
+        5267
+      ]
+    ]
+  },
+  "raw1920": {
+    "A-CH-FED-long": [
+      [
+        2803,
+        3596
+      ],
+      [
+        2815,
+        3557
+      ],
+      [
+        2855,
+        3574
+      ],
+      [
+        2895,
+        3585
+      ],
+      [
+        2925,
+        3592
+      ],
+      [
+        2951,
+        3599
+      ],
+      [
+        2949,
+        3610
+      ],
+      [
+        2944,
+        3634
+      ],
+      [
+        2900,
+        3621
+      ],
+      [
+        2850,
+        3610
+      ]
+    ],
+    "C-beyond-FED": [
+      [
+        2850,
+        3559
+      ],
+      [
+        2860,
+        3532
+      ],
+      [
+        2912,
+        3545
+      ],
+      [
+        2961,
+        3557
+      ],
+      [
+        2958,
+        3584
+      ],
+      [
+        2952,
+        3587
+      ],
+      [
+        2910,
+        3576
+      ],
+      [
+        2880,
+        3568
+      ]
+    ]
+  },
+  "raw1899": {
+    "A-CH-parallel-neighbor": [
+      [
+        5950,
+        5878
+      ],
+      [
+        6176,
+        5988
+      ],
+      [
+        6120,
+        6125
+      ],
+      [
+        5888,
+        6014
+      ]
+    ],
+    "C-next-neighbor": [
+      [
+        5870,
+        6044
+      ],
+      [
+        6096,
+        6150
+      ],
+      [
+        6055,
+        6243
+      ],
+      [
+        5825,
+        6148
+      ]
+    ]
+  },
+  "legacy1915": {
+    "A-between-CH-FED": [
+      [
+        213.68790773028863,
+        -1427.0514195340222
+      ],
+      [
+        200.91765622589108,
+        -1417.1190016972687
+      ],
+      [
+        195.95144730751431,
+        -1421.3757521987347
+      ],
+      [
+        44.83680450547753,
+        -1275.2273183150746
+      ],
+      [
+        94.49889368924569,
+        -1225.5652291313065
+      ],
+      [
+        248.451370158926,
+        -1385.1933729362752
+      ],
+      [
+        213.68790773028863,
+        -1427.0514195340222
+      ]
+    ],
+    "B-square-side": [
+      [
+        38.451678753278756,
+        -1268.132734145965
+      ],
+      [
+        1.5598410739086102,
+        -1230.5314380496836
+      ],
+      [
+        57.60705600987507,
+        -1188.6733914519364
+      ],
+      [
+        88.8232263539577,
+        -1222.727395463663
+      ],
+      [
+        38.451678753278756,
+        -1268.132734145965
+      ]
+    ],
+    "C-east-of-FED": [
+      [
+        273.28241475081035,
+        -1357.5244946767475
+      ],
+      [
+        97.3367273568897,
+        -1190.801766702669
+      ],
+      [
+        112.94481252893077,
+        -1184.4166409504703
+      ],
+      [
+        120.74885511495154,
+        -1190.801766702669
+      ],
+      [
+        160.47852646196569,
+        -1183.7071825335595
+      ],
+      [
+        180.34336213547326,
+        -1187.963933035025
+      ],
+      [
+        198.7892809751583,
+        -1208.5382271254434
+      ],
+      [
+        214.3973661471994,
+        -1200.0247261225118
+      ],
+      [
+        332.1674633544208,
+        -1307.8624054929792
+      ],
+      [
+        295.9850840919614,
+        -1339.7880342539731
+      ],
+      [
+        273.28241475081035,
+        -1357.5244946767475
+      ]
+    ],
+    "D-small-Kokuy-island": [
+      [
+        129.2623561178831,
+        -1179.4504320320937
+      ],
+      [
+        112.94481252893077,
+        -1162.4234300262306
+      ],
+      [
+        148.41773337447938,
+        -1149.6531785218328
+      ],
+      [
+        164.02581854652092,
+        -1170.936931029162
+      ],
+      [
+        146.28935812374664,
+        -1178.0315151982716
+      ],
+      [
+        135.64748187008186,
+        -1174.4842231137168
+      ],
+      [
+        129.2623561178831,
+        -1179.4504320320937
+      ]
+    ]
+  },
+  "legacy1920": {
+    "A-CH-FED-long": [
+      [
+        17.23847170147828,
+        -1212.4156978589028
+      ],
+      [
+        71.45497083197806,
+        -1156.1357540910349
+      ],
+      [
+        125.74216047051465,
+        -1219.8959368333533
+      ],
+      [
+        185.18994088975106,
+        -1273.3965279310328
+      ],
+      [
+        230.8508992835397,
+        -1311.384556327947
+      ],
+      [
+        269.6209713257473,
+        -1345.9034507499634
+      ],
+      [
+        256.7144450514462,
+        -1362.9781351123984
+      ],
+      [
+        227.4584739884611,
+        -1399.680084223973
+      ],
+      [
+        162.84000414436875,
+        -1339.290495270102
+      ],
+      [
+        86.16500784581436,
+        -1277.117069235041
+      ],
+      [
+        17.23847170147828,
+        -1212.4156978589028
+      ]
+    ],
+    "C-beyond-FED": [
+      [
+        130.0300294828686,
+        -1189.9105402522105
+      ],
+      [
+        170.4799038758104,
+        -1152.4152127869872
+      ],
+      [
+        248.88014642337802,
+        -1219.7430696907713
+      ],
+      [
+        322.9723226705977,
+        -1282.7591441722489
+      ],
+      [
+        294.58149939315757,
+        -1326.325456093631
+      ],
+      [
+        281.664874475016,
+        -1326.2515509544003
+      ],
+      [
+        218.7716508799369,
+        -1271.016392869252
+      ],
+      [
+        173.97079094961646,
+        -1231.3184325312538
+      ],
+      [
+        130.0300294828686,
+        -1189.9105402522105
+      ]
+    ]
+  },
+  "legacy1899Diagnostic": {
+    "A-CH-parallel-neighbor": [
+      [
+        43.12001464236594,
+        -1267.856280715944
+      ],
+      [
+        109.32095438539545,
+        -1183.6900490144913
+      ],
+      [
+        229.48655480034995,
+        -1354.4002030120982
+      ],
+      [
+        161.28805588273949,
+        -1433.7162588336448
+      ],
+      [
+        43.12001464236594,
+        -1267.856280715944
+      ]
+    ],
+    "C-next-neighbor": [
+      [
+        122.91232257954823,
+        -1161.46132772261
+      ],
+      [
+        174.10096505944438,
+        -1099.1420209803975
+      ],
+      [
+        284.30323616629516,
+        -1271.880652731688
+      ],
+      [
+        238.70654009654012,
+        -1328.2519959799658
+      ],
+      [
+        122.91232257954823,
+        -1161.46132772261
+      ]
+    ]
+  },
+  "legacy1920LocalSimilarityDiagnostic": {
+    "A-CH-FED-long": [
+      [
+        9.766838777618986,
+        -1229.7538578620997
+      ],
+      [
+        66.09632793971028,
+        -1177.5751390008074
+      ],
+      [
+        115.78689436620056,
+        -1243.1552642050506
+      ],
+      [
+        171.11315048428628,
+        -1298.959504182057
+      ],
+      [
+        213.78194459200205,
+        -1338.7760414087684
+      ],
+      [
+        249.88490331125058,
+        -1374.8044002627996
+      ],
+      [
+        236.26988784846475,
+        -1390.8327673277147
+      ],
+      [
+        205.51983484571133,
+        -1425.201085272381
+      ],
+      [
+        145.5063065695046,
+        -1362.3500385138536
+      ],
+      [
+        73.7654619799001,
+        -1297.0753526049918
+      ],
+      [
+        9.766838777618986,
+        -1229.7538578620997
+      ]
+    ],
+    "C-beyond-FED": [
+      [
+        121.66882435973585,
+        -1213.9803281702075
+      ],
+      [
+        163.44401644399628,
+        -1179.459290577828
+      ],
+      [
+        236.5892154974381,
+        -1249.8866940818489
+      ],
+      [
+        305.7493196247055,
+        -1315.8436496014606
+      ],
+      [
+        275.4643394704882,
+        -1356.9939993461296
+      ],
+      [
+        262.79774154153307,
+        -1356.1996744014853
+      ],
+      [
+        204.1885677291637,
+        -1298.5013452381165
+      ],
+      [
+        162.45905523674907,
+        -1257.0554938065616
+      ],
+      [
+        121.66882435973585,
+        -1213.9803281702075
+      ]
+    ]
+  },
+  "areaM2": {
+    "oldComposite": 52742.644,
+    "sourceNative1915Union": 37671.364,
+    "overlapOldNew": 37492.874,
+    "excludedWithinOld": 15249.77,
+    "addedOutsideOld": 178.491,
+    "individual1915": {
+      "A-between-CH-FED": 16079.879,
+      "B-square-side": 3691.842,
+      "C-east-of-FED": 16971.684,
+      "D-small-Kokuy-island": 927.959
+    }
+  },
+  "originalVsPilotObjects": {
+    "CT-94": {
+      "oldPercent": 100.0,
+      "sourceNative1915Percent": 100.0,
+      "outside1915GraphicM2": 0.0,
+      "source1920GlobalPercent": 29.18,
+      "source1920LocalDiagnosticPercent": 100.0
+    },
+    "CT-95": {
+      "oldPercent": 100.0,
+      "sourceNative1915Percent": 100.0,
+      "outside1915GraphicM2": 0.0,
+      "source1920GlobalPercent": 28.01,
+      "source1920LocalDiagnosticPercent": 100.0
+    },
+    "CT-96": {
+      "oldPercent": 100.0,
+      "sourceNative1915Percent": 100.0,
+      "outside1915GraphicM2": 0.0,
+      "source1920GlobalPercent": 23.16,
+      "source1920LocalDiagnosticPercent": 100.0
+    },
+    "CT112": {
+      "oldPercent": 100.0,
+      "sourceNative1915Percent": 100.0,
+      "outside1915GraphicM2": 0.0,
+      "source1920GlobalPercent": 0.0,
+      "source1920LocalDiagnosticPercent": 100.0
+    }
+  },
+  "conditionalMasses": {
+    "houses:1796": {
+      "record": {
+        "c": [
+          223.43,
+          -1405.98
+        ],
+        "a": 0.7854,
+        "w": 11.15,
+        "d": 8.08,
+        "h": 7.98,
+        "roof": 3.0,
+        "style": "city",
+        "block": "Q165",
+        "color": 1
+      },
+      "areaM2": 98.05,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1797": {
+      "record": {
+        "c": [
+          237.4,
+          -1388.29
+        ],
+        "a": 0.7854,
+        "w": 13.2,
+        "d": 9.84,
+        "h": 7.56,
+        "roof": 1.94,
+        "style": "city",
+        "block": "Q165",
+        "color": 3
+      },
+      "areaM2": 141.361,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1798": {
+      "record": {
+        "c": [
+          291.47,
+          -1335.57
+        ],
+        "a": 0.7854,
+        "w": 11.24,
+        "d": 11.1,
+        "h": 8.75,
+        "roof": 2.81,
+        "style": "city",
+        "block": "Q165",
+        "color": 3
+      },
+      "areaM2": 135.785,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 99.97,
+      "insideExcludedOriginalM2": 0.036,
+      "outsideNewGraphicM2": 0.036
+    },
+    "houses:1799": {
+      "record": {
+        "c": [
+          314.76,
+          -1312.19
+        ],
+        "a": 0.7854,
+        "w": 12.0,
+        "d": 11.39,
+        "h": 9.13,
+        "roof": 2.32,
+        "style": "city",
+        "block": "Q165",
+        "color": 3
+      },
+      "areaM2": 148.753,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1800": {
+      "record": {
+        "c": [
+          293.61,
+          -1283.26
+        ],
+        "a": 2.3562,
+        "w": 14.95,
+        "d": 15.55,
+        "h": 7.09,
+        "roof": 3.02,
+        "style": "city",
+        "block": "Q165",
+        "color": 2
+      },
+      "areaM2": 253.007,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 99.8,
+      "insideExcludedOriginalM2": 0.507,
+      "outsideNewGraphicM2": 0.507
+    },
+    "houses:1801": {
+      "record": {
+        "c": [
+          269.46,
+          -1252.41
+        ],
+        "a": 2.3562,
+        "w": 11.35,
+        "d": 7.66,
+        "h": 9.75,
+        "roof": 2.1,
+        "style": "city",
+        "block": "Q165",
+        "color": 2
+      },
+      "areaM2": 94.621,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 68.95,
+      "insideExcludedOriginalM2": 29.378,
+      "outsideNewGraphicM2": 29.378
+    },
+    "houses:1802": {
+      "record": {
+        "c": [
+          241.62,
+          -1228.86
+        ],
+        "a": 2.4275,
+        "w": 13.33,
+        "d": 9.44,
+        "h": 6.7,
+        "roof": 2.76,
+        "style": "city",
+        "block": "Q165",
+        "color": 1
+      },
+      "areaM2": 136.951,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 80.55,
+      "insideExcludedOriginalM2": 26.64,
+      "outsideNewGraphicM2": 26.64
+    },
+    "houses:1803": {
+      "record": {
+        "c": [
+          212.29,
+          -1205.09
+        ],
+        "a": 2.5597,
+        "w": 8.56,
+        "d": 13.13,
+        "h": 9.52,
+        "roof": 2.85,
+        "style": "city",
+        "block": "Q165",
+        "color": 1
+      },
+      "areaM2": 122.321,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 80.18,
+      "insideExcludedOriginalM2": 24.241,
+      "outsideNewGraphicM2": 24.241
+    },
+    "houses:1804": {
+      "record": {
+        "c": [
+          135.21,
+          -1165.46
+        ],
+        "a": -2.9997,
+        "w": 14.01,
+        "d": 13.88,
+        "h": 8.56,
+        "roof": 2.02,
+        "style": "city",
+        "block": "Q165",
+        "color": 1
+      },
+      "areaM2": 211.636,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1805": {
+      "record": {
+        "c": [
+          59.76,
+          -1195.11
+        ],
+        "a": -2.6659,
+        "w": 15.95,
+        "d": 7.08,
+        "h": 5.55,
+        "roof": 2.48,
+        "style": "city",
+        "block": "Q165",
+        "color": 2
+      },
+      "areaM2": 122.901,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 67.95,
+      "insideExcludedOriginalM2": 39.388,
+      "outsideNewGraphicM2": 39.388
+    },
+    "houses:1806": {
+      "record": {
+        "c": [
+          35.0,
+          -1216.65
+        ],
+        "a": -2.4733,
+        "w": 18.33,
+        "d": 11.22,
+        "h": 10.07,
+        "roof": 2.9,
+        "style": "city",
+        "block": "Q165",
+        "color": 1
+      },
+      "areaM2": 223.829,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1807": {
+      "record": {
+        "c": [
+          26.63,
+          -1249.07
+        ],
+        "a": -0.7854,
+        "w": 8.77,
+        "d": 9.54,
+        "h": 9.18,
+        "roof": 2.16,
+        "style": "city",
+        "block": "Q165",
+        "color": 0
+      },
+      "areaM2": 91.056,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1808": {
+      "record": {
+        "c": [
+          55.05,
+          -1273.35
+        ],
+        "a": -0.7854,
+        "w": 13.18,
+        "d": 15.46,
+        "h": 9.75,
+        "roof": 3.31,
+        "style": "city",
+        "block": "Q165",
+        "color": 2
+      },
+      "areaM2": 221.762,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 94.72,
+      "insideExcludedOriginalM2": 11.705,
+      "outsideNewGraphicM2": 11.705
+    },
+    "houses:1809": {
+      "record": {
+        "c": [
+          84.94,
+          -1308.34
+        ],
+        "a": -0.7854,
+        "w": 19.47,
+        "d": 8.03,
+        "h": 9.22,
+        "roof": 2.62,
+        "style": "city",
+        "block": "Q165",
+        "color": 3
+      },
+      "areaM2": 170.154,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 99.81,
+      "insideExcludedOriginalM2": 0.323,
+      "outsideNewGraphicM2": 0.323
+    },
+    "houses:1810": {
+      "record": {
+        "c": [
+          123.57,
+          -1348.12
+        ],
+        "a": -0.7854,
+        "w": 18.77,
+        "d": 11.19,
+        "h": 6.41,
+        "roof": 3.37,
+        "style": "city",
+        "block": "Q165",
+        "color": 2
+      },
+      "areaM2": 228.589,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 70.9,
+      "insideExcludedOriginalM2": 66.52,
+      "outsideNewGraphicM2": 66.52
+    },
+    "houses:1811": {
+      "record": {
+        "c": [
+          157.39,
+          -1371.97
+        ],
+        "a": -0.6358,
+        "w": 16.92,
+        "d": 12.67,
+        "h": 8.59,
+        "roof": 2.99,
+        "style": "city",
+        "block": "Q165",
+        "color": 0
+      },
+      "areaM2": 233.313,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    },
+    "houses:1812": {
+      "record": {
+        "c": [
+          197.66,
+          -1404.19
+        ],
+        "a": -0.6358,
+        "w": 20.69,
+        "d": 8.94,
+        "h": 5.74,
+        "roof": 3.17,
+        "style": "city",
+        "block": "Q165",
+        "color": 2
+      },
+      "areaM2": 201.307,
+      "insideOriginalPercent": 100.0,
+      "insideNewGraphicPercent": 100.0,
+      "insideExcludedOriginalM2": 0.0,
+      "outsideNewGraphicM2": 0.0
+    }
+  },
+  "local1920Controls": [
+    {
+      "name": "old-Kazan junction",
+      "raw1915": [
+        3924,
+        5358
+      ],
+      "raw1920": [
+        2948,
+        3647
+      ],
+      "unadjustedDistanceM": 33.872
+    },
+    {
+      "name": "FED transverse crossing",
+      "raw1915": [
+        4030,
+        5440
+      ],
+      "raw1920": [
+        2962,
+        3590
+      ],
+      "unadjustedDistanceM": 52.502
+    },
+    {
+      "name": "CH-Moscow mouth",
+      "raw1915": [
+        4125,
+        5154
+      ],
+      "raw1920": [
+        2840,
+        3620
+      ],
+      "unadjustedDistanceM": 21.665
+    },
+    {
+      "name": "western-neighbor crossing",
+      "raw1915": [
+        3760,
+        5250
+      ],
+      "raw1920": [
+        2933,
+        3719
+      ],
+      "unadjustedDistanceM": 32.863
+    },
+    {
+      "name": "CH plaza mouth",
+      "raw1915": [
+        4248,
+        4999
+      ],
+      "raw1920": [
+        2777,
+        3618
+      ],
+      "unadjustedDistanceM": 12.582
+    },
+    {
+      "name": "FED plaza mouth",
+      "raw1915": [
+        4286,
+        5170
+      ],
+      "raw1920": [
+        2819,
+        3558
+      ],
+      "unadjustedDistanceM": 33.406
+    }
+  ],
+  "local1920Fits": {
+    "similarity": {
+      "trainingRmsM": 15.84,
+      "looRmsM": 25.809,
+      "looResidualM": [
+        2.704,
+        28.937,
+        10.128,
+        35.398,
+        39.359,
+        15.726
+      ],
+      "candidateCorrectionVectorsLegacy": [
+        [
+          -23.293,
+          -24.792
+        ],
+        [
+          -19.917,
+          -30.504
+        ],
+        [
+          -12.379,
+          -18.354
+        ],
+        [
+          -27.775,
+          -17.791
+        ],
+        [
+          -7.101,
+          -13.491
+        ],
+        [
+          -5.763,
+          -21.678
+        ]
+      ],
+      "independentTopologicalHoldouts": [
+        {
+          "name": "north-west outside Q165 branch",
+          "raw1915": [
+            3865,
+            5110
+          ],
+          "raw1920": [
+            2870,
+            3704
+          ],
+          "unadjustedM": 39.934,
+          "predictedM": 22.795
+        },
+        {
+          "name": "south-east next block corner junction",
+          "raw1915": [
+            4174,
+            5550
+          ],
+          "raw1920": [
+            2968,
+            3536
+          ],
+          "unadjustedM": 25.631,
+          "predictedM": 18.043
+        }
+      ]
+    },
+    "affine": {
+      "trainingRmsM": 10.861,
+      "looRmsM": 25.597,
+      "looResidualM": [
+        11.312,
+        20.713,
+        10.172,
+        34.088,
+        36.944,
+        27.275
+      ],
+      "candidateCorrectionVectorsLegacy": [
+        [
+          -24.025,
+          -30.237
+        ],
+        [
+          -33.356,
+          -37.904
+        ],
+        [
+          -10.454,
+          -15.073
+        ],
+        [
+          -12.661,
+          -20.992
+        ],
+        [
+          -0.816,
+          -4.932
+        ],
+        [
+          -14.917,
+          -17.473
+        ]
+      ],
+      "independentTopologicalHoldouts": [
+        {
+          "name": "north-west outside Q165 branch",
+          "raw1915": [
+            3865,
+            5110
+          ],
+          "raw1920": [
+            2870,
+            3704
+          ],
+          "unadjustedM": 39.934,
+          "predictedM": 26.459
+        },
+        {
+          "name": "south-east next block corner junction",
+          "raw1915": [
+            4174,
+            5550
+          ],
+          "raw1920": [
+            2968,
+            3536
+          ],
+          "unadjustedM": 25.631,
+          "predictedM": 37.133
+        }
+      ]
+    }
+  },
+  "source1899Warning": "1899 graph shows labeled Часовенная and adjacent block, parallel row label Черкасская; source correspondence for later Федоровская name/plot identity unresolved. Earlier 4-point affine LOO53.76m; use for graphic chronology/alternative only, not placement.",
+  "notes": "1915 Q165 composite visibly bridges Федоровская and narrow open lane adjoining square. Source-native yellow outlines are approximate, not historical cadastral rights or independent exact frontage survey. Do not delete masses based on area mismatch; mark separately with percentages and check historical object identity. Preserve independent building geometry, no pose adjustments.",
+  "roadsOnSourceNativeGraphic": {
+    "1915-CH": {
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0,
+      "byPlot": {}
+    },
+    "1915-FED-direct": {
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0,
+      "byPlot": {}
+    },
+    "1915-FED-existing": {
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0,
+      "byPlot": {}
+    },
+    "1915-CH-existing": {
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0,
+      "byPlot": {}
+    },
+    "1920-CH": {
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0,
+      "byPlot": {}
+    },
+    "1920-FED": {
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0,
+      "byPlot": {}
+    }
+  },
+  "FedorovskayaDirectSource": {
+    "raw1915": [
+      [
+        4006.4363636363632,
+        5449.931818181818
+      ],
+      [
+        4031,
+        5438
+      ],
+      [
+        4085,
+        5380
+      ],
+      [
+        4140,
+        5326
+      ],
+      [
+        4195,
+        5270
+      ],
+      [
+        4248,
+        5218
+      ],
+      [
+        4286.297727272728,
+        5170.070454545455
+      ]
+    ],
+    "raw1920": [
+      [
+        2813,
+        3550
+      ],
+      [
+        2840,
+        3560
+      ],
+      [
+        2875,
+        3573
+      ],
+      [
+        2910,
+        3582
+      ],
+      [
+        2940,
+        3594
+      ],
+      [
+        2960,
+        3599
+      ]
+    ],
+    "legacy1915": [
+      [
+        265.43,
+        -1389.85
+      ],
+      [
+        256.964871161858,
+        -1372.4231214318777
+      ],
+      [
+        215.8162829810214,
+        -1334.1123669186852
+      ],
+      [
+        177.50552846782924,
+        -1295.0921539885817
+      ],
+      [
+        137.7758571208146,
+        -1256.0719410584784
+      ],
+      [
+        100.88401944144447,
+        -1218.470644962197
+      ],
+      [
+        66.88,
+        -1191.2999999999995
+      ]
+    ],
+    "legacy1920": [
+      [
+        74.03021690030332,
+        -1142.4316635178432
+      ],
+      [
+        111.94271514008236,
+        -1182.9476372559136
+      ],
+      [
+        161.0566906925146,
+        -1235.5316747669924
+      ],
+      [
+        213.61106009923714,
+        -1281.2759845138912
+      ],
+      [
+        254.9715261756872,
+        -1327.8136726152736
+      ],
+      [
+        285.1254656169873,
+        -1353.7090021935517
+      ]
+    ],
+    "note": "Direct manual centerline in printed Федоровская corridor; current endpoints used only where already agree with source, no route correction."
+  },
+  "holdoutCaution": "Two remote junction holdouts from source topology are approximate and may have correspondence or phase differences; poor fit reinforces rejection. CT94–96/CT112 archival-plan buildings are independently derived but lost/altered, not automatically identified in small source plan symbols; they are not fitting ties. A genuinely preserved building anchor is still needed for metric correction.",
+  "source1915InternalBoundaryC": [
+    [
+      4077,
+      5493
+    ],
+    [
+      4145,
+      5405
+    ],
+    [
+      4203,
+      5353
+    ],
+    [
+      4258,
+      5331
+    ]
+  ],
+  "fullSceneQA": {
+    "waterOverlapM2": 0.0,
+    "railSymbolOverlapM2": 0.0,
+    "otherGraphicPlotOverlaps": {},
+    "historicLandParcelsOverlap": {},
+    "currentDetailFootprintsInsideOriginal": {
+      "chasovennaya-frontage": {
+        "oldOverlapM2": 471.257,
+        "pilotInsideM2": 471.257,
+        "oldExcludedM2": 0.0
+      }
+    },
+    "mutualPlotOverlapM2": {
+      "A-between-CH-FED×B-square-side": 0.0,
+      "A-between-CH-FED×C-east-of-FED": 0.0,
+      "A-between-CH-FED×D-small-Kokuy-island": 0.0,
+      "B-square-side×C-east-of-FED": 0.0,
+      "B-square-side×D-small-Kokuy-island": 0.0,
+      "C-east-of-FED×D-small-Kokuy-island": 0.0
+    },
+    "note": "Plot pilot is graphic surface, not building geometry. A detailed building inside the plot is expected. No deletion or replacement of the old Q165 or conditional masses. Outside portions diagnostic only."
+  }
+}

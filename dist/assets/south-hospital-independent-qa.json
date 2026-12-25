@@ -1,0 +1,789 @@
+{
+  "version": "0.7.55",
+  "F": 1.043231746605853,
+  "method": "Actual GLB indexed triangle surfaces through node hierarchy, metric x,-z /F once; exact fixed anchors; triangulated current DSM not historical terrain. No OSM shape corrections or source fit.",
+  "CT151": {
+    "name": "Главный корпус земской больницы",
+    "phase": "главный кирпичный двухэтажный корпус 30.12.1910; обмерный план верхнего этажа GIKЭ p19, привязан фиксированным масштабом к уличной стене 55.91м; размеры цифр оригинала не прочитаны; исходные фазы бокового расширения первого этажа не отделены, omit. Research only.",
+    "anchorLegacy": [
+      306.718335,
+      -2191.787099
+    ],
+    "fullM2": 682.7113,
+    "groundM2": 669.168,
+    "planM2": 660.447,
+    "floorIoUPlan": 0.98696,
+    "floorSymDifferencePlanM2": 8.7244,
+    "currentProxyM2": 821.5676,
+    "floorIoUCurrent": 0.77072,
+    "floorOutsideCurrentM2": 20.3152,
+    "fullOutsideCurrentM2": 26.4212,
+    "actualLocalMetricBounds": [
+      [
+        -24.19927215576172,
+        0.0,
+        -23.476917266845703
+      ],
+      [
+        26.176267623901367,
+        11.800000190734863,
+        25.096904754638672
+      ]
+    ],
+    "exactTIN": {
+      "min": 24.9815,
+      "max": 25.76399,
+      "span": 0.78249,
+      "technicalLevel": 25.86399,
+      "support": 0.88249
+    },
+    "mainGraphicOverlapFullM2": {
+      "Q212": 682.7113
+    },
+    "mainGraphicOverlapFloorM2": {
+      "Q212": 669.168
+    },
+    "sourceGraphicOverlaps": {},
+    "historicParcelOverlap": {},
+    "conditionalMassOverlap": {
+      "houses:2381": 151.1342
+    },
+    "detailedCurrentSceneOverlap": {},
+    "primaryAxes": {
+      "S019 Черкасская": {
+        "distanceM": 230.153,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S017 1-я Кладбищенская": {
+        "distanceM": 305.836,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S018 2-я Кладбищенская": {
+        "distanceM": 388.185,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S016 Часовенная": {
+        "distanceM": 763.243,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "pilotAxes": {
+      "SO-R06 Южная графическая линия SO-R06 (имя не доказано)": {
+        "distanceM": 437.261,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R07 Южная графическая линия SO-R07 (имя не доказано)": {
+        "distanceM": 438.022,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R04 Южная графическая линия SO-R04 (имя не доказано)": {
+        "distanceM": 461.794,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "MC-P-S013 Московская (пилот по листу 1920)": {
+        "distanceM": 744.115,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "sourceAxes": {
+      "SO-R05": {
+        "distanceM": 224.765,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R06": {
+        "distanceM": 437.261,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R07": {
+        "distanceM": 438.022,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R04": {
+        "distanceM": 461.794,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "modernOSMReferenceAxes": {
+      "494241124 Плетневая улица": {
+        "distanceM": 15.375,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "493485084 улица Постышева": {
+        "distanceM": 23.234,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "493485081 2-я Газетная улица": {
+        "distanceM": 28.339,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "493485089 улица Постышева": {
+        "distanceM": 28.339,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "varginGraphicClearanceM": 271.851,
+    "varginGraphicRibbonM2": 0.0,
+    "sha256": "819396369efe1e3d3c52e8e293067afe05d80945e188136ff745b6519936f3ae",
+    "1915Hospital": {
+      "fullInsideM2": 682.7113,
+      "fullOutsideM2": 0.0,
+      "groundInsideM2": 669.168,
+      "groundOutsideM2": 0.0
+    },
+    "1920HospitalCandidate": {
+      "fullInsideM2": 546.5248,
+      "fullOutsideM2": 136.1865,
+      "groundInsideM2": 537.529,
+      "groundOutsideM2": 131.639
+    },
+    "independentMeasuredPlanRead": {
+      "source": "GIKЭ 2019 p19 late architectural passport upper floor",
+      "manualPagePixels": [
+        [
+          190.0,
+          301.0
+        ],
+        [
+          439.0,
+          301.0
+        ],
+        [
+          439.0,
+          292.0
+        ],
+        [
+          458.0,
+          269.0
+        ],
+        [
+          493.0,
+          269.0
+        ],
+        [
+          516.0,
+          292.0
+        ],
+        [
+          516.0,
+          301.0
+        ],
+        [
+          691.0,
+          299.0
+        ],
+        [
+          691.0,
+          240.0
+        ],
+        [
+          778.0,
+          240.0
+        ],
+        [
+          771.0,
+          409.0
+        ],
+        [
+          517.0,
+          410.0
+        ],
+        [
+          517.0,
+          420.0
+        ],
+        [
+          437.0,
+          421.0
+        ],
+        [
+          437.0,
+          409.0
+        ],
+        [
+          190.0,
+          409.0
+        ]
+      ],
+      "graphicMPerPx": 0.09623063683304646,
+      "nominalOutlineAreaM2": 661.396,
+      "minimumRectangleM": [
+        16.581,
+        57.234
+      ],
+      "sourceScaleBasis": "55.91m fixed modern frontage / 581px independently reread; no independent historic survey scale.",
+      "modelPlanMinRectangleM": [
+        16.65,
+        57.377
+      ],
+      "sourceManualAreaVsProvidedPlanPct": 0.144
+    }
+  },
+  "CT152": {
+    "name": "Инфекционный корпус земской больницы",
+    "phase": "1872 холерный деревянный барак; 1896–98 расширен, капитальный ремонт и четыре служебных пристройки 1910; обмер Л.Шлычкова 1988 p20; проекции обмера не все уверенно датированы 1915. Research only.",
+    "anchorLegacy": [
+      312.587789,
+      -2232.222991
+    ],
+    "fullM2": 423.8946,
+    "groundM2": 412.2014,
+    "planM2": 410.0465,
+    "floorIoUPlan": 0.99477,
+    "floorSymDifferencePlanM2": 2.155,
+    "currentProxyM2": 417.4732,
+    "floorIoUCurrent": 0.76975,
+    "floorOutsideCurrentM2": 51.3348,
+    "fullOutsideCurrentM2": 59.4875,
+    "actualLocalMetricBounds": [
+      [
+        -13.654632568359375,
+        0.0,
+        -17.693653106689453
+      ],
+      [
+        15.778663635253906,
+        4.800000190734863,
+        16.59158706665039
+      ]
+    ],
+    "exactTIN": {
+      "min": 24.44131,
+      "max": 25.2723,
+      "span": 0.831,
+      "technicalLevel": 25.3723,
+      "support": 0.931
+    },
+    "mainGraphicOverlapFullM2": {
+      "Q212": 423.8946
+    },
+    "mainGraphicOverlapFloorM2": {
+      "Q212": 412.2014
+    },
+    "sourceGraphicOverlaps": {},
+    "historicParcelOverlap": {},
+    "conditionalMassOverlap": {},
+    "detailedCurrentSceneOverlap": {},
+    "primaryAxes": {
+      "S019 Черкасская": {
+        "distanceM": 281.067,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S017 1-я Кладбищенская": {
+        "distanceM": 355.095,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S018 2-я Кладбищенская": {
+        "distanceM": 431.332,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "S013 Московская": {
+        "distanceM": 789.181,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "pilotAxes": {
+      "SO-R07 Южная графическая линия SO-R07 (имя не доказано)": {
+        "distanceM": 395.95,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R06 Южная графическая линия SO-R06 (имя не доказано)": {
+        "distanceM": 398.589,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R04 Южная графическая линия SO-R04 (имя не доказано)": {
+        "distanceM": 429.718,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "MC-P-S013 Московская (пилот по листу 1920)": {
+        "distanceM": 768.132,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "sourceAxes": {
+      "SO-R05": {
+        "distanceM": 192.731,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R07": {
+        "distanceM": 395.95,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R06": {
+        "distanceM": 398.589,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "SO-R04": {
+        "distanceM": 429.718,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "modernOSMReferenceAxes": {
+      "493485084 улица Постышева": {
+        "distanceM": 22.777,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "494241124 Плетневая улица": {
+        "distanceM": 41.304,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "493485081 2-я Газетная улица": {
+        "distanceM": 48.232,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      },
+      "493485089 улица Постышева": {
+        "distanceM": 48.232,
+        "crossM": 0.0,
+        "ribbonM2": 0.0
+      }
+    },
+    "waterM2": 0.0,
+    "railM2": 0.0,
+    "varginGraphicClearanceM": 229.767,
+    "varginGraphicRibbonM2": 0.0,
+    "sha256": "f0a0e849e6d6d34d04bc4c121edbc08aafa4af12f56d2e6eb6fe4f3117174b74",
+    "1915Hospital": {
+      "fullInsideM2": 423.8946,
+      "fullOutsideM2": 0.0,
+      "groundInsideM2": 412.2014,
+      "groundOutsideM2": 0.0
+    },
+    "1920HospitalCandidate": {
+      "fullInsideM2": 346.5564,
+      "fullOutsideM2": 77.3382,
+      "groundInsideM2": 339.0692,
+      "groundOutsideM2": 73.1323
+    },
+    "independentMeasuredPlanRead": {
+      "source": "GIKЭ 2019 p20, L. Shlychkov measured plan 1988",
+      "manualPagePixels": [
+        [
+          549.0,
+          354.0
+        ],
+        [
+          789.0,
+          354.0
+        ],
+        [
+          790.0,
+          453.0
+        ],
+        [
+          861.0,
+          453.0
+        ],
+        [
+          861.0,
+          1252.0
+        ],
+        [
+          815.0,
+          1252.0
+        ],
+        [
+          815.0,
+          1361.0
+        ],
+        [
+          452.0,
+          1361.0
+        ],
+        [
+          452.0,
+          1176.0
+        ],
+        [
+          551.0,
+          1176.0
+        ],
+        [
+          551.0,
+          992.0
+        ],
+        [
+          452.0,
+          992.0
+        ],
+        [
+          452.0,
+          721.0
+        ],
+        [
+          549.0,
+          721.0
+        ]
+      ],
+      "graphicMPerPx": 0.03496503496503497,
+      "nominalOutlineAreaM2": 422.949,
+      "minimumRectangleM": [
+        14.301,
+        35.21
+      ],
+      "sourceScaleBasis": "Visible 10m scale bar from y717 to1003 (286 px); thick walls only.",
+      "modelPlanMinRectangleM": [
+        14.051,
+        35.0
+      ],
+      "sourceManualAreaVsProvidedPlanPct": 3.147,
+      "orientationDiagnostic": {
+        "rasterNorthArrowApprox": [
+          -103,
+          61
+        ],
+        "manualSourceLongAxisUTMAzimuthModulo180": 149.365,
+        "modelLongAxisUTMAzimuthModulo180": 144.616,
+        "differenceDeg": 4.749,
+        "note": "North arrow hand read; screen scan skew and magnetic/grid north ambiguity; independently confirms broad orientation, not exact registration."
+      }
+    }
+  },
+  "mutual": {
+    "fullOverlapM2": 0.0,
+    "groundOverlapM2": 0.0,
+    "planOverlapM2": 0.0,
+    "fullGapM": 7.459,
+    "floorGapM": 7.704
+  },
+  "CT153ModernCandidate": {
+    "way": 490105444,
+    "areaM2": 743.5346,
+    "legacy": [
+      [
+        446.7786824682664,
+        -2204.5312649993693
+      ],
+      [
+        417.72908591099434,
+        -2227.5302444422823
+      ],
+      [
+        427.91975852548694,
+        -2240.3490351053783
+      ],
+      [
+        462.00812873454726,
+        -2213.3757142419913
+      ],
+      [
+        454.6165623668117,
+        -2204.0744279878486
+      ],
+      [
+        449.5794402425258,
+        -2208.060666039835
+      ],
+      [
+        446.7786824682664,
+        -2204.5312649993693
+      ]
+    ],
+    "actualCT151OverlapM2": 0.0,
+    "actualCT152OverlapM2": 0.0,
+    "CT151GapM": 103.793,
+    "CT152GapM": 95.003,
+    "note": "Current OSM geometry discrepancy vs 2019 protection plan and height; hold; no scene.",
+    "printedShelter1915OverlapM2": 0.0,
+    "printedCandidate1920OverlapM2": 69.8045
+  },
+  "graphicDirect1915": {
+    "hospitalRawFull": [
+      [
+        2730,
+        5500
+      ],
+      [
+        2841,
+        5430
+      ],
+      [
+        2937,
+        5547
+      ],
+      [
+        2820,
+        5630
+      ]
+    ],
+    "hospitalAreaM2": 11609.6243,
+    "nightShelterRawFull": [
+      [
+        2676,
+        5722
+      ],
+      [
+        2780,
+        5643
+      ],
+      [
+        2827,
+        5712
+      ],
+      [
+        2721,
+        5792
+      ]
+    ],
+    "nightShelterAreaM2": 6000.7846,
+    "note": "Printed labelled Zemskaya bolnitsa and separately labelled Nochlezhnyi dom + infant shelter. Uniform filled graphic polygons, not building measured footprints."
+  },
+  "graphicDirect1920": {
+    "hospitalCandidateRawFull": [
+      [
+        3179.75,
+        3941.0
+      ],
+      [
+        3219.25,
+        3953.75
+      ],
+      [
+        3218.0,
+        4025.0
+      ],
+      [
+        3159.0,
+        3995.5
+      ]
+    ],
+    "areaM2": 13375.0695,
+    "nightShelterCandidateRawFull": [
+      [
+        3247.25,
+        3938.75
+      ],
+      [
+        3276.25,
+        3952.5
+      ],
+      [
+        3260.0,
+        3991.75
+      ],
+      [
+        3233.5,
+        3978.0
+      ]
+    ],
+    "nightShelterAreaM2": 5204.785,
+    "note": "Topologically analogous yellow cells near ravine. No legible individual pavilion identity or plan match. Source coarse and global registration uncertainty."
+  },
+  "direct1920Roads": {
+    "H20-west": {
+      "rawFull": [
+        [
+          3172.25,
+          3931.75
+        ],
+        [
+          3162.0,
+          3953.0
+        ],
+        [
+          3152.5,
+          3974.25
+        ],
+        [
+          3143.5,
+          3993.0
+        ]
+      ],
+      "legacy": [
+        [
+          364.57536,
+          -2106.76978
+        ],
+        [
+          328.64037,
+          -2134.21617
+        ],
+        [
+          293.99742,
+          -2162.31304
+        ],
+        [
+          262.36608,
+          -2186.56871
+        ]
+      ],
+      "objects": {
+        "CT151": {
+          "full": {
+            "distanceM": 24.753,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "ground": {
+            "distanceM": 25.201,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "CT152": {
+          "full": {
+            "distanceM": 51.007,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "ground": {
+            "distanceM": 51.121,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      }
+    },
+    "H20-south": {
+      "rawFull": [
+        [
+          3143.5,
+          3993.0
+        ],
+        [
+          3156.0,
+          4001.75
+        ],
+        [
+          3181.0,
+          4016.0
+        ],
+        [
+          3218.5,
+          4032.5
+        ]
+      ],
+      "legacy": [
+        [
+          262.36608,
+          -2186.56871
+        ],
+        [
+          276.37424,
+          -2212.37166
+        ],
+        [
+          307.18588,
+          -2258.42027
+        ],
+        [
+          357.59631,
+          -2319.15728
+        ]
+      ],
+      "objects": {
+        "CT151": {
+          "full": {
+            "distanceM": 11.202,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "ground": {
+            "distanceM": 11.302,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "CT152": {
+          "full": {
+            "distanceM": 13.33,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "ground": {
+            "distanceM": 13.448,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      }
+    }
+  },
+  "graphic1914": {
+    "source": "https://etomesto.com/karta1017/",
+    "rawCrop": [
+      1450,
+      200,
+      2400,
+      1050
+    ],
+    "hospitalRawFull": [
+      [
+        1656,
+        520
+      ],
+      [
+        1711,
+        468
+      ],
+      [
+        1762,
+        522
+      ],
+      [
+        1708,
+        571
+      ]
+    ],
+    "shelterRawFull": [
+      [
+        1570,
+        468
+      ],
+      [
+        1609,
+        443
+      ],
+      [
+        1653,
+        497
+      ],
+      [
+        1615,
+        522
+      ]
+    ],
+    "observation": "Independent Kiryanov sheet directly labels Земская больница and Ночлежный домъ near source ravine and adjoining oriented street grid. Each rendered as a uniform orange graphic shape with no individual pavilion subdivisions. No precise global or local tie; no claim of model scale or location from 1914."
+  },
+  "graphic1899": {
+    "source": "https://etomesto.com/karta3605/",
+    "rawCrop": [
+      6177,
+      6410,
+      7377,
+      7610
+    ],
+    "observation": "Source direct around Варгин stream and road to Кохма shows separated rectangular parcels with several unlabelled building symbols near ravine. Main CT151 opened in 1910, cannot be identified on 1899 sheet. Infectious predecessor existed, but cannot assign a 1899 symbol to later 1910 rebuilt CT152 without a source-specific tie. Global extrapolated map transform only used to locate search crop, never to infer exact geometry."
+  }
+}

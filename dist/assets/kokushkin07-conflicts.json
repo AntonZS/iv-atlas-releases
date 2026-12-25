@@ -1,0 +1,12 @@
+{
+  "removed": [],
+  "waterOverlapM2": 0.0,
+  "waterClearanceM": 9.46033643608296,
+  "noEarlierModelIntersections": true,
+  "internalIntersectionsM2": 0,
+  "units": {
+    "CT-26": 900.5557538917245,
+    "CT-27": 1234.1818726941378,
+    "CT-28": 1531.3235975241591
+  }
+}

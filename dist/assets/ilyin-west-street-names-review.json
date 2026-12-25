@@ -1,0 +1,2439 @@
+{
+  "checked": "2026-12-24",
+  "scope": "Normalized historical names and approximate clearly visible axes. Labels are source map extents, not surveyed right-of-way or administrative polygons. No auto alignment and no edits to site. Modern candidate diagnostics given in existing transform only.",
+  "sourceMapNotes": {
+    "1899": "Direct scan, green perimeter encloses Ilyinskaya core, road and church visible but many named 1915 grid streets absent; use physical settlement progression not name proof. Source https://etomesto.com/map/base/37/ivanovo-1899.jpg",
+    "1915": "Direct raw 12962×9371, orange city and yellow suburb classes; source cartographic class not necessarily legal conflict resolution. All manual coordinates raw scan, not modern geometry.",
+    "1920": "Direct raw 4722×6283, I.N. Malyshev plan 1914-16, changes to 01.01.1920. Yellow city, grey suburbs; Glinishchevo grid apparent, names not legible here. Six-row ordering supported, endpoints very rough. No assumption of independent survey. Source https://etomesto.com/karta11782/",
+    "modern": "OSM public downloaded bbox 40.939,56.980,40.962,56.998; ODbL. Distances compare actual current vectors after existing atlas transfer; extrapolation not historic accuracy."
+  },
+  "records": [
+    {
+      "historic": "Воробьевская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "segment",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287746/"
+      ],
+      "sourcePixels1915": [
+        [
+          4430,
+          2102
+        ],
+        [
+          4383,
+          2197
+        ],
+        [
+          4342,
+          2276
+        ],
+        [
+          4309,
+          2354
+        ],
+        [
+          4270,
+          2420
+        ],
+        [
+          4238,
+          2505
+        ],
+        [
+          4235,
+          2541
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "Большая Воробьёвская улица"
+      ],
+      "modernOSMWays": {
+        "Большая Воробьёвская улица": [
+          "88134239",
+          "404851173",
+          "518635369",
+          "1213275273",
+          "1213287271",
+          "1213544004",
+          "1214319441",
+          "1214319442",
+          "1214509371",
+          "1219939379",
+          "1221948995"
+        ]
+      },
+      "note": "На плане 1915 Воробьевская; 1920 название Большая. Не присваивать всему нынешнему маршруту; справочник исторические Кобылинская/Ореховский переулок описывает без границы.",
+      "legacyApprox": [
+        [
+          -2109.79,
+          -1089.35
+        ],
+        [
+          -2042.39,
+          -1122.69
+        ],
+        [
+          -1986.34,
+          -1151.78
+        ],
+        [
+          -1931.0,
+          -1175.19
+        ],
+        [
+          -1884.18,
+          -1202.86
+        ],
+        [
+          -1823.88,
+          -1225.57
+        ],
+        [
+          -1798.34,
+          -1227.69
+        ]
+      ],
+      "utmApprox": [
+        [
+          618267.11,
+          6317802.79
+        ],
+        [
+          618345.18,
+          6317795.11
+        ],
+        [
+          618410.61,
+          6317787.4
+        ],
+        [
+          618473.24,
+          6317784.97
+        ],
+        [
+          618529.14,
+          6317775.24
+        ],
+        [
+          618596.37,
+          6317775.33
+        ],
+        [
+          618622.07,
+          6317782.68
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1789.12,
+          4038.27
+        ],
+        [
+          1828.11,
+          4038.0
+        ],
+        [
+          1860.85,
+          4038.4
+        ],
+        [
+          1891.93,
+          4036.33
+        ],
+        [
+          1920.07,
+          4038.24
+        ],
+        [
+          1953.29,
+          4034.67
+        ],
+        [
+          1965.61,
+          4029.66
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "Большая Воробьёвская улица": {
+          "medianM": 30.7,
+          "p90M": 54.7,
+          "maxM": 63.1,
+          "sampleCount": 100
+        }
+      }
+    },
+    {
+      "historic": "Воробьевская (продолжение в городском секторе)",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "geometry continuation",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287746/"
+      ],
+      "sourcePixels1915": [
+        [
+          4235,
+          2541
+        ],
+        [
+          4244,
+          2620
+        ],
+        [
+          4258,
+          2780
+        ],
+        [
+          4290,
+          3000
+        ],
+        [
+          4340,
+          3290
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "Большая Воробьёвская улица"
+      ],
+      "modernOSMWays": {
+        "Большая Воробьёвская улица": [
+          "88134239",
+          "404851173",
+          "518635369",
+          "1213275273",
+          "1213287271",
+          "1213544004",
+          "1214319441",
+          "1214319442",
+          "1214509371",
+          "1219939379",
+          "1221948995"
+        ]
+      },
+      "note": "Городская оранжевая часть той же исторической оси, виден разрыв на пересечении границы. Сокращенный raw фрагмент до y3290, не измеренная длина всей улицы.",
+      "legacyApprox": [
+        [
+          -1798.34,
+          -1227.69
+        ],
+        [
+          -1742.29,
+          -1221.31
+        ],
+        [
+          -1628.78,
+          -1211.38
+        ],
+        [
+          -1472.69,
+          -1188.67
+        ],
+        [
+          -1266.95,
+          -1153.2
+        ]
+      ],
+      "utmApprox": [
+        [
+          618622.07,
+          6317782.68
+        ],
+        [
+          618674.41,
+          6317809.58
+        ],
+        [
+          618781.52,
+          6317861.15
+        ],
+        [
+          618925.45,
+          6317940.88
+        ],
+        [
+          619113.14,
+          6318051.38
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1965.61,
+          4029.66
+        ],
+        [
+          1990.09,
+          4013.51
+        ],
+        [
+          2040.35,
+          3982.21
+        ],
+        [
+          2107.35,
+          3934.95
+        ],
+        [
+          2194.39,
+          3870.06
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "Большая Воробьёвская улица": {
+          "medianM": 8.5,
+          "p90M": 21.8,
+          "maxM": 24.4,
+          "sampleCount": 153
+        }
+      }
+    },
+    {
+      "historic": "Церковная",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "continuity",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          4088,
+          2248
+        ],
+        [
+          4106,
+          2282
+        ],
+        [
+          4145,
+          2368
+        ],
+        [
+          4180,
+          2440
+        ],
+        [
+          4216,
+          2511
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Лермонтова"
+      ],
+      "modernOSMWays": {
+        "улица Лермонтова": [
+          "1223752623"
+        ]
+      },
+      "note": "1915 подпись однозначна, переименование 1922; нынешнее продолжение за историческими концами не переносить.",
+      "legacyApprox": [
+        [
+          -2006.21,
+          -1331.98
+        ],
+        [
+          -1982.09,
+          -1319.21
+        ],
+        [
+          -1921.07,
+          -1291.54
+        ],
+        [
+          -1869.99,
+          -1266.71
+        ],
+        [
+          -1819.62,
+          -1241.17
+        ]
+      ],
+      "utmApprox": [
+        [
+          618457.7,
+          6317604.23
+        ],
+        [
+          618476.52,
+          6317625.59
+        ],
+        [
+          618525.86,
+          6317675.09
+        ],
+        [
+          618566.54,
+          6317718.17
+        ],
+        [
+          618606.28,
+          6317761.67
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1893.63,
+          4127.16
+        ],
+        [
+          1901.83,
+          4115.54
+        ],
+        [
+          1923.64,
+          4088.29
+        ],
+        [
+          1941.51,
+          4064.7
+        ],
+        [
+          1958.9,
+          4040.95
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Лермонтова": {
+          "medianM": 40.8,
+          "p90M": 53.3,
+          "maxM": 55.1,
+          "sampleCount": 60
+        }
+      }
+    },
+    {
+      "historic": "2-я Сретенская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "toponym yes / geometry hold",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287760/"
+      ],
+      "sourcePixels1915": [
+        [
+          4385,
+          2218
+        ],
+        [
+          4548,
+          2302
+        ],
+        [
+          4680,
+          2366
+        ],
+        [
+          4764,
+          2408
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Достоевского"
+      ],
+      "modernOSMWays": {
+        "улица Достоевского": [
+          "88134218",
+          "1223737806"
+        ]
+      },
+      "note": "Справочник подтверждает имя; перенесенная современная ось ближе к соседней 1-й Сретенской; не подгонять по nearest.",
+      "legacyApprox": [
+        [
+          -2027.49,
+          -1121.27
+        ],
+        [
+          -1967.9,
+          -1005.63
+        ],
+        [
+          -1922.49,
+          -911.98
+        ],
+        [
+          -1892.69,
+          -852.39
+        ]
+      ],
+      "utmApprox": [
+        [
+          618359.2,
+          6317801.99
+        ],
+        [
+          618374.7,
+          6317936.83
+        ],
+        [
+          618384.46,
+          6318044.96
+        ],
+        [
+          618391.56,
+          6318114.11
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1834.68,
+          4033.84
+        ],
+        [
+          1835.34,
+          3965.87
+        ],
+        [
+          1834.55,
+          3911.5
+        ],
+        [
+          1834.47,
+          3876.69
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Достоевского": {
+          "medianM": 61.0,
+          "p90M": 72.2,
+          "maxM": 75.9,
+          "sampleCount": 86
+        }
+      }
+    },
+    {
+      "historic": "1-я Сретенская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "toponym candidate / geometry hold",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          4350,
+          2297
+        ],
+        [
+          4494,
+          2362
+        ],
+        [
+          4605,
+          2420
+        ],
+        [
+          4721,
+          2481
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Короленко"
+      ],
+      "modernOSMWays": {
+        "улица Короленко": [
+          "112243099"
+        ]
+      },
+      "note": "Справочник называет Сретенскую без номера, 1915 карта показывает 1-я Сретенская; современная ось смещена на соседний квартал в текущей трансформации.",
+      "legacyApprox": [
+        [
+          -1971.44,
+          -1146.11
+        ],
+        [
+          -1925.33,
+          -1043.94
+        ],
+        [
+          -1884.18,
+          -965.19
+        ],
+        [
+          -1840.9,
+          -882.9
+        ]
+      ],
+      "utmApprox": [
+        [
+          618423.05,
+          6317798.44
+        ],
+        [
+          618430.37,
+          6317915.14
+        ],
+        [
+          618441.47,
+          6318007.17
+        ],
+        [
+          618453.35,
+          6318103.44
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1866.42,
+          4032.26
+        ],
+        [
+          1863.98,
+          3973.75
+        ],
+        [
+          1864.69,
+          3927.33
+        ],
+        [
+          1865.57,
+          3878.76
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Короленко": {
+          "medianM": 76.6,
+          "p90M": 95.5,
+          "maxM": 114.3,
+          "sampleCount": 85
+        }
+      }
+    },
+    {
+      "historic": "1-я Ильинская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "continuity candidate",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287760/"
+      ],
+      "sourcePixels1915": [
+        [
+          4290,
+          2401
+        ],
+        [
+          4410,
+          2459
+        ],
+        [
+          4521,
+          2517
+        ],
+        [
+          4671,
+          2595
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Грибоедова"
+      ],
+      "modernOSMWays": {
+        "улица Грибоедова": [
+          "88134244",
+          "1213287421"
+        ]
+      },
+      "note": "Справочник подтверждает бывшую 1-ю Ильинскую в Воробьеве; современная трасса проходит возле одноименной подписи. Не смешивать с другими одноименными улицами.",
+      "legacyApprox": [
+        [
+          -1897.66,
+          -1188.67
+        ],
+        [
+          -1856.51,
+          -1103.54
+        ],
+        [
+          -1815.36,
+          -1024.79
+        ],
+        [
+          -1760.03,
+          -918.37
+        ]
+      ],
+      "utmApprox": [
+        [
+          618510.76,
+          6317784.12
+        ],
+        [
+          618519.51,
+          6317882.37
+        ],
+        [
+          618530.61,
+          6317974.4
+        ],
+        [
+          618545.36,
+          6318098.66
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1910.52,
+          4034.79
+        ],
+        [
+          1909.74,
+          3985.39
+        ],
+        [
+          1910.45,
+          3938.97
+        ],
+        [
+          1911.29,
+          3876.31
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Грибоедова": {
+          "medianM": 55.0,
+          "p90M": 68.9,
+          "maxM": 72.0,
+          "sampleCount": 87
+        }
+      }
+    },
+    {
+      "historic": "2-я Ильинская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "segment",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287760/"
+      ],
+      "sourcePixels1915": [
+        [
+          4235,
+          2541
+        ],
+        [
+          4440,
+          2615
+        ],
+        [
+          4615,
+          2680
+        ],
+        [
+          4820,
+          2765
+        ],
+        [
+          4900,
+          2803
+        ],
+        [
+          5012,
+          2826
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "Ивановская улица"
+      ],
+      "modernOSMWays": {
+        "Ивановская улица": [
+          "69029710",
+          "496254078",
+          "1220700755",
+          "1220700756",
+          "1220700757",
+          "1220700758"
+        ]
+      },
+      "note": "1915 самостоятельное имя; в 1917 присоединена к Ивановской. Левый безымянный кусок у храма не включен, восточный шов с Ивановской приблизителен.",
+      "legacyApprox": [
+        [
+          -1798.34,
+          -1227.69
+        ],
+        [
+          -1745.84,
+          -1082.25
+        ],
+        [
+          -1699.72,
+          -958.1
+        ],
+        [
+          -1639.42,
+          -812.66
+        ],
+        [
+          -1612.46,
+          -755.9
+        ],
+        [
+          -1596.14,
+          -676.44
+        ]
+      ],
+      "utmApprox": [
+        [
+          618622.07,
+          6317782.68
+        ],
+        [
+          618619.66,
+          6317943.97
+        ],
+        [
+          618618.86,
+          6318082.13
+        ],
+        [
+          618624.06,
+          6318246.3
+        ],
+        [
+          618629.43,
+          6318311.63
+        ],
+        [
+          618616.04,
+          6318395.19
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1965.61,
+          4029.66
+        ],
+        [
+          1956.05,
+          3949.46
+        ],
+        [
+          1948.48,
+          3880.69
+        ],
+        [
+          1942.53,
+          3798.65
+        ],
+        [
+          1941.79,
+          3765.83
+        ],
+        [
+          1930.84,
+          3724.92
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "Ивановская улица": {
+          "medianM": 29.7,
+          "p90M": 37.4,
+          "maxM": 44.5,
+          "sampleCount": 168
+        }
+      }
+    },
+    {
+      "historic": "Петропавловская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "segment / ambiguous double",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287760/",
+        "https://www.ivanovonews.ru/news/1287980/"
+      ],
+      "sourcePixels1915": [
+        [
+          4801,
+          2317
+        ],
+        [
+          4770,
+          2390
+        ],
+        [
+          4721,
+          2481
+        ],
+        [
+          4671,
+          2595
+        ],
+        [
+          4615,
+          2680
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "Городская улица",
+        "Староглинищевская улица"
+      ],
+      "modernOSMWays": {
+        "Городская улица": [
+          "88134252",
+          "1219679027",
+          "1223737807"
+        ],
+        "Староглинищевская улица": [
+          "88106450",
+          "88134196",
+          "1223737808",
+          "1225434922",
+          "1225434923",
+          "1225434924",
+          "1225434925",
+          "1225434926",
+          "1225434927",
+          "1225434928"
+        ]
+      },
+      "note": "Городская с 1951 включает 2-ю Староглинищевскую (1927), бывшую Петропавловскую. Справочник также называет Староглинищевскую, бывшую 1-ю Староглинищевскую, Петропавловской; видимая подпись 1915 относится именно к диагонали в западной половине. Вторую ось не именовать Петропавловской без проверки.",
+      "legacyApprox": [
+        [
+          -1957.25,
+          -826.14
+        ],
+        [
+          -1905.46,
+          -848.13
+        ],
+        [
+          -1840.9,
+          -882.9
+        ],
+        [
+          -1760.03,
+          -918.37
+        ],
+        [
+          -1699.72,
+          -958.1
+        ]
+      ],
+      "utmApprox": [
+        [
+          618318.87,
+          6318115.91
+        ],
+        [
+          618377.52,
+          6318113.55
+        ],
+        [
+          618453.35,
+          6318103.44
+        ],
+        [
+          618545.36,
+          6318098.66
+        ],
+        [
+          618618.86,
+          6318082.13
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1798.45,
+          3879.61
+        ],
+        [
+          1827.56,
+          3877.71
+        ],
+        [
+          1865.57,
+          3878.76
+        ],
+        [
+          1911.29,
+          3876.31
+        ],
+        [
+          1948.48,
+          3880.69
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "Городская улица": {
+          "medianM": 75.5,
+          "p90M": 85.4,
+          "maxM": 97.6,
+          "sampleCount": 83
+        },
+        "Староглинищевская улица": {
+          "medianM": 167.8,
+          "p90M": 211.1,
+          "maxM": 224.5,
+          "sampleCount": 83
+        }
+      }
+    },
+    {
+      "historic": "Боголюбовская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "unqualified source name / ambiguity",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287978/",
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          4430,
+          2102
+        ],
+        [
+          4517,
+          2188
+        ],
+        [
+          4619,
+          2296
+        ],
+        [
+          4717,
+          2394
+        ],
+        [
+          4770,
+          2420
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Неверова",
+        "Отцовская улица",
+        "Луговая улица"
+      ],
+      "modernOSMWays": {
+        "улица Неверова": [
+          "88134214",
+          "1223737815"
+        ],
+        "Отцовская улица": [
+          "88134249"
+        ],
+        "Луговая улица": [
+          "88134222"
+        ]
+      },
+      "note": "На листе именно Боголюбовская без порядкового номера. Справочник связывает 1-ю Боголюбовскую с Отцовской, 2-ю с Неверова, 3-ю с Луговой; только направление Неверова визуально близко подписанной старой оси. Не присваивать номер и не переносить два соседних модерновых маршрута.",
+      "legacyApprox": [
+        [
+          -2109.79,
+          -1089.35
+        ],
+        [
+          -2048.77,
+          -1027.63
+        ],
+        [
+          -1972.15,
+          -955.26
+        ],
+        [
+          -1902.63,
+          -885.73
+        ],
+        [
+          -1884.18,
+          -848.13
+        ]
+      ],
+      "utmApprox": [
+        [
+          618267.11,
+          6317802.79
+        ],
+        [
+          618303.89,
+          6317885.53
+        ],
+        [
+          618351.96,
+          6317984.41
+        ],
+        [
+          618394.16,
+          6318077.9
+        ],
+        [
+          618398.29,
+          6318121.4
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1789.12,
+          4038.27
+        ],
+        [
+          1803.0,
+          3995.13
+        ],
+        [
+          1821.63,
+          3943.36
+        ],
+        [
+          1837.64,
+          3894.59
+        ],
+        [
+          1837.42,
+          3872.71
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Неверова": {
+          "medianM": 8.1,
+          "p90M": 19.3,
+          "maxM": 28.8,
+          "sampleCount": 95
+        },
+        "Отцовская улица": {
+          "medianM": 64.1,
+          "p90M": 104.3,
+          "maxM": 137.7,
+          "sampleCount": 95
+        },
+        "Луговая улица": {
+          "medianM": 86.2,
+          "p90M": 146.6,
+          "maxM": 177.4,
+          "sampleCount": 95
+        }
+      }
+    },
+    {
+      "historic": "Дмитриевская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "ordered group / source confirmed",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          5023,
+          2737
+        ],
+        [
+          5157,
+          2750
+        ],
+        [
+          5370,
+          2770
+        ],
+        [
+          5570,
+          2794
+        ],
+        [
+          5665,
+          2797
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "2-я линия"
+      ],
+      "modernOSMWays": {
+        "2-я линия": [
+          "88106468",
+          "112243125",
+          "1223737809"
+        ]
+      },
+      "note": "1915 подпись прямая; справочник перечисляет 6 улиц и 2-я–7-я линии в том же порядке; OSM подтверждает последовательность, не точную геометрию. Границы ручные по подписанному квартальному фрагменту.",
+      "legacyApprox": [
+        [
+          -1659.28,
+          -668.64
+        ],
+        [
+          -1650.06,
+          -573.57
+        ],
+        [
+          -1635.87,
+          -422.46
+        ],
+        [
+          -1618.84,
+          -280.57
+        ],
+        [
+          -1616.71,
+          -213.17
+        ]
+      ],
+      "utmApprox": [
+        [
+          618551.55,
+          6318379.52
+        ],
+        [
+          618525.48,
+          6318475.69
+        ],
+        [
+          618483.58,
+          6318628.39
+        ],
+        [
+          618447.86,
+          6318773.13
+        ],
+        [
+          618425.07,
+          6318839.69
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1899.77,
+          3736.11
+        ],
+        [
+          1881.89,
+          3689.58
+        ],
+        [
+          1853.26,
+          3615.73
+        ],
+        [
+          1828.09,
+          3545.52
+        ],
+        [
+          1813.37,
+          3513.56
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "2-я линия": {
+          "medianM": 13.6,
+          "p90M": 31.2,
+          "maxM": 69.6,
+          "sampleCount": 131
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1811,
+          3555
+        ],
+        [
+          1862,
+          3653
+        ],
+        [
+          1925,
+          3765
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Часовенная",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "ordered group / source confirmed",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          5041,
+          2644
+        ],
+        [
+          5159,
+          2657
+        ],
+        [
+          5375,
+          2678
+        ],
+        [
+          5568,
+          2703
+        ],
+        [
+          5685,
+          2705
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "3-я линия"
+      ],
+      "modernOSMWays": {
+        "3-я линия": [
+          "88106601"
+        ]
+      },
+      "note": "1915 подпись прямая; справочник перечисляет 6 улиц и 2-я–7-я линии в том же порядке; OSM подтверждает последовательность, не точную геометрию. Границы ручные по подписанному квартальному фрагменту.",
+      "legacyApprox": [
+        [
+          -1725.26,
+          -655.87
+        ],
+        [
+          -1716.04,
+          -572.15
+        ],
+        [
+          -1701.14,
+          -418.91
+        ],
+        [
+          -1683.4,
+          -281.99
+        ],
+        [
+          -1681.98,
+          -198.98
+        ]
+      ],
+      "utmApprox": [
+        [
+          618482.45,
+          6318367.64
+        ],
+        [
+          618460.57,
+          6318452.74
+        ],
+        [
+          618418.58,
+          6318607.77
+        ],
+        [
+          618385.38,
+          6318747.93
+        ],
+        [
+          618356.15,
+          6318829.46
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1866.24,
+          3745.65
+        ],
+        [
+          1851.0,
+          3704.42
+        ],
+        [
+          1822.2,
+          3629.41
+        ],
+        [
+          1798.51,
+          3561.35
+        ],
+        [
+          1779.83,
+          3522.28
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "3-я линия": {
+          "medianM": 11.6,
+          "p90M": 30.8,
+          "maxM": 72.6,
+          "sampleCount": 131
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1784,
+          3563
+        ],
+        [
+          1834,
+          3664
+        ],
+        [
+          1879,
+          3739
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Казанская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "ordered group / source confirmed",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          5058,
+          2551
+        ],
+        [
+          5180,
+          2570
+        ],
+        [
+          5390,
+          2597
+        ],
+        [
+          5600,
+          2611
+        ],
+        [
+          5705,
+          2614
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "4-я линия"
+      ],
+      "modernOSMWays": {
+        "4-я линия": [
+          "88106570"
+        ]
+      },
+      "note": "1915 подпись прямая; справочник перечисляет 6 улиц и 2-я–7-я линии в том же порядке; OSM подтверждает последовательность, не точную геометрию. Границы ручные по подписанному квартальному фрагменту.",
+      "legacyApprox": [
+        [
+          -1791.24,
+          -643.81
+        ],
+        [
+          -1777.76,
+          -557.26
+        ],
+        [
+          -1758.61,
+          -408.27
+        ],
+        [
+          -1748.67,
+          -259.28
+        ],
+        [
+          -1746.55,
+          -184.79
+        ]
+      ],
+      "utmApprox": [
+        [
+          618413.62,
+          6318355.07
+        ],
+        [
+          618394.84,
+          6318444.51
+        ],
+        [
+          618358.58,
+          6318596.96
+        ],
+        [
+          618313.31,
+          6318746.01
+        ],
+        [
+          618287.91,
+          6318819.49
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1832.86,
+          3755.52
+        ],
+        [
+          1818.94,
+          3711.97
+        ],
+        [
+          1793.1,
+          3637.94
+        ],
+        [
+          1762.99,
+          3566.09
+        ],
+        [
+          1746.62,
+          3530.82
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "4-я линия": {
+          "medianM": 13.1,
+          "p90M": 30.5,
+          "maxM": 75.9,
+          "sampleCount": 133
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1753,
+          3577
+        ],
+        [
+          1803,
+          3677
+        ],
+        [
+          1847,
+          3752
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Успенская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "ordered group / source confirmed",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          5194,
+          2464
+        ],
+        [
+          5307,
+          2478
+        ],
+        [
+          5490,
+          2500
+        ],
+        [
+          5620,
+          2517
+        ],
+        [
+          5727,
+          2522
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "5-я линия"
+      ],
+      "modernOSMWays": {
+        "5-я линия": [
+          "88106495",
+          "1223740466",
+          "1223740467",
+          "1223740468",
+          "1223740469"
+        ]
+      },
+      "note": "1915 подпись прямая; справочник перечисляет 6 улиц и 2-я–7-я линии в том же порядке; OSM подтверждает последовательность, не точную геометрию. Границы ручные по подписанному квартальному фрагменту.",
+      "legacyApprox": [
+        [
+          -1852.96,
+          -547.32
+        ],
+        [
+          -1843.03,
+          -467.15
+        ],
+        [
+          -1827.42,
+          -337.32
+        ],
+        [
+          -1815.36,
+          -245.09
+        ],
+        [
+          -1811.82,
+          -169.18
+        ]
+      ],
+      "utmApprox": [
+        [
+          618317.79,
+          6318426.46
+        ],
+        [
+          618297.91,
+          6318508.35
+        ],
+        [
+          618265.25,
+          6318640.81
+        ],
+        [
+          618243.0,
+          6318735.26
+        ],
+        [
+          618218.46,
+          6318810.64
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1781.8,
+          3725.0
+        ],
+        [
+          1767.72,
+          3685.26
+        ],
+        [
+          1744.7,
+          3621.0
+        ],
+        [
+          1728.8,
+          3575.13
+        ],
+        [
+          1712.75,
+          3538.87
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "5-я линия": {
+          "medianM": 14.4,
+          "p90M": 45.1,
+          "maxM": 83.1,
+          "sampleCount": 109
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1727,
+          3585
+        ],
+        [
+          1772,
+          3685
+        ],
+        [
+          1810,
+          3758
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Всесвятская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "ordered group / source confirmed",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          5097,
+          2388
+        ],
+        [
+          5200,
+          2382
+        ],
+        [
+          5380,
+          2405
+        ],
+        [
+          5580,
+          2425
+        ],
+        [
+          5748,
+          2430
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "6-я линия"
+      ],
+      "modernOSMWays": {
+        "6-я линия": [
+          "88106561",
+          "1359269249"
+        ]
+      },
+      "note": "1915 подпись прямая; справочник перечисляет 6 улиц и 2-я–7-я линии в том же порядке; OSM подтверждает последовательность, не точную геометрию. Границы ручные по подписанному квартальному фрагменту.",
+      "legacyApprox": [
+        [
+          -1906.88,
+          -616.14
+        ],
+        [
+          -1911.14,
+          -543.07
+        ],
+        [
+          -1894.82,
+          -415.36
+        ],
+        [
+          -1880.63,
+          -273.47
+        ],
+        [
+          -1877.09,
+          -154.28
+        ]
+      ],
+      "utmApprox": [
+        [
+          618290.56,
+          6318339.41
+        ],
+        [
+          618259.45,
+          6318409.15
+        ],
+        [
+          618228.27,
+          6318539.79
+        ],
+        [
+          618189.78,
+          6318683.49
+        ],
+        [
+          618149.27,
+          6318801.1
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1772.85,
+          3769.78
+        ],
+        [
+          1753.86,
+          3736.68
+        ],
+        [
+          1731.66,
+          3673.25
+        ],
+        [
+          1705.18,
+          3603.71
+        ],
+        [
+          1679.05,
+          3547.25
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "6-я линия": {
+          "medianM": 17.7,
+          "p90M": 41.8,
+          "maxM": 89.2,
+          "sampleCount": 133
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1697,
+          3595
+        ],
+        [
+          1744,
+          3698
+        ],
+        [
+          1784,
+          3770
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Троицкая",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "ordered group / source confirmed",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287761/"
+      ],
+      "sourcePixels1915": [
+        [
+          5111,
+          2294
+        ],
+        [
+          5200,
+          2288
+        ],
+        [
+          5399,
+          2309
+        ],
+        [
+          5590,
+          2329
+        ],
+        [
+          5767,
+          2342
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "7-я линия"
+      ],
+      "modernOSMWays": {
+        "7-я линия": [
+          "79469165",
+          "1359269250"
+        ]
+      },
+      "note": "1915 подпись прямая; справочник перечисляет 6 улиц и 2-я–7-я линии в том же порядке; OSM подтверждает последовательность, не точную геометрию. Границы ручные по подписанному квартальному фрагменту.",
+      "legacyApprox": [
+        [
+          -1973.57,
+          -606.21
+        ],
+        [
+          -1977.83,
+          -543.07
+        ],
+        [
+          -1962.93,
+          -401.88
+        ],
+        [
+          -1948.74,
+          -266.38
+        ],
+        [
+          -1939.52,
+          -140.8
+        ]
+      ],
+      "utmApprox": [
+        [
+          618221.82,
+          6318324.51
+        ],
+        [
+          618194.38,
+          6318384.55
+        ],
+        [
+          618156.84,
+          6318527.82
+        ],
+        [
+          618120.7,
+          6318665.29
+        ],
+        [
+          618083.38,
+          6318791.23
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1739.65,
+          3780.81
+        ],
+        [
+          1722.97,
+          3752.35
+        ],
+        [
+          1696.98,
+          3682.96
+        ],
+        [
+          1671.98,
+          3616.4
+        ],
+        [
+          1646.99,
+          3555.63
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "7-я линия": {
+          "medianM": 17.2,
+          "p90M": 46.7,
+          "maxM": 94.5,
+          "sampleCount": 134
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1662,
+          3604
+        ],
+        [
+          1713,
+          3699
+        ],
+        [
+          1748,
+          3769
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Ивановская",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "segment",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287760/"
+      ],
+      "sourcePixels1915": [
+        [
+          5012,
+          2826
+        ],
+        [
+          5150,
+          2837
+        ],
+        [
+          5340,
+          2855
+        ],
+        [
+          5540,
+          2870
+        ],
+        [
+          5635,
+          2870
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "Ивановская улица"
+      ],
+      "modernOSMWays": {
+        "Ивановская улица": [
+          "69029710",
+          "496254078",
+          "1220700755",
+          "1220700756",
+          "1220700757",
+          "1220700758"
+        ]
+      },
+      "note": "Односторонняя крайняя улица 1915. Объединена с 2-й Ильинской в 1917. Не присваивать название всей нынешней длине для 1915.",
+      "legacyApprox": [
+        [
+          -1596.14,
+          -676.44
+        ],
+        [
+          -1588.34,
+          -578.54
+        ],
+        [
+          -1575.57,
+          -443.74
+        ],
+        [
+          -1564.92,
+          -301.85
+        ],
+        [
+          -1564.92,
+          -234.45
+        ]
+      ],
+      "utmApprox": [
+        [
+          618616.04,
+          6318395.19
+        ],
+        [
+          618587.54,
+          6318493.61
+        ],
+        [
+          618550.28,
+          6318629.86
+        ],
+        [
+          618508.33,
+          6318772.25
+        ],
+        [
+          618483.46,
+          6318838.02
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1930.84,
+          3724.92
+        ],
+        [
+          1911.64,
+          3677.4
+        ],
+        [
+          1886.15,
+          3611.49
+        ],
+        [
+          1858.02,
+          3542.78
+        ],
+        [
+          1842.32,
+          3511.33
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "Ивановская улица": {
+          "medianM": 12.8,
+          "p90M": 16.9,
+          "maxM": 17.6,
+          "sampleCount": 128
+        }
+      },
+      "candidateDirect1920Pixels": [
+        [
+          1837,
+          3547
+        ],
+        [
+          1890,
+          3650
+        ],
+        [
+          1935,
+          3761
+        ]
+      ],
+      "source1920Status": "Independent raw 1920 read of corridor ordering only, individual names NOT legible, approximate endpoints ±8–12 pixels; not control points."
+    },
+    {
+      "historic": "Старое Глинищево (коридор)",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "locality only / HOLD",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287980/"
+      ],
+      "sourcePixels1915": [
+        [
+          5012,
+          2826
+        ],
+        [
+          5023,
+          2737
+        ],
+        [
+          5041,
+          2644
+        ],
+        [
+          5058,
+          2551
+        ],
+        [
+          5080,
+          2410
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "Староглинищевская улица"
+      ],
+      "modernOSMWays": {
+        "Староглинищевская улица": [
+          "88106450",
+          "88134196",
+          "1223737808",
+          "1225434922",
+          "1225434923",
+          "1225434924",
+          "1225434925",
+          "1225434926",
+          "1225434927",
+          "1225434928"
+        ]
+      },
+      "note": "Подпись Старое Глинищево может обозначать местность; коридор показан, имя улицы не доказано. Не использовать line label; можно назвать locality.",
+      "legacyApprox": [
+        [
+          -1596.14,
+          -676.44
+        ],
+        [
+          -1659.28,
+          -668.64
+        ],
+        [
+          -1725.26,
+          -655.87
+        ],
+        [
+          -1791.24,
+          -643.81
+        ],
+        [
+          -1891.28,
+          -628.2
+        ]
+      ],
+      "utmApprox": [
+        [
+          618616.04,
+          6318395.19
+        ],
+        [
+          618551.55,
+          6318379.52
+        ],
+        [
+          618482.45,
+          6318367.64
+        ],
+        [
+          618413.62,
+          6318355.07
+        ],
+        [
+          618310.24,
+          6318333.4
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1930.84,
+          3724.92
+        ],
+        [
+          1899.77,
+          3736.11
+        ],
+        [
+          1866.24,
+          3745.65
+        ],
+        [
+          1832.86,
+          3755.52
+        ],
+        [
+          1782.89,
+          3771.74
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "Староглинищевская улица": {
+          "medianM": 88.2,
+          "p90M": 92.4,
+          "maxM": 93.4,
+          "sampleCount": 85
+        }
+      }
+    },
+    {
+      "historic": "Ильинская (улица вдоль храма, подпись по ГИКЭ)",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "historical authority + route only",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=29"
+      ],
+      "sourcePixels1915": [
+        [
+          3734,
+          2368
+        ],
+        [
+          3950,
+          2288
+        ],
+        [
+          4072,
+          2248
+        ],
+        [
+          4220,
+          2190
+        ],
+        [
+          4430,
+          2102
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Кольцова"
+      ],
+      "modernOSMWays": {
+        "улица Кольцова": [
+          "112243132"
+        ]
+      },
+      "note": "ГИКЭ с.28–29: Ильинская с 1885; Кольцова 1922. Само имя в данном участке листа 1915 неразборчиво/не подписано; выделен только исторический участок у усадьбы и церкви, не все современные продолжения.",
+      "legacyApprox": [
+        [
+          -1921.07,
+          -1583.13
+        ],
+        [
+          -1977.83,
+          -1429.89
+        ],
+        [
+          -2006.21,
+          -1343.34
+        ],
+        [
+          -2047.36,
+          -1238.34
+        ],
+        [
+          -2109.79,
+          -1089.35
+        ]
+      ],
+      "utmApprox": [
+        [
+          618633.42,
+          6317390.55
+        ],
+        [
+          618521.5,
+          6317519.16
+        ],
+        [
+          618461.88,
+          6317593.15
+        ],
+        [
+          618383.0,
+          6317680.43
+        ],
+        [
+          618267.11,
+          6317802.79
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1991.57,
+          4224.36
+        ],
+        [
+          1929.58,
+          4166.18
+        ],
+        [
+          1896.27,
+          4132.46
+        ],
+        [
+          1852.75,
+          4093.13
+        ],
+        [
+          1789.12,
+          4038.27
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Кольцова": {
+          "medianM": 11.7,
+          "p90M": 38.3,
+          "maxM": 92.6,
+          "sampleCount": 151
+        }
+      }
+    },
+    {
+      "historic": "Дорога к Воробьево",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "description only",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=29"
+      ],
+      "sourcePixels1915": [
+        [
+          3750,
+          1530
+        ],
+        [
+          3880,
+          1648
+        ],
+        [
+          4048,
+          1805
+        ],
+        [
+          4235,
+          1980
+        ],
+        [
+          4430,
+          2102
+        ]
+      ],
+      "sourcePixelStatus": "rough hand-traced schematic axis, only visibly mapped segment; vertex tolerance ±15-25 original px, endpoints not legal boundaries",
+      "modernCandidates": [
+        "улица Володиной"
+      ],
+      "modernOSMWays": {
+        "улица Володиной": [
+          "112243109",
+          "1214319740"
+        ]
+      },
+      "note": "ГИКЭ с.29: Дальняя (1927), Володиной (1974); дореволюционное официальное название не подтверждено. В 1915 здесь видимая дорога.",
+      "legacyApprox": [
+        [
+          -2515.6,
+          -1571.78
+        ],
+        [
+          -2431.88,
+          -1479.55
+        ],
+        [
+          -2320.5,
+          -1360.36
+        ],
+        [
+          -2196.34,
+          -1227.69
+        ],
+        [
+          -2109.79,
+          -1089.35
+        ]
+      ],
+      "utmApprox": [
+        [
+          618049.07,
+          6317182.32
+        ],
+        [
+          618096.74,
+          6317303.2
+        ],
+        [
+          618161.47,
+          6317460.6
+        ],
+        [
+          618233.68,
+          6317635.86
+        ],
+        [
+          618267.11,
+          6317802.79
+        ]
+      ],
+      "projected1920PixelsNotIndependent": [
+        [
+          1713.55,
+          4358.73
+        ],
+        [
+          1730.84,
+          4296.03
+        ],
+        [
+          1754.67,
+          4214.24
+        ],
+        [
+          1781.26,
+          4123.16
+        ],
+        [
+          1789.12,
+          4038.27
+        ]
+      ],
+      "modernDistanceDiagnosticNotGCP": {
+        "улица Володиной": {
+          "medianM": 31.8,
+          "p90M": 39.6,
+          "maxM": 64.2,
+          "sampleCount": 181
+        }
+      }
+    },
+    {
+      "historic": "Безымянная и переулок (1905, положение не установлено на 1915)",
+      "region": "Ильинская слобода / Воробьево / Глинищево",
+      "nameStatus": "no geometry",
+      "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": [
+        "https://www.ivanovonews.ru/news/1287760/"
+      ],
+      "sourcePixels1915": [],
+      "sourcePixelStatus": "not determined",
+      "modernCandidates": [
+        "Дальний тупик"
+      ],
+      "modernOSMWays": {
+        "Дальний тупик": [
+          "112243002"
+        ]
+      },
+      "note": "ГАИО Ф.2 Оп.1 Д.4172 Л.4а по вновь проектированным улице Безымянной и переулку; ГИКЭ Дальний тупик6, с.16. Точная ось на 1915 не установлена, современное ответвление проходит через кварталы."
+    }
+  ],
+  "notHistoricalNames": [
+    {
+      "name": "Новоглинищевская / 2-я Новоглинищевская",
+      "source": "https://www.ivanovonews.ru/news/1287978/",
+      "fact": "1938, Воробьево, nearby Glinishchevo; 2007 first equivalence. No locality called Novo-Glinishchevo confirmed in 1899/1915/1920. OSM current lines cross 1915 forest/blocks; not historic."
+    },
+    {
+      "name": "8-я–25-я линии",
+      "source": "https://www.ivanovonews.ru/news/1287761/",
+      "fact": "Later planned construction; 1927 or 1937/1940 names. Do not place these names in 1915."
+    },
+    {
+      "name": "Большая Воробьевская, 2-я Воробьевская, Дальняя, Кольцова, Володиной",
+      "source": "https://www.ivanovonews.ru/news/1287746/ and GIKЭ Володиной4 p29",
+      "fact": "Names 1920,1938,1927,1922,1974 respectively; historic route only where map and identity support."
+    }
+  ],
+  "settlementBoundaryWarning": "Ilyinskaya historical core entered Voznesensky Posad 1853, then city 1871. 1899 green outline includes core; 1915 yellow cartographic classification conflicts with administrative chronology; Glinishchevo annexed 1917 and rural Vorobyevo separate 1930. New official heritage area title Ilyinskaya Sloboda (Vorobyevo-Glinishchevsky district) 1830–1930s designated 2026, not historic administrative boundary.",
+  "indexLead": {
+    "source": "https://lit.ionb.ru/upload/iblock/e3a/6e4156nrj3s1ia2iuvml5dbkblfqadl5.pdf#page=15",
+    "title": "План центра мануфактурной промышленности города Иваново-Вознесенска; 1915 карта + указатель 1917",
+    "note": "Официальная презентация редкого фонда ИОНБ показывает обложку издания, инв. №3814 к. Списки районов, улиц и учреждений; сам указатель пока не прочитан. Secondary catalog candidate GIM GO-11235, ГИМ 107691/2, госномер6332200 unverified official card."
+  }
+}

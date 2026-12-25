@@ -1,0 +1,215 @@
+{
+  "scope": "diagnostic only; seven approximate correspondences from surviving landmarks, no independent survey points",
+  "historic_plan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "historic_sheet_coordinates": "Pilot raster 2270×1386, source 12962×9371 reduced to 2200 px wide, crop [445,515,1580,1208], resize 2×. Manual approximate marks.",
+  "modern_data": "© OpenStreetMap contributors, ODbL. Area-centroids in EPSG:32637, not survey. Retrieved 2026-12-24.",
+  "baseline_RMSE_m": 42.46831005352018,
+  "baseline_max_m": 78.64384986788117,
+  "same_source_transfer_RMSE_m": 13.259592854965076,
+  "results": [
+    {
+      "name": "Городская управа",
+      "historic_raw": [
+        623.5,
+        661.5
+      ],
+      "modern_lat": 56.9951398269,
+      "modern_lon": 40.9797612238,
+      "modern_source": "https://www.openstreetmap.org/relation/9506561",
+      "historic_source": "https://culture37.ru/object/zdanie-byvshej-gorodskoj-upravy/",
+      "note": "Центр контура П-образного здания; современный контур изменён, имеет двор.",
+      "modern_in_legacy_raw": [
+        625.3722648422223,
+        671.059721528336
+      ],
+      "offset_east_north_m": [
+        18.053682088386267,
+        11.188555368222296
+      ],
+      "distance_m": 21.239567043051867
+    },
+    {
+      "name": "Музей промышленности и искусства",
+      "historic_raw": [
+        1128,
+        680
+      ],
+      "modern_lat": 57.0043037041,
+      "modern_lon": 40.9740442454,
+      "modern_source": "https://www.openstreetmap.org/way/88707923",
+      "historic_source": "https://znanierussia.ru/articles/Музей_промышленности_и_искусства",
+      "note": "Середина плашки музей, условная локализация, не геодезический угол дома.",
+      "modern_in_legacy_raw": [
+        1119.6774357874592,
+        673.1919964629202
+      ],
+      "offset_east_north_m": [
+        -7.468684303807095,
+        -22.22254040557891
+      ],
+      "distance_m": 23.44403009952687
+    },
+    {
+      "name": "Реальное училище",
+      "historic_raw": [
+        1337,
+        663
+      ],
+      "modern_lat": 57.0080941668,
+      "modern_lon": 40.9713477765,
+      "modern_source": "https://www.openstreetmap.org/way/110307367",
+      "historic_source": "https://commons.wikimedia.org/wiki/Объекты_культурного_наследия_Иванова",
+      "note": "Центр подписанного участка; современный комплекс училища и школы колористов.",
+      "modern_in_legacy_raw": [
+        1327.1507960957076,
+        665.3602115449952
+      ],
+      "offset_east_north_m": [
+        12.406901543261483,
+        -18.26790075469762
+      ],
+      "distance_m": 22.08273995426442
+    },
+    {
+      "name": "Введенская церковь",
+      "historic_raw": [
+        1304,
+        1175
+      ],
+      "modern_lat": 57.0108646069,
+      "modern_lon": 40.9892139553,
+      "modern_source": "https://www.openstreetmap.org/way/110310054",
+      "historic_source": "https://commons.wikimedia.org/wiki/Объекты_культурного_наследия_Иванова",
+      "note": "Центр условного знака храма.",
+      "modern_in_legacy_raw": [
+        1298.4488996770747,
+        1182.0166405747361
+      ],
+      "offset_east_north_m": [
+        18.590093401027843,
+        -5.912024427205324
+      ],
+      "distance_m": 19.507526893145922
+    },
+    {
+      "name": "Женская гимназия",
+      "historic_raw": [
+        722,
+        558
+      ],
+      "modern_lat": 56.996053091,
+      "modern_lon": 40.9748756958,
+      "modern_source": "https://www.openstreetmap.org/way/107607434",
+      "historic_source": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf#page=5",
+      "note": "Надпись «жен. гим.» вдоль Напалковской; приблизительное положение, не контур.",
+      "modern_in_legacy_raw": [
+        713.8903693548738,
+        557.5771123826012
+      ],
+      "offset_east_north_m": [
+        5.389632952399552,
+        -16.865660244598985
+      ],
+      "distance_m": 17.705892771838357
+    },
+    {
+      "name": "Преображенский собор",
+      "historic_raw": [
+        473,
+        1281
+      ],
+      "modern_lat": 56.9964213408,
+      "modern_lon": 41.0012278115,
+      "modern_source": "https://www.openstreetmap.org/way/123304196",
+      "historic_source": "https://culture37.ru/object/preobrazhenskij-sobor-1893-g/",
+      "note": "Условный знак в районе Рылихи; точное положение знака относительно здания неизвестно.",
+      "modern_in_legacy_raw": [
+        492.08450868239777,
+        1257.9483690035474
+      ],
+      "offset_east_north_m": [
+        -61.727115048328415,
+        21.151318012736738
+      ],
+      "distance_m": 65.25040218930067
+    },
+    {
+      "name": "Успенский собор",
+      "historic_raw": [
+        145,
+        955
+      ],
+      "modern_lat": 56.9885198015,
+      "modern_lon": 40.9959973265,
+      "modern_source": "https://www.openstreetmap.org/way/124185342",
+      "historic_source": "https://qrcode.37.ru/tour/cathedral/",
+      "note": "Знак на Успенском кладбище. Деревянный храм перенесён в 1904–1905 гг.; знак вероятно относится к каменному храму, но не обязательно к его центру.",
+      "modern_in_legacy_raw": [
+        158.1979640878253,
+        988.5679604827808
+      ],
+      "offset_east_north_m": [
+        58.28707399754785,
+        52.79651623778045
+      ],
+      "distance_m": 78.64384986788117
+    }
+  ],
+  "candidate_fits": {
+    "similarity": {
+      "coefficient": [
+        [
+          1.9907448478265724,
+          0.7894055107608438
+        ],
+        [
+          -0.7894055107608438,
+          1.9907448478265724
+        ],
+        [
+          619932.3008596218,
+          6319628.823594915
+        ]
+      ],
+      "training_RMSE_m": 33.04566150245757,
+      "loo_RMSE_m": 50.484748356422024,
+      "loo_errors_m": [
+        2.905030476377181,
+        22.836621981486473,
+        14.460666786453253,
+        57.70077502961121,
+        32.11045707505639,
+        79.2686985820953,
+        80.36118378477293
+      ]
+    },
+    "affine": {
+      "coefficient": [
+        [
+          1.9933267858751749,
+          0.8032364389830986
+        ],
+        [
+          -0.7837348435944023,
+          1.9920551414979855
+        ],
+        [
+          619933.6791660857,
+          6319627.019848195
+        ]
+      ],
+      "training_RMSE_m": 32.76748245036867,
+      "loo_RMSE_m": 72.40056449751388,
+      "loo_errors_m": [
+        6.888513365588359,
+        24.962197044635968,
+        16.879755739960917,
+        94.17115871755736,
+        33.53852082553471,
+        122.34763928765497,
+        103.80471459790482
+      ]
+    }
+  },
+  "decision": "Do not replace existing transform; these are approximate correspondences and not enough for robust map-wide calibration. Seek homologous street centerline intersections and cadastral corner coordinates, distributed coverage; retain independent hold-out points."
+}

@@ -1,0 +1,184 @@
+{
+  "id": "CT199",
+  "status": "staged_model_local_only",
+  "address": "ул. Станко, 20 (Панская)",
+  "historicalIdentity": "Дом Н.Н. Новиковой (в собственности с 1901), первая половина XIX в., указан в паспорте 1988. Агрегатор называет флигелем В.Е. Красковского; связь владельцев не доказана.",
+  "actualLoss": "Научная статья 2017 p25 говорит о сносе; ГИКЭ 2026 описывает активную реконструкцию в 2010-х. Не утверждать отсутствие старых частей. Историческая двухэтажная морфология утрачена/замещена.",
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf",
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+      "claim": "Историческая дата и владелец с 1901"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+      "claim": "Генплан Станко, Шлычков Л., Тихомиров А., 1988; контур и масштабная линейка 100м"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=22",
+      "claim": "Фото 1988, два кирпичных этажа, окна, карниз, боковая стена, склон крыши"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=23",
+      "claim": "Оборот фотокарточки: дом20, Станко20, май1988"
+    },
+    {
+      "url": "https://sspu.ru/pages/journal/arhiv/2017/np_2017_1.2_v20231102112457.pdf#page=25",
+      "claim": "Статья 2017 прямо подтверждает снос дома №20"
+    },
+    {
+      "url": "https://prawdom.ru/dom.php?hm=stanko-60008659_20",
+      "claim": "Агрегатор подтверждает снос, но альтернативное имя требует независимой проверки"
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=31",
+      "claim": "Вложенная p38: прежний двухэтажный жилой дом имел 7 окон по фасаду и двускатную крышу; активная реконструкция 2010-х. Фото12 в следующей вложенной p39 показывает современный вид."
+    }
+  ],
+  "geometry": {
+    "page7Raster": [
+      2550,
+      1744
+    ],
+    "rawPxTraceApprox": [
+      [
+        1640,
+        453
+      ],
+      [
+        1677,
+        466
+      ],
+      [
+        1665,
+        507
+      ],
+      [
+        1627,
+        493
+      ]
+    ],
+    "sourceScalePxPer100MApprox": 300,
+    "streetFrontEdge": [
+      [
+        1627,
+        493
+      ],
+      [
+        1665,
+        507
+      ]
+    ],
+    "sourceMetricEdgeLengthsMApprox": [
+      13.07,
+      14.24,
+      13.5,
+      14.02
+    ],
+    "roughSourceAreaM2": 187.5,
+    "legacyXNDiagnostic": [
+      [
+        -303.09295,
+        -1403.23712
+      ],
+      [
+        -293.03914,
+        -1395.71874
+      ],
+      [
+        -284.27904,
+        -1406.21998
+      ],
+      [
+        -294.77703,
+        -1413.82588
+      ]
+    ],
+    "legacyCenterDiagnostic": [
+      -293.79704,
+      -1404.75043
+    ],
+    "fit": "Only diagnostic reuse of existing src/pan-passport-fit/PAN_LOCAL_GCP_AND_PASSPORT1988_QA.json passport1988Frontage.fits.similarity, nine controls, training RMS2.28m, held-out RMS6.14m. Not exact historic foundation.",
+    "confidence": "Approximate 1988 graphic plan, not primary 1915 surveyed outline. No world placement.",
+    "localMetricXYFrontageAtY0": [
+      [
+        0,
+        0
+      ],
+      [
+        13.4989711542,
+        0
+      ],
+      [
+        12.5277037175,
+        14.2068440318
+      ],
+      [
+        -0.5432512782,
+        14.0092981125
+      ]
+    ],
+    "modelOriginLocalXY": [
+      6.370855898375,
+      7.054035536075
+    ],
+    "modelCenterConvention": "Origin arithmetic mean of vertices, GLB y-up, +X along facade, -Z into lot"
+  },
+  "facadeEvidence": "1988 фото + независимая экспертная ретроспектива 2026 подтверждают два этажа, семь оконных осей и двускатную крышу. Материалы, цвет, высота, фаза конкретной отделки до1917 не обмерены.",
+  "model": {
+    "phase": "1915 inferred transfer from documented 1988 pre-revolutionary origin; no 1915 facade available",
+    "floors": 2,
+    "eavesM_assumed": 7.0,
+    "ridgeM_assumed": 9.3,
+    "windowsHeightM_assumed": [
+      1.74,
+      1.86
+    ],
+    "colour": "Neutral monochrome, historical paint unknown",
+    "unknown": [
+      "Уклон и покрытие крыши, точная историческая фаза",
+      "Точные высоты и размеры окон",
+      "Тыльная и другая боковая сторона",
+      "1915 состояние против 1988"
+    ],
+    "omitted": [
+      "TV antennae and wires",
+      "1988 covering and small roof structures of uncertain phase",
+      "Unobserved rear openings",
+      "Speculative outbuildings"
+    ],
+    "qa": {
+      "glbVersion": 2,
+      "meshCount": 145,
+      "primitiveCount": 146,
+      "nodeCount": 145,
+      "verticesAccessorCount": 3474,
+      "boundsXYZYup": [
+        [
+          -7.10896063,
+          0,
+          -7.34778595
+        ],
+        [
+          7.3226614,
+          9.30000019,
+          7.24903584
+        ]
+      ],
+      "attachment": "Window and trim assemblies begin 0.025m inside walls; roof base overlaps top by 0.03m.",
+      "render": "Own preview, two storeys, coherent roof and indicative seven bays. No historic placement or collision claim.",
+      "sha256": "720c71b7958ba61a2c0124caf3ef60e80333e99a76167f1aad891b2394f4cbcf",
+      "r1Sha256": "a7e2e5ed0447d6da70bcc7cdc24f177c25fb103db76cc91f0b8c2f398c4e874e",
+      "revisionNote": "R1 имел двускатную гипотезу; форма и число осей подтверждены независимой ГИКЭ. R2 сохраняет геометрию; уточняет provenance names/claim classes, отдельный SHA. Рендер новый, та же геометрия."
+    },
+    "frontWindowBayCount_supported": 7,
+    "roofForm_supported": "Двускатная крыша прежнего дома по ГИКЭ 2026; уклон и высота остаются предположением."
+  },
+  "assets": {
+    "generator": "build.py",
+    "model": "ct199.glb",
+    "preview": "ct199-preview.jpg"
+  },
+  "recommendation": "Local evidence-card model only, pending GIS; no absolute placement.",
+  "revision": "R2"
+}

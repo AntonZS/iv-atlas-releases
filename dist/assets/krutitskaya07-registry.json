@@ -1,0 +1,232 @@
+[
+  {
+    "id": "CT-63",
+    "name": "Главный дом управляющего вотчиной Шереметевых",
+    "address": "Крутицкая, 33, лит. А",
+    "date": "перв. треть XIX; 1860-е переход к Шереметевым",
+    "historicalPurpose": "Дом управляющего вотчиной и жилой корпус; в источниках также вотчинная контора",
+    "heritageStatus": "Региональный памятник «Вотчинная контора графов Шереметевых» (1970 №638, 2014 №124, ЕГРОКН 2017).",
+    "currentSurvival": "Сохранившийся дореволюционный объём; отдельные поздние изменения исключены или отмечены.",
+    "legacyCentroid": [
+      596.0196853983778,
+      -433.3721116619719
+    ],
+    "wgs84EstimatedCentroid": [
+      40.986639596365336,
+      57.002697919585955
+    ],
+    "osmWay": "118064726",
+    "evidenceLinks": [
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/votchinnaya-kontora-grafov-sheremetev/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2018/04/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-30.12.2014-%E2%84%96-124-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+      }
+    ],
+    "passport": "assets/krutitskaya07.html#CT-63",
+    "asset": "assets/krutitskaya07.glb",
+    "sourceQuality": "официальные описания/охранные акты, архивный план и OSM; размеры и восстановленные детали оценочны; историческая высота не установлена"
+  },
+  {
+    "id": "CT-64",
+    "name": "Флигель / жилой дом Бабуриных",
+    "address": "Крутицкая, 33А, лит. Б",
+    "date": "конец XVIII — первая треть XIX, в XIX служебно-конторский",
+    "historicalPurpose": "Бывший жилой дом Бабуриных, затем флигель и служебно-конторский корпус",
+    "heritageStatus": "В составе достопримечательного места «Улица Крутицкая», приказ 32-о, 2019.",
+    "currentSurvival": "Сохранившийся дореволюционный объём; отдельные поздние изменения исключены или отмечены.",
+    "legacyCentroid": [
+      570.2981793164524,
+      -421.0270856186049
+    ],
+    "wgs84EstimatedCentroid": [
+      40.9861529327193,
+      57.00272863656095
+    ],
+    "osmWay": "698347619",
+    "evidenceLinks": [
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+      }
+    ],
+    "passport": "assets/krutitskaya07.html#CT-64",
+    "asset": "assets/krutitskaya07.glb",
+    "sourceQuality": "официальные описания/охранные акты, архивный план и OSM; размеры и восстановленные детали оценочны; историческая высота не установлена"
+  },
+  {
+    "id": "CT-65",
+    "name": "Набойный корпус («работная») Бабуриных",
+    "address": "Крутицкая, 33А, лит. В",
+    "date": "вероятно конец XVIII, отмечен 1802",
+    "historicalPurpose": "Бывшая набойная мастерская («работная»), служебный корпус вотчинной усадьбы",
+    "heritageStatus": "В составе достопримечательного места «Улица Крутицкая», как промышленная усадьба Бабурина.",
+    "currentSurvival": "Сохранившийся дореволюционный объём; отдельные поздние изменения исключены или отмечены.",
+    "legacyCentroid": [
+      582.7592213613242,
+      -385.8507092726293
+    ],
+    "wgs84EstimatedCentroid": [
+      40.986158137877084,
+      57.00307830426965
+    ],
+    "osmWay": "118064756",
+    "evidenceLinks": [
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+      }
+    ],
+    "passport": "assets/krutitskaya07.html#CT-65",
+    "asset": "assets/krutitskaya07.glb",
+    "sourceQuality": "официальные описания/охранные акты, архивный план и OSM; размеры и восстановленные детали оценочны; историческая высота не установлена"
+  },
+  {
+    "id": "CT-66",
+    "name": "Южный корпус Удиных",
+    "address": "Крутицкая, 31, южный корпус",
+    "date": "первая треть XIX, реконструкция 1900",
+    "historicalPurpose": "Производственный корпус Удиных, с 1900-х приспособлен благотворительным обществом под жилые и учебно-мастерские функции",
+    "heritageStatus": "В составе достопримечательного места, «Производственный корпус промышленной усадьбы Удина».",
+    "currentSurvival": "Сохранившийся дореволюционный объём; отдельные поздние изменения исключены или отмечены.",
+    "legacyCentroid": [
+      542.0505497930885,
+      -410.34636905671124
+    ],
+    "wgs84EstimatedCentroid": [
+      40.985634588526686,
+      57.002736887608876
+    ],
+    "osmWay": "459390317",
+    "evidenceLinks": [
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+      }
+    ],
+    "passport": "assets/krutitskaya07.html#CT-66",
+    "asset": "assets/krutitskaya07.glb",
+    "sourceQuality": "официальные описания/охранные акты, архивный план и OSM; размеры и восстановленные детали оценочны; историческая высота не установлена"
+  },
+  {
+    "id": "CT-67",
+    "name": "Северный набойный корпус Удиных",
+    "address": "Крутицкая, 31, северный корпус",
+    "date": "первая треть XIX, двухэтажная фаза 1900; 3-й этаж не датирован до 1917",
+    "historicalPurpose": "Бывший набойный корпус Удиных, в 1900 г. соединён с южным и приспособлен для благотворительных учреждений",
+    "heritageStatus": "В составе достопримечательного места, «Производственный корпус промышленной усадьбы Удина».",
+    "currentSurvival": "Сохранившийся дореволюционный объём; отдельные поздние изменения исключены или отмечены.",
+    "legacyCentroid": [
+      549.0541664297514,
+      -379.862431389504
+    ],
+    "wgs84EstimatedCentroid": [
+      40.985577492556125,
+      57.003028308630974
+    ],
+    "osmWay": "118064750",
+    "evidenceLinks": [
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+      }
+    ],
+    "passport": "assets/krutitskaya07.html#CT-67",
+    "asset": "assets/krutitskaya07.glb",
+    "sourceQuality": "официальные описания/охранные акты, архивный план и OSM; размеры и восстановленные детали оценочны; историческая высота не установлена"
+  },
+  {
+    "id": "CT-68",
+    "name": "Дом А.Х. Бабенкова — Ф.Я. Фокина",
+    "address": "Крутицкая, 27, лит. А6",
+    "date": "первая половина XIX, Фокины с 1899",
+    "historicalPurpose": "Жилой дом Ф.Я. Фокина, ранее А.Х. Бабенкова",
+    "heritageStatus": "В составе достопримечательного места «Улица Крутицкая»; дом А.Х. Бабенкова (Ф.Я. Фокина).",
+    "currentSurvival": "Сохранившийся дореволюционный объём; отдельные поздние изменения исключены или отмечены.",
+    "legacyCentroid": [
+      354.2405481563873,
+      -385.6275484639414
+    ],
+    "wgs84EstimatedCentroid": [
+      40.98244765013279,
+      57.00238165003404
+    ],
+    "osmWay": "118064732",
+    "evidenceLinks": [
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+      },
+      {
+        "title": "Архитектурные источники, Крутицкая",
+        "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+      }
+    ],
+    "passport": "assets/krutitskaya07.html#CT-68",
+    "asset": "assets/krutitskaya07.glb",
+    "sourceQuality": "официальные описания/охранные акты, архивный план и OSM; размеры и восстановленные детали оценочны; историческая высота не установлена"
+  }
+]

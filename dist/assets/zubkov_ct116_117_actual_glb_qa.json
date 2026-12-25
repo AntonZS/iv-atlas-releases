@@ -1,0 +1,61 @@
+{
+  "baseVersion": "0.7.43",
+  "method": "Actual metric GLB XZ/F exactly once at preserved rounded centroid; hierarchy and indexed triangles. Structural body distinguished from roof/trim.",
+  "objects": {
+    "CT116": {
+      "anchorLegacy": [
+        -851.8867,
+        1070.9369
+      ],
+      "fullProjectionM2": 739.4677,
+      "groundProjectionM2": 734.7177,
+      "structuralBodyM2": 729.1903,
+      "fullIoUWithExactOSM": 0.98607,
+      "structuralIoU": 0.99996,
+      "fullOutsideLegalM2": 0.0,
+      "fullInsideGraphicBlocksM2": 0.0,
+      "boundsMetric": [
+        [
+          -18.65770149230957,
+          0.0,
+          -20.502458572387695
+        ],
+        [
+          18.745506286621094,
+          14.640000343322754,
+          20.588163375854492
+        ]
+      ]
+    },
+    "CT117": {
+      "anchorLegacy": [
+        -834.4283,
+        1090.8557
+      ],
+      "fullProjectionM2": 278.7806,
+      "groundProjectionM2": 271.4428,
+      "structuralBodyM2": 266.473,
+      "fullIoUWithExactOSM": 0.95579,
+      "structuralIoU": 0.99993,
+      "fullOutsideLegalM2": 0.0,
+      "fullInsideGraphicBlocksM2": 0.0,
+      "boundsMetric": [
+        [
+          -11.393664360046387,
+          0.0,
+          -12.054853439331055
+        ],
+        [
+          11.344635963439941,
+          8.050000190734863,
+          11.85822868347168
+        ]
+      ]
+    },
+    "mutual": {
+      "fullOverlapM2": 0.0207,
+      "groundOverlapM2": 0.0059,
+      "structuralOverlapM2": 0.0006
+    }
+  }
+}

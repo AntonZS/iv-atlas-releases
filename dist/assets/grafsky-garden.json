@@ -1,0 +1,117 @@
+{
+  "id": "GRAFSKY-GARDEN-1915",
+  "name": "Графский сад (клуб приказчиков)",
+  "kind": "garden",
+  "p": [
+    [
+      473.248,
+      -578.539
+    ],
+    [
+      431.694,
+      -496.445
+    ],
+    [
+      544.194,
+      -464.012
+    ],
+    [
+      602.978,
+      -474.147
+    ],
+    [
+      638.451,
+      -495.431
+    ],
+    [
+      537.1,
+      -546.107
+    ]
+  ],
+  "rawPolygon": [
+    [
+      858.187,
+      919.435
+    ],
+    [
+      897.467,
+      899.552
+    ],
+    [
+      912.985,
+      953.38
+    ],
+    [
+      908.135,
+      981.506
+    ],
+    [
+      897.952,
+      998.479
+    ],
+    [
+      873.705,
+      949.985
+    ]
+  ],
+  "plan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source": "https://www.lawmix.ru/zakonodatelstvo/286463",
+  "evidence": "Прямо подписанный зелёный участок на плане 1915, указаны сад, клуб и летний театр. Графическая площадь ~1,33 га. Документировано прежнее ООПТ 1,3 га, в 2012 предлагалось 0,89 га. Это проверка порядка площади, не тождество юридических границ. Заложен 1882–83, аренда клубом 1893, деревянный театр 1896; точное положение театра, план дорожек и посадки 1915 не установлены.",
+  "areaM2": 13303.62,
+  "knownFormerProtectedAreaHa": 1.3,
+  "proposedReducedAreaHa": 0.89,
+  "areaCheckSource": "https://ivanovo-prof.ru/files/orgrabota/27-2.pdf#page=1",
+  "areaCheckIndependentSource": "https://ombudsman.ivanovoobl.ru/upload/medialibrary/31c/dokument_11web.pdf#page=113",
+  "sourceCoordinates": [
+    [
+      665,
+      520
+    ],
+    [
+      746,
+      479
+    ],
+    [
+      778,
+      590
+    ],
+    [
+      768,
+      648
+    ],
+    [
+      747,
+      683
+    ],
+    [
+      697,
+      583
+    ]
+  ],
+  "sourceCrop": [
+    4200,
+    5000,
+    6400,
+    6600
+  ],
+  "sourceCropSize": [
+    1540,
+    1120
+  ],
+  "sourceLabel": "Садъ, клубъ и лѣтній театръ (нормализована пунктуация)",
+  "historicRoleSources": [
+    "https://www.lawmix.ru/zakonodatelstvo/286463",
+    "https://ivgazeta.ru/article/2023/05/02/na_pervuyu_maevku_130_let_nazad_v_ivanovo_voznesenske_sobralos_15_chelovek",
+    "https://ivanovo-prof.ru/vizitka/istoriya/?month=11&year=1983"
+  ],
+  "blockOverlaps": [
+    {
+      "id": "Q230",
+      "overlapM2": 4754.64,
+      "fractionOfBlock": 0.0428
+    }
+  ],
+  "massConflicts": [],
+  "axisConflicts": [],
+  "limitations": "Not surveyed. No synthetic theatre placement, no late OOPT boundary, no individual tree count."
+}

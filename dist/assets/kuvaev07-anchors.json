@@ -1,0 +1,228 @@
+{
+  "version": "0.7.10",
+  "name": "Куваевская мануфактура — отделочный корпус",
+  "objects": {
+    "CT-21": {
+      "frame": [
+        [
+          -87.52796703070156,
+          55.15832433557098
+        ],
+        [
+          -86.61083950183144,
+          54.87955209961739
+        ],
+        [
+          -87.80673926665514,
+          54.24119680670109
+        ]
+      ],
+      "north": [
+        5.1,
+        -13.1,
+        198,
+        26.2
+      ],
+      "south": [
+        6.6,
+        45.0,
+        198.5,
+        24.0
+      ],
+      "connector": [
+        38.2,
+        11.4,
+        23.7,
+        35.3
+      ],
+      "southExtension": [
+        112.0,
+        68.8,
+        29.0,
+        19.2
+      ],
+      "tower": [
+        100.1,
+        -17.6,
+        8.0,
+        9.0
+      ]
+    },
+    "CT-22": {
+      "frame": [
+        [
+          -87.52796703070156,
+          55.15832433557098
+        ],
+        [
+          -86.61083950183144,
+          54.87955209961739
+        ],
+        [
+          -87.80673926665514,
+          54.24119680670109
+        ]
+      ],
+      "A": [
+        234.8,
+        -6.5,
+        22.0,
+        22.0
+      ],
+      "phase": "1893 programme of auxiliary corps; separate factory administration. Size from 2016 protection document p8."
+    },
+    "CT-23": {
+      "frame": [
+        [
+          -87.52796703070156,
+          55.15832433557098
+        ],
+        [
+          -86.61083950183144,
+          54.87955209961739
+        ],
+        [
+          -87.80673926665514,
+          54.24119680670109
+        ]
+      ],
+      "V": [
+        234.8,
+        31.8,
+        22.3,
+        36.1
+      ],
+      "V1a": [
+        238.8,
+        67.9,
+        18.3,
+        25.8
+      ],
+      "V1b": [
+        230.3,
+        93.7,
+        26.8,
+        18.3
+      ],
+      "V2": [
+        163.3,
+        93.6,
+        67.0,
+        18.4
+      ],
+      "phase": "1893 auxiliary street-side group; historic 2-storey blocks; modern third floor of corpus 14 (1995) omitted."
+    }
+  },
+  "anchorRaw": [
+    1116.1684572557076,
+    578.5094100625366
+  ],
+  "anchorLegacy": [
+    -229.28533296929842,
+    -29.3579243355711
+  ],
+  "localTranslationLegacy": [
+    10.0,
+    10.0
+  ],
+  "localTranslationMetres": 14.753524847481694,
+  "actualRawMetres": 2.1803543504062324,
+  "osmWay": 118409800,
+  "osmOutlineRaw": [
+    [
+      1092.05,
+      589.42
+    ],
+    [
+      1084.19,
+      587.03
+    ],
+    [
+      1088.33,
+      573.38
+    ],
+    [
+      1096.1,
+      575.73
+    ],
+    [
+      1110.47,
+      528.45
+    ],
+    [
+      1123.57,
+      532.42
+    ],
+    [
+      1118.99,
+      547.49
+    ],
+    [
+      1132.64,
+      551.63
+    ],
+    [
+      1137.65,
+      535.14
+    ],
+    [
+      1147.47,
+      538.12
+    ],
+    [
+      1119.7,
+      629.48
+    ],
+    [
+      1109.81,
+      626.47
+    ],
+    [
+      1129.23,
+      562.56
+    ],
+    [
+      1115.76,
+      558.47
+    ],
+    [
+      1096.31,
+      622.45
+    ],
+    [
+      1083.22,
+      618.48
+    ]
+  ],
+  "orientationRawU": [
+    -0.29082404661912054,
+    0.9567765538034885
+  ],
+  "orientationRawV": [
+    -0.9567765538034885,
+    -0.29082404661912054
+  ],
+  "osmSideLengthsM": [
+    208.19612757152322,
+    205.09200908724122
+  ],
+  "registration": "Contemporary outline establishes common axes and midpoints; official component sizes govern. 2016 legal boundary not a footprint. Official diagram confirms connector west, extension south. Tower position from textual centre; exact location unverified. Historic plan not survey.",
+  "register": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-29.07.2016-%E2%84%96-42-%D0%BE.pdf#page=12",
+  "protection": "https://culture37.ru/wp-content/uploads/2019/09/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-13.09.2016-%E2%84%96-217-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=2",
+  "photos": "https://culture37.ru/object/arhitekturnyj-ansambl-bolshoj-ivan/",
+  "uncertainty": "Official dimensions refer to the preserved structure in 2016. Original phase documented 1883 and late XIX third floors; height, roof pitch, window count on long walls, tower exact position and historic colours approximated. No claim of archival survey. Other factory buildings and late power structures excluded.",
+  "frontageEvidence": {
+    "officialDimensions": "Protection 217-o pp6–8; group lit А, В, В1, В2",
+    "osm": {
+      "administration": 115089571,
+      "L_parts": [
+        118409760,
+        88587358
+      ]
+    },
+    "historicalPlan": "Vlasov 1915, labelled factory land. Parcel edge traced independently; graphic street width is not survey. Same overall group registration as CT21.",
+    "unverified": "Exact historical storey heights, phases of individual wings, window module on long walls and roof details estimated. Gate furniture, sign, modern additions omitted.",
+    "minDistanceStreetCentreM": 27.22475124053944,
+    "historicGraphicEdgeConflictM2": 259.7814260581633
+  }
+}

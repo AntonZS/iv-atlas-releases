@@ -1,0 +1,274 @@
+{
+  "baseVersion": "0.7.40",
+  "source1915": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+  "source1899": "https://etomesto.com/map/base/37/ivanovo-1899.jpg",
+  "source1920": "https://etomesto.com/map/base/37/ivanovo-1920.jpg",
+  "method": "Source image crops independently read. No source images in deliverable. Distances use scene metric F; buffers only illustrate point ambiguity, not geometric chapel.",
+  "CT105": {
+    "1915GlyphCenter": {
+      "legacy": [
+        194.5325304736923,
+        -1449.7540888751732
+      ],
+      "nearest1915Axes": {
+        "S016 Часовенная": 5.415,
+        "S017 1-я Кладбищенская": 6.533,
+        "S015 Федоровская": 96.589,
+        "S019 Черкасская": 130.919
+      },
+      "nearestOSM": {
+        "504210163 Лежневская улица": 16.565,
+        "606104831 Лежневская улица": 24.008,
+        "1214553671 улица Смирнова": 35.167,
+        "536468679 улица Марии Рябининой": 37.976
+      },
+      "illustrativeCircles": {
+        "4": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "6": {
+          "1915CenterlineIntersections": [
+            "S016"
+          ],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "9": {
+          "1915CenterlineIntersections": [
+            "S016",
+            "S017"
+          ],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        }
+      }
+    },
+    "1899GlyphAffine": {
+      "legacy": [
+        175.08743037325092,
+        -1452.7171923439844
+      ],
+      "nearest1915Axes": {
+        "S016 Часовенная": 21.557,
+        "S017 1-я Кладбищенская": 27.04,
+        "S015 Федоровская": 113.279,
+        "S019 Черкасская": 113.772
+      },
+      "nearestOSM": {
+        "504210163 Лежневская улица": 30.917,
+        "606104831 Лежневская улица": 38.234,
+        "1214553671 улица Смирнова": 51.006,
+        "479800116 улица Смирнова": 56.67
+      },
+      "illustrativeCircles": {
+        "4": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "6": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "9": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        }
+      }
+    },
+    "catalogue": {
+      "legacy": [
+        238.9367393337949,
+        -1429.1749073230587
+      ],
+      "nearest1915Axes": {
+        "S017 1-я Кладбищенская": 43.192,
+        "S016 Часовенная": 44.69,
+        "S015 Федоровская": 49.467,
+        "S019 Черкасская": 179.713
+      },
+      "nearestOSM": {
+        "265563280 улица Марии Рябининой": 0.187,
+        "536468679 улица Марии Рябининой": 5.937,
+        "1554294414 улица Смирнова": 11.78,
+        "129755577 улица Смирнова": 11.785
+      },
+      "illustrativeCircles": {
+        "4": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {
+            "Q209": 35.36
+          },
+          "conditionalMasses": {}
+        },
+        "6": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {
+            "Q209": 70.49
+          },
+          "conditionalMasses": {
+            "houses:2359": 7.76
+          }
+        },
+        "9": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {
+            "Q209": 144.63
+          },
+          "conditionalMasses": {
+            "houses:2359": 34.64
+          }
+        }
+      }
+    },
+    "glyph1915SymbolApproxMetricExtentM": [
+      22.94,
+      24.42
+    ],
+    "independentLeaveOneOut": [
+      {
+        "omittedControl": 1,
+        "holdoutErrorM": 49.848,
+        "predictedGlyphLegacy": [
+          176.3955923238971,
+          -1465.3405669136612
+        ],
+        "predictedGlyphDistanceFrom1915M": 24.948
+      },
+      {
+        "omittedControl": 2,
+        "holdoutErrorM": 57.826,
+        "predictedGlyphLegacy": [
+          176.42078515184227,
+          -1465.5836702263284
+        ],
+        "predictedGlyphDistanceFrom1915M": 25.094
+      },
+      {
+        "omittedControl": 3,
+        "holdoutErrorM": 53.294,
+        "predictedGlyphLegacy": [
+          173.58928978337184,
+          -1438.2605802901194
+        ],
+        "predictedGlyphDistanceFrom1915M": 24.923
+      },
+      {
+        "omittedControl": 4,
+        "holdoutErrorM": 53.792,
+        "predictedGlyphLegacy": [
+          173.9365723348454,
+          -1441.6117538406513
+        ],
+        "predictedGlyphDistanceFrom1915M": 23.104
+      }
+    ],
+    "looRMSM": 53.76,
+    "reflectedSimilarity": {
+      "determinant": -1.0,
+      "trainingRmsM": 29.23,
+      "glyphLegacy": [
+        173.06045411929307,
+        -1451.9891215965283
+      ],
+      "glyphDistanceFrom1915M": 22.521
+    },
+    "warning": "1915 and 1899 standalone symbols independently visually confirmed at same topological junction, not surveyed footprints; 1920 no reliable glyph, approximate catalog coordinate not substitutable. Local fit error is not geodesic accuracy; small control sample."
+  },
+  "CT107": {
+    "catalogue": {
+      "legacy": [
+        -284.1146,
+        -615.1079
+      ],
+      "nearest1915Axes": {
+        "S044 Павловская": 6.68,
+        "S001 Георгиевская": 19.241,
+        "S005 Напалковская": 68.911,
+        "S006 Никольская": 153.911
+      },
+      "nearestOSM": {
+        "501391399 Почтовая улица": 20.562,
+        "1553970737 проспект Ленина": 26.126,
+        "99051533 Почтовая улица": 33.342,
+        "1213581773 проспект Ленина": 33.342
+      },
+      "illustrativeCircles": {
+        "4": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "6": {
+          "1915CenterlineIntersections": [],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "9": {
+          "1915CenterlineIntersections": [
+            "S044"
+          ],
+          "graphicBlocks": {
+            "Q112": 0.89
+          },
+          "conditionalMasses": {}
+        }
+      }
+    },
+    "historicalJunction": {
+      "legacy": [
+        -270.872,
+        -599.823
+      ],
+      "nearest1915Axes": {
+        "S001 Георгиевская": 0.0,
+        "S044 Павловская": 0.0,
+        "S005 Напалковская": 88.599,
+        "BR-L1 Связь Георгиевской и Александровской, Туляковский мост": 167.916
+      },
+      "nearestOSM": {
+        "1553970737 проспект Ленина": 6.493,
+        "501391399 Почтовая улица": 12.743,
+        "99051533 Почтовая улица": 14.389,
+        "1213581773 проспект Ленина": 14.389
+      },
+      "illustrativeCircles": {
+        "4": {
+          "1915CenterlineIntersections": [
+            "S001",
+            "S044"
+          ],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "6": {
+          "1915CenterlineIntersections": [
+            "S001",
+            "S044"
+          ],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        },
+        "9": {
+          "1915CenterlineIntersections": [
+            "S001",
+            "S044"
+          ],
+          "graphicBlocks": {},
+          "conditionalMasses": {}
+        }
+      }
+    },
+    "distanceM": 21.098,
+    "1920PredictedLegacy": [
+      -270.87200000014207,
+      -599.823000000283
+    ],
+    "map1920GlobalLOO": 9.07842643828466,
+    "warning": "Historical intersection verified on 1915 and 1920 map graph; no distinct reliable chapel symbol in either. Catalogue and junction are independent hypotheses for point, not surveyed site. 1915 plan reflects year of laying, not completion; completed appearance is 1917–20 phase only."
+  }
+}

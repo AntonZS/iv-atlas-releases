@@ -1,0 +1,392 @@
+{
+  "baseVersion": "0.7.43",
+  "sourceOSM": {
+    "wayIds": {
+      "CT116": "691819537",
+      "CT117": "691819538"
+    },
+    "license": "© OpenStreetMap contributors, ODbL",
+    "source": "archival XML from https://api.openstreetmap.org/api/0.6/map?bbox=40.952,57.009,40.958,57.013"
+  },
+  "legal2024": {
+    "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/f0f/i508yefp31yug2jy41oc7yfs8qsla7bj/3.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2024.05.2024%20%E2%84%96%20137-%D0%BE%20l%D0%9E%20%D0%B2%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%E2%84%96%2074-%D0%BEh.pdf#page=3",
+    "boundaryAreaM2": 133335.3473,
+    "legacyApprox": [
+      [
+        -848.4724976915855,
+        1213.6922643746925
+      ],
+      [
+        -841.7591624187976,
+        1191.7843703625826
+      ],
+      [
+        -830.913433376962,
+        1164.1210707236974
+      ],
+      [
+        -818.0999830939658,
+        1143.3991209413045
+      ],
+      [
+        -765.6256299073177,
+        1086.3556318747767
+      ],
+      [
+        -764.9635188453422,
+        1085.6782958500396
+      ],
+      [
+        -762.0701457204375,
+        1082.7350355797932
+      ],
+      [
+        -751.4671436316709,
+        1071.9552166984352
+      ],
+      [
+        -706.4248565136451,
+        1026.132690465902
+      ],
+      [
+        -666.7416732858287,
+        987.6503251399436
+      ],
+      [
+        -645.9445659767025,
+        967.4917119887591
+      ],
+      [
+        -639.2103350740715,
+        961.1453847663846
+      ],
+      [
+        -596.766806497325,
+        921.1595350540574
+      ],
+      [
+        -574.1345399047639,
+        896.5024191872919
+      ],
+      [
+        -562.0206908687463,
+        877.2791249071363
+      ],
+      [
+        -555.5048101884215,
+        866.9421225307414
+      ],
+      [
+        -546.3687966490704,
+        850.831994467552
+      ],
+      [
+        -540.3815183397556,
+        832.0895900602588
+      ],
+      [
+        -534.0447303309635,
+        794.1632660999538
+      ],
+      [
+        -535.3267868508359,
+        757.4819504129969
+      ],
+      [
+        -549.4540564426046,
+        760.5088312251925
+      ],
+      [
+        -663.5371260112846,
+        750.1937330433991
+      ],
+      [
+        -815.6299230500666,
+        734.1360752643263
+      ],
+      [
+        -999.6218050502107,
+        921.9960730787407
+      ],
+      [
+        -965.5452555951592,
+        965.8381576716095
+      ],
+      [
+        -941.451647158647,
+        1103.6549823093774
+      ],
+      [
+        -932.6758664345001,
+        1123.0389492873649
+      ],
+      [
+        -911.7166311466432,
+        1159.7928001562318
+      ],
+      [
+        -872.0810782767895,
+        1228.9721861628607
+      ],
+      [
+        -863.6323174282575,
+        1244.5536380119024
+      ],
+      [
+        -848.4724976915855,
+        1213.6922643746925
+      ]
+    ],
+    "warning": "Tabulated official MSK37 coordinates transformed using same approximate public Pulkovo projection; current 2024 protection boundary is not historic building perimeter or land right. Independent .013m tabular transformation RMS is not geographic datum accuracy."
+  },
+  "sharedWall": {
+    "osmNodeIds": [
+      "6493073457",
+      "6493073461"
+    ],
+    "legacyEndpoints": [
+      [
+        -833.9890952774371,
+        1079.6204840544049
+      ],
+      [
+        -845.1597393948714,
+        1087.1173853837672
+      ]
+    ],
+    "lengthM": 14.034737,
+    "areaOverlapM2": 0.0,
+    "warning": "Shared edge from same two exact OSM nodes, no proof historic party-wall construction or common historical floor elevation."
+  },
+  "objects": {
+    "CT116": {
+      "osmWay": "691819537",
+      "legacyOutline": [
+        [
+          -838.4365606018464,
+          1073.2761588612923
+        ],
+        [
+          -833.9890952774371,
+          1079.6204840544049
+        ],
+        [
+          -845.1597393948714,
+          1087.1173853837672
+        ],
+        [
+          -850.1940538382406,
+          1090.5173187866815
+        ],
+        [
+          -861.7571688894355,
+          1073.8164956142655
+        ],
+        [
+          -868.4781713754784,
+          1064.1027041852751
+        ],
+        [
+          -869.69930672488,
+          1062.334208582552
+        ],
+        [
+          -853.6740100807417,
+          1051.2735920649689
+        ],
+        [
+          -838.4365606018464,
+          1073.2761588612923
+        ]
+      ],
+      "areaM2": 729.1715,
+      "centerLegacy": [
+        -851.8866970350003,
+        1070.9369656960193
+      ],
+      "boundsLegacy": [
+        -869.69930672488,
+        1051.2735920649689,
+        -833.9890952774371,
+        1090.5173187866815
+      ],
+      "outsideLegalApproxM2": 0.0,
+      "clearanceLegalBoundaryM": 57.2453,
+      "waterM2": 0.0,
+      "railM2": 0.0,
+      "graphicBlocks": {},
+      "historicalLandParcels": {},
+      "conditionalMasses": {},
+      "detailedOverlaps": {},
+      "axes": {
+        "primary": {
+          "S046 Зубковский": {
+            "distanceM": 250.0954,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S029 Сретенская": {
+            "distanceM": 616.7047,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S047 Худяковский": {
+            "distanceM": 619.4498,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "pilot": {
+          "S048 Бочаровский": {
+            "distanceM": 696.0196,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030 Всесвятская": {
+            "distanceM": 837.3342,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031 Мельничная": {
+            "distanceM": 1042.5388,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern": {
+          "452645325 Фабричный проезд": {
+            "distanceM": 75.8656,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "452645318 Фабричный проезд": {
+            "distanceM": 120.9902,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "51971999 Фабричный проезд": {
+            "distanceM": 124.9138,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "terrain": {
+        "min": 13.83073,
+        "max": 16.6865,
+        "span": 2.85577,
+        "independentLevel": 16.7865,
+        "independentSupport": 2.95577
+      }
+    },
+    "CT117": {
+      "osmWay": "691819538",
+      "legacyOutline": [
+        [
+          -845.1597393948714,
+          1087.1173853837672
+        ],
+        [
+          -834.76405067633,
+          1102.2231209106199
+        ],
+        [
+          -823.7429853907115,
+          1094.3827311615446
+        ],
+        [
+          -833.9890952774371,
+          1079.6204840544049
+        ],
+        [
+          -845.1597393948714,
+          1087.1173853837672
+        ]
+      ],
+      "areaM2": 266.4812,
+      "centerLegacy": [
+        -834.4280862042899,
+        1090.8555363441126
+      ],
+      "boundsLegacy": [
+        -845.1597393948714,
+        1079.6204840544049,
+        -823.7429853907115,
+        1102.2231209106199
+      ],
+      "outsideLegalApproxM2": 0.0,
+      "clearanceLegalBoundaryM": 38.9522,
+      "waterM2": 0.0,
+      "railM2": 0.0,
+      "graphicBlocks": {},
+      "historicalLandParcels": {},
+      "conditionalMasses": {},
+      "detailedOverlaps": {},
+      "axes": {
+        "primary": {
+          "S046 Зубковский": {
+            "distanceM": 231.7383,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S029 Сретенская": {
+            "distanceM": 598.0033,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S047 Худяковский": {
+            "distanceM": 600.372,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "pilot": {
+          "S048 Бочаровский": {
+            "distanceM": 678.5609,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S030 Всесвятская": {
+            "distanceM": 818.7688,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "S031 Мельничная": {
+            "distanceM": 1023.9061,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        },
+        "modern": {
+          "452645325 Фабричный проезд": {
+            "distanceM": 95.5197,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "51971999 Фабричный проезд": {
+            "distanceM": 119.7572,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          },
+          "452645318 Фабричный проезд": {
+            "distanceM": 157.2584,
+            "centerCrossM": 0.0,
+            "ribbonOverlapM2": 0.0
+          }
+        }
+      },
+      "terrain": {
+        "min": 12.19402,
+        "max": 13.89862,
+        "span": 1.7046,
+        "independentLevel": 13.99862,
+        "independentSupport": 1.8046
+      }
+    }
+  },
+  "sharedTechnicalLevel": 16.7865,
+  "sharedSupportAtLevel": {
+    "CT116": 2.95577,
+    "CT117": 4.59248
+  }
+}

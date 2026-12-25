@@ -1,0 +1,66 @@
+{
+  "method": "0.5m raster projection of GLB triangles entirely between -0.5 and +2.5m above local foundations; conflicts if intersection >2 square legacy metres. Approximate model footprint, NOT archival survey.",
+  "assets": [
+    {
+      "asset": "georg",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "center07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "pokrov-street",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "pokrov",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "voznesensk",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "kuvaev07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "station07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "gandurin07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "fokin07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "civic07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "yamanovsky07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    },
+    {
+      "asset": "kokushkin07",
+      "ground_mask_m2": 0.0,
+      "conflicts": []
+    }
+  ],
+  "total_conflicts": 0
+}

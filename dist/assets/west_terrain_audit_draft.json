@@ -1,0 +1,52 @@
+{
+  "status": "draft only, no scene edits; validate cartographic context/labels/water/rail and western seam before acceptance",
+  "oldNx": 183,
+  "newNx": 244,
+  "ny": 230,
+  "oldSampleCount": 42090,
+  "newSampleCount": 14030,
+  "gridSpacingLegacyM": 23.74377049180328,
+  "gridSpacingMetricM": 24.770255161172447,
+  "oldBounds": [
+    -1448.37,
+    2872.996229508197,
+    -2372.1499999999996,
+    3114.9444444444443
+  ],
+  "newBounds": [
+    -2896.74,
+    2872.996229508197,
+    -2372.1499999999996,
+    3114.9444444444443
+  ],
+  "oldRawBounds": [
+    0,
+    0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "newRawBounds": [
+    0,
+    -693.0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "baseElevUnchanged": 105,
+  "originalGridBitIdentical": true,
+  "overlapResampleRmsM": 0.1047198459663949,
+  "seamDeltaMaxM": 4.17,
+  "newSeamAdjustmentMaxM": 3.1275,
+  "minElev": 105.52,
+  "maxElev": 153.78,
+  "tiles": [
+    "Copernicus_DSM_COG_10_N56_00_E040_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N56_00_E041_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N57_00_E040_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N57_00_E041_00_DEM.tif"
+  ],
+  "scaleFactor": 1.043231746605853,
+  "newAreaKm2": 34.45561324306864,
+  "oldAreaKm2": 25.806261770528778,
+  "source": "https://registry.opendata.aws/copernicus-dem/",
+  "method": "Original modern DSM grid retained exactly to the right of seam. Extend local -X only, same georeferencing matrix and horizontal scale. Reconcile first three new columns only. Modern DSM not historical terrain grades."
+}

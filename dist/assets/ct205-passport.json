@@ -1,0 +1,168 @@
+{
+  "id": "CT205",
+  "registryLink": "OKN-DEC-278",
+  "name": "Дом В.А. Гандурина",
+  "address": "10 Августа 16",
+  "oldStreet": "Покровская",
+  "date": "1913",
+  "originalUse": "Жилой доходный особняк Владимира Антоновича Гандурина, технического директора товарищества мануфактур «А.М. Гандурин с братьями».",
+  "evidence": "Официальный паспорт и QR описание: исторически прямоугольный дом, каменный цоколь, два оштукатуренных деревянных этажа, со двора видны три из-за перепада рельефа. Нынешняя пологая крыша заменила историческую высокую вальмовую, парапет и ограждение балкона утрачены. Трёхколонный портик, балкон и фронтон с сегментным чердачным окном документированы. Современные фото 2023 подтверждают 3+4+3 оси главного фасада и простые боковые окна, без поздней вывески и магазинных изменений. Принят сохранённый OSM105191334 прямоугольный габарит 25.305×16.449м, 416.33м², самостоятельного исторического обмера не найдено. Модель B2.35, H верх карниза10.0м/R13.2м от основания: оценочно, технически вся подошва плоская, первоначальная уличная отметка z2.35 и цокольный перепад не геодезически проверены, не использовать как высотный GCP. Цвета и детали парапета/балкона приблизительны.",
+  "sources": [
+    {
+      "url": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/",
+      "type": "official heritage QR description"
+    },
+    {
+      "url": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/pasport.pdf",
+      "type": "official passport"
+    },
+    {
+      "url": "https://visitivanovo.ru/ivanovo/usadbagandurinyh",
+      "type": "regional tourist portal heritage photo 2023"
+    },
+    {
+      "url": "https://prawdom.ru/dom.php?hm=10-avgusta-60008473_16",
+      "type": "secondary reproduction of protection subject"
+    }
+  ],
+  "sourceOutlineLocalXY": [
+    [
+      6318838.383348987,
+      620267.1802474454
+    ],
+    [
+      6318818.579707481,
+      620282.9333032403
+    ],
+    [
+      6318808.359881467,
+      620270.0445049001
+    ],
+    [
+      6318828.163395319,
+      620254.285403472
+    ]
+  ],
+  "localOriginXY": [
+    6318823.371583314,
+    620268.6108647644
+  ],
+  "sourceFrame": "Metric modern OSM rectangle, surviving 1913 body description; footprint not historical survey, no scene position",
+  "localAxes": "Blender X=physical UTM east, Y=physical UTM north, Z up. Coordinates are diagnostic from OSM orientation, but absolute placement not approved. CT204 and CT206 dimensioned from sources, CT205 modern surviving footprint; names local-msk filenames inherited convention, frame UTM N,E not MSK. Centroid subtracted double precision, glTF Y-up, no legacy F.",
+  "traceMetrics": {
+    "edges": [
+      25.304999185863377,
+      16.44888951895876,
+      25.308663313284168,
+      16.453706393361674
+    ],
+    "area": 416.3295694414614
+  },
+  "modernOSM": {
+    "id": 105191334,
+    "tags": {
+      "addr:city": "Иваново",
+      "addr:housenumber": "16",
+      "addr:street": "улица 10 Августа",
+      "building": "retail",
+      "building:levels": "2"
+    },
+    "WGS": [
+      [
+        56.9973912,
+        40.9797974
+      ],
+      [
+        56.9972093,
+        40.9800471
+      ],
+      [
+        56.9971209,
+        40.9798302
+      ],
+      [
+        56.9973028,
+        40.9795804
+      ],
+      [
+        56.9973912,
+        40.9797974
+      ]
+    ],
+    "utm": [
+      [
+        620267.1802474454,
+        6318838.383348987
+      ],
+      [
+        620282.9333032403,
+        6318818.579707481
+      ],
+      [
+        620270.0445049001,
+        6318808.359881467
+      ],
+      [
+        620254.285403472,
+        6318828.163395319
+      ],
+      [
+        620267.1802474454,
+        6318838.383348987
+      ]
+    ],
+    "legacy": [
+      [
+        34.54517321133925,
+        -838.6933717479382
+      ],
+      [
+        41.957785125918434,
+        -861.7893437681797
+      ],
+      [
+        26.937333907261646,
+        -866.5843442060072
+      ],
+      [
+        19.51925798357134,
+        -843.486437561618
+      ],
+      [
+        34.54517321133925,
+        -838.6933717479382
+      ]
+    ],
+    "area": 416.3295694414614,
+    "edges": [
+      25.304999185863377,
+      16.44888951895876,
+      25.308663313284168,
+      16.453706393361674
+    ]
+  },
+  "metricModel": "models/CT205-local-msk-metric.glb",
+  "ownPreview": "models/CT205-preview.png",
+  "reimportQA": {
+    "meshObjects": 709,
+    "vertices": 18910,
+    "boundsBlenderReimportZUpMeters": [
+      [
+        -14.599328994750977,
+        -15.28594970703125,
+        0.0
+      ],
+      [
+        14.59634780883789,
+        15.286062240600586,
+        13.199999809265137
+      ]
+    ],
+    "finite": true,
+    "AABBConnected": 709,
+    "AABBDetached": [],
+    "footprintNotRepositioned": true
+  },
+  "status": "research only, no scene",
+  "hold": "HOLD absolute placement and original measured heights/roof detail; no automatic proxy removal."
+}

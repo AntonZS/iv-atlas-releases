@@ -1,0 +1,614 @@
+{
+  "id": "T-03 / PK-01 PK-02",
+  "title": "Покровский собор: масштабный план ИАК 1908",
+  "phase": "existing in 1907, published 1908; 1915–17 continuity to be checked",
+  "status": "Measured-source plan verified; replacement geometry not yet placed",
+  "source": {
+    "title": "Известия Императорской археологической комиссии, вып.28 (Вопросы реставрации, вып.2), 1908, стр.30–33, рис.4–7",
+    "libraryCatalogue": "https://lit.ionb.ru/_html/4veka/18-19.htm",
+    "pdf": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf",
+    "primaryPlan": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=3",
+    "southPhoto": "pdf#page=3 fig5",
+    "eastPhoto": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=4",
+    "westPhoto": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=5",
+    "commissionDecision": "https://lit.ionb.ru/_html/4veka/18-19/sobor.pdf#page=6",
+    "archiveLead": "ИАК, дело 1907 г. №150 (с.32). Original attachments not accessed.",
+    "acquisition": "Web PDF screenshots of pp30–33 directly viewed; direct PDF download incomplete; no hash claimed."
+  },
+  "scale": {
+    "screenshotPixels": [
+      1190,
+      1684
+    ],
+    "ticks_0_to_7_px": [
+      516,
+      549,
+      582,
+      615,
+      649,
+      682,
+      715,
+      749
+    ],
+    "standardSazhenMetres": 2.1336,
+    "fitPxPerSazhen": 33.273809523809526,
+    "metresPerPixel": 0.06412250447227191,
+    "originPx": [
+      516,
+      412
+    ],
+    "units": "metres, local x east; y north; no global tie",
+    "uncertainty": "manual trace at scan resolution, ~0.2–0.5m on major boundaries; no metric vertical drawing; possible printed scale distortion and uncertainty on colonnade extremities"
+  },
+  "dimensions": {
+    "allIncludingExteriorStepsM": [
+      48.99,
+      24.17
+    ],
+    "mainCornerPorchesExtentM": [
+      31.48,
+      24.17
+    ],
+    "westStepsM": [
+      3.27,
+      3.65
+    ],
+    "refectoryInteriorRectangleM": [
+      10.71,
+      9.23
+    ],
+    "chancelInteriorWidthM": 8.4,
+    "bellTowerGroundBayAxisOffsetM": -4.68
+  },
+  "outerEnvelopeApproxM": [
+    [
+      -16.928,
+      1.86
+    ],
+    [
+      -13.658,
+      1.86
+    ],
+    [
+      -13.658,
+      4.04
+    ],
+    [
+      -9.554,
+      4.04
+    ],
+    [
+      -9.554,
+      11.991
+    ],
+    [
+      21.93,
+      11.991
+    ],
+    [
+      21.93,
+      5.643
+    ],
+    [
+      25.841,
+      5.643
+    ],
+    [
+      26.803,
+      5.963
+    ],
+    [
+      27.957,
+      5.579
+    ],
+    [
+      29.047,
+      4.745
+    ],
+    [
+      29.945,
+      4.104
+    ],
+    [
+      32.061,
+      4.104
+    ],
+    [
+      32.061,
+      -3.911
+    ],
+    [
+      29.881,
+      -3.911
+    ],
+    [
+      29.112,
+      -4.745
+    ],
+    [
+      27.957,
+      -5.579
+    ],
+    [
+      26.803,
+      -5.963
+    ],
+    [
+      25.841,
+      -5.643
+    ],
+    [
+      21.93,
+      -5.643
+    ],
+    [
+      21.93,
+      -12.183
+    ],
+    [
+      -9.49,
+      -12.183
+    ],
+    [
+      -9.49,
+      -4.104
+    ],
+    [
+      -13.658,
+      -4.104
+    ],
+    [
+      -13.658,
+      -1.795
+    ],
+    [
+      -16.928,
+      -1.795
+    ]
+  ],
+  "outerEnvelopeMeaning": "Approximate outside silhouette including open porch/steps. Neither complete wall footprint nor all solid floor area. Exclude open areas from walls, ornamental piers omitted.",
+  "componentGuidesM": {
+    "west_steps": [
+      [
+        -16.928,
+        1.86
+      ],
+      [
+        -13.658,
+        1.86
+      ],
+      [
+        -13.658,
+        -1.795
+      ],
+      [
+        -16.928,
+        -1.795
+      ]
+    ],
+    "west_entry_portal": [
+      [
+        -13.658,
+        4.04
+      ],
+      [
+        -9.554,
+        4.04
+      ],
+      [
+        -9.554,
+        -4.104
+      ],
+      [
+        -13.658,
+        -4.104
+      ]
+    ],
+    "west_tower_bay_at_ground": [
+      [
+        -9.554,
+        4.296
+      ],
+      [
+        -7.823,
+        5.066
+      ],
+      [
+        -3.655,
+        5.322
+      ],
+      [
+        -1.603,
+        4.617
+      ],
+      [
+        0.0,
+        3.976
+      ],
+      [
+        0.0,
+        -4.232
+      ],
+      [
+        -1.603,
+        -5.066
+      ],
+      [
+        -3.655,
+        -5.515
+      ],
+      [
+        -7.31,
+        -4.809
+      ],
+      [
+        -9.554,
+        -4.04
+      ]
+    ],
+    "west_north_porch_sector": [
+      [
+        -9.554,
+        11.991
+      ],
+      [
+        0.834,
+        11.991
+      ],
+      [
+        0.834,
+        10.195
+      ],
+      [
+        -1.218,
+        9.875
+      ],
+      [
+        -2.437,
+        8.592
+      ],
+      [
+        -3.206,
+        6.733
+      ],
+      [
+        -3.206,
+        5.258
+      ],
+      [
+        -7.118,
+        4.617
+      ],
+      [
+        -9.554,
+        4.04
+      ]
+    ],
+    "west_south_porch_sector": [
+      [
+        -9.49,
+        -4.104
+      ],
+      [
+        -7.053,
+        -4.681
+      ],
+      [
+        -3.206,
+        -5.386
+      ],
+      [
+        -3.206,
+        -6.925
+      ],
+      [
+        -2.437,
+        -8.721
+      ],
+      [
+        -1.218,
+        -9.875
+      ],
+      [
+        0.834,
+        -10.26
+      ],
+      [
+        0.834,
+        -12.183
+      ],
+      [
+        -9.49,
+        -12.183
+      ]
+    ],
+    "refectory_nave_interior": [
+      [
+        -0.128,
+        4.745
+      ],
+      [
+        10.58,
+        4.745
+      ],
+      [
+        10.58,
+        -4.489
+      ],
+      [
+        -0.128,
+        -4.489
+      ]
+    ],
+    "north_aisle_interior_approx": [
+      [
+        -0.128,
+        9.875
+      ],
+      [
+        12.696,
+        9.875
+      ],
+      [
+        13.979,
+        9.554
+      ],
+      [
+        14.812,
+        8.849
+      ],
+      [
+        15.261,
+        7.695
+      ],
+      [
+        14.876,
+        6.605
+      ],
+      [
+        14.107,
+        5.835
+      ],
+      [
+        12.696,
+        5.45
+      ],
+      [
+        -0.128,
+        5.45
+      ],
+      [
+        -1.347,
+        5.707
+      ],
+      [
+        -2.18,
+        6.54
+      ],
+      [
+        -2.629,
+        7.566
+      ],
+      [
+        -2.244,
+        8.721
+      ],
+      [
+        -1.282,
+        9.554
+      ]
+    ],
+    "south_aisle_interior_approx": [
+      [
+        -0.128,
+        -5.643
+      ],
+      [
+        12.696,
+        -5.643
+      ],
+      [
+        14.107,
+        -6.028
+      ],
+      [
+        14.941,
+        -6.797
+      ],
+      [
+        15.261,
+        -7.823
+      ],
+      [
+        14.876,
+        -8.913
+      ],
+      [
+        14.043,
+        -9.811
+      ],
+      [
+        12.696,
+        -10.131
+      ],
+      [
+        -0.128,
+        -10.131
+      ],
+      [
+        -1.282,
+        -9.811
+      ],
+      [
+        -2.18,
+        -8.977
+      ],
+      [
+        -2.629,
+        -7.823
+      ],
+      [
+        -2.18,
+        -6.733
+      ],
+      [
+        -1.218,
+        -5.963
+      ]
+    ],
+    "east_north_porch_sector": [
+      [
+        12.696,
+        11.991
+      ],
+      [
+        21.93,
+        11.991
+      ],
+      [
+        21.93,
+        5.643
+      ],
+      [
+        16.095,
+        5.643
+      ],
+      [
+        16.479,
+        7.631
+      ],
+      [
+        15.967,
+        9.298
+      ],
+      [
+        14.812,
+        10.644
+      ],
+      [
+        12.696,
+        10.901
+      ]
+    ],
+    "east_south_porch_sector": [
+      [
+        12.696,
+        -10.644
+      ],
+      [
+        14.812,
+        -10.324
+      ],
+      [
+        15.967,
+        -9.105
+      ],
+      [
+        16.479,
+        -7.566
+      ],
+      [
+        16.095,
+        -5.643
+      ],
+      [
+        21.93,
+        -5.643
+      ],
+      [
+        21.93,
+        -12.183
+      ],
+      [
+        12.696,
+        -12.183
+      ]
+    ],
+    "east_chancel_interior": [
+      [
+        11.67,
+        4.232
+      ],
+      [
+        26.418,
+        4.232
+      ],
+      [
+        27.893,
+        3.847
+      ],
+      [
+        28.855,
+        3.014
+      ],
+      [
+        29.56,
+        1.539
+      ],
+      [
+        29.753,
+        0.128
+      ],
+      [
+        29.56,
+        -1.411
+      ],
+      [
+        28.791,
+        -2.693
+      ],
+      [
+        27.829,
+        -3.527
+      ],
+      [
+        26.418,
+        -4.168
+      ],
+      [
+        11.67,
+        -4.168
+      ]
+    ],
+    "east_end_portico_extent": [
+      [
+        29.881,
+        4.104
+      ],
+      [
+        32.061,
+        4.104
+      ],
+      [
+        32.061,
+        -3.911
+      ],
+      [
+        29.881,
+        -3.911
+      ]
+    ]
+  },
+  "componentGuideMeaning": "Schematic digitized zones and selected interior clear spans; NOT authoritative partition/wall outline. p30 actual plate must guide any production model.",
+  "phaseEvidence": [
+    "1907 December request to rebuild because refectory vault cracked and detached from bell tower wall, foundation had subsidence. Existing building surveyed/drawn for commission.",
+    "Commission 1908 p33 preserves tower, conditionally permits church rebuilding if preservation not possible; no implementation evidence in this dossier.",
+    "1929 Kornilov photo https://sobory.ru/photo/551480 visually confirms the same tiered quarter, five heads, west tent tower, corner porches and east classical projection; no visible major volumetric change, hidden repairs/wall geometry unknown. Museum IDs 53202949, 53203336, 53202742, 53203365 remain further comparison leads.",
+    "GAIO exhibition explicitly reports cut-down hill before theatre building in 1932, so modern DSM cannot prove original platform height."
+  ],
+  "otherSources": [
+    "https://sobory.ru/article/?object=35048",
+    "https://sobory.ru/photo/551480",
+    "https://ivarh.ru/virtualnye-vystavki/maket-vystavki-%C2%ABdvorec-na-pokrovskoy-gore%C2%BB-1136",
+    "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+    "https://etomesto.com/karta11782/"
+  ],
+  "existingComparison": {
+    "generator": "build_pokrov.py",
+    "PK01": "27×25m low block plus four centrally arranged 12.3×4.1m porticoes; plan gives four corner portico sectors, rounded aisles and eastern extension; cannot repair by scaling entire group",
+    "PK02": "10.5m square lower belfry at offset (-19,+2.5) from simplified body centre; plan has aligned bell tower along local E–W axis (global orientation not established). Remove lateral offset in new local geometry; no absolute global relocation based on the single 1915 ensemble mark.",
+    "PK03": "Trinity not included in scale plate; do not resize from Pokrov plan",
+    "height": "South and west near-front photographs permit proportional heights but projective distortion and ground steps prevent claiming a measured height. No actual elevation drawing, hold numeric elevations.",
+    "site": "No geometry/model/placement changed; old scene is illustrative until renewed model QA."
+  }
+}

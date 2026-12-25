@@ -1,0 +1,120 @@
+{
+  "id": "CT168",
+  "version": "0.7.59",
+  "phase": "1906 original one-storey with raised plinth. Current OSM corroborated by official legal diagram, late rear annex excluded. Exact historic road grade unknown.",
+  "method": "Actual indexed triangles; all hierarchical transforms; metric x,-z /F once, fixed anchor. Named floor, full ground, full projection, roof separately. Modern DSM triangle support not historic plinth height.",
+  "anchorLegacy": [
+    314.56977,
+    -1407.687876
+  ],
+  "planM2": 126.6676,
+  "actualFullM2": 133.1302,
+  "allGroundM2": 126.6677,
+  "namedFloorM2": 126.6677,
+  "namedFloorIoU": 0.999989,
+  "namedFloorSymDifferenceM2": 0.0014,
+  "fullOutsideCurrentProxyM2": 6.4626,
+  "roofM2": 126.6677,
+  "roofGapM2": 0.0,
+  "roofExtrusionM2": 0.0,
+  "actualMetricBounds": [
+    [
+      -8.048383712768555,
+      0.0,
+      -8.305704116821289
+    ],
+    [
+      8.12091064453125,
+      6.78000020980835,
+      8.225693702697754
+    ]
+  ],
+  "exactTIN": {
+    "min": 17.72775,
+    "max": 17.8975,
+    "span": 0.16975,
+    "technicalLevel": 17.9975,
+    "support": 0.26975
+  },
+  "direct1915": {
+    "full": {
+      "distanceM": 0.0,
+      "crossM": 9.74,
+      "ribbonM2": 29.22
+    },
+    "floor": {
+      "distanceM": 0.0,
+      "crossM": 9.515,
+      "ribbonM2": 28.545
+    }
+  },
+  "direct1920": {
+    "full": {
+      "distanceM": 10.033,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "floor": {
+      "distanceM": 10.219,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "sourceGraphicOverlapFullM2": {
+    "1920-candidate": 63.7485
+  },
+  "sourceGraphicOverlapFloorM2": {
+    "1920-candidate": 61.23
+  },
+  "oldGraphicOverlapM2": {},
+  "conditionalMassOverlapM2": {},
+  "detailedSceneOverlapM2": {},
+  "existingAxes": {
+    "S015 Федоровская": {
+      "distanceM": 47.801,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S017 1-я Кладбищенская": {
+      "distanceM": 109.811,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S016 Часовенная": {
+      "distanceM": 117.973,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "S011 Негорелая": {
+      "distanceM": 208.395,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "modernAxes": {
+    "265563278 Красногвардейская улица": {
+      "distanceM": 7.097,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "265563280 улица Марии Рябининой": {
+      "distanceM": 44.781,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "536468679 улица Марии Рябининой": {
+      "distanceM": 51.132,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    },
+    "88106605 Красногвардейская улица": {
+      "distanceM": 57.785,
+      "crossM": 0.0,
+      "ribbonM2": 0.0
+    }
+  },
+  "waterM2": 0.0,
+  "railM2": 0.0,
+  "sha256": "3b597524dcd204a7cf7ea1da150b03d81ccc25ed05c1092fdf1e13ad4d8dd680",
+  "recommendation": "HOLD research; direct source white-space conflict and incomplete graphic membership, preserved controls fixed, no source warp or placement."
+}

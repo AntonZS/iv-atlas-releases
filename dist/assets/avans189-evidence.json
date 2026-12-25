@@ -1,0 +1,338 @@
+{
+  "title": "CT-189 Электротеатр «Аванс» / «Родина»: первичные планы и метрический независимый аудит",
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/592/cn1n5nchfbw8wunny2ol3psefj3ados7/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%BE%D1%82%2019.06.2026.pdf",
+  "sourceType": "А.В.Травин, 19.06.2026, 42 страницы. В приложениях реально просмотрены сканы первичных чертежей и советского обмера, исторические фото; нет подтвержденной дореволюционной фотографии завершенного фасада.",
+  "address": {
+    "historical": "Соковская улица и переулок, владение Д.Ф. Полтева",
+    "earlyModern": "Шереметевский 53; Фр. Энгельса 53 (1988)",
+    "currentRegister": "Шереметевский 53А; GIKЭ pp10–11, order 14.07.2026 №47-о",
+    "note": "not two separate historic buildings; historic part separated from modern complex"
+  },
+  "phases": [
+    {
+      "date": "05.03.1911",
+      "sourcePage": 4,
+      "archive": "ГАИО Ф2 Оп1 Д4697 Л21–21об",
+      "claim": "one-storey masonry trading block with basement, new foundation of historic theater. p33 upper plan shows 1911 design facade only; sheet handwritten 23,24, not exact archive leaf verified."
+    },
+    {
+      "date": "30.12.1911–01.01.1912",
+      "sourcePage": 5,
+      "archive": "Ф2 Оп1 Д4884 Л33–34",
+      "claim": "first floor cinema inspected and opened"
+    },
+    {
+      "date": "25.09.1912",
+      "sourcePage": 5,
+      "archive": "Ф2 Оп1 Д4884 Л50–50об",
+      "claim": "second-floor foyer, hall and projection booth fit approved; lower engine/dynamo retained"
+    },
+    {
+      "date": "03.10.1912",
+      "sourcePage": 5,
+      "archive": "Ф2 Оп1 Д4921 Л16–16об; p33 lower plan handwritten leaf17",
+      "claim": "second-storey masonry projection booth, fire wall and iron open stair approved"
+    },
+    {
+      "date": "10.11.1912",
+      "sourcePage": 5,
+      "archive": "Ф2 Оп1 Д4884 Л59",
+      "claim": "completed second-floor inspection"
+    },
+    {
+      "date": "1915",
+      "sourcePage": 6,
+      "claim": "named Родина under charitable organization; 1916 parent committee Diomidovskaya gymnasium; 1918 Kotovsky, confiscation April1918."
+    },
+    {
+      "date": "2005–2014",
+      "sourcePage": 9,
+      "claim": "late N/W annex, taller tower structure, mansard, steeple, faux brick stucco and new roof; explicitly exclude, retaining premodern low cupola only as supported hypothesis"
+    }
+  ],
+  "measurement1988": {
+    "sourcePage": 16,
+    "sourceAuthor": "Л.А. Шлычков",
+    "imageNativePx": [
+      1430,
+      982
+    ],
+    "scalePointsPx": [
+      [
+        575,
+        875
+      ],
+      [
+        815,
+        872
+      ]
+    ],
+    "scaleM": 10,
+    "factorMPerPx": 0.0416667,
+    "north": "arrow right; plan x-axis approximately N, y-axis E",
+    "approxOuterPolygonPx": [
+      [
+        478,
+        243
+      ],
+      [
+        901,
+        247
+      ],
+      [
+        893,
+        747
+      ],
+      [
+        517,
+        749
+      ],
+      [
+        451,
+        685
+      ]
+    ],
+    "edgeLengthsM": [
+      18.45,
+      17.63,
+      20.84,
+      15.67,
+      3.83
+    ],
+    "areaM2": 375.665,
+    "boundingM": [
+      18.75,
+      21.083
+    ],
+    "exclude": "dashed entrance at SE and hatched attachment north; phase not proven to 1915."
+  },
+  "measurement1912": {
+    "sourcePage": 33,
+    "imageNativePx": [
+      1223,
+      1135
+    ],
+    "scalePointsPx": [
+      [
+        119,
+        1025
+      ],
+      [
+        370,
+        1025
+      ]
+    ],
+    "scaleLabel": "15 саженей for site plan",
+    "scaleM": 32.004,
+    "factorMPerPx": 0.127505976,
+    "approxOuterPolygonPx": [
+      [
+        244,
+        718
+      ],
+      [
+        416,
+        718
+      ],
+      [
+        415,
+        848
+      ],
+      [
+        403,
+        861
+      ],
+      [
+        247,
+        861
+      ]
+    ],
+    "edgeLengthsM": [
+      18.237,
+      21.931,
+      16.576,
+      2.256,
+      19.891
+    ],
+    "areaM2": 393.853,
+    "boundsM": [
+      21.931,
+      18.233
+    ],
+    "phaseNote": "#1 label каменный двух этажный с подвальным дом; primary completed footprint with SE corner. Relative area difference 4.8% vs 1988; schematic permit plan vs architectural obmer. Actual second-floor projection booth #2 elevation separately scaled by lower 3-sazhen bar, cornice approximate 8.2m, not main building height."
+  },
+  "legalGraphic2026": {
+    "sourcePages": [
+      39,
+      40
+    ],
+    "rasterPx": [
+      827,
+      1170
+    ],
+    "blueBoundaryPixels": [
+      [
+        737,
+        805
+      ],
+      [
+        488,
+        799
+      ],
+      [
+        456,
+        720
+      ],
+      [
+        482,
+        551
+      ],
+      [
+        520,
+        550
+      ],
+      [
+        527,
+        521
+      ],
+      [
+        658,
+        543
+      ],
+      [
+        709,
+        554
+      ],
+      [
+        686,
+        734
+      ]
+    ],
+    "blueBoundaryNE_MSK37": [
+      [
+        305838.17,
+        2216095.36
+      ],
+      [
+        305838.8,
+        2216070.14
+      ],
+      [
+        305846.76,
+        2216066.98
+      ],
+      [
+        305863.86,
+        2216069.45
+      ],
+      [
+        305863.95,
+        2216073.6
+      ],
+      [
+        305866.92,
+        2216074.09
+      ],
+      [
+        305864.76,
+        2216087.32
+      ],
+      [
+        305863.59,
+        2216092.52
+      ],
+      [
+        305845.43,
+        2216090.09
+      ]
+    ],
+    "fitAffineNEFromXY": [
+      [
+        0.0001768049822690387,
+        0.10098841616464045
+      ],
+      [
+        -0.10119364929494168,
+        -6.87581214151578e-05
+      ],
+      [
+        305919.54502081807,
+        2216020.938353494
+      ]
+    ],
+    "rmsM": 0.0889,
+    "looRmsM": 0.12435,
+    "looMaxM": 0.23953,
+    "greenCurrentLegalFootprintPixels": [
+      [
+        456,
+        720
+      ],
+      [
+        482,
+        551
+      ],
+      [
+        520,
+        550
+      ],
+      [
+        527,
+        521
+      ],
+      [
+        658,
+        543
+      ],
+      [
+        651,
+        574
+      ],
+      [
+        684,
+        580
+      ],
+      [
+        681,
+        610
+      ],
+      [
+        677,
+        610
+      ],
+      [
+        670,
+        692
+      ],
+      [
+        667,
+        692
+      ],
+      [
+        662,
+        739
+      ],
+      [
+        637,
+        763
+      ]
+    ],
+    "greenAreaApproxM2": 423.164,
+    "caveat": "legal graphic green vs orange modern nonprotected annex. Not primary 1912 measurement; green area includes northern projection/s, approx 47m² difference vs obmer core (hatched p16 northern annex similarly ~46m²). Legal territory points not physical walls. No automatic replacement or placement."
+  },
+  "facade": {
+    "sourcePages": [
+      8,
+      9,
+      17,
+      36,
+      37,
+      42
+    ],
+    "axes": "east 10 windows+1 door, south9+1, bevel central entrance and one second floor window",
+    "elements": "red brick, pilasters/rizalits, parapet stools, corbels; vertical rectangular openings; first floor wedge lintels central key; 2nd window sill profiled, panel band; bevel half-columns, balcony with five field panels and rounded corners, triangular fronton, historic low broad dome-like cap with small pedestal documented by photos 1950s/1975/1988; current spire not original. Southern distal triangular gable with semicircular window; rounded attics on east/near SE, but proximate corner attics modified in 1990s. No exact pre1917 form/colors of all attics.",
+    "roof": "1950s/1975 photos hipped/pitched sheet metal; color not proven; p33 1911 1-storey design roof tower flags and Gothic niches not proof completed phase. Contractor https://nktstroy.ru/projects/zdanie-byvshego-kranbanka/ confirms current seam roof/new mansard.",
+    "height": "Illustrative estimate based on 1988 measured chamfer ~3.83m and near frontal 1975/1988 photographs: eave/cornice ~8–10m, low cupola top ~10–12m. No survey height; perspective unknown, do not state as measured. Use marked inference or hold heights. No confirmed exact historic interior."
+  },
+  "decision": "Standalone core model possible using p16 obmer, p33 corroboration, 2 levels, street facade source detail. No 908m² contemporary OSM mass, no modern extension/tall tower/mansard, no whole green footprint automatic. Keep historic phase label 1912, name Родина in 1915 notes, site georegistration separate."
+}

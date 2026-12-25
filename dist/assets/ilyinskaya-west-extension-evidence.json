@@ -1,0 +1,183 @@
+{
+  "checked": "2026-12-24",
+  "scope": "Independent written and graphic source checks, raw wide bbox x2600..6100 y1000..3600. Not an automatic warp or settlement polygon.",
+  "historicalSources": [
+    {
+      "title": "План Иваново-Вознесенска, 1899",
+      "source": "https://etomesto.com/map/base/37/ivanovo-1899.jpg",
+      "status": "Direct full raster and detail visually inspected; publisher title 1899. Map green boundary around historic nucleus of Ilyinskaya Sloboda, named Воробьево тоже, church symbol and dispersed structures. Green line interpreted as city boundary by ГИКЭ Garelina 2023 pp.28–29. Separate outlying Vorobyevo settlement should not be conflated with core. No absolute date of later redrawing of boundary derived."
+    },
+    {
+      "title": "План Власова, 1915",
+      "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "status": "Direct full scan 12962×9371; inspected legend raw x11850..12660 y2500..3800 and sector. Orange means blocks inside city boundary; yellow means suburban blocks on uyezd land. Church symbol and surroundings yellow; Glinishchevo and Vorobyevo also yellow. Conflict with 1899 green city perimeter and administrative history of core: record per-map cartographic class rather than legally proving a change of boundary.",
+      "labels": "Воробьево, Глинищево, пос. Константинова, 1-я Ильинская, 2-я Ильинская, Ивановская, Воробьевская, Церковная etc. Place names not street alignments; do not map modern names wholesale."
+    },
+    {
+      "title": "1920 план города по И.Н. Малышеву",
+      "source": "https://elib.ionb.ru/docs/b5a16924-ab9e-460c-95d2-f9730c02f07a.pdf/info",
+      "bibliography": "https://djvu.online/file/J5TSLoexg8aky",
+      "status": "Raster 1920 visually inspected against current OSM roads. 1924 bibliography entry 92 lines 11795–11824 says engineer I.N. Malyshev 1914–16 with additions through Jan 1 1920, 5 colors, 56×45cm; 250 sazh/inch. Catalog says 60×30cm. Do not resolve physical size inconsistency without original. Later updates are not independent proof of 1915 state. In local crop no exact church glyph, road axes visibly match more closely."
+    },
+    {
+      "title": "Чертёж №94 Ильинская слобода. Воробьево (тоже)",
+      "archive": "ГАИО Ф.1157 Оп.2 Д.7384 Л.1",
+      "date": "нач. ХХ в. (ГИКЭ calls plan 1906 in narrative; exact annotation early XX in caption)",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d78/7.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%A2%D1%83%D0%BF%D0%B8%D0%BA%20%D1%83%D0%BB.%2C%206%29.pdf#page=11",
+      "status": "Downloaded actual 45-page GIKЭ, p.11 fig.1 photographed primary archival drawing with grid and colored parcel/building boundaries. Visible partial plot lengths, some not readable; original scale not established. p.16 bibliography confirms archive reference. Plot №9 Sergeev highlighted by author; do not read modern black/red overlay as source. The published crop does not cover full quarter."
+    },
+    {
+      "title": "Другой фрагмент чертежа №94, участок Кольцова 31/1",
+      "source": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/874197.pdf#page=38",
+      "status": "Online text/figure description, fig.2 same archive GAIO 1157/2/7384/1 with context near Kольцова/Vолодиной. Article assigns 2nd half 19th century, conflict with GIKЭ early XX. Treat exact date disputed and same drawing not independent. Article identifies house as A.I.Garelin, GIKЭ 2023 identifies N.I.Garelin: official current registry identity preferable, verify owner/property record."
+    },
+    {
+      "title": "Общий план владения С.О. Сергеева, 1905",
+      "archive": "ГАИО Ф.2 Оп.1 Д.4172 Л.4а",
+      "source": "same GIKЭ Sergeev p.16",
+      "status": "Citation verified; drawing itself not reproduced. Newly projected unnamed street and alley. Additional case: ГАИО Ф.2 Оп.2 Д.540 Л.50,50об,51 factory list 1908."
+    }
+  ],
+  "officialGIKEModern": {
+    "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf",
+    "status": "Downloaded/read 78 pages GIKЭ 2023, p.28–29 historical chronology, p.37–38 phases, p.53 colored historic-cultural reference plan (modern research drawing). No historic survey dimensions in main text.",
+    "stableDirections": [
+      "ул. Володиной / Большая Воробьевская (road to Vorobyevo)",
+      "туп. Дальний (name 1927; Безымянная street/lane 1905)",
+      "Граница усадьбы А.И.Гарелина preserved except demolished stable and northern garden of Erofeev incorporated later",
+      "Глинищево квартальная структура к 1916"
+    ],
+    "historicalBuildings": [
+      "Ильинская церковь 1838–1842 Петров, внутренняя реконструкция 1893 Каминский",
+      "Володиной 4 старый дом, середина XIX до1890; новый дом 1пол XIX + 1910-е; каретник с кучерскими, котельная1905, баня/погреба, коровник 2пол XIX, историческая ограда",
+      "Кольцова 31/1 главный дом Н.И.Гарелина 1пол XIX, 1890; до этого Лепетов",
+      "Володиной 6 дом В.И.Ерофеева, ранее К.С.Юматов, построен 1820-е, каменный 2эт + каменная палатка под одну связь",
+      "С.О.Сергеев Дальний тупик6: 1905 одноэт каменная рогожная мастерская; второй жилой этаж 1910-е по GIKЭ, точный год неизвестен",
+      "Музыкальная школа №1: 1906 деревянное дом-училище Шуйского земства, 1912 одноэтажное краснокирпичное; 1929 второй этаж не исторический"
+    ],
+    "lateExclusions": [
+      "поздняя пристройка северо-восточного фасада старого дома",
+      "гараж и склад больницы",
+      "пристройка котельной/сторожки",
+      "1930-е Vоробьевский сад",
+      "1936 школа54 Володиной 9",
+      "1927 деревообрабатывающий комбинат и ветка"
+    ]
+  },
+  "administrativeEvidence": [
+    {
+      "source": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/istoriko-dokumentalnaya-vystavka-rojdenie-krasnogo-manchestera-1005",
+      "fact": "Ильинская/Воробьевская слобода 1821, развитие до образования города 1871."
+    },
+    {
+      "source": "https://www.ivanovonews.ru/reports/1274723/",
+      "fact": "Ильинская слобода вошла в Вознесенский посад 1853."
+    },
+    {
+      "source": "https://ivgazeta.ru/article/2024/12/01/imya_na_karte",
+      "fact": "После Февраля 1917 Глинищево присоединено к Иваново-Вознесенску."
+    },
+    {
+      "source": "https://www.ivanovonews.ru/news/1287746/",
+      "fact": "Воробьево сельцо вошло в 1930. Большая Воробьевская название 1920, 2-я Воробьевская 1938. Не сводить сельцо и ядро слободы к одному административному полигону."
+    },
+    {
+      "source": "https://www.ivanovonews.ru/news/1287760/",
+      "fact": "Ивановская нынешняя в 1917 объединила исходную Ивановскую и 2-ю Ильинскую(1915) в Глинищево; другая 2-я Ильинская (1872, Зелёная) омоним."
+    },
+    {
+      "source": "https://docs.cntd.ru/document/408574444",
+      "fact": "26.11.2026 изменен предмет охраны: Ильинская слобода (Воробьево-Глинищевский район), 1830-е–1930-е. Современный правовой охранный контур и поздние объекты не историческая граница."
+    }
+  ],
+  "diagnosticControl": {
+    "osm": "https://api.openstreetmap.org/api/0.6/map?bbox=40.939,56.980,40.962,56.998",
+    "source": "Current OSM downloaded, projected using existing atlas georef coefficients. Independently viewed raw 1915 and 1920 scans. Manual source matches only provisional with uncertainty approx ±10–20 px; no fit, no auto warp. 1920 raster too generalized for all nodes.",
+    "candidates": [
+      {
+        "tag": 2,
+        "id": "4736118924",
+        "names": [
+          "Большая Воробьёвская улица",
+          "улица Володиной"
+        ],
+        "lonLat": [
+          40.9463541,
+          56.9880333
+        ],
+        "pixel1915Projected": [
+          4349.550798188166,
+          2069.3907825549095
+        ],
+        "pixel1920Projected": [
+          1791.703461869911,
+          4070.3403254689897
+        ],
+        "historicPickedPixel1915": [
+          4429,
+          2101
+        ],
+        "residualMApprox": 63.29,
+        "level": "tentative",
+        "reason": "Road fork to Vorobyevo and Vorobyevskaya; exact branches need independent check"
+      },
+      {
+        "tag": 10,
+        "id": "4739627199",
+        "names": [
+          "Большая Воробьёвская улица",
+          "Ивановская улица",
+          "улица Некрасова"
+        ],
+        "lonLat": [
+          40.9530437,
+          56.9883045
+        ],
+        "pixel1915Projected": [
+          4208.610025659994,
+          2601.901088428318
+        ],
+        "pixel1920Projected": [
+          1989.9880805882115,
+          4028.2466270034647
+        ],
+        "historicPickedPixel1915": [
+          4234,
+          2563
+        ],
+        "residualMApprox": 34.38,
+        "level": "tentative",
+        "reason": "2nd Ilyinskaya x Vorobyevskaya; modern Ivanovskaya name chain corroborated"
+      },
+      {
+        "tag": 17,
+        "id": "576509641",
+        "names": [
+          "Ивановская улица",
+          "Староглинищевская улица"
+        ],
+        "lonLat": [
+          40.9527062,
+          56.9931161
+        ],
+        "pixel1915Projected": [
+          4901.733702676913,
+          2812.177078918071
+        ],
+        "pixel1920Projected": [
+          1944.5194999003138,
+          3763.728334605602
+        ],
+        "historicPickedPixel1915": [
+          5023,
+          2814
+        ],
+        "residualMApprox": 89.76,
+        "level": "weak hold",
+        "reason": "possible endpoint; label Staroe Glinishchevo may indicate locality rather than street"
+      }
+    ],
+    "warning": "Jurisdiction and construction chronology should inform labels, not force GCP. Modern branch absent historically especially around Дальний тупик, avoid using its present junction as fit point. Actual local residuals indicate spatial re-check needed."
+  },
+  "decision": "HOLD geometry warp and any legal boundary after 1917. Preserve separate suburb cartographic class; add historic urban extensions when linked to map and known chronology; use verified surviving buildings as future controls."
+}

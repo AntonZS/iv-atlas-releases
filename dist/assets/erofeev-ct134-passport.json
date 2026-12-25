@@ -1,0 +1,133 @@
+{
+  "id": "CT-134",
+  "name": "Дом В. И. Ерофеева с каменной палаткой",
+  "address": "ул. Володиной, 6",
+  "date": "1820-е; две исторические части",
+  "historicalUse": "Жилой дом и каменная палатка",
+  "survival": "confirmed",
+  "historicalPhaseEvidence": "Каменный двухэтажный дом и примыкающая одноэтажная каменная палатка; прежний владелец К. С. Юматов (источники также называют Коновалова), позднее В. И. Ерофеев. Воссозданы пять осей фасада основного объёма и шесть проёмов нижнего корпуса по опубликованной фотографии. Современный шеститочечный контур — прокси исторической стены, не обмер 1915 г.; граница двух частей ориентировочна, высоты, кровли и цвет условны. Иные стороны упрощены.",
+  "sources": [
+    {
+      "title": "ГИКЭ 2023, Володиной 4, историческая справка с.28–29",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=29"
+    },
+    {
+      "title": "Официальный приказ №30-о 26.01.2024, фото с.27",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/3b9/72i6jk5oqc76pku0h8j9kio4r24nqwmc/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%BE%D1%82%2026.01.2024%20%E2%84%96%2030-%D0%BE%20z%D0%9E%D0%B1%20%D1%83%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B7%D0%BE%D0%BD%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8Bk.pdf#page=27"
+    },
+    {
+      "title": "OSM, современный контур 211102790",
+      "url": "https://www.openstreetmap.org/way/211102790"
+    }
+  ],
+  "geometry": {
+    "asset": "erofeev-ct134",
+    "name": "Дом В. И. Ерофеева с каменной палаткой",
+    "anchor": [
+      -2245.185115,
+      -1208.987752
+    ],
+    "plan": [
+      [
+        -2246.808173,
+        -1219.68141
+      ],
+      [
+        -2258.025147,
+        -1207.35592
+      ],
+      [
+        -2250.80793,
+        -1200.818012
+      ],
+      [
+        -2244.955182,
+        -1207.245897
+      ],
+      [
+        -2237.014987,
+        -1200.043322
+      ],
+      [
+        -2231.650784,
+        -1205.940891
+      ]
+    ],
+    "modernWay": 211102790,
+    "stage": "west draft only",
+    "modernDSMSpanM": 0.541,
+    "modernStreetClearanceM": 2.874
+  },
+  "actualGLBQA": {
+    "metrics": "GLB coordinates are physical metres; do not scale again; legacy anchors for reference only",
+    "anchorLegacy": [
+      -2245.185115,
+      -1208.987752
+    ],
+    "structuralPlanLegacy": [
+      [
+        -2246.808173,
+        -1219.68141
+      ],
+      [
+        -2258.025147,
+        -1207.35592
+      ],
+      [
+        -2250.80793,
+        -1200.818012
+      ],
+      [
+        -2244.955182,
+        -1207.245897
+      ],
+      [
+        -2237.014987,
+        -1200.043322
+      ],
+      [
+        -2231.650784,
+        -1205.940891
+      ]
+    ],
+    "sourceProxyAreaM2": 269.62174063479597,
+    "actualFloorM2": 269.621077595466,
+    "floorSymDifferenceM2": 0.0036241348327780663,
+    "fullProjectionM2": 280.3922478546465,
+    "bboxGLTFMeter": [
+      [
+        -13.51167106628418,
+        0.0,
+        -9.447798728942871
+      ],
+      [
+        14.235800743103027,
+        8.609999656677246,
+        11.27259635925293
+      ]
+    ],
+    "nodesWithGeometry": 95,
+    "triangles": 930,
+    "vertices": 1858,
+    "allFinite": true,
+    "sourcePilotGraphicOverlapM2": {},
+    "nearestSourcePilotAxisM": 161.203,
+    "nearestSourcePilotAxis": "WV-T04",
+    "nearestRoughArchiveAxis": "Дорога к Воробьево",
+    "nearestRoughArchiveAxisM": 42.243,
+    "roughArchiveAxisIntersectionsM": {},
+    "modernDSMAbsoluteElevationsM": [
+      133.352,
+      133.883
+    ],
+    "modernDSMSpanM": 0.531,
+    "mainScenePlacement": false,
+    "reason": "western terrain still separate draft; source routes/parcel and present-day proxy vs historical ground unverified",
+    "clearancesToOtherModelsM": {
+      "135": 72.965,
+      "136": 212.524
+    }
+  },
+  "modelState": "research_only",
+  "licenseNote": "Original reconstructed geometry and render; third-party images not redistributed. Modern OSM data attribution © OpenStreetMap contributors, ODbL."
+}

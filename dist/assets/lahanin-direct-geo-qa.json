@@ -1,0 +1,515 @@
+{
+  "baseVersion": "0.7.42",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "source1899": "https://etomesto.com/karta3605/",
+  "source1899Observation": "Broad Sretenskaya street with small detached footprints and ravine/Martylovsky area visible; shop CT108 dates 1913 and not established on 1899. CT109 identity cannot be assigned to a tiny drawn rectangle. Global 1899 affine from Kokuy is far outside local hull, used only to locate sheet region, not to claim coordinates. Need local historic cross-junction controls before metric comparison.",
+  "note": "Modern-proxy precise protected building contours from agent, 1915 and 1920 manual graphic read independent. Source graphic frontage not parcel survey and modern legal boundaries not historical. No pose changes.",
+  "raw1915": [
+    [
+      7545,
+      5220
+    ],
+    [
+      7625,
+      5090
+    ],
+    [
+      7702,
+      4990
+    ],
+    [
+      7788,
+      4880
+    ],
+    [
+      7875,
+      4770
+    ],
+    [
+      7961,
+      4660
+    ],
+    [
+      8015,
+      4595
+    ]
+  ],
+  "raw1920": [
+    [
+      2052,
+      2433
+    ],
+    [
+      2100,
+      2445
+    ],
+    [
+      2140,
+      2455
+    ],
+    [
+      2185,
+      2467
+    ],
+    [
+      2228,
+      2478
+    ],
+    [
+      2265,
+      2485
+    ],
+    [
+      2292,
+      2489
+    ]
+  ],
+  "raw1915GraphicFrontage": [
+    [
+      7627,
+      5116
+    ],
+    [
+      7692,
+      5035
+    ],
+    [
+      7760,
+      4950
+    ],
+    [
+      7830,
+      4865
+    ],
+    [
+      7900,
+      4782
+    ],
+    [
+      7975,
+      4700
+    ]
+  ],
+  "raw1920GraphicFrontage": [
+    [
+      2058,
+      2420
+    ],
+    [
+      2100,
+      2430
+    ],
+    [
+      2140,
+      2442
+    ],
+    [
+      2185,
+      2455
+    ],
+    [
+      2227,
+      2466
+    ],
+    [
+      2265,
+      2475
+    ],
+    [
+      2273,
+      2476
+    ]
+  ],
+  "legacyAxes": {
+    "1915-direct": [
+      [
+        102.30293627526646,
+        1120.6137555932726
+      ],
+      [
+        10.073342076840147,
+        1177.370428946151
+      ],
+      [
+        -60.872499614257094,
+        1231.9987270482952
+      ],
+      [
+        -138.91292547446386,
+        1293.012150902639
+      ],
+      [
+        -216.95335133467066,
+        1354.735033173893
+      ],
+      [
+        -294.99377719487745,
+        1415.7484570282368
+      ],
+      [
+        -341.1085742940904,
+        1454.0592115414292
+      ]
+    ],
+    "1920-direct": [
+      [
+        -276.2309278231733,
+        1427.5650531089811
+      ],
+      [
+        -203.86147316382292,
+        1365.416262121218
+      ],
+      [
+        -143.55359428111836,
+        1313.625602964623
+      ],
+      [
+        -76.35230438579552,
+        1254.078662457208
+      ],
+      [
+        -11.73635920253159,
+        1197.9762208791808
+      ],
+      [
+        45.983650306863204,
+        1153.9172080260682
+      ],
+      [
+        89.05673932723765,
+        1123.6608259326763
+      ]
+    ],
+    "S029": [
+      [
+        104.5,
+        1113.97
+      ],
+      [
+        2.09,
+        1174.58
+      ],
+      [
+        -175.56,
+        1316.7
+      ],
+      [
+        -317.68,
+        1423.29
+      ],
+      [
+        -507.87,
+        1575.86
+      ],
+      [
+        -716.87,
+        1745.15
+      ],
+      [
+        -802.56,
+        1814.12
+      ]
+    ],
+    "OSM88106583": [
+      [
+        -295.7,
+        1450.82
+      ],
+      [
+        -237.91,
+        1400.77
+      ],
+      [
+        -176.84,
+        1347.87
+      ],
+      [
+        -172.68,
+        1344.28
+      ],
+      [
+        -159.04,
+        1332.45
+      ],
+      [
+        -156.84,
+        1330.56
+      ],
+      [
+        -136.61,
+        1313.04
+      ],
+      [
+        -111.21,
+        1291.04
+      ],
+      [
+        -97.33,
+        1279.01
+      ],
+      [
+        -86.59,
+        1269.72
+      ],
+      [
+        -81.88,
+        1265.64
+      ],
+      [
+        -63.56,
+        1249.77
+      ],
+      [
+        -37.02,
+        1226.79
+      ],
+      [
+        -8.86,
+        1202.72
+      ]
+    ]
+  },
+  "legacyGraphicEdges": {
+    "1915-source-east-frontage": [
+      [
+        28.51926091652522,
+        1178.7893457799723
+      ],
+      [
+        -28.946870853263242,
+        1224.9041428791857
+      ],
+      [
+        -89.25083629069572,
+        1273.147315229131
+      ],
+      [
+        -149.55480172812818,
+        1322.8094044128995
+      ],
+      [
+        -208.43985033173865,
+        1372.4714935966674
+      ],
+      [
+        -266.61544051843833,
+        1425.6808748649903
+      ]
+    ],
+    "1920-source-frontage": [
+      [
+        -254.7133182704617,
+        1444.5904673777734
+      ],
+      [
+        -190.95999621181,
+        1391.0652412336703
+      ],
+      [
+        -132.3723142561462,
+        1335.854718194946
+      ],
+      [
+        -66.0311228240803,
+        1274.5978457473211
+      ],
+      [
+        -3.1378992287898986,
+        1219.3626876630476
+      ],
+      [
+        54.584634941433244,
+        1171.0165274340911
+      ],
+      [
+        67.5063091815473,
+        1162.368327544008
+      ]
+    ]
+  },
+  "comparisons": {
+    "1915DirectToPublished": {
+      "medianM": 5.96,
+      "p90M": 8.13,
+      "maxM": 9.74
+    },
+    "1920DirectToPublished": {
+      "medianM": 15.05,
+      "p90M": 26.24,
+      "maxM": 29.51
+    },
+    "1915To1920": {
+      "medianM": 11.95,
+      "p90M": 24.95,
+      "maxM": 73.11
+    }
+  },
+  "objects": {
+    "CT108": {
+      "exactTIN": {
+        "gradeMin": 22.76156,
+        "gradeMax": 23.42284,
+        "span": 0.66128,
+        "candidateTechnicalLevel": 23.52284,
+        "candidateMaxSupport": 0.76128,
+        "note": "modern DSM, not historical floor"
+      },
+      "detailedOverlaps": {},
+      "waterM2": 0.0,
+      "railM2": 0.0,
+      "anchorLegacy": [
+        -54.1013,
+        1277.9679
+      ],
+      "groundProjectionM2": 281.845,
+      "fullProjectionM2": 292.434,
+      "fullIoU": 0.937,
+      "groundIoU": 0.972,
+      "proxyAxes": {
+        "1915-direct": {
+          "distanceM": 32.878,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "1920-direct": {
+          "distanceM": 25.17,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S029": {
+          "distanceM": 38.431,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "OSM88106583": {
+          "distanceM": 19.819,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "actualAxes": {
+        "1915-direct": {
+          "distanceM": 32.598,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "1920-direct": {
+          "distanceM": 24.89,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S029": {
+          "distanceM": 38.151,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "OSM88106583": {
+          "distanceM": 19.539,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "frontageToSourceGraphicEdge": {
+        "1915-source-east-frontage": {
+          "minM": 17.663,
+          "medianM": 18.04
+        },
+        "1920-source-frontage": {
+          "minM": 2.031,
+          "medianM": 2.05
+        }
+      },
+      "conditionalMasses": {
+        "houses:1323": 14.209
+      },
+      "graphicBlocks": {
+        "Q115": 292.434
+      }
+    },
+    "CT109": {
+      "exactTIN": {
+        "gradeMin": 22.84531,
+        "gradeMax": 23.71067,
+        "span": 0.86536,
+        "candidateTechnicalLevel": 23.81067,
+        "candidateMaxSupport": 0.96536,
+        "note": "modern DSM, not historical floor"
+      },
+      "detailedOverlaps": {},
+      "waterM2": 0.0,
+      "railM2": 0.0,
+      "anchorLegacy": [
+        -72.0727,
+        1296.9656
+      ],
+      "groundProjectionM2": 194.629,
+      "fullProjectionM2": 201.982,
+      "fullIoU": 0.934,
+      "groundIoU": 0.969,
+      "proxyAxes": {
+        "1915-direct": {
+          "distanceM": 34.271,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "1920-direct": {
+          "distanceM": 24.721,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S029": {
+          "distanceM": 39.478,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "OSM88106583": {
+          "distanceM": 19.659,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "actualAxes": {
+        "1915-direct": {
+          "distanceM": 34.051,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "1920-direct": {
+          "distanceM": 24.501,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "S029": {
+          "distanceM": 39.258,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "OSM88106583": {
+          "distanceM": 19.439,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "frontageToSourceGraphicEdge": {
+        "1915-source-east-frontage": {
+          "minM": 18.709,
+          "medianM": 18.87
+        },
+        "1920-source-frontage": {
+          "minM": 1.063,
+          "medianM": 1.16
+        }
+      },
+      "conditionalMasses": {},
+      "graphicBlocks": {
+        "Q115": 201.982
+      }
+    }
+  },
+  "mutualFullProjection": {
+    "distanceM": 14.628,
+    "overlapM2": 0.0
+  }
+}

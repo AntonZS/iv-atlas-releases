@@ -1,0 +1,28 @@
+{
+ "scope":"Independent historic source validation; no site or geometry modifications.",
+ "primary_map":{
+  "title":"План центра мануфактурной промышленности города Иваново-Вознесенска, 1915",
+  "url":"https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "scan":"12962×9371; expanded original crop beyond published scene bounds examined visually",
+  "observations":[
+   {"id":"W-HY03","label":"РѢЧКА ДЮКОВКА.","normalized":"Дюковка","proof":"Full label read in continuous ink to the right of scene boundary from original map, not OCR.","status":"documented historical label; independent textual mention not found; modern identity not asserted.","geometry":"existing map line can be retained; no width or depths known"},
+   {"id":"W-RW03","label":"въ Александровъ.","normalized":"на Александров","proof":"Original 1915 sheet western border at grid 14, continuation of continuous railway graphic toward western edge.","status":"documented historic direction"},
+   {"id":"WEST-RAIL-CROSSING-KURYAN","label":"переѣздъ Курьяновскій","normalized":"Курьяновский переезд","proof":"Name printed across road and railway crossing separate from river crossing.","graphicRawCenterApprox":[2207,-349],"status":"documented graphic, approximate center; no engineering geometry"},
+   {"id":"WEST-RAIL-BRIDGE","label":"Без отдельной надписи","proof":"Railway sign crosses water under distinct cross-hatched bridge graphic. It is not the named Kurianovsky crossing.","graphicRawCenterApprox":[2260,-268],"status":"existence/placement graphic supported; bridge construction phase, height, materials, physical span, tracks unknown. No exact model allowed from this alone."},
+   {"id":"GARELIN-PARK","label":"Гарелинскій паркъ","normalized":"Гарелинский парк","proof":"Forest print and name visible along Uvod bank near railway crossing.","status":"documented graphic forest and name; vegetation density and parcel boundary unknown"}
+  ]
+ },
+ "independent_period_sources":[
+  {"source":"Статистический сборник МПС, вып.106, Железные дороги в 1908 г., PDF p163, таблица «Сѣверныя», п.3 «Александровъ—Иваново»","url":"https://istmat.org/files/uploads/65945/stat._sbornik_mps._vyp._106._zheleznye_dorogi_v_1908._vklyuchaya_zheleznye_dorogi_mestnogo_znacheniya.pdf#page=163","verified":"Тейково—Иваново 1896, 30 верст 467 саженей; Юрьев-Польский—Тейково 1899. This gives chronological and direction support for W-RW03, not a bridge construction measurement."},
+  {"source":"Постановление Временного правительства от 26.07.1917 (ст.ст.), журнал №140, п.г, ГА РФ Ф.1779 Оп.2 Д.1 Ч.III Л.146–176; издание 2004 т.3 с.169","url":"https://djvu.online/file/A1ZvPXTSyCsFq","verified":"Гарелинский парк назван в перечне присоединяемых пригородов. Проект окружной межи требовал последующего составления и утверждения. No boundary polygon."}
+ ],
+ "institutional_secondary":[
+  {"source":"ГАИО: Из истории ивановского городского парка культуры и отдыха им. В.Я. Степанова","url":"https://ivarh.ru/k-150-letiyu-goroda-ivanovo/lyudi-sobytiya-idei-dokumenty-maya-iz-istorii-ivanovskogo-gorodskogo-parka-kultury-i-otdyha-im-v-ya-stepanova-968","verified":"До 1917 парк — сосновый лес вдоль Уводи, принадлежал Товариществу мануфактур Ивана Гарелина, использовался как дача отдыха служащих товарищества. Указано 68 га, после революции городская территория. 23.06.1925 переименование (Ф.Р-139); постановления 1929 (Ф.Р-31), проект 1935, ввод павильонов 1936 (Ф.Р-2892).","model_consequence":"No modern recreational structures. 68ha is general historical statement, not measured 1915 map boundary or parcel inventory."},
+  {"source":"К.Е.Балдин, Экологические проблемы города Иваново-Вознесенска на рубеже XIX–XX вв., Вестник ИвГУ, 2021, №3, с.43–52","url":"https://ivanovo.ac.ru/upload/medialibrary/514/Gum-3-21.pdf#page=46","negative":"Search of document text for Дюков yielded no result; article discusses other named watercourses, no independent text confirmation found."}
+ ],
+ "limitations":[
+ "No direct engineering drawing or historic measurement for this bridge obtained. The 1868 bridge reported on the 11th verst from Novki is a different route; the 1928 IVGRES wooden bridge is a different place and epoch.",
+ "Do not infer current DTM, historical water depth, detailed bridge trusses/clearances, or forest parcel boundaries from graphic lines.",
+ "No external institution contacted. Do not publish raw scans."
+ ]
+}

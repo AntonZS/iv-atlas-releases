@@ -1,0 +1,110 @@
+{
+  "id": "T-20",
+  "status": "historical photo review, no GLB/geometry; see separate map comparison",
+  "historicalSource": {
+    "url": "https://pastvu.com/p/986271",
+    "date": "1909 (catalogue)",
+    "imageNativeSize": [
+      850,
+      629
+    ],
+    "orientation": "East side with oblique lateral facade; crowd geotag is not survey control",
+    "observations": [
+      "At least four visible heads in image, central larger; fifth expected from official 5-head composition but occluded in this view",
+      "High cylindrical drums and bulbous roofs, arched roof forms, east rounded apses with low domed roofs; secondary facade bay/porch, brick wall rhythm",
+      "Wooden high solid-slatted fence in foreground",
+      "Detached small open bell-like structure at left beyond fence; closed lower volume, open upper stage, pyramidal/hipped roof and finial. Probable bell tower; assignment requires historical documentation. A separate plan, height and position cannot be read."
+    ],
+    "screenPointsPx": {
+      "centralHeadTopApprox": [
+        494,
+        126
+      ],
+      "centralHeadSpringApprox": [
+        494,
+        192
+      ],
+      "centralDrumLowerEdgeApprox": [
+        494,
+        279
+      ],
+      "leftSideHeadTopApprox": [
+        388,
+        204
+      ],
+      "leftSideSpringApprox": [
+        388,
+        239
+      ],
+      "rightSideHeadTopApprox": [
+        591,
+        206
+      ],
+      "rightSideSpringApprox": [
+        591,
+        239
+      ],
+      "foregroundSideHeadTopApprox": [
+        480,
+        185
+      ],
+      "foregroundSideHeadSpringApprox": [
+        480,
+        221
+      ],
+      "apsidalRoofTopApprox": [
+        340,
+        365
+      ],
+      "westAnnexEaveApprox": [
+        695,
+        360
+      ],
+      "detachedTowerFinialApprox": [
+        130,
+        359
+      ],
+      "detachedTowerUpperRoofApprox": [
+        130,
+        374
+      ],
+      "detachedTowerUpperEaveApprox": [
+        130,
+        395
+      ],
+      "detachedTowerOpenStageLowerApprox": [
+        130,
+        429
+      ]
+    },
+    "precision": "Approximate ±5–15 pixels, partly low contrast. Perspective and occlusion differ with depth. Do not derive metric proportions without calibrated camera/distance and ground line."
+  },
+  "laterSource": {
+    "url": "https://pastvu.com/p/1288543",
+    "date": "1927-02-20 (catalogue)",
+    "imageNativeSize": [
+      1024,
+      722
+    ],
+    "observations": [
+      "Church background in snowy image; heads indistinct, central drum silhouette truncated or obscured. Cannot securely date removal based on this low contrast image",
+      "Several separate structures visible; military-use phase explicitly later than target. Do not classify their geometry as 1917 monastery fabric."
+    ]
+  },
+  "officialSource": {
+    "url": "https://culture37.ru/object/czerkov-vladimirskaya/",
+    "modernPhotoExamples": [
+      "https://culture37.ru/wp-content/uploads/2019/05/DSC_0535-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/05/DSC_0543-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/05/DSC_0545-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/05/DSC_0548-scaled.jpg"
+    ],
+    "observations": [
+      "East three apses confirmed text and modern facade photos; middle larger and advanced",
+      "Double-height window tier with fancy brick surrounds, corner pilasters and corbels; brick detailed façade, asymmetric annex lower west",
+      "Modern fence, entrance canopy or regenerated heads are not automatically historical forms; cannot infer original colour from monochrome photo."
+    ]
+  },
+  "dimensions": "No historical plan/archival survey or calibrated photogrammetry; current OSM bounding rectangle 21.22×20.77 m is manifestly not a detailed church outline. Only pixel-space reading is recorded. Do not convert to metres.",
+  "phaseNote": "1909 photo fixes church and small freestanding structure before 1917. Stone almshouse designed but not built; avoid attaching guessed body. Modern rebuilt cupolas need historical cross-check."
+}

@@ -1,0 +1,412 @@
+{
+  "id": "CT112",
+  "baseVersion": "0.7.43",
+  "anchorLegacy": [
+    218.03295619,
+    -1399.9881011
+  ],
+  "fullProjectionM2": 134.411,
+  "lowGeometryProjectionM2": 129.945,
+  "structuralPlanM2": 123.967,
+  "fullIoU": 0.922,
+  "groundIoU": 0.954,
+  "raw1915": {
+    "CH": [
+      [
+        3700,
+        5530
+      ],
+      [
+        3800,
+        5440
+      ],
+      [
+        3900,
+        5360
+      ],
+      [
+        3923,
+        5350
+      ],
+      [
+        4010,
+        5255
+      ],
+      [
+        4110,
+        5160
+      ]
+    ],
+    "FED": [
+      [
+        4030,
+        5436
+      ],
+      [
+        4100,
+        5362
+      ],
+      [
+        4180,
+        5282
+      ],
+      [
+        4260,
+        5200
+      ]
+    ]
+  },
+  "raw1920": {
+    "CH": [
+      [
+        2830,
+        3618
+      ],
+      [
+        2860,
+        3625
+      ],
+      [
+        2890,
+        3633
+      ],
+      [
+        2920,
+        3640
+      ],
+      [
+        2945,
+        3647
+      ],
+      [
+        2965,
+        3655
+      ],
+      [
+        2990,
+        3668
+      ],
+      [
+        3020,
+        3683
+      ]
+    ],
+    "transverse": [
+      [
+        2963,
+        3543
+      ],
+      [
+        2955,
+        3582
+      ],
+      [
+        2949,
+        3619
+      ],
+      [
+        2945,
+        3647
+      ],
+      [
+        2940,
+        3678
+      ],
+      [
+        2935,
+        3708
+      ],
+      [
+        2930,
+        3733
+      ]
+    ]
+  },
+  "legacyLines": {
+    "1915": {
+      "CH": [
+        [
+          322.23504551766723,
+          -1607.2538574294088
+        ],
+        [
+          258.38378799568,
+          -1536.3080157383115
+        ],
+        [
+          201.62711464280233,
+          -1465.362174047215
+        ],
+        [
+          194.5325304736923,
+          -1449.0446304582624
+        ],
+        [
+          127.13398086715031,
+          -1387.321748187008
+        ],
+        [
+          59.73543126060784,
+          -1316.3759064959108
+        ]
+      ],
+      "FED": [
+        [
+          255.54595432803603,
+          -1373.1325798487885
+        ],
+        [
+          203.04603147662434,
+          -1323.4704906650209
+        ],
+        [
+          146.28935812374664,
+          -1266.7138173121432
+        ],
+        [
+          88.11376793704693,
+          -1209.9571439592655
+        ]
+      ]
+    },
+    "1920": {
+      "CH": [
+        [
+          44.82978837922644,
+          -1273.4508548879212
+        ],
+        [
+          90.49074677311943,
+          -1311.4388832848745
+        ],
+        [
+          135.2916067034398,
+          -1351.1368436228731
+        ],
+        [
+          180.95256509722856,
+          -1389.1248720197868
+        ],
+        [
+          217.99991555146244,
+          -1422.7764829480498
+        ],
+        [
+          245.57355960225368,
+          -1453.8016083495413
+        ],
+        [
+          277.4603192757878,
+          -1497.712810922443
+        ],
+        [
+          316.24048996183586,
+          -1549.3802948461253
+        ]
+      ],
+      "transverse": [
+        [
+          338.4591443353008,
+          -1260.5546639875142
+        ],
+        [
+          291.1335315561708,
+          -1320.3037417311539
+        ],
+        [
+          248.97355888044876,
+          -1378.3675225793763
+        ],
+        [
+          217.99991555146244,
+          -1422.7764829480498
+        ],
+        [
+          182.72325524399375,
+          -1471.447955646183
+        ],
+        [
+          148.30669340030883,
+          -1518.4094964023966
+        ],
+        [
+          118.19062387385551,
+          -1556.8213774550557
+        ]
+      ]
+    }
+  },
+  "historicalDirectAxes": {
+    "1915": {
+      "CH": {
+        "full": {
+          "distanceM": 47.161,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "structural": {
+          "distanceM": 47.41,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "FED": {
+        "full": {
+          "distanceM": 40.06,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "structural": {
+          "distanceM": 40.286,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    },
+    "1920": {
+      "CH": {
+        "full": {
+          "distanceM": 10.493,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "structural": {
+          "distanceM": 10.75,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      },
+      "transverse": {
+        "full": {
+          "distanceM": 8.02,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        },
+        "structural": {
+          "distanceM": 8.264,
+          "centerCrossM": 0.0,
+          "ribbonOverlapM2": 0.0
+        }
+      }
+    }
+  },
+  "warning": "CT112 actual local GLB is metric already oriented U,V; XZ/F once to anchor. 1915 plot contains proxy; 1920 narrow junction graphic near building; direct axes are manual diagnostic only. Do not equate map block/road graph with precise historic cadastral placement.",
+  "primaryAxes": {
+    "S015 Федоровская": {
+      "distanceM": 35.438,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S016 Часовенная": {
+      "distanceM": 42.04,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S017 1-я Кладбищенская": {
+      "distanceM": 45.367,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "S019 Черкасская": {
+      "distanceM": 176.344,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "OSM": {
+    "1214553671 улица Смирнова": {
+      "distanceM": 12.778,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "479800116 улица Смирнова": {
+      "distanceM": 21.229,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "536468679 улица Марии Рябининой": {
+      "distanceM": 24.534,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    },
+    "504210163 Лежневская улица": {
+      "distanceM": 29.532,
+      "centerCrossM": 0.0,
+      "ribbonOverlapM2": 0.0
+    }
+  },
+  "conditionalMasses": {
+    "houses:1796": {
+      "actualFullOverlapM2": 7.137,
+      "structuralOverlapM2": 4.573,
+      "mass": {
+        "c": [
+          223.43,
+          -1405.98
+        ],
+        "a": 0.7854,
+        "w": 11.15,
+        "d": 8.08,
+        "h": 7.98,
+        "roof": 3.0,
+        "style": "city",
+        "block": "Q165",
+        "color": 1
+      }
+    }
+  },
+  "graphicBlocks": {
+    "Q165": 134.411
+  },
+  "detailedOverlaps": {},
+  "waterM2": 0.0,
+  "railM2": 0.0,
+  "1920GraphicCornerApproxRaw": [
+    [
+      2900,
+      3590
+    ],
+    [
+      2949,
+      3590
+    ],
+    [
+      2952,
+      3608
+    ],
+    [
+      2949,
+      3620
+    ],
+    [
+      2946,
+      3633
+    ],
+    [
+      2940,
+      3634
+    ],
+    [
+      2930,
+      3631
+    ],
+    [
+      2920,
+      3628
+    ],
+    [
+      2910,
+      3625
+    ],
+    [
+      2900,
+      3622
+    ]
+  ],
+  "1920GraphicCornerApprox": {
+    "fullOutsideGraphicBlockM2": 118.968,
+    "structuralOutsideGraphicBlockM2": 110.958,
+    "fullInsideGraphicBlockM2": 15.443,
+    "note": "Only local hand-read graphical parcel edge. Low raster resolution and line thickness, geometric transfer global RMS/LOO ~9m. This is not a cadastral boundary or proof of exact conflict. Preserve diagnostic separately from centerline non-crossing."
+  }
+}

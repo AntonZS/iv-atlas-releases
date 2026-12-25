@@ -1,0 +1,48 @@
+{
+  "id": "CT-107",
+  "templeId": "T-17",
+  "baseVersion": "0.7.40",
+  "status": "review only; late phase, no exact anchor",
+  "confirmedPlace": "На углу Георгиевской и Павловской (совр. Ленина/Почтовая), участок позднейшего главпочтамта Ленина 17, высокое место над Уводью.",
+  "catalogueLatLon": [
+    56.998397,
+    40.973373
+  ],
+  "catalogueLegacy": [
+    -284.1146,
+    -615.1079
+  ],
+  "catalogueLegacyRawPixel": [
+    840.69,
+    557.06
+  ],
+  "historicIntersectionLegacy": [
+    -270.872,
+    -599.823
+  ],
+  "historicIntersectionRaw1915": [
+    5119.999866681166,
+    4694.000269247499
+  ],
+  "historicIntersectionPredictedRaw1920": [
+    2526.8282528710665,
+    3377.8196787626794
+  ],
+  "catalogueProjectedRaw1915": [
+    5098.455404545455,
+    4675.334481818181
+  ],
+  "catalogueProjectedRaw1920": [
+    2524.255600144623,
+    3388.0634310584855
+  ],
+  "distanceCatalogueToHistoricJunctionM": 21.097917691815216,
+  "sourcePlan1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "sourcePlan1915SHA": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+  "sourcePlan1920": "https://etomesto.com/map-ivanovo_1920/",
+  "sourcePlan1920SHA": "f9d43fb3268ab855d8b1a1a3454722d9eb9d9dcad5e8c8a195331e3e5a61c866",
+  "observed1915": "Видны уличные границы и пересечение. Самостоятельный значок законченной часовни на исследованном углу не установлен. Карта относится к году закладки, не к завершенному зданию.",
+  "observed1920": "На перекрестке различимы границы кварталов и надписи, самостоятельный обмер/значок часовни не идентифицирован.",
+  "sourcePlaceCorrection": "http://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/Akt-Lenina-4.pdf#page=10",
+  "warning": "Каталожная и проектная точка не являются измеренным историческим контуром. Современное здание почтамта и его границы не переносить в 1917. Участок достоверен, точная позиция основания, ориентация крыльца и рельеф не подтверждены. Объем не поставлен в сцену."
+}

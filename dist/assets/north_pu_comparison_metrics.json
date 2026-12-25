@@ -1,0 +1,132 @@
+{
+  "base": "0.7.37",
+  "sourceMap": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "sourceRasterSHA256": "c4cdb8fcedf21b49d2dd78d9c64719d1862ea73f895590358d7599fd0a91ffc0",
+  "units": "metric distances scaled by 1.043231746605853; sampling 121 points; independent source hypotheses, no metric calibration",
+  "series": [
+    {
+      "id": "HN-P",
+      "name": "Преображенская",
+      "rangeSharedN": [
+        2372.169,
+        2611.716
+      ],
+      "sourceLengthM": 576.79,
+      "pilotLengthM": 510.49,
+      "sourceSharedLengthM": 298.79,
+      "pilotSharedLengthM": 295.89,
+      "sourceToPilotAllM": {
+        "median": 105.3,
+        "p90": 295.49,
+        "max": 349.68
+      },
+      "sourceToPilotSharedM": {
+        "median": 93.41,
+        "p90": 97.5,
+        "max": 110.65
+      },
+      "sourceToOSMAllM": {
+        "median": 94.41,
+        "p90": 131.01,
+        "max": 174.01
+      },
+      "sourceToOSMSharedM": {
+        "median": 94.08,
+        "p90": 96.73,
+        "max": 97.42
+      },
+      "pilotToOSMSharedM": {
+        "median": 2.61,
+        "p90": 3.34,
+        "max": 8.26
+      },
+      "registry": [
+        {
+          "id": "TOP0045",
+          "historic": "Преображенская",
+          "modern": "Детская улица",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287760/",
+          "note": "Восточный сохранившийся отрезок; больница 1907 г. сохраняет историческую линию фасада и ограду. См. пилот Хуторова.",
+          "osmIds": [
+            "87983192"
+          ]
+        },
+        {
+          "id": "TOP0076",
+          "historic": "Преображенская",
+          "modern": "2-я Западная улица",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287760/",
+          "note": "Порядок исторических рядов по справочнику, плану 1915 и современной топологии. Границы отрезка подтверждаются лишь в пилотной области.",
+          "osmIds": [
+            "87982941"
+          ]
+        }
+      ],
+      "status": "source comparison only, independent manual reread visually verified; not direct proof of precise centerline"
+    },
+    {
+      "id": "HN-U",
+      "name": "Успенская",
+      "rangeSharedN": [
+        2372.169,
+        2540.409
+      ],
+      "sourceLengthM": 614.6,
+      "pilotLengthM": 383.97,
+      "sourceSharedLengthM": 207.76,
+      "pilotSharedLengthM": 206.12,
+      "sourceToPilotAllM": {
+        "median": 170.52,
+        "p90": 402.39,
+        "max": 461.93
+      },
+      "sourceToPilotSharedM": {
+        "median": 79.64,
+        "p90": 83.46,
+        "max": 93.0
+      },
+      "sourceToOSMAllM": {
+        "median": 84.6,
+        "p90": 93.45,
+        "max": 97.13
+      },
+      "sourceToOSMSharedM": {
+        "median": 82.13,
+        "p90": 83.58,
+        "max": 83.99
+      },
+      "pilotToOSMSharedM": {
+        "median": 3.49,
+        "p90": 25.87,
+        "max": 33.55
+      },
+      "registry": [
+        {
+          "id": "TOP0077",
+          "historic": "Успенская",
+          "modern": "3-я Западная улица",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287760/",
+          "note": "Порядок исторических рядов по справочнику, плану 1915 и современной топологии. Границы отрезка подтверждаются лишь в пилотной области.",
+          "osmIds": [
+            "87982847"
+          ]
+        },
+        {
+          "id": "TOP0160",
+          "historic": "Успенская",
+          "modern": "1-я Напорная улица",
+          "districtHint": "Хуторово",
+          "sourceURL": "https://www.ivanovonews.ru/news/1287978/",
+          "note": "Последовательность рядов справочника подтверждена графикой 1915; сохранившийся современный отрезок, точная граница вне пилота не установлена.",
+          "osmIds": [
+            "87983117"
+          ]
+        }
+      ],
+      "status": "source comparison only, independent manual reread visually verified; not direct proof of precise centerline"
+    }
+  ]
+}

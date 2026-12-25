@@ -1,0 +1,870 @@
+{
+  "sourceSuppliedByOwner": "https://dom.mingkh.ru/avarijnye/ivanovskaya-oblast/ivanovo/",
+  "scope": "Initial research queue for late-imperial ordinary housing; these are database leads, not verified buildings of 1915, and no scene changes. Current survival and exact footprint must be confirmed. Age from housing databases is not proof of construction; 1917 can be a conventional date.",
+  "sources": {
+    "mingkhRisk": "https://dom.mingkh.ru/avarijnye/ivanovskaya-oblast/ivanovo",
+    "riskCity1": "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo",
+    "riskCity2": "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo/p-2",
+    "riskCity3": "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo/p-3",
+    "regionalRegistry": "https://base.garant.ru/409126722/de40175ab12d04d68f792b5b742a18fc/",
+    "cityRegistry": "https://base.garant.ru/408798171/53f89421bbdaf741eb2d1ecc4ddb4c33/"
+  },
+  "rows": [
+    {
+      "id": "RH-001",
+      "address": "Хвойная, 43",
+      "reportedYear": 1885,
+      "risk": "Аварийный: постановление 259 от 10.02.2023; график переселения до 31.12.2034",
+      "floors": 1,
+      "status": "hold_conflict",
+      "links": [
+        "https://dom.mingkh.ru/avarijnye/ivanovskaya-oblast/ivanovo",
+        "https://ossdoc.ru/mkd/ivanovskaya-oblast/ivanovo/ul-hvoynaya-43",
+        "https://base.garant.ru/415113609/baf8d0298b9a3923e3794eecbe3d1996/",
+        "https://base.garant.ru/406717339/",
+        "https://www.ivanovonews.ru/news/1287981/",
+        "https://www.openstreetmap.org/way/54357590"
+      ],
+      "note": "Год указан в жилищной базе; нет подтверждения первоначального контура или нынешней сохранности. Связь 1885 с нынешним домом не установлена. Хвойная названа в 1940; прежняя трасса неизвестна. Отдельный дом не найден на карте, сохранность по фото не проверена.",
+      "verifiedReview": {
+        "id": "RH-001",
+        "address": "ул. Хвойная, 43",
+        "reportedYear": 1885,
+        "verifiedHistoricalYear": null,
+        "historicalStreet": null,
+        "floors": 1,
+        "material": "деревянные стены (ГИС ЖКХ/ФРТ)",
+        "reportedAreaM2": 176.5,
+        "risk": "Официальное признание аварийным постановлением администрации №259 от 10.02.2023; действующий график переселения до 31.12.2034",
+        "status": "hold_date_location_current_condition",
+        "currentCondition": "В актуализированном муниципальном перечне и жилищной карточке числится; фактическая сохранность по датированному фото не установлена. Снос не доказан.",
+        "geo": "Номинатим не вернул адрес дома; только улицу OSM54357590, широты 57.0274166–57.0383343. За пределами первоначального атласа. Не ставить точку адреса на середину улицы.",
+        "toponym": "Хвойная названа в 1940 г. в Лесном; дореволюционная улица/дом в этой местности не подтверждены.",
+        "sources": [
+          {
+            "url": "https://base.garant.ru/415113609/baf8d0298b9a3923e3794eecbe3d1996/",
+            "claim": "№2182, 16.10.2026; официальный график переселения до31.12.2034"
+          },
+          {
+            "url": "https://base.garant.ru/406717339/",
+            "claim": "№701, 10.04.2023; включение в муниципальный перечень и №259 от10.02.2023"
+          },
+          {
+            "url": "https://ossdoc.ru/mkd/ivanovskaya-oblast/ivanovo/ul-hvoynaya-43",
+            "claim": "Агрегатор ГИС ЖКХ/ФРТ, не доказательство даты: 1885, 1 этаж, дерево, кадастровый номер; обновление08.11.2026"
+          },
+          {
+            "url": "https://www.ivanovonews.ru/news/1287981/",
+            "claim": "История улицы Хвойной: 1940, Лесное"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/54357590",
+            "claim": "современная улица; отдельная геометрия здания не найдена"
+          }
+        ],
+        "next": "архивный план/паспорт БТИ и фото на месте; не считать 1885 подтвержденным и не рендерить"
+      }
+    },
+    {
+      "id": "RH-002",
+      "address": "Зверева, 9А",
+      "reportedYear": 1890,
+      "risk": "исправный по жилищной карточке",
+      "floors": 2,
+      "status": "possible_existing_match",
+      "links": [
+        "https://dom.mingkh.ru/ivanovskaya-oblast/ivanovo/zvereva-ulica",
+        "https://culture37.ru/object/manufaktura-yamanovskogo-odno-iz-sta/",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/733/s8qffmo8t4t1j6i2fwjqskzgd6u6n43l/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%94%D0%9C%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%202.0%20(2).pdf#page=13",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/733/s8qffmo8t4t1j6i2fwjqskzgd6u6n43l/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%94%D0%9C%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%202.0%20(2).pdf#page=8",
+        "https://www.openstreetmap.org/way/88699320"
+      ],
+      "note": "Новый адрес-кандидат рядом с CT-24/25; проверить, независимый ли корпус. ГИКЭ: бывшие два набойных корпуса начала XIX века, в 1890 приспособлены под жильё; была советская встройка. Исторический контур и сохранность требуют отдельной проверки, не дублировать усадьбу Ямановских.",
+      "verifiedReview": {
+        "id": "RH-002",
+        "address": "ул. Зверева, 9А",
+        "reportedYear": 1890,
+        "verifiedHistoricalYear": "начало XIX века; 1890 приспособление под жильё",
+        "historicalStreet": "Уводьская",
+        "floorsCurrent": 2,
+        "material": "кирпич, сохранившиеся сводчатые перекрытия",
+        "status": "industrial_residential_conversion_hold_phase_geometry",
+        "entity": "Два бывших набойных корпуса мануфактуры Ямановских, эксплуатация жилищная с конца XIX в.; не новый дом 1890",
+        "registryRelations": [
+          "CT-24 соседний ткацкий корпус 1882",
+          "CT-25 отдельный дом служащих 1910 по адресу Зверева, 9"
+        ],
+        "currentCondition": "Контур дан OSM; современная фотография фасада не подтверждена. ГИКЭ фиксирует преобразования и охранные характеристики.",
+        "geo": {
+          "osmWay": 88699320,
+          "lonLat": [
+            40.9681322,
+            57.0003397
+          ],
+          "note": "текущий Г-образный композит; советская соединительная вставка, историческая геометрия отдельных частей не определена"
+        },
+        "architecture": "Скромные малые прямоугольные окна, плоские лопатки, многоступенчатый карниз, металлические затяжки; в современной форме двускатная кровля. Сушильный этаж начала XIX века упомянут как возможное воссоздание, но наличие и форма на1915 не доказаны.",
+        "sources": [
+          {
+            "url": "https://culture37.ru/object/manufaktura-yamanovskogo-odno-iz-sta/",
+            "claim": "история, материал, архитектура, принадлежность достопримечательному месту"
+          },
+          {
+            "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/733/s8qffmo8t4t1j6i2fwjqskzgd6u6n43l/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%94%D0%9C%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%202.0%20(2).pdf#page=13",
+            "claim": "ГИКЭ: с1890 жилье; советская вставка; 1910 отдельный дом служащих"
+          },
+          {
+            "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/733/s8qffmo8t4t1j6i2fwjqskzgd6u6n43l/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%94%D0%9C%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%202.0%20(2).pdf#page=8",
+            "claim": "ведомость охраны: план к1950, фасады и крыша к2024 с возможностью к1930; не1920/1915"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/88699320",
+            "claim": "современный составной контур"
+          }
+        ],
+        "next": "найти ранний план двора со швами и датированный облик до советской вставки; не копировать современный композит"
+      },
+      "verifiedHistoricalYear": "начало XIX века; 1890 приспособление под жильё"
+    },
+    {
+      "id": "RH-003",
+      "address": "Станко, 5",
+      "reportedYear": 1896,
+      "risk": "исправный по жилищной карточке",
+      "floors": 1,
+      "status": "verified_research_model",
+      "links": [
+        "https://dom.mingkh.ru/ivanovskaya-oblast/ivanovo/stanko-ulica",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74",
+        "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+        "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+        "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=66",
+        "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=67",
+        "https://culture37.ru/object/panskaya-ulicza/",
+        "https://www.openstreetmap.org/way/491594221"
+      ],
+      "note": "Рядом с уже исследованной улицей; отдельная исходная фаза требует проверки. Адрес Станко 5 указан в границах охраняемой Панской улицы №485; диапазон XIX–середина XX вв. не устанавливает год этого дома. Паспорт 1988 подтверждает дом М. М. Китаевой, 1890, с 1905 церковно-приходская школа. Самостоятельная модель CT-190 показывает переднее ядро; задняя часть не реконструирована, свежая фотофиксация отсутствует.",
+      "officialReference": {
+        "number": 485,
+        "page": 74,
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74",
+        "note": "Адрес Станко 5 указан в границах охраняемой Панской улицы №485; диапазон XIX–середина XX вв. не устанавливает год этого дома."
+      },
+      "verifiedReview": {
+        "id": "RH-003",
+        "address": "ул. Станко, 5",
+        "name": "Дом М.М. Китаевой",
+        "reportedYear": 1896,
+        "verifiedHistoricalYear": 1890,
+        "historicalStreet": "Панская",
+        "historicUse1915": "с1905 церковно-приходская школа Крестовоздвиженской церкви",
+        "floors": 1,
+        "material": "деревянный, горизонтальные венцы; каменный/оштукатуренный цоколь по фотографии",
+        "status": "verified_historic_candidate_current_photo_needed",
+        "currentCondition": "Сохранность подтверждена до мая 1988 фотографией и планом; до текущего времени OSM отображает здание и отдельный heritage-узел, жилищный реестр не аварийный; свежий датированный фасад не найден. Не утверждать обследование 2026.",
+        "geo": {
+          "osmWay": 491594221,
+          "osmNode": 6468513126,
+          "lonLat": [
+            40.9795752,
+            56.992686
+          ],
+          "note": "отдельный сосед CT118 (Станко3); был контрольной опорой CT118, но сам не моделировался"
+        },
+        "architecture": "Фото май1988: 7 прямоугольных окон лицевого фасада, группы3+2+2 разделены вертикальными лопатками, деревянные наличники и ступенчатые навершия; покатая вальмовая кровля. Боковой фасад справа минимум одно окно. 1988 шиферную кровлю/окраску не переносить на1915.",
+        "sourcePlan": {
+          "page": 7,
+          "imageSize": [
+            2550,
+            1744
+          ],
+          "dpi": 150,
+          "tracePx": [
+            [
+              2143,
+              681.83
+            ],
+            [
+              2188,
+              691.17
+            ],
+            [
+              2175.33,
+              736.67
+            ],
+            [
+              2152.5,
+              731.67
+            ],
+            [
+              2158.5,
+              711.67
+            ],
+            [
+              2135,
+              707.5
+            ]
+          ],
+          "scalePx": [
+            [
+              1315,
+              904
+            ],
+            [
+              1615,
+              904
+            ]
+          ],
+          "scaleM": 100,
+          "localMetreTrace": [
+            [
+              0,
+              0
+            ],
+            [
+              15.319,
+              0
+            ],
+            [
+              14.265,
+              15.708
+            ],
+            [
+              6.474,
+              15.622
+            ],
+            [
+              7.079,
+              8.688
+            ],
+            [
+              -0.874,
+              8.919
+            ]
+          ],
+          "diagnosticAreaM2": 189.09,
+          "localConvention": "u вдоль уличного лицевого края, v в глубину; графика не обмер1890 и историческая фаза каждой части не установлена"
+        },
+        "sources": [
+          {
+            "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+            "claim": "паспорт1988, имя владельца, год1890, школа с1905"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+            "claim": "масштабный генплан1988, графический L-контур здания"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=66",
+            "claim": "датированное фото фасада и бокового фрагмента"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=67",
+            "claim": "подписанный оборот: ул.Станко д5, май1988"
+          },
+          {
+            "url": "https://culture37.ru/object/panskaya-ulicza/",
+            "claim": "адрес входит в достопримечательное место"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/491594221",
+            "claim": "текущий картографический контур отдельно от CT118"
+          },
+          {
+            "url": "https://dom.mingkh.ru/ivanovskaya-oblast/ivanovo/stanko-ulica",
+            "claim": "агрегатор жилфонда, 1896 не принимается вместо паспорта"
+          }
+        ],
+        "next": "найти свежий фасад, сверить 1988 L-контур с OSM и по возможности архивным планом до1917; самостоятельная модель только с паспортом"
+      },
+      "verifiedHistoricalYear": 1890,
+      "registryIds": [
+        "CT-190"
+      ],
+      "modelPage": "ct190-review.html"
+    },
+    {
+      "id": "RH-004",
+      "address": "Зверева, 9",
+      "reportedYear": 1900,
+      "risk": "исправный по жилищной карточке",
+      "floors": 2,
+      "status": "existing_match",
+      "registryIds": [
+        "CT-25"
+      ],
+      "links": [
+        "https://dom.mingkh.ru/ivanovskaya-oblast/ivanovo/zvereva-ulica"
+      ],
+      "note": "В атласе уже карточка 'Мануфактура Ямановских — дом служащих'; не дублировать."
+    },
+    {
+      "id": "RH-005",
+      "address": "1-я Курьяновская, 1",
+      "reportedYear": 1917,
+      "risk": "аварийный",
+      "floors": 1,
+      "status": "hold_conflict",
+      "links": [
+        "https://dom.mingkh.ru/ivanovskaya-oblast/ivanovo/699375",
+        "https://ivan-gov.ru/doc/104433",
+        "https://base.garant.ru/406717339/",
+        "https://www.ivanovonews.ru/news/1287761/",
+        "https://www.openstreetmap.org/way/626990118"
+      ],
+      "note": "Карточка указывает рубленые/брусчатые стены и обшивку тёсом. Точный год и исторический контур требуют проверки. 1-я—3-я Курьяновские названы в 1957; деревня Курьяново вошла в Иваново в 1958. Дореволюционный сельский дом возможен, исторический городской адрес/фаза не установлены. Современный контур и административный адрес есть; фактическое наличие на датированном снимке не доказано. Ремонт крыши запланирован в 2021, не доказано выполнение. Региональная программа капремонта от 05.10.2020 №487-п: до 1917. Это официальная ретроспективная учетная дата, не первичный строительный документ. Не включать в 1915 город без исторического плана Курьянова и архивного техпаспорта. Отдельно фотофиксация фактической сохранности."
+    },
+    {
+      "id": "RH-006",
+      "address": "10 Августа, 73/12",
+      "reportedYear": 1917,
+      "risk": "Аварийный: постановление 1206 от 30.10.2020",
+      "floors": 2,
+      "status": "verified_historic_unplaced",
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42",
+        "https://rk37.ru/articles/2019/07/24/pervyy_gorodskoy_art_putevoditel",
+        "https://ivteleradio.ru/video/2026/10/26/zhilcy_doma_na_ulice_10_avgusta_v_ivanove_do_sih_por_ostayutsya_bez_otopleniya",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/e8d/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5.PDF#page=1",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BE%D1%82%2014.03.2023.pdf#page=16",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BE%D1%82%2014.03.2023.pdf#page=37",
+        "https://commons.wikimedia.org/wiki/File:Дом_И.О._Артари-Колумба,_улица_10_Августа,_73_-_Рыночный_переулок,_7,_Иваново.jpg",
+        "https://base.garant.ru/408798171/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "https://www.ivanovonews.ru/news/1287979/",
+        "https://www.ivanovonews.ru/news/1287981/",
+        "https://www.openstreetmap.org/way/364415335"
+      ],
+      "note": "Не найден в текущем реестре по этому адресу. Адрес 10 Августа 73/12 включён в достопримечательное место Кокуй и Покровская улицы №275; дата настоящего здания не установлена. Уточнено: дом Н. О. Артари-Колумба 1899, дата согласуется в публикациях, не 1917 из агрегатора. Физическое наличие подтверждено репортажем 26.10.2026; фото двора ГИКЭ 2023. Первичного обмера нет, современный OSM-контур не исторический.",
+      "officialReference": {
+        "number": 275,
+        "page": 42,
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42",
+        "note": "Адрес 10 Августа 73/12 включён в достопримечательное место Кокуй и Покровская улицы №275; дата настоящего здания не установлена."
+      },
+      "verifiedReview": {
+        "id": "RH-006",
+        "address": "ул. 10 Августа, 73/12",
+        "name": "Дом Н. О. Артари-Колумба",
+        "alternateCatalogTitle": "Дом И. О. Артари-Колумба; прежний адрес 10 Августа 73 / Рыночный 7",
+        "reportedYear": 1917,
+        "verifiedHistoricalYear": 1899,
+        "dateConfidence": "согласуется в краеведческой публикации 2019 и репортаже ГТРК 2026, в старом каталоге; оригинальный проект/обмер не найден",
+        "historicStreet": "Покровская, угол Мураковского переулка (нынешний Рыночный; проверить отдельный исторический отрезок по плану)",
+        "floors": 2,
+        "material": "каменно-деревянный, низ кирпич, верх дерево",
+        "status": "historic_identity_and_recent_survival_verified_hold_historic_footprint",
+        "risk": "аварийный по постановлению 1206 от 30.10.2020, график №638 переселение до31.12.2030 (дата по доступному перечню; проверить последующие поправки)",
+        "currentCondition": "Натурный репортаж ГТРК 26.10.2026 подтверждает физическое наличие здания; в тексте единичная опечатка адреса, идентичность сверена по названию и датировке. Пожар 2012, аварийность 2020. ГИКЭ 2023 содержит фото дворовой стены и брандмауэра.",
+        "heritage": "ценный элемент застройки достопримечательного места «Кокуй и Покровская улицы», №9-о от12.02.2019; старый каталог 3730494000, не утверждать современный самостоятельный статус ОКН",
+        "architecture": "Двухэтажный прямоугольный объем под вальмовой крышей; короткий фасад в 4 оконные оси; резные наличники верхних окон, ступенчатый карниз с консольками. Фотография 2018 и поздние ракурсы не доказывают точную форму фасада в 1915; задние пристройки на 2023 фото не датированы. Материал/объем поддержаны несколькими источниками; не переносить ограждения, витрины, цвета, современные двери.",
+        "geo": {
+          "osmWay": 364415335,
+          "addressNode": 6343639738,
+          "lonLat": [
+            40.9898999,
+            56.9943931
+          ],
+          "wgsOutline": [
+            [
+              40.9897341,
+              56.9943015
+            ],
+            [
+              40.9899134,
+              56.9942646
+            ],
+            [
+              40.9900658,
+              56.9944847
+            ],
+            [
+              40.9898865,
+              56.9945216
+            ]
+          ],
+          "rawPlanDiagnostic": [
+            [
+              494.222,
+              919.831
+            ],
+            [
+              490.811,
+              923.94
+            ],
+            [
+              500.05,
+              931.622
+            ],
+            [
+              503.461,
+              927.512
+            ]
+          ],
+          "rawCenter": [
+            497.136,
+            925.726
+          ],
+          "edgesM": [
+            11.64,
+            26.2,
+            11.64,
+            26.2
+          ],
+          "areaM2": 305.04,
+          "note": "Современный контур не обмер1899. В задней части видны пристройки; никак не делить, не ставить на сцену."
+        },
+        "sources": [
+          {
+            "url": "https://rk37.ru/articles/2019/07/24/pervyy_gorodskoy_art_putevoditel",
+            "claim": "краевед, дата1899, собственник/архитектор Н.О., адрес73/12"
+          },
+          {
+            "url": "https://ivteleradio.ru/video/2026/10/26/zhilcy_doma_na_ulice_10_avgusta_v_ivanove_do_sih_por_ostayutsya_bez_otopleniya",
+            "claim": "репортаж26.10.2026, дом жилой, 1899, пожар2012, аварийность2020"
+          },
+          {
+            "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e8d/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5.PDF#page=1",
+            "claim": "№9-о 12.02.2019, охрана территории"
+          },
+          {
+            "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BE%D1%82%2014.03.2023.pdf#page=16",
+            "claim": "ГИКЭ, фиг24/25 двор и брандмауэр, натурное обследование2022–23"
+          },
+          {
+            "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BE%D1%82%2014.03.2023.pdf#page=37",
+            "claim": "ценный элемент застройки; среда сложившаяся к середине ХХ века"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Дом_И.О._Артари-Колумба,_улица_10_Августа,_73_-_Рыночный_переулок,_7,_Иваново.jpg",
+            "claim": "фото Squirrel82v, 15.08.2018, старая адресация CC BY-SA 4.0; ссылку, не копировать изображение"
+          },
+          {
+            "url": "https://base.garant.ru/408798171/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+            "claim": "аварийность, постановление1206 и срок переселения"
+          },
+          {
+            "url": "https://www.ivanovonews.ru/news/1287979/",
+            "claim": "Рыночный: до1931 Торговый, ранее Мураковский;1899 присоединение двух переулков"
+          },
+          {
+            "url": "https://www.ivanovonews.ru/news/1287981/",
+            "claim": "10 Августа образована из Покровской и Кокуя; в1927 присоединение Ново-Петропавловской"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/364415335",
+            "claim": "контур текущий, не исторический"
+          }
+        ],
+        "next": "найти проект 1899 или технический паспорт с датировкой задней части и первоначальной длиной; до этого только карточка"
+      },
+      "verifiedHistoricalYear": "1899 (согласуется в краеведческих источниках; первичный обмер не найден)",
+      "registryIds": [
+        "CT-195"
+      ]
+    },
+    {
+      "id": "RH-007",
+      "address": "Кинешемская, 7",
+      "reportedYear": 1917,
+      "risk": "аварийный по агрегатору",
+      "floors": 1,
+      "status": "hold_conflict",
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo",
+        "https://base.garant.ru/412586470/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "https://base.garant.ru/415113609/baf8d0298b9a3923e3794eecbe3d1996/",
+        "https://www.ivanovonews.ru/news/1287761/",
+        "https://www.openstreetmap.org/way/118499801"
+      ],
+      "note": "Историческая принадлежность улицы и здания требуют подтверждения. Кинешемская названа 2002, район ТЭЦ-3 у дороги на Кинешму. Старое название/населенный пункт и идентичность дома неизвестны. По аварийному реестру административно числится, фактическая сохранность и точный адресный контур не подтверждены.  Пока вне исторического атласа; установить адрес через кадастровый участок и архивный план окрестностей; не переносить из Кохмы или других городов."
+    },
+    {
+      "id": "RH-008",
+      "address": "Маяковского, 23/2",
+      "reportedYear": 1917,
+      "risk": "Аварийный: постановление 854 от 16.07.2021; график переселения до 31.12.2032",
+      "floors": 1,
+      "status": "hold_conflict",
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo",
+        "https://www.tenderguru.ru/torgi/309953",
+        "https://base.garant.ru/412586470/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "https://base.garant.ru/415113609/baf8d0298b9a3923e3794eecbe3d1996/",
+        "https://www.ivanovonews.ru/news/1287978/",
+        "https://mkdbase.ru/mkd/37-ivanovskaya/g-ivanovo/ul-mayakovskogo/153000-obl-ivanovskaya-g-ivanovo-ul-mayakovskogo-d-23-2/",
+        "https://www.openstreetmap.org/way/488471297"
+      ],
+      "note": "Сверить официальный реестр, идентичность адреса и фото. Муниципальная конкурсная документация 2014 указывает до 1917; точный год не установлен. Деревянный одноэтажный; OSM площадь 309,77 м² против 180,4 м² в документе, не моделировать весь контур; современного фото нет.",
+      "verifiedReview": {
+        "id": "RH-008",
+        "address": "ул. Маяковского, 23/2",
+        "reportedYear": 1917,
+        "verifiedHistoricalYear": null,
+        "dateEvidence": "В конкурсной документации 2014 (зеркало открытого муниципального конкурса) дословный диапазон «до 1917», но это не первичный строительный обмер; точный год не известен",
+        "historicStreet": "1-я Балаганная (1860), с1950 Маяковского",
+        "floors": 1,
+        "material": "деревянные несущие стены по жилищным данным",
+        "status": "hold_historic_identity_and_conflicting_modern_footprint",
+        "risk": "официально аварийный №854 от16.07.2021; последняя поправка №2182 от16.10.2026 переселение до31.12.2032",
+        "currentCondition": "В официальном графике 2026 и OSM остается; датированная натурная фотофиксация не найдена, физическое наличие/снос не доказаны.",
+        "geo": {
+          "osmWay": 488471297,
+          "lonLat": [
+            40.9734931,
+            56.9892211
+          ],
+          "wgsOutline": [
+            [
+              40.9732825,
+              56.9891948
+            ],
+            [
+              40.9734447,
+              56.9891063
+            ],
+            [
+              40.9737036,
+              56.9892474
+            ],
+            [
+              40.9735413,
+              56.9893358
+            ]
+          ],
+          "rawPlanDiagnostic": [
+            [
+              397.364,
+              401.292
+            ],
+            [
+              391.616,
+              404.091
+            ],
+            [
+              396.071,
+              413.264
+            ],
+            [
+              401.814,
+              410.461
+            ]
+          ],
+          "rawCenter": [
+            396.716,
+            407.277
+          ],
+          "edgesM": [
+            13.94,
+            22.23,
+            13.93,
+            22.22
+          ],
+          "areaM2": 309.77,
+          "officialBuildingFootprintM2": 180.4,
+          "note": "существенное расхождение (OSM выше на129.37 м², +71.7%); нельзя копировать или произвольно урезать"
+        },
+        "sources": [
+          {
+            "url": "https://www.tenderguru.ru/torgi/309953",
+            "claim": "конкурс 2014, характеристики: до1917,1 этаж, 128.8м² жилых помещений, печное отопление"
+          },
+          {
+            "url": "https://base.garant.ru/412586470/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+            "claim": "региональная программа №335-п 22.08.2025, дата1917 (учётная), аварийность2021, площадь застройки180.40, участок911м²"
+          },
+          {
+            "url": "https://base.garant.ru/415113609/baf8d0298b9a3923e3794eecbe3d1996/",
+            "claim": "последний муниципальный график №2182, переселение2032"
+          },
+          {
+            "url": "https://www.ivanovonews.ru/news/1287978/",
+            "claim": "историческое имя1-я Балаганная,1860"
+          },
+          {
+            "url": "https://mkdbase.ru/mkd/37-ivanovskaya/g-ivanovo/ul-mayakovskogo/153000-obl-ivanovskaya-g-ivanovo-ul-mayakovskogo-d-23-2/",
+            "claim": "деревянные несущие стены, жилищный агрегатор"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/488471297",
+            "claim": "современный контур, конфликт площадей"
+          }
+        ],
+        "next": "первичный паспорт БТИ и натурное фото; локальный GIS не считать датировкой"
+      }
+    },
+    {
+      "id": "RH-009",
+      "address": "Яблочная, 13",
+      "reportedYear": 1917,
+      "risk": "аварийный по агрегатору",
+      "floors": 2,
+      "status": "hold_conflict",
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo/p-2",
+        "https://www.ivanovonews.ru/news/1287981/",
+        "https://openaddress.ru/37/37000001000113700",
+        "https://www.openstreetmap.org/way/591569883"
+      ],
+      "note": "Нужно подтвердить дореволюционную трассу, не только год в базе. Историческая 2-я Ново-Дмитриевская (1899); дата самого здания не подтверждена. Современный контур 173,84 м² не свидетельствует о дореволюционной фазе, официальная адресная аварийная строка не найдена.",
+      "verifiedReview": {
+        "id": "RH-009",
+        "address": "ул. Яблочная, 13",
+        "reportedYear": 1917,
+        "verifiedHistoricalYear": null,
+        "historicStreet": "2-я Ново-Дмитриевская (1899), Яблочная с1927",
+        "floorsReported": 2,
+        "status": "hold_date_and_official_risk",
+        "risk": "аварийный по агрегаторам; не найдена адресная строка в доступном официальном перечне",
+        "currentCondition": "контур OSM имеется, свежей фотофиксации/физического обследования нет; материал не доказан",
+        "geo": {
+          "osmWay": 591569883,
+          "lonLat": [
+            40.9629418,
+            56.9987296
+          ],
+          "wgsOutline": [
+            [
+              40.9627773,
+              56.9987013
+            ],
+            [
+              40.9628826,
+              56.9986413
+            ],
+            [
+              40.9631064,
+              56.9987578
+            ],
+            [
+              40.963001,
+              56.9988178
+            ]
+          ],
+          "rawPlanDiagnostic": [
+            [
+              951.784,
+              283.04
+            ],
+            [
+              947.93,
+              284.813
+            ],
+            [
+              951.516,
+              292.65
+            ],
+            [
+              955.371,
+              290.875
+            ]
+          ],
+          "rawCenter": [
+            951.65,
+            287.845
+          ],
+          "edgesM": [
+            9.25,
+            18.79,
+            9.25,
+            18.79
+          ],
+          "areaM2": 173.84,
+          "note": "только современная топология"
+        },
+        "sources": [
+          {
+            "url": "https://www.ivanovonews.ru/news/1287981/",
+            "claim": "историческое имя улицы2-я Ново-Дмитриевская"
+          },
+          {
+            "url": "https://openaddress.ru/37/37000001000113700",
+            "claim": "агрегатор жилищных данных, 1917 и аварийность"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/591569883",
+            "claim": "современный контур"
+          }
+        ],
+        "next": "найти официальный аварийный акт, первичную датировку и фото; не моделировать"
+      }
+    },
+    {
+      "id": "RH-010",
+      "address": "Красной Армии, 20А",
+      "reportedYear": 1917,
+      "risk": "аварийный по региональному реестру",
+      "floors": 2,
+      "status": "existing_match",
+      "registryIds": [
+        "CT-32"
+      ],
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo/p-3",
+        "https://base.garant.ru/409126722/de40175ab12d04d68f792b5b742a18fc/",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
+      ],
+      "note": "Адрес уже связан с ансамблем Рябчиковых; конкретный корпус нужно отождествить, не создавать дубликат. Официальная редакция 23.12.2026 указывает по этому адресу северный набойный корпус усадьбы Рябчиковых №303, CT-32. Отдельный жилой дом не добавлять без новых доказательств.",
+      "officialReference": {
+        "number": 303,
+        "page": 47,
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47",
+        "note": "Официальная редакция 23.12.2026 указывает по этому адресу северный набойный корпус усадьбы Рябчиковых №303, CT-32. Отдельный жилой дом не добавлять без новых доказательств."
+      }
+    },
+    {
+      "id": "RH-011",
+      "address": "Советская, 24",
+      "reportedYear": 1917,
+      "verifiedHistoricalYear": 1891,
+      "risk": "аварийный по агрегатору",
+      "floors": 1,
+      "status": "existing_match",
+      "registryIds": [
+        "CT-20"
+      ],
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo/p-3",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/11c/%D0%90%D0%BA%D1%82%20%D0%94%D0%9E%D0%9C%20%D0%97%D0%A3%D0%91%D0%90%D0%A0%D0%95%D0%92%D0%9E%D0%99%20%D0%B3_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.pdf#page=4",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=72"
+      ],
+      "note": "Официальная ГИКЭ соседнего исторического участка называет одноэтажный дом полицмейстера 1891 года. Это наглядно показывает, что ЖКХ-год 1917 может не совпадать с исторической датой. ОКН №472 — культурный слой участка Советская 24, не охранный статус здания и не строительная дата.",
+      "officialReference": {
+        "number": 472,
+        "page": 72,
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=72",
+        "note": "ОКН №472 — культурный слой участка Советская 24, не охранный статус здания и не строительная дата."
+      }
+    },
+    {
+      "id": "RH-012",
+      "address": "Арсения, 1/16",
+      "reportedYear": 1917,
+      "risk": "Аварийный по записи 26.02.2021; региональная программа до 31.12.2030",
+      "floors": 2,
+      "status": "existing_match",
+      "links": [
+        "https://domreestr.ru/ivanovskaya-oblast/ivanovo/",
+        "https://base.garant.ru/408911775/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "https://base.garant.ru/412404270/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "https://base.garant.ru/405316627/",
+        "https://base.garant.ru/412586470/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "https://commons.wikimedia.org/wiki/File:Ivanovo,_S.I._Nadezhdina_House,_Krutitskaya_Street,_16.jpg",
+        "https://commons.wikimedia.org/wiki/Category:Russian_heritage_ID_3730427003",
+        "https://www.ivanovonews.ru/news/1287746/",
+        "https://www.openstreetmap.org/way/145225721"
+      ],
+      "note": "Сверить адресную идентичность; нынешнее состояние не проверено. Это дом С. И. Надеждиной, прежний адрес Крутицкая 16, официально исправлен 25.08.2022 №113-о на Арсения 1/16. Не дублировать CT-73. Датированное фото 30.09.2024; состояние на 2026 не обследовано.",
+      "verifiedReview": {
+        "id": "RH-012",
+        "address": "ул. Арсения, 1/16",
+        "name": "Дом С. И. Надеждиной",
+        "reportedYear": 1917,
+        "verifiedHistoricalYear": "конец XIX века (каталог; точный год не установлен)",
+        "historicStreet": "Воскресенская (с1899), угол Крутицкой; прежнее Куваевская (1873)",
+        "floors": 2,
+        "material": "кирпичный нижний этаж, рубленый деревянный верх с обшивкой тёсом",
+        "status": "existing_match",
+        "registryIds": [
+          "CT-73"
+        ],
+        "heritageCrosswalk": "№113-о 25.08.2022 прямо корректирует старый адрес Крутицкая16 на Арсения1/16 в №207-о. Не создавать новый CT.",
+        "risk": "аварийный26.02.2021, региональная программа 22.08.2025 №335-п переселение до31.12.2030",
+        "currentCondition": "Фактическая сохранность подтверждена фото 30.09.2024; актуальное физическое состояние в 2026 не обследовано. Современный контур уже использован в CT73.",
+        "architecture": "Двухэтажный прямоугольный дом-пятистенок с вальмовой крышей и чердачным выпускным окном, резным оформлением верхних окон, межэтажным карнизом, кирпичными лопатками и деревянными пилястрами. Подоконная обшивка вертикальная, остальная горизонтальная. Жилищные записи, указывающие только кирпичные стены, неполны.",
+        "geo": {
+          "osmWay": 145225721,
+          "existingLegacyOutline": [
+            [
+              236.345297239,
+              -455.860922008
+            ],
+            [
+              247.33347135,
+              -449.605949631
+            ],
+            [
+              253.616462761,
+              -460.603801583
+            ],
+            [
+              242.622781554,
+              -466.856893942
+            ]
+          ],
+          "note": "существующая запись KRUTITSKAYA_AXIS_AUDIT CT73; прежний конфликт уличной оси13.29м, не повторять привязку"
+        },
+        "sources": [
+          {
+            "url": "https://base.garant.ru/408911775/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+            "claim": "№113-о от25.08.2022 изменение адреса Крутицкая16→Арсения1/16"
+          },
+          {
+            "url": "https://base.garant.ru/412404270/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+            "claim": "№207-о, предмет охраны, материал и фасад"
+          },
+          {
+            "url": "https://base.garant.ru/405316627/",
+            "claim": "№1389 от19.09.2022, регламент охраны и разрешённое восстановление кирпичной обмазки"
+          },
+          {
+            "url": "https://base.garant.ru/412586470/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+            "claim": "областной график переселения2030; кадастр37:24:010105:6"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Ivanovo,_S.I._Nadezhdina_House,_Krutitskaya_Street,_16.jpg",
+            "claim": "MutantRat, фото30.09.2024, старый адрес, CC BY-SA4.0"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/Category:Russian_heritage_ID_3730427003",
+            "claim": "историческая идентичность и фото каталог"
+          },
+          {
+            "url": "https://www.ivanovonews.ru/news/1287746/",
+            "claim": "историческая Воскресенская после1899"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/145225721",
+            "claim": "современная опора CT73"
+          }
+        ],
+        "next": "обновить паспорт CT73, не новый объект и не новая геометрия"
+      },
+      "verifiedHistoricalYear": "конец XIX в. (датировка каталога, не точный год)",
+      "registryIds": [
+        "CT-73"
+      ]
+    },
+    {
+      "id": "RH-013",
+      "address": "Владимирская, 5",
+      "reportedYear": 1917,
+      "risk": "аварийный по агрегатору",
+      "floors": null,
+      "status": "hold_conflict",
+      "links": [
+        "https://ossdoc.ru/mkd/ivanovskaya-oblast/ivanovo/uk/obshchestvo-s-ogranichennoy-otvetstvennostyu-uk-zhkh-ivanovskoy-oblasti",
+        "https://base.garant.ru/415113609/baf8d0298b9a3923e3794eecbe3d1996/",
+        "https://dom.mingkh.ru/avarijnye/ivanovskaya-oblast/ivanovo",
+        "https://ossdoc.ru/mkd/ivanovskaya-oblast/ivanovo/ul-vladimirskaya-5",
+        "https://www.ivanovonews.ru/news/1287746/",
+        "https://www.openstreetmap.org/way/494241125"
+      ],
+      "note": "Нужны первичные данные и проверка фактической сохранности. Современная Владимирская уже так называлась с 1899, ранее 2-я Московская-Поперечная; до 1874 Дмитриевская, в 1774 Продирки. Смена названия засвидетельствована для улицы, адресный номер дома в 1915 не подтвержден. Административный адрес и реестр аварийности существуют, нет датированных достоверных снимков или адресно связанного контура. Не признан утраченным.  Первоисточник — дореволюционная оценочная ведомость/план владения, паспорт БТИ, текущая фотофиксация и адресный кадастр. Только при сведении фазы и места модель."
+    },
+    {
+      "id": "RH-014",
+      "address": "Третьего Интернационала, 43",
+      "reportedYear": 1917,
+      "contradictoryYear": 1936,
+      "risk": "аварийный по двум спискам",
+      "floors": null,
+      "status": "hold_conflict",
+      "links": [
+        "https://jkhdom.com/dom/avariynyye/ivanovskaya-oblast/ivanovo",
+        "https://base.garant.ru/409126722/de40175ab12d04d68f792b5b742a18fc/"
+      ],
+      "note": "Жилищный агрегатор относит к 1917, региональная программа указывает 1936. Не принимать в дореволюционную геометрию без отдельного подтверждения."
+    }
+  ]
+}

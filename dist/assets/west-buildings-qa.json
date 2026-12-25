@@ -1,0 +1,195 @@
+{
+  "134": {
+    "metrics": "GLB coordinates are physical metres; do not scale again; legacy anchors for reference only",
+    "anchorLegacy": [
+      -2245.185115,
+      -1208.987752
+    ],
+    "structuralPlanLegacy": [
+      [
+        -2246.808173,
+        -1219.68141
+      ],
+      [
+        -2258.025147,
+        -1207.35592
+      ],
+      [
+        -2250.80793,
+        -1200.818012
+      ],
+      [
+        -2244.955182,
+        -1207.245897
+      ],
+      [
+        -2237.014987,
+        -1200.043322
+      ],
+      [
+        -2231.650784,
+        -1205.940891
+      ]
+    ],
+    "sourceProxyAreaM2": 269.62174063479597,
+    "actualFloorM2": 269.621077595466,
+    "floorSymDifferenceM2": 0.0036241348327780663,
+    "fullProjectionM2": 280.3922478546465,
+    "bboxGLTFMeter": [
+      [
+        -13.51167106628418,
+        0.0,
+        -9.447798728942871
+      ],
+      [
+        14.235800743103027,
+        8.609999656677246,
+        11.27259635925293
+      ]
+    ],
+    "nodesWithGeometry": 95,
+    "triangles": 930,
+    "vertices": 1858,
+    "allFinite": true,
+    "sourcePilotGraphicOverlapM2": {},
+    "nearestSourcePilotAxisM": 161.203,
+    "nearestSourcePilotAxis": "WV-T04",
+    "nearestRoughArchiveAxis": "Дорога к Воробьево",
+    "nearestRoughArchiveAxisM": 42.243,
+    "roughArchiveAxisIntersectionsM": {},
+    "modernDSMAbsoluteElevationsM": [
+      133.352,
+      133.883
+    ],
+    "modernDSMSpanM": 0.531,
+    "mainScenePlacement": false,
+    "reason": "western terrain still separate draft; source routes/parcel and present-day proxy vs historical ground unverified",
+    "clearancesToOtherModelsM": {
+      "135": 72.965,
+      "136": 212.524
+    }
+  },
+  "135": {
+    "metrics": "GLB coordinates are physical metres; do not scale again; legacy anchors for reference only",
+    "anchorLegacy": [
+      -2149.113468,
+      -1170.13483
+    ],
+    "structuralPlanLegacy": [
+      [
+        -2135.439174,
+        -1155.073159
+      ],
+      [
+        -2129.052704,
+        -1166.642615
+      ],
+      [
+        -2162.783047,
+        -1185.196655
+      ],
+      [
+        -2169.175014,
+        -1173.625231
+      ]
+    ],
+    "sourceProxyAreaM2": 553.7938886836371,
+    "actualFloorM2": 553.7944950815609,
+    "floorSymDifferenceM2": 0.005751814152455953,
+    "fullProjectionM2": 582.1791110804843,
+    "bboxGLTFMeter": [
+      [
+        -21.158592224121094,
+        0.0,
+        -15.942928314208984
+      ],
+      [
+        21.15786361694336,
+        9.149999618530273,
+        15.942912101745605
+      ]
+    ],
+    "nodesWithGeometry": 327,
+    "triangles": 3474,
+    "vertices": 6930,
+    "allFinite": true,
+    "sourcePilotGraphicOverlapM2": {},
+    "nearestSourcePilotAxisM": 46.473,
+    "nearestSourcePilotAxis": "WV-T04",
+    "nearestRoughArchiveAxis": "Дорога к Воробьево",
+    "nearestRoughArchiveAxisM": 0.0,
+    "roughArchiveAxisIntersectionsM": {
+      "Дорога к Воробьево": 14.666
+    },
+    "modernDSMAbsoluteElevationsM": [
+      132.801,
+      134.131
+    ],
+    "modernDSMSpanM": 1.33,
+    "mainScenePlacement": false,
+    "reason": "western terrain still separate draft; source routes/parcel and present-day proxy vs historical ground unverified",
+    "clearancesToOtherModelsM": {
+      "136": 171.64
+    }
+  },
+  "136": {
+    "metrics": "GLB coordinates are physical metres; do not scale again; legacy anchors for reference only",
+    "anchorLegacy": [
+      -2049.5619115,
+      -1317.02827525
+    ],
+    "structuralPlanLegacy": [
+      [
+        -2042.09291,
+        -1310.069395
+      ],
+      [
+        -2038.35954,
+        -1316.3591
+      ],
+      [
+        -2057.050194,
+        -1324.382509
+      ],
+      [
+        -2060.745002,
+        -1317.302097
+      ]
+    ],
+    "sourceProxyAreaM2": 166.67866064843724,
+    "actualFloorM2": 166.68130741941536,
+    "floorSymDifferenceM2": 0.0026467709780888526,
+    "fullProjectionM2": 176.9808238045211,
+    "bboxGLTFMeter": [
+      [
+        -11.806201934814453,
+        0.0,
+        -7.406679630279541
+      ],
+      [
+        11.861547470092773,
+        4.849999904632568,
+        7.904602527618408
+      ]
+    ],
+    "nodesWithGeometry": 267,
+    "triangles": 3138,
+    "vertices": 6278,
+    "allFinite": true,
+    "sourcePilotGraphicOverlapM2": {
+      "W-V193": 0.009
+    },
+    "nearestSourcePilotAxisM": 15.967,
+    "nearestSourcePilotAxis": "WV-T04",
+    "nearestRoughArchiveAxis": "Ильинская (улица вдоль храма, подпись по ГИКЭ)",
+    "nearestRoughArchiveAxisM": 20.801,
+    "roughArchiveAxisIntersectionsM": {},
+    "modernDSMAbsoluteElevationsM": [
+      131.985,
+      132.492
+    ],
+    "modernDSMSpanM": 0.507,
+    "mainScenePlacement": false,
+    "reason": "western terrain still separate draft; source routes/parcel and present-day proxy vs historical ground unverified"
+  }
+}

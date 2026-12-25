@@ -1,0 +1,163 @@
+{
+  "id": "CT-112",
+  "name": "Деревянный жилой дом конца XIX века",
+  "address": "Смирнова, 19",
+  "oldStreet": "Часовенная",
+  "date": "Конец XIX века, снос 2021",
+  "sources": [
+    {
+      "title": "Паспорт: генплан 1988 с линейным масштабом",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=7"
+    },
+    {
+      "title": "Подписанное фото Александрова, май 1988",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=40"
+    },
+    {
+      "title": "ГИКЭ 2023, сведения о сносе",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e6d/3.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE,%20%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.%29.pdf#page=9"
+    }
+  ],
+  "planGraphicM": [
+    9.090909,
+    13.636364
+  ],
+  "geometry": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      218.03295619,
+      -1399.9881011
+    ],
+    "structuralPlanLegacy": [
+      [
+        210.43641147,
+        -1401.98591618
+      ],
+      [
+        216.95534522,
+        -1407.76868664
+      ],
+      [
+        225.62950091,
+        -1397.99028602
+      ],
+      [
+        219.11056716,
+        -1392.20751556
+      ]
+    ],
+    "floorAreaM2": 123.9669460074947,
+    "structuralPlanM2": 123.96694299590612,
+    "structuralFloorAreaM2": 123.9669460074947,
+    "floorPlanSymDiffM2": 3.013461983458302e-06,
+    "fullProjectionM2": 134.41164752030306,
+    "bboxGLTFMeter": [
+      [
+        -8.235527992248535,
+        0.0,
+        -8.427525520324707
+      ],
+      [
+        8.235527992248535,
+        5.0,
+        8.427525520324707
+      ]
+    ],
+    "nodesWithGeometry": 67,
+    "vertices": 1836,
+    "triangles": 956,
+    "allFinite": true,
+    "researchOnly": true
+  },
+  "anchorLegacy": [
+    218.03295619,
+    -1399.9881011
+  ],
+  "orientation": {
+    "u": [
+      0.74808345,
+      -0.66360467
+    ],
+    "v": [
+      0.66360467,
+      0.74808345
+    ]
+  },
+  "georef": {
+    "rmsM": 2.24,
+    "modelFrom": "4 surviving controls on 1988 site plan",
+    "controls": [
+      {
+        "address": 17,
+        "osmWay": 685327077,
+        "anchorLegacy": [
+          198.58641,
+          -1385.62395
+        ],
+        "pixel2000Width": [
+          1226,
+          422
+        ]
+      },
+      {
+        "address": 20,
+        "osmWay": 491591169,
+        "anchorLegacy": [
+          189.01784,
+          -1430.63092
+        ],
+        "pixel2000Width": [
+          1278,
+          522
+        ]
+      },
+      {
+        "address": 22,
+        "osmWay": 120596443,
+        "anchorLegacy": [
+          201.54394,
+          -1443.97478
+        ],
+        "pixel2000Width": [
+          1332,
+          522
+        ]
+      },
+      {
+        "address": 21,
+        "osmWay": 120596482,
+        "anchorLegacy": [
+          235.81061,
+          -1400.59389
+        ],
+        "pixel2000Width": [
+          1318,
+          398
+        ]
+      }
+    ],
+    "scaleMPerPixelFit": 0.43358,
+    "scaleBarMPerPixelApprox": 0.4545
+  },
+  "conflicts": {
+    "historicBlock": "Q165 contained",
+    "conditionalMass": {
+      "c": [
+        223.43,
+        -1405.98
+      ],
+      "w": 11.15,
+      "d": 8.08,
+      "a": 0.7854,
+      "overlapStructuralM2": 4.573
+    },
+    "historicS016CenterDistanceM": 42.27,
+    "modernOSM_1214553671_centerDistanceM": 19.884,
+    "recommendation": "Hold; proxy overlap small, not confidently duplicate. A historical axis is incomplete or displaced; do not move house to S016."
+  },
+  "limitations": "Генплан 1988 не является обмером 1915; пропорции наличников и фасада по фотографии, высота около 5 м оценочная, кровля и цвет условны; дворовые проемы неизвестны.",
+  "independentGeoQA": {
+    "source": "smirnova112-independent-geo-qa.json",
+    "conclusion": "Actual full overlap house1796 7.137m², structural4.573m²; direct 1915 and 1920 axes do not intersect but 1920 local graphic corner polygon outside 118.968m². Graphic parcel not cadastral, map fit RMS ~9m. No automatic deletion or placement."
+  }
+}

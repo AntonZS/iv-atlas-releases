@@ -1,0 +1,96 @@
+{
+  "id": "CT-114",
+  "version": "0.7.42",
+  "modelFootprintM2": 262.498,
+  "modernOSMAreaM2": 262.499,
+  "IoU": 0.999084516894628,
+  "floorHeight": 0.0,
+  "meshCount": 371,
+  "nodeCount": 371,
+  "triangleCount": 2440,
+  "allFinite": true,
+  "boundsGLBscaled": [
+    [
+      -9.673635491499637,
+      0.0,
+      -7.664198158793859
+    ],
+    [
+      9.673635491499637,
+      10.100000381469727,
+      7.450412166530252
+    ]
+  ],
+  "conflicts": {
+    "houses": [],
+    "factories": []
+  },
+  "blockOverlap": [],
+  "nearestAxes": [],
+  "nearbyDetailedLandmarks": [
+    {
+      "asset": "preob07",
+      "distanceM": 56.45,
+      "overlapM2": 0.0
+    }
+  ],
+  "terrainCurrentDSMApprox": {
+    "gradeMin": 21.229916538074495,
+    "gradeMax": 22.092269544699157,
+    "gradeSpan": 0.8623530066246623,
+    "maxSupport": 0.9623530066246623,
+    "warning": "Dense sample of current triangulated DSM, not historic grade."
+  },
+  "houseModernCenterProjected1915Px": [
+    4016.6666837060343,
+    6624.955202251115
+  ],
+  "houseModernCenterProjected1920Px": [
+    3343.731263998525,
+    3421.261475499956
+  ],
+  "historicHouse1899Evidence": {
+    "source": "https://etomesto.com/karta3605/",
+    "templeSymbolPx": [
+      7607,
+      5535
+    ],
+    "nearbyUnnamedBuildingsPx": [
+      [
+        7535,
+        5631
+      ],
+      [
+        7544,
+        5665
+      ]
+    ],
+    "note": "Separate yard southwest of temple, two unlabelled buildings visible. One could be the clergy house, other outbuilding, but identification and correspondence with modern footprint not proven; no metrics attributed."
+  },
+  "historicHouse1915Evidence": {
+    "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+    "note": "At projected contemporary center yellow plot / Garelin lane vicinity; detached house not labeled. 1915 church symbol offset 65m from present temple. No house-specific center transferred."
+  },
+  "historicHouse1920Evidence": {
+    "source": "https://etomesto.com/map-ivanovo_1920/",
+    "note": "Temple green glyph and surrounding blocks visible; separate clergy house not reliably distinguishable. Modern proxy remains a modern survey link."
+  },
+  "CT76supplement": {
+    "temple1899SymbolFullPx": [
+      7607,
+      5535
+    ],
+    "temple1920SymbolFullPx": [
+      3375,
+      3386
+    ],
+    "temple1920Legacy": [
+      1183.2558973298171,
+      -1349.4161486829862
+    ],
+    "temple1920DistanceToCurrentOSMAnchorM": 10.329801657655093,
+    "temple1920GeoLOORMSm": 9.08,
+    "note": "1920 independent symbol aligns with current position at ~10m; this supports modern preserved proxy, cannot certify absolute historical outline. 1915 discrepancy preserved in passport."
+  },
+  "recommendation": "Review only if conflict or substantial modern terrain span. Historic individual outline not independently identified."
+}

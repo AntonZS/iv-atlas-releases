@@ -1,0 +1,304 @@
+{
+  "checked": "2026-12-24",
+  "sourceFABDEM": {
+    "official": "https://research-information.bris.ac.uk/en/datasets/fabdem-v1-2/",
+    "download": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E040-N60E050_FABDEM_V1-2.zip",
+    "tile": "N57E040_FABDEM_V1-2.tif",
+    "crc32Verified": 932661233,
+    "date": "2022-12 metadata; derived from Copernicus DEM 2021_1, original radar era 2011–2015; not independently surveyed",
+    "license": "CC BY-NC-SA 4.0; do not republish raster or automatically substitute current dataset"
+  },
+  "sourceCopernicus": {
+    "download": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N57_00_E040_00_DEM/Copernicus_DSM_COG_10_N57_00_E040_00_DEM.tif",
+    "tile": "N57E040",
+    "source": "Copernicus DEM GLO-30 surface including buildings and vegetation; derived from TanDEM-X principally 2011–2015",
+    "license": "Copernicus DEM public licence, attribution required"
+  },
+  "sampling": "Use current OSM WGS84→UTM footprint proxy and 2m bilinear sample lattice. Interpolated counts are not independent observations. Report native raster centres separately; FABDEM at 57°N ≈17×31m; Copernicus native 2400×3600 tile ≈25×31m. EGM2008 vertical datum inherited, not historical local leveling. Difference is model processing sensitivity, not actual terrain change. No historical surface estimated.",
+  "metrics": [
+    {
+      "way": "691819542",
+      "name": "Б5",
+      "FABDEM": {
+        "n": 496,
+        "min": 121.1,
+        "max": 127.99,
+        "range": 6.88,
+        "median": 124.36,
+        "mean": 124.81,
+        "p10": 123.1,
+        "p90": 127.17
+      },
+      "Copernicus": {
+        "n": 496,
+        "min": 123.43,
+        "max": 135.11,
+        "range": 11.68,
+        "median": 131.33,
+        "mean": 130.61,
+        "p10": 126.56,
+        "p90": 133.97
+      },
+      "FABDEM_native_count": 3,
+      "Copernicus_native_count": 3
+    },
+    {
+      "way": "691819537",
+      "name": "В2",
+      "FABDEM": {
+        "n": 182,
+        "min": 116.12,
+        "max": 119.15,
+        "range": 3.03,
+        "median": 117.77,
+        "mean": 117.73,
+        "p10": 116.6,
+        "p90": 118.83
+      },
+      "Copernicus": {
+        "n": 182,
+        "min": 117.7,
+        "max": 121.39,
+        "range": 3.68,
+        "median": 119.23,
+        "mean": 119.28,
+        "p10": 118.14,
+        "p90": 120.44
+      },
+      "FABDEM_native_count": 1,
+      "Copernicus_native_count": 1
+    },
+    {
+      "way": "691819538",
+      "name": "В3",
+      "FABDEM": {
+        "n": 66,
+        "min": 114.2,
+        "max": 116.14,
+        "range": 1.93,
+        "median": 115.19,
+        "mean": 115.19,
+        "p10": 114.39,
+        "p90": 115.94
+      },
+      "Copernicus": {
+        "n": 66,
+        "min": 116.73,
+        "max": 118.76,
+        "range": 2.03,
+        "median": 117.63,
+        "mean": 117.63,
+        "p10": 116.93,
+        "p90": 118.33
+      },
+      "FABDEM_native_count": 0,
+      "Copernicus_native_count": 0
+    },
+    {
+      "way": "116798718",
+      "name": "II жилой",
+      "FABDEM": {
+        "n": 157,
+        "min": 121.67,
+        "max": 124.17,
+        "range": 2.5,
+        "median": 123.27,
+        "mean": 123.13,
+        "p10": 122.18,
+        "p90": 123.91
+      },
+      "Copernicus": {
+        "n": 157,
+        "min": 125.48,
+        "max": 128.53,
+        "range": 3.05,
+        "median": 127.49,
+        "mean": 127.39,
+        "p10": 126.28,
+        "p90": 128.23
+      },
+      "FABDEM_native_count": 1,
+      "Copernicus_native_count": 1
+    },
+    {
+      "way": "452645471",
+      "name": "Б восток",
+      "FABDEM": {
+        "n": 714,
+        "min": 122.68,
+        "max": 127.8,
+        "range": 5.12,
+        "median": 127.04,
+        "mean": 126.81,
+        "p10": 126.1,
+        "p90": 127.34
+      },
+      "Copernicus": {
+        "n": 714,
+        "min": 128.9,
+        "max": 139.67,
+        "range": 10.76,
+        "median": 136.97,
+        "mean": 136.57,
+        "p10": 133.51,
+        "p90": 138.73
+      },
+      "FABDEM_native_count": 6,
+      "Copernicus_native_count": 4
+    },
+    {
+      "way": "452645851",
+      "name": "В текущий (современный целый)",
+      "FABDEM": {
+        "n": 893,
+        "min": 115.27,
+        "max": 119.46,
+        "range": 4.18,
+        "median": 118.26,
+        "mean": 118.02,
+        "p10": 116.69,
+        "p90": 118.95
+      },
+      "Copernicus": {
+        "n": 893,
+        "min": 119.14,
+        "max": 125.08,
+        "range": 5.94,
+        "median": 122.56,
+        "mean": 122.54,
+        "p10": 120.6,
+        "p90": 124.4
+      },
+      "FABDEM_native_count": 6,
+      "Copernicus_native_count": 4
+    },
+    {
+      "way": "116803277",
+      "name": "I часть зап.",
+      "FABDEM": {
+        "n": 267,
+        "min": 113.0,
+        "max": 118.35,
+        "range": 5.35,
+        "median": 114.31,
+        "mean": 114.98,
+        "p10": 113.34,
+        "p90": 117.62
+      },
+      "Copernicus": {
+        "n": 267,
+        "min": 117.14,
+        "max": 124.07,
+        "range": 6.93,
+        "median": 120.24,
+        "mean": 120.37,
+        "p10": 118.5,
+        "p90": 122.7
+      },
+      "FABDEM_native_count": 1,
+      "Copernicus_native_count": 1
+    },
+    {
+      "way": "592724176",
+      "name": "I часть вост.",
+      "FABDEM": {
+        "n": 480,
+        "min": 113.37,
+        "max": 119.87,
+        "range": 6.5,
+        "median": 117.25,
+        "mean": 116.85,
+        "p10": 113.85,
+        "p90": 119.09
+      },
+      "Copernicus": {
+        "n": 480,
+        "min": 118.0,
+        "max": 123.36,
+        "range": 5.36,
+        "median": 120.72,
+        "mean": 120.64,
+        "p10": 118.8,
+        "p90": 122.45
+      },
+      "FABDEM_native_count": 4,
+      "Copernicus_native_count": 2
+    }
+  ],
+  "interpretation": "Both products derive from modern radar-era surface data, FABDEM modelled bare-earth correction, not independent or historical survey. Only summary statistics. No replacement of current atlas terrain.",
+  "sourceMapzen": {
+    "official": "https://www.mapzen.com/blog/terrain-tile-service/",
+    "download": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N57/N57E040.hgt.gz",
+    "type": "Mapzen terrain elevation merged service, HGT 3601×3601 Int16, underlying source for local tile unverified: do not attribute specific date, ground/bare earth, SRTM acquisition or independent validation. HGT does not encode vertical datum or date; avoid absolute comparison. Approx. circa 2016 product service, possible SRTM 2000 input: https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1",
+    "licence": "Refer original Mapzen data-source attribution and terms, not publishing source raster; only diagnostic statistics."
+  },
+  "mapzenRangesOnly": [
+    {
+      "way": "691819542",
+      "name": "Б5",
+      "rangeM": 5.64,
+      "nativeCount": 3
+    },
+    {
+      "way": "691819537",
+      "name": "В2",
+      "rangeM": 2.99,
+      "nativeCount": 1
+    },
+    {
+      "way": "691819538",
+      "name": "В3",
+      "rangeM": 2.27,
+      "nativeCount": 0
+    },
+    {
+      "way": "116798718",
+      "name": "II жилой",
+      "rangeM": 3.04,
+      "nativeCount": 1
+    },
+    {
+      "way": "452645471",
+      "name": "Б восток",
+      "rangeM": 4.96,
+      "nativeCount": 6
+    },
+    {
+      "way": "452645851",
+      "name": "В текущий (современный целый)",
+      "rangeM": 6.3,
+      "nativeCount": 6
+    },
+    {
+      "way": "116803277",
+      "name": "I часть зап.",
+      "rangeM": 6.61,
+      "nativeCount": 1
+    },
+    {
+      "way": "592724176",
+      "name": "I часть вост.",
+      "rangeM": 8.43,
+      "nativeCount": 4
+    }
+  ],
+  "historicalAvailability": [
+    {
+      "source": "1915 Vlasov plan (already georeferenced by atlas)",
+      "observation": "Qualitative hachures; no local metric spot height established at factory."
+    },
+    {
+      "source": "https://etomesto.com/karta11682/",
+      "raster": "https://etomesto.com/map/base/37/ivanovo-1944.jpg",
+      "observation": "Visually inspected actual map; city schematic 1:10000 with no identified contour or spot heights; later than study year."
+    },
+    {
+      "source": "https://oldmapia.com/karta/rkka100-O-37-118/",
+      "observation": "1941 RKKA 1:100000 sheet index only, not inspected as source; inadequate scale for individual buildings."
+    },
+    {
+      "source": "https://ivarh.ru/vse-novosti-i-publikacii/dumskie-zaboty%E2%80%A6-iyul-1877-g.-%E2%80%93-reshenie-ob-ustroystve-vodoprovoda-v-ivanovo-voznesenske-1220",
+      "observation": "Official GAIO publication: Neptun engineer K.L. Lukashuk performed leveling and delivered plan Nov 1897 near Talka/Kamenka and station for water-supply intake and tower. 1900 further leveling budget and 1913 new waterworks project. Archival plan not located, not proof of Dmitrievskaya Sloboda; no specific case code verified."
+    }
+  ]
+}

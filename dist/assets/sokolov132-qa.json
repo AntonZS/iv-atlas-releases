@@ -1,0 +1,49 @@
+{
+  "132": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      -203.53492072235,
+      -1305.55349053282
+    ],
+    "structuralPlanLegacy": [
+      [
+        -217.477251,
+        -1300.276892
+      ],
+      [
+        -209.014532,
+        -1291.70521
+      ],
+      [
+        -189.592608,
+        -1310.83006
+      ],
+      [
+        -198.05529,
+        -1319.40179
+      ]
+    ],
+    "floorAreaM2": 357.32816850657036,
+    "structuralPlanM2": 357.3292221618851,
+    "structuralFloorAreaM2": 357.32816850657036,
+    "floorPlanSymDiffM2": 0.0013981750399934896,
+    "fullProjectionM2": 381.3210939575243,
+    "bboxGLTFMeter": [
+      [
+        -14.753222465515137,
+        0.0,
+        -14.655547142028809
+      ],
+      [
+        14.753222465515137,
+        6.699999809265137,
+        14.655547142028809
+      ]
+    ],
+    "nodesWithGeometry": 212,
+    "vertices": 5078,
+    "triangles": 2538,
+    "allFinite": true,
+    "researchOnly": true
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "CT115",
+  "baseVersion": "0.7.43",
+  "anchorLegacy": [
+    1133.2603498765677,
+    -1347.7246969059754
+  ],
+  "fullProjectionM2": 12.5712,
+  "groundProjectionM2": 4.9352,
+  "boundsLocalLegacyXZ": [
+    [
+      -0.9675778843211369,
+      0.0,
+      -4.2746474826365475
+    ],
+    [
+      0.9675778843211369,
+      10.020000457763672,
+      4.2746474826365475
+    ]
+  ],
+  "legal2014GraphicBoundary": {
+    "projectionOutsideM2": 6.2856,
+    "groundOutsideM2": 2.4676,
+    "boundaryCrossFullM": 8.855,
+    "boundaryCrossGroundM": 5.613,
+    "warning": "Expected gate straddles inferred boundary line; alignment rigid to church, not independent geodetic tie. Legal 2014 boundary is current, not a footprint or historical plot. Do not clip gate to it."
+  },
+  "gatePositionDifferences": {
+    "OSMNodeM": 17.674264481946572,
+    "satelliteApproxRoofM": 2.460101579518326,
+    "sourcePlanControlLooRmsM": 1.9050666238013803
+  },
+  "directHistoricApproach": {
+    "1915-Garelinsky-approach": {
+      "full": {
+        "distanceM": 62.312,
+        "crossM": 0.0,
+        "3mRibbonOverlapM2": 0.0
+      },
+      "ground": {
+        "distanceM": 62.37,
+        "crossM": 0.0,
+        "3mRibbonOverlapM2": 0.0
+      }
+    },
+    "1920-direct-approach": {
+      "full": {
+        "distanceM": 3.048,
+        "crossM": 0.0,
+        "3mRibbonOverlapM2": 0.0
+      },
+      "ground": {
+        "distanceM": 3.1,
+        "crossM": 0.0,
+        "3mRibbonOverlapM2": 0.0
+      }
+    }
+  },
+  "conditionalMasses": {},
+  "graphicBlocks": {},
+  "primaryAxes": {
+    "S043 2-я Борисовская": {
+      "distanceM": 64.353,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "S042 1-я Борисовская": {
+      "distanceM": 115.651,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "S014 Садовая": {
+      "distanceM": 240.986,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    }
+  },
+  "OSM": {
+    "492181284 Пролетарская улица": {
+      "distanceM": 7.136,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "82632269 улица Колотилова": {
+      "distanceM": 26.357,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    },
+    "82582324 улица Сакко": {
+      "distanceM": 26.954,
+      "crossM": 0.0,
+      "3mRibbonOverlapM2": 0.0
+    }
+  },
+  "detailedNear": {
+    "preob07": {
+      "distanceM": 21.862,
+      "overlapM2": 0.0
+    },
+    "fokin07": {
+      "distanceM": 876.815,
+      "overlapM2": 0.0
+    },
+    "nevsky07": {
+      "distanceM": 921.127,
+      "overlapM2": 0.0
+    }
+  },
+  "exactTINPylons": {
+    "min": 21.15359,
+    "max": 21.4202,
+    "span": 0.26662,
+    "candidateLevel": 21.5202,
+    "candidateSupport": 0.36662,
+    "note": "modern DSM, no continuous threshold/plaza slab implied"
+  }
+}

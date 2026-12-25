@@ -1,0 +1,1280 @@
+{
+  "baseVersion": "0.7.45",
+  "method": "Own graphic block polygons, not surveyed parcels; inset 5 m on each block reduces boundary contacts. Primary graphical axes only, count length within union of inset city/suburb polygons. Areas may be composite segmentation errors, intentional graphic generalization or incorrect trace. Do not use as proof of road widths, demolition or automatic correction. No modifications to geometry.",
+  "counts": {
+    "primaryAxes": 64,
+    "testedInsetCitySuburbPolygons": 564,
+    "axesWithInteriorCrossingAtLeast1M": 29,
+    "axesWithInteriorCrossingAtLeast10M": 29,
+    "blocksWithIntersectionsAtLeast1M": 39
+  },
+  "routes": [
+    {
+      "axis": "S067",
+      "name": "Крутицкая",
+      "routeLengthM": 870.83,
+      "inset5InteriorM": 383.39,
+      "fraction": 0.44025,
+      "blocks": [
+        {
+          "block": "Q230",
+          "kind": "city",
+          "interiorLengthM": 383.385
+        }
+      ]
+    },
+    {
+      "axis": "S013",
+      "name": "Московская",
+      "routeLengthM": 863.28,
+      "inset5InteriorM": 324.39,
+      "fraction": 0.37576,
+      "blocks": [
+        {
+          "block": "Q019",
+          "kind": "city",
+          "interiorLengthM": 321.608
+        },
+        {
+          "block": "Q165",
+          "kind": "city",
+          "interiorLengthM": 2.777
+        }
+      ]
+    },
+    {
+      "axis": "S021",
+      "name": "Соковская",
+      "routeLengthM": 543.14,
+      "inset5InteriorM": 307.25,
+      "fraction": 0.5657,
+      "blocks": [
+        {
+          "block": "Q230",
+          "kind": "city",
+          "interiorLengthM": 183.327
+        },
+        {
+          "block": "Q280",
+          "kind": "city",
+          "interiorLengthM": 119.452
+        },
+        {
+          "block": "Q266",
+          "kind": "city",
+          "interiorLengthM": 4.475
+        }
+      ]
+    },
+    {
+      "axis": "S018",
+      "name": "2-я Кладбищенская",
+      "routeLengthM": 358.63,
+      "inset5InteriorM": 306.92,
+      "fraction": 0.85582,
+      "blocks": [
+        {
+          "block": "Q244",
+          "kind": "city",
+          "interiorLengthM": 306.921
+        }
+      ]
+    },
+    {
+      "axis": "S036",
+      "name": "Шуйская на Ямах",
+      "routeLengthM": 516.27,
+      "inset5InteriorM": 281.71,
+      "fraction": 0.54567,
+      "blocks": [
+        {
+          "block": "Q199",
+          "kind": "suburb",
+          "interiorLengthM": 206.812
+        },
+        {
+          "block": "Q282",
+          "kind": "city",
+          "interiorLengthM": 70.123
+        },
+        {
+          "block": "Q292",
+          "kind": "city",
+          "interiorLengthM": 4.778
+        }
+      ]
+    },
+    {
+      "axis": "S015",
+      "name": "Федоровская",
+      "routeLengthM": 292.95,
+      "inset5InteriorM": 277.16,
+      "fraction": 0.94609,
+      "blocks": [
+        {
+          "block": "Q165",
+          "kind": "city",
+          "interiorLengthM": 277.157
+        }
+      ]
+    },
+    {
+      "axis": "S022",
+      "name": "Большая Шереметевская",
+      "routeLengthM": 1094.48,
+      "inset5InteriorM": 265.4,
+      "fraction": 0.24249,
+      "blocks": [
+        {
+          "block": "Q301",
+          "kind": "suburb",
+          "interiorLengthM": 119.959
+        },
+        {
+          "block": "Q354",
+          "kind": "suburb",
+          "interiorLengthM": 47.401
+        },
+        {
+          "block": "Q357",
+          "kind": "city",
+          "interiorLengthM": 42.008
+        },
+        {
+          "block": "Q350",
+          "kind": "suburb",
+          "interiorLengthM": 40.848
+        },
+        {
+          "block": "Q349",
+          "kind": "suburb",
+          "interiorLengthM": 15.183
+        }
+      ]
+    },
+    {
+      "axis": "S005",
+      "name": "Напалковская",
+      "routeLengthM": 445.06,
+      "inset5InteriorM": 227.97,
+      "fraction": 0.51224,
+      "blocks": [
+        {
+          "block": "Q110",
+          "kind": "city",
+          "interiorLengthM": 227.975
+        }
+      ]
+    },
+    {
+      "axis": "S028",
+      "name": "Уводьская",
+      "routeLengthM": 603.39,
+      "inset5InteriorM": 223.44,
+      "fraction": 0.37031,
+      "blocks": [
+        {
+          "block": "Q068",
+          "kind": "city",
+          "interiorLengthM": 115.786
+        },
+        {
+          "block": "Q072",
+          "kind": "city",
+          "interiorLengthM": 107.655
+        }
+      ]
+    },
+    {
+      "axis": "S024",
+      "name": "Ивановская",
+      "routeLengthM": 248.57,
+      "inset5InteriorM": 203.13,
+      "fraction": 0.81721,
+      "blocks": [
+        {
+          "block": "Q152",
+          "kind": "city",
+          "interiorLengthM": 203.134
+        }
+      ]
+    },
+    {
+      "axis": "S014",
+      "name": "Садовая",
+      "routeLengthM": 1127.2,
+      "inset5InteriorM": 197.96,
+      "fraction": 0.17562,
+      "blocks": [
+        {
+          "block": "Q308",
+          "kind": "city",
+          "interiorLengthM": 191.939
+        },
+        {
+          "block": "Q230",
+          "kind": "city",
+          "interiorLengthM": 6.018
+        }
+      ]
+    },
+    {
+      "axis": "S012",
+      "name": "Михайловская",
+      "routeLengthM": 900.78,
+      "inset5InteriorM": 187.57,
+      "fraction": 0.20823,
+      "blocks": [
+        {
+          "block": "Q270",
+          "kind": "city",
+          "interiorLengthM": 130.773
+        },
+        {
+          "block": "Q251",
+          "kind": "city",
+          "interiorLengthM": 56.801
+        }
+      ]
+    },
+    {
+      "axis": "S042",
+      "name": "1-я Борисовская",
+      "routeLengthM": 952.71,
+      "inset5InteriorM": 186.01,
+      "fraction": 0.19525,
+      "blocks": [
+        {
+          "block": "Q298",
+          "kind": "city",
+          "interiorLengthM": 97.738
+        },
+        {
+          "block": "Q288",
+          "kind": "city",
+          "interiorLengthM": 49.596
+        },
+        {
+          "block": "Q280",
+          "kind": "city",
+          "interiorLengthM": 38.678
+        }
+      ]
+    },
+    {
+      "axis": "S020",
+      "name": "Петровская",
+      "routeLengthM": 594.49,
+      "inset5InteriorM": 167.45,
+      "fraction": 0.28167,
+      "blocks": [
+        {
+          "block": "Q206",
+          "kind": "city",
+          "interiorLengthM": 91.398
+        },
+        {
+          "block": "Q180",
+          "kind": "city",
+          "interiorLengthM": 76.053
+        }
+      ]
+    },
+    {
+      "axis": "S008",
+      "name": "Панская",
+      "routeLengthM": 581.7,
+      "inset5InteriorM": 164.02,
+      "fraction": 0.28197,
+      "blocks": [
+        {
+          "block": "Q019",
+          "kind": "city",
+          "interiorLengthM": 164.019
+        }
+      ]
+    },
+    {
+      "axis": "S026",
+      "name": "Куваевский",
+      "routeLengthM": 237.46,
+      "inset5InteriorM": 161.51,
+      "fraction": 0.68018,
+      "blocks": [
+        {
+          "block": "Q158",
+          "kind": "city",
+          "interiorLengthM": 161.514
+        }
+      ]
+    },
+    {
+      "axis": "S009",
+      "name": "Шереметевская",
+      "routeLengthM": 360.05,
+      "inset5InteriorM": 157.7,
+      "fraction": 0.43801,
+      "blocks": [
+        {
+          "block": "Q111",
+          "kind": "city",
+          "interiorLengthM": 157.702
+        }
+      ]
+    },
+    {
+      "axis": "S032",
+      "name": "Ярославская",
+      "routeLengthM": 337.29,
+      "inset5InteriorM": 146.95,
+      "fraction": 0.43568,
+      "blocks": [
+        {
+          "block": "Q013",
+          "kind": "city",
+          "interiorLengthM": 146.95
+        }
+      ]
+    },
+    {
+      "axis": "S037",
+      "name": "1-й Крестьянский",
+      "routeLengthM": 710.49,
+      "inset5InteriorM": 135.76,
+      "fraction": 0.19108,
+      "blocks": [
+        {
+          "block": "Q199",
+          "kind": "suburb",
+          "interiorLengthM": 47.782
+        },
+        {
+          "block": "Q195",
+          "kind": "suburb",
+          "interiorLengthM": 44.4
+        },
+        {
+          "block": "Q197",
+          "kind": "suburb",
+          "interiorLengthM": 43.574
+        }
+      ]
+    },
+    {
+      "axis": "S059",
+      "name": "Балаганная",
+      "routeLengthM": 187.24,
+      "inset5InteriorM": 130.86,
+      "fraction": 0.69891,
+      "blocks": [
+        {
+          "block": "Q019",
+          "kind": "city",
+          "interiorLengthM": 130.863
+        }
+      ]
+    },
+    {
+      "axis": "S043",
+      "name": "2-я Борисовская",
+      "routeLengthM": 866.73,
+      "inset5InteriorM": 109.24,
+      "fraction": 0.12604,
+      "blocks": [
+        {
+          "block": "Q313",
+          "kind": "city",
+          "interiorLengthM": 59.795
+        },
+        {
+          "block": "Q288",
+          "kind": "city",
+          "interiorLengthM": 49.448
+        }
+      ]
+    },
+    {
+      "axis": "S061",
+      "name": "Провальная",
+      "routeLengthM": 282.35,
+      "inset5InteriorM": 100.05,
+      "fraction": 0.35434,
+      "blocks": [
+        {
+          "block": "Q035",
+          "kind": "city",
+          "interiorLengthM": 51.336
+        },
+        {
+          "block": "Q060",
+          "kind": "city",
+          "interiorLengthM": 48.712
+        }
+      ]
+    },
+    {
+      "axis": "S035",
+      "name": "2-я Ново-Дмитриевская",
+      "routeLengthM": 294.28,
+      "inset5InteriorM": 79.21,
+      "fraction": 0.26915,
+      "blocks": [
+        {
+          "block": "Q013",
+          "kind": "city",
+          "interiorLengthM": 79.208
+        }
+      ]
+    },
+    {
+      "axis": "S057",
+      "name": "Фричевский",
+      "routeLengthM": 202.18,
+      "inset5InteriorM": 78.8,
+      "fraction": 0.38973,
+      "blocks": [
+        {
+          "block": "Q019",
+          "kind": "city",
+          "interiorLengthM": 78.797
+        }
+      ]
+    },
+    {
+      "axis": "S011",
+      "name": "Негорелая",
+      "routeLengthM": 650.68,
+      "inset5InteriorM": 73.27,
+      "fraction": 0.11261,
+      "blocks": [
+        {
+          "block": "Q279",
+          "kind": "city",
+          "interiorLengthM": 53.715
+        },
+        {
+          "block": "Q260",
+          "kind": "city",
+          "interiorLengthM": 19.556
+        }
+      ]
+    },
+    {
+      "axis": "S052",
+      "name": "2-я Ильинская",
+      "routeLengthM": 529.21,
+      "inset5InteriorM": 69.77,
+      "fraction": 0.13184,
+      "blocks": [
+        {
+          "block": "Q064",
+          "kind": "city",
+          "interiorLengthM": 69.773
+        }
+      ]
+    },
+    {
+      "axis": "S027",
+      "name": "Дербеневский",
+      "routeLengthM": 332.82,
+      "inset5InteriorM": 67.24,
+      "fraction": 0.20202,
+      "blocks": [
+        {
+          "block": "Q149",
+          "kind": "city",
+          "interiorLengthM": 67.235
+        }
+      ]
+    },
+    {
+      "axis": "S025",
+      "name": "Кокушкинский",
+      "routeLengthM": 248.6,
+      "inset5InteriorM": 39.75,
+      "fraction": 0.1599,
+      "blocks": [
+        {
+          "block": "Q129",
+          "kind": "city",
+          "interiorLengthM": 39.752
+        }
+      ]
+    },
+    {
+      "axis": "S063",
+      "name": "2-я (Задняя) Грачевская",
+      "routeLengthM": 663.29,
+      "inset5InteriorM": 27.57,
+      "fraction": 0.04156,
+      "blocks": [
+        {
+          "block": "Q185",
+          "kind": "city",
+          "interiorLengthM": 27.565
+        }
+      ]
+    },
+    {
+      "axis": "S001",
+      "name": "Георгиевская",
+      "routeLengthM": 648.29,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S002",
+      "name": "Александровская",
+      "routeLengthM": 1146.19,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S003",
+      "name": "Николаевская",
+      "routeLengthM": 1003.08,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S004",
+      "name": "Покровская",
+      "routeLengthM": 451.69,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S006",
+      "name": "Никольская",
+      "routeLengthM": 444.69,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S007",
+      "name": "Пятницкая",
+      "routeLengthM": 550.17,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S010",
+      "name": "Рождественская",
+      "routeLengthM": 436.8,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S016",
+      "name": "Часовенная",
+      "routeLengthM": 360.4,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S017",
+      "name": "1-я Кладбищенская",
+      "routeLengthM": 629.11,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S019",
+      "name": "Черкасская",
+      "routeLengthM": 739.29,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S023",
+      "name": "Вознесенская",
+      "routeLengthM": 682.15,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S029",
+      "name": "Сретенская",
+      "routeLengthM": 1196.52,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S030",
+      "name": "Всесвятская",
+      "routeLengthM": 1305.9,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S031",
+      "name": "Мельничная",
+      "routeLengthM": 1020.61,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S033",
+      "name": "Небурчиловская",
+      "routeLengthM": 336.78,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S044",
+      "name": "Павловская",
+      "routeLengthM": 812.59,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S045",
+      "name": "Воскресенская",
+      "routeLengthM": 1189.08,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S046",
+      "name": "Зубковский",
+      "routeLengthM": 371.91,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S047",
+      "name": "Худяковский",
+      "routeLengthM": 861.07,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S048",
+      "name": "Бочаровский",
+      "routeLengthM": 784.71,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "BR-L1",
+      "name": "Связь Георгиевской и Александровской, Туляковский мост",
+      "routeLengthM": 224.42,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "BR-L2",
+      "name": "Связь Соковской и Большой Шереметевской, Соковский мост",
+      "routeLengthM": 137.75,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S049",
+      "name": "Кербицкий",
+      "routeLengthM": 93.21,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S050",
+      "name": "Напалковский",
+      "routeLengthM": 275.1,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S051",
+      "name": "1-я Ильинская",
+      "routeLengthM": 756.57,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S053",
+      "name": "3-я Ильинская",
+      "routeLengthM": 383.15,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S054",
+      "name": "4-я Ильинская",
+      "routeLengthM": 512.05,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S056",
+      "name": "Пономаревская",
+      "routeLengthM": 302.15,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S058",
+      "name": "Пономаревский",
+      "routeLengthM": 176.33,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S055",
+      "name": "5-я Ильинская",
+      "routeLengthM": 428.06,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S060",
+      "name": "Воробьевская",
+      "routeLengthM": 671.05,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S062",
+      "name": "1-я Грачевская",
+      "routeLengthM": 1556.2,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S064",
+      "name": "Хуторовская (Садовая)",
+      "routeLengthM": 583.58,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S065",
+      "name": "Задняя Хуторовская",
+      "routeLengthM": 457.96,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    },
+    {
+      "axis": "S066",
+      "name": "Жарковский",
+      "routeLengthM": 408.71,
+      "inset5InteriorM": 0,
+      "fraction": 0.0,
+      "blocks": []
+    }
+  ],
+  "blocks": [
+    {
+      "block": "Q019",
+      "affectedAxes": [
+        {
+          "axis": "S008",
+          "name": "Панская",
+          "interiorLengthM": 164.019
+        },
+        {
+          "axis": "S013",
+          "name": "Московская",
+          "interiorLengthM": 321.608
+        },
+        {
+          "axis": "S057",
+          "name": "Фричевский",
+          "interiorLengthM": 78.797
+        },
+        {
+          "axis": "S059",
+          "name": "Балаганная",
+          "interiorLengthM": 130.863
+        }
+      ],
+      "sumInteriorM": 695.29
+    },
+    {
+      "block": "Q230",
+      "affectedAxes": [
+        {
+          "axis": "S014",
+          "name": "Садовая",
+          "interiorLengthM": 6.018
+        },
+        {
+          "axis": "S021",
+          "name": "Соковская",
+          "interiorLengthM": 183.327
+        },
+        {
+          "axis": "S067",
+          "name": "Крутицкая",
+          "interiorLengthM": 383.385
+        }
+      ],
+      "sumInteriorM": 572.73
+    },
+    {
+      "block": "Q244",
+      "affectedAxes": [
+        {
+          "axis": "S018",
+          "name": "2-я Кладбищенская",
+          "interiorLengthM": 306.921
+        }
+      ],
+      "sumInteriorM": 306.92
+    },
+    {
+      "block": "Q165",
+      "affectedAxes": [
+        {
+          "axis": "S013",
+          "name": "Московская",
+          "interiorLengthM": 2.777
+        },
+        {
+          "axis": "S015",
+          "name": "Федоровская",
+          "interiorLengthM": 277.157
+        }
+      ],
+      "sumInteriorM": 279.93
+    },
+    {
+      "block": "Q199",
+      "affectedAxes": [
+        {
+          "axis": "S036",
+          "name": "Шуйская на Ямах",
+          "interiorLengthM": 206.812
+        },
+        {
+          "axis": "S037",
+          "name": "1-й Крестьянский",
+          "interiorLengthM": 47.782
+        }
+      ],
+      "sumInteriorM": 254.59
+    },
+    {
+      "block": "Q110",
+      "affectedAxes": [
+        {
+          "axis": "S005",
+          "name": "Напалковская",
+          "interiorLengthM": 227.975
+        }
+      ],
+      "sumInteriorM": 227.97
+    },
+    {
+      "block": "Q013",
+      "affectedAxes": [
+        {
+          "axis": "S032",
+          "name": "Ярославская",
+          "interiorLengthM": 146.95
+        },
+        {
+          "axis": "S035",
+          "name": "2-я Ново-Дмитриевская",
+          "interiorLengthM": 79.208
+        }
+      ],
+      "sumInteriorM": 226.16
+    },
+    {
+      "block": "Q152",
+      "affectedAxes": [
+        {
+          "axis": "S024",
+          "name": "Ивановская",
+          "interiorLengthM": 203.134
+        }
+      ],
+      "sumInteriorM": 203.13
+    },
+    {
+      "block": "Q308",
+      "affectedAxes": [
+        {
+          "axis": "S014",
+          "name": "Садовая",
+          "interiorLengthM": 191.939
+        }
+      ],
+      "sumInteriorM": 191.94
+    },
+    {
+      "block": "Q158",
+      "affectedAxes": [
+        {
+          "axis": "S026",
+          "name": "Куваевский",
+          "interiorLengthM": 161.514
+        }
+      ],
+      "sumInteriorM": 161.51
+    },
+    {
+      "block": "Q280",
+      "affectedAxes": [
+        {
+          "axis": "S021",
+          "name": "Соковская",
+          "interiorLengthM": 119.452
+        },
+        {
+          "axis": "S042",
+          "name": "1-я Борисовская",
+          "interiorLengthM": 38.678
+        }
+      ],
+      "sumInteriorM": 158.13
+    },
+    {
+      "block": "Q111",
+      "affectedAxes": [
+        {
+          "axis": "S009",
+          "name": "Шереметевская",
+          "interiorLengthM": 157.702
+        }
+      ],
+      "sumInteriorM": 157.7
+    },
+    {
+      "block": "Q270",
+      "affectedAxes": [
+        {
+          "axis": "S012",
+          "name": "Михайловская",
+          "interiorLengthM": 130.773
+        }
+      ],
+      "sumInteriorM": 130.77
+    },
+    {
+      "block": "Q301",
+      "affectedAxes": [
+        {
+          "axis": "S022",
+          "name": "Большая Шереметевская",
+          "interiorLengthM": 119.959
+        }
+      ],
+      "sumInteriorM": 119.96
+    },
+    {
+      "block": "Q068",
+      "affectedAxes": [
+        {
+          "axis": "S028",
+          "name": "Уводьская",
+          "interiorLengthM": 115.786
+        }
+      ],
+      "sumInteriorM": 115.79
+    },
+    {
+      "block": "Q072",
+      "affectedAxes": [
+        {
+          "axis": "S028",
+          "name": "Уводьская",
+          "interiorLengthM": 107.655
+        }
+      ],
+      "sumInteriorM": 107.66
+    },
+    {
+      "block": "Q288",
+      "affectedAxes": [
+        {
+          "axis": "S042",
+          "name": "1-я Борисовская",
+          "interiorLengthM": 49.596
+        },
+        {
+          "axis": "S043",
+          "name": "2-я Борисовская",
+          "interiorLengthM": 49.448
+        }
+      ],
+      "sumInteriorM": 99.04
+    },
+    {
+      "block": "Q298",
+      "affectedAxes": [
+        {
+          "axis": "S042",
+          "name": "1-я Борисовская",
+          "interiorLengthM": 97.738
+        }
+      ],
+      "sumInteriorM": 97.74
+    },
+    {
+      "block": "Q206",
+      "affectedAxes": [
+        {
+          "axis": "S020",
+          "name": "Петровская",
+          "interiorLengthM": 91.398
+        }
+      ],
+      "sumInteriorM": 91.4
+    },
+    {
+      "block": "Q180",
+      "affectedAxes": [
+        {
+          "axis": "S020",
+          "name": "Петровская",
+          "interiorLengthM": 76.053
+        }
+      ],
+      "sumInteriorM": 76.05
+    },
+    {
+      "block": "Q282",
+      "affectedAxes": [
+        {
+          "axis": "S036",
+          "name": "Шуйская на Ямах",
+          "interiorLengthM": 70.123
+        }
+      ],
+      "sumInteriorM": 70.12
+    },
+    {
+      "block": "Q064",
+      "affectedAxes": [
+        {
+          "axis": "S052",
+          "name": "2-я Ильинская",
+          "interiorLengthM": 69.773
+        }
+      ],
+      "sumInteriorM": 69.77
+    },
+    {
+      "block": "Q149",
+      "affectedAxes": [
+        {
+          "axis": "S027",
+          "name": "Дербеневский",
+          "interiorLengthM": 67.235
+        }
+      ],
+      "sumInteriorM": 67.23
+    },
+    {
+      "block": "Q313",
+      "affectedAxes": [
+        {
+          "axis": "S043",
+          "name": "2-я Борисовская",
+          "interiorLengthM": 59.795
+        }
+      ],
+      "sumInteriorM": 59.8
+    },
+    {
+      "block": "Q251",
+      "affectedAxes": [
+        {
+          "axis": "S012",
+          "name": "Михайловская",
+          "interiorLengthM": 56.801
+        }
+      ],
+      "sumInteriorM": 56.8
+    },
+    {
+      "block": "Q279",
+      "affectedAxes": [
+        {
+          "axis": "S011",
+          "name": "Негорелая",
+          "interiorLengthM": 53.715
+        }
+      ],
+      "sumInteriorM": 53.72
+    },
+    {
+      "block": "Q035",
+      "affectedAxes": [
+        {
+          "axis": "S061",
+          "name": "Провальная",
+          "interiorLengthM": 51.336
+        }
+      ],
+      "sumInteriorM": 51.34
+    },
+    {
+      "block": "Q060",
+      "affectedAxes": [
+        {
+          "axis": "S061",
+          "name": "Провальная",
+          "interiorLengthM": 48.712
+        }
+      ],
+      "sumInteriorM": 48.71
+    },
+    {
+      "block": "Q354",
+      "affectedAxes": [
+        {
+          "axis": "S022",
+          "name": "Большая Шереметевская",
+          "interiorLengthM": 47.401
+        }
+      ],
+      "sumInteriorM": 47.4
+    },
+    {
+      "block": "Q195",
+      "affectedAxes": [
+        {
+          "axis": "S037",
+          "name": "1-й Крестьянский",
+          "interiorLengthM": 44.4
+        }
+      ],
+      "sumInteriorM": 44.4
+    },
+    {
+      "block": "Q197",
+      "affectedAxes": [
+        {
+          "axis": "S037",
+          "name": "1-й Крестьянский",
+          "interiorLengthM": 43.574
+        }
+      ],
+      "sumInteriorM": 43.57
+    },
+    {
+      "block": "Q357",
+      "affectedAxes": [
+        {
+          "axis": "S022",
+          "name": "Большая Шереметевская",
+          "interiorLengthM": 42.008
+        }
+      ],
+      "sumInteriorM": 42.01
+    },
+    {
+      "block": "Q350",
+      "affectedAxes": [
+        {
+          "axis": "S022",
+          "name": "Большая Шереметевская",
+          "interiorLengthM": 40.848
+        }
+      ],
+      "sumInteriorM": 40.85
+    },
+    {
+      "block": "Q129",
+      "affectedAxes": [
+        {
+          "axis": "S025",
+          "name": "Кокушкинский",
+          "interiorLengthM": 39.752
+        }
+      ],
+      "sumInteriorM": 39.75
+    },
+    {
+      "block": "Q185",
+      "affectedAxes": [
+        {
+          "axis": "S063",
+          "name": "2-я (Задняя) Грачевская",
+          "interiorLengthM": 27.565
+        }
+      ],
+      "sumInteriorM": 27.57
+    },
+    {
+      "block": "Q260",
+      "affectedAxes": [
+        {
+          "axis": "S011",
+          "name": "Негорелая",
+          "interiorLengthM": 19.556
+        }
+      ],
+      "sumInteriorM": 19.56
+    },
+    {
+      "block": "Q349",
+      "affectedAxes": [
+        {
+          "axis": "S022",
+          "name": "Большая Шереметевская",
+          "interiorLengthM": 15.183
+        }
+      ],
+      "sumInteriorM": 15.18
+    },
+    {
+      "block": "Q292",
+      "affectedAxes": [
+        {
+          "axis": "S036",
+          "name": "Шуйская на Ямах",
+          "interiorLengthM": 4.778
+        }
+      ],
+      "sumInteriorM": 4.78
+    },
+    {
+      "block": "Q266",
+      "affectedAxes": [
+        {
+          "axis": "S021",
+          "name": "Соковская",
+          "interiorLengthM": 4.475
+        }
+      ],
+      "sumInteriorM": 4.47
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "CT-78",
+  "state": "unlocated review; no scene collision/foundation claim",
+  "nodes": 230,
+  "triangles": 5354,
+  "finite": true,
+  "minY": 0.0,
+  "localExtentM": [
+    41.10999870300293,
+    29.600000381469727,
+    26.200000762939453
+  ]
+}

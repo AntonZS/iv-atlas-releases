@@ -1,0 +1,36 @@
+{
+  "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+  "sha256": "988fa80dcdeca055367c026edd9a7a47efe1849e0134345255c80f37a90454fa",
+  "nodes": 158,
+  "planM2": 92.888889,
+  "bodyM2": 92.888888,
+  "floorM2": 92.888888,
+  "baseM2": 92.888888,
+  "bodyIoUPlan": 1.0,
+  "bodySymdiffPlanM2": 9e-06,
+  "roofM2": 99.077615,
+  "roofGapM2": 0.0,
+  "roofOverhangM2": 6.188727,
+  "roofBottomY": 5.809999942779541,
+  "wallTopY": 5.849999904632568,
+  "fullM2": 99.717816,
+  "boundsM": [
+    [
+      -4.311216831207275,
+      0.0,
+      -6.5479960441589355
+    ],
+    [
+      4.311216831207275,
+      8.079999923706055,
+      6.5479960441589355
+    ]
+  ],
+  "AABBConnectedCount": 158,
+  "detached": [],
+  "rawTraceAreaM2": 92.8888888888893,
+  "sourceUncertainty": "Historical form based on 1988 record, approximate 3px/m. Current OSM 2019 small one-storey volume and property listing do not prove demolition or a date. Morphology altered/lost only; no geo placement.",
+  "lowerStoreyTopY": 2.25,
+  "roofWallOverlapM": 0.04,
+  "upperStoreyBodyM2": 92.888888
+}

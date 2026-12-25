@@ -1,0 +1,345 @@
+{
+  "id": "CT-118",
+  "name": "Дом П. Н. Соловьёва",
+  "address": "Станко, 3",
+  "oldStreet": "Панская",
+  "date": "1901; снесён весной 2018; с кадастра снят в 2019",
+  "sources": [
+    {
+      "title": "Паспорт 1988, генплан с масштабом и экспликацией, с.7",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7"
+    },
+    {
+      "title": "Фотография Александрова май 1988, с.68 и подписанный оборот с.69",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=68"
+    },
+    {
+      "title": "Судебная информация об утрате объекта",
+      "url": "https://frunzensky--iwn.sudrf.ru/modules.php?did=85&name=press_dep&op=1"
+    },
+    {
+      "title": "OSM до сноса, 2017",
+      "url": "https://www.openstreetmap.org/way/491594224/history"
+    }
+  ],
+  "status": "research pending independent street/source QA",
+  "geometry": {
+    "metrics": "GLB coordinates already metres; do not apply F twice",
+    "anchorLegacy": [
+      -121.7336828036,
+      -1288.1353411341
+    ],
+    "structuralPlanLegacy": [
+      [
+        -131.21689044,
+        -1290.02991572
+      ],
+      [
+        -119.78423067,
+        -1277.13630025
+      ],
+      [
+        -113.32322892,
+        -1283.54976025
+      ],
+      [
+        -117.83674648,
+        -1288.46994449
+      ],
+      [
+        -114.87328073,
+        -1291.73575911
+      ],
+      [
+        -122.02876145,
+        -1298.64104987
+      ]
+    ],
+    "floorAreaM2": 211.573890776109,
+    "structuralPlanM2": 211.57395134943164,
+    "structuralFloorAreaM2": 211.573890776109,
+    "floorPlanSymDiffM2": 0.0001347579267739173,
+    "fullProjectionM2": 220.0196954483473,
+    "bboxGLTFMeter": [
+      [
+        -9.975482940673828,
+        0.0,
+        -11.5526123046875
+      ],
+      [
+        8.855111122131348,
+        8.0,
+        11.04015064239502
+      ]
+    ],
+    "nodesWithGeometry": 162,
+    "vertices": 4274,
+    "triangles": 2216,
+    "allFinite": true,
+    "researchOnly": true
+  },
+  "prelossOSM": {
+    "areaM2": 360.961,
+    "v1Way": 491594224,
+    "v1LonLat": [
+      [
+        40.9797055,
+        56.9930349
+      ],
+      [
+        40.9795572,
+        56.9928597
+      ],
+      [
+        40.9798083,
+        56.9927966
+      ],
+      [
+        40.9799566,
+        56.9929718
+      ]
+    ],
+    "historicContourInsideOSMFrac": 0.9493,
+    "warning": "OSM outline substantially larger than source plan; copied neither current rectangle nor later changes."
+  },
+  "localRegistration": {
+    "controls": [
+      {
+        "address": "Станко 5",
+        "osmWay": 491594221,
+        "legacy": [
+          -141.557643,
+          -1309.124416
+        ],
+        "pixel": [
+          1725,
+          552
+        ]
+      },
+      {
+        "address": "Станко 10",
+        "osmWay": 120776109,
+        "legacy": [
+          -174.670678,
+          -1284.798825
+        ],
+        "pixel": [
+          1732,
+          446
+        ]
+      }
+    ],
+    "fitMPerPx": 0.4034994595,
+    "predictionDifferenceM": 1.86,
+    "limitations": "Two-control fit is a diagnostic; no independently estimated LOO error. Predicted center compared to independent 2017 outline."
+  },
+  "phaseLimitations": "Исторический контур прочитан по плану 1988, не современному прямоугольнику до сноса и не прямому обмеру 1901. Видимая фасадная ритмика воспроизведена: 5 верхних и 3 нижних окна; справа 3 верхних окна; задние неизвестны. Высоты, цвет и кровля оценочны.",
+  "experimentalPlacement": {
+    "status": "optional, default off",
+    "sceneAsset": "soloviev118-scene.glb",
+    "independentSourceGraphicFrontageM": {
+      "1915": 3.457,
+      "1920": 8.244
+    },
+    "actualFullQ108M2": 220.0197,
+    "technicalSupport": {
+      "prefix": "CT-118",
+      "group": "CT-118",
+      "level": 20.098,
+      "gradeMin": 19.169,
+      "gradeMax": 19.998,
+      "gradeSpan": 0.83,
+      "maxSupport": 1.289,
+      "minClearance": 0.1,
+      "floorArea": 212.0,
+      "layers": [
+        {
+          "localTop": 0.0,
+          "polygons": [
+            {
+              "outer": [
+                [
+                  -9.483,
+                  1.895
+                ],
+                [
+                  -0.295,
+                  10.506
+                ],
+                [
+                  6.86,
+                  3.6
+                ],
+                [
+                  3.897,
+                  0.335
+                ],
+                [
+                  8.41,
+                  -4.586
+                ],
+                [
+                  1.949,
+                  -10.999
+                ]
+              ],
+              "holes": []
+            }
+          ]
+        },
+        {
+          "localTop": 0.58,
+          "polygons": [
+            {
+              "outer": [
+                [
+                  0.321,
+                  -9.35
+                ],
+                [
+                  -0.404,
+                  -8.532
+                ],
+                [
+                  -0.326,
+                  -8.462
+                ],
+                [
+                  0.399,
+                  -9.28
+                ]
+              ],
+              "holes": []
+            },
+            {
+              "outer": [
+                [
+                  -4.22,
+                  -4.229
+                ],
+                [
+                  -4.141,
+                  -4.159
+                ],
+                [
+                  -3.416,
+                  -4.976
+                ],
+                [
+                  -3.495,
+                  -5.046
+                ]
+              ],
+              "holes": []
+            },
+            {
+              "outer": [
+                [
+                  -7.343,
+                  -0.707
+                ],
+                [
+                  -8.068,
+                  0.11
+                ],
+                [
+                  -7.989,
+                  0.18
+                ],
+                [
+                  -7.264,
+                  -0.637
+                ]
+              ],
+              "holes": [
+                [
+                  [
+                    -7.976,
+                    0.025
+                  ],
+                  [
+                    -7.976,
+                    0.025
+                  ],
+                  [
+                    -7.957,
+                    0.007
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "localTop": 0.7,
+          "polygons": [
+            {
+              "outer": [
+                [
+                  0.317,
+                  -9.187
+                ],
+                [
+                  -0.243,
+                  -8.555
+                ],
+                [
+                  -0.229,
+                  -8.543
+                ],
+                [
+                  0.331,
+                  -9.174
+                ]
+              ],
+              "holes": []
+            },
+            {
+              "outer": [
+                [
+                  -4.044,
+                  -4.239
+                ],
+                [
+                  -3.485,
+                  -4.871
+                ],
+                [
+                  -3.499,
+                  -4.883
+                ],
+                [
+                  -4.059,
+                  -4.252
+                ]
+              ],
+              "holes": []
+            },
+            {
+              "outer": [
+                [
+                  -7.892,
+                  0.1
+                ],
+                [
+                  -7.332,
+                  -0.531
+                ],
+                [
+                  -7.346,
+                  -0.544
+                ],
+                [
+                  -7.906,
+                  0.087
+                ]
+              ],
+              "holes": []
+            }
+          ]
+        }
+      ]
+    },
+    "note": "Current TIN; main body support about .930 m, maximum all support 1.289m; not historic plinth. Two source graph frontages do not contradict but are not historic geodetic survey."
+  }
+}

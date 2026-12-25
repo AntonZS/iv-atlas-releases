@@ -1,0 +1,32 @@
+{
+  "id": "CT153",
+  "mode": "Standalone arbitrary local physical metre frame. No georeferencing or F applied. Actual GLB local x,-z with all hierarchy transforms. Not a current or historic world footprint.",
+  "planM2": 614.81558,
+  "sourceLegalGraphicM2": 614.81558,
+  "actualFloorM2": 624.56952,
+  "actualFullM2": 630.10652,
+  "floorIoUPlan": 0.984383,
+  "floorSymDifferencePlanM2": 9.75394,
+  "fullOutsidePlanM2": 15.29094,
+  "floorOutsidePlanM2": 9.75394,
+  "actualLocalBoundsM": [
+    [
+      -26.15257453918457,
+      0.0,
+      -8.845931053161621
+    ],
+    [
+      19.34695053100586,
+      6.400000095367432,
+      6.421961784362793
+    ]
+  ],
+  "planMinRectM": [
+    14.998,
+    45.24455
+  ],
+  "sourceAffineRmsM": 1.1440258998309387,
+  "sha256": "a39604f6e063af6211a1c5be1d1b79e01aea325d7b9912a7b1852d1c041e2aaf",
+  "worldComparisonRef": "SOUTH_HOSPITAL_CT151_152_ACTUAL_QA.json (modern candidate 490105444, historical graphic disagreement; do not place these local assets at that candidate).",
+  "recommendation": "HOLD local study; source legal plan modern, historic projection and exact world position uncertain."
+}

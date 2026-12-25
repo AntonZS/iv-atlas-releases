@@ -1,0 +1,27 @@
+{
+ "id":"CT-52-facade-study",
+ "name":"Летний театр клуба приказчиков в Графском саду",
+ "targetPhase":"1915–1917; внешний вид по открытке 1900–1917",
+ "status":"visible architectural fragment only, not a reconstructed full building or located atlas object",
+ "siteId":"GRAFSKY-GARDEN-1915",
+ "chronology":{"1883":"Графский сад заложен управляющим Шереметева (год по постановлению 2015)","1893":"сад арендован клубом приказчиков","1896":"построен деревянный летний театр","1903":"современные событиям газетные сведения о летнем театре и труппе","1915":"на плане города обозначены сад, клуб и летний театр","1918":"театр существовал и использовался для публичных мероприятий","1921":"театр продолжал деятельность","1924":"саду присвоено название 1 Мая","dateOfLoss":"точная дата утраты деревянного здания не установлена"},
+ "sources":[
+  {"type":"historical photo/postcard","url":"https://pastvu.com/p/1301233","date":"1900–1917 (каталожная датировка)","originalAlbum":"https://ok.ru/vsepoistor/album/881467567083/860464027883","note":"Надпись на самой открытке указывает именно летний театр в саду клуба приказчиков. Это тот же снимок, что воспроизведён в книге Е.П. Иванова и профсоюзной газете. PastVu прямо помечает координаты как нуждающиеся в уточнении. Не брать опубликованный геопин за положение здания."},
+  {"type":"regional historical legislation","url":"https://www.lawmix.ru/zakonodatelstvo/286463","title":"Постановление Правительства Ивановской области от 09.11.2015 № 514-п, приложение 2, раздел 3","note":"1883, 1893, 1896, деревянный театр на 600 мест; 1915 подпись на городском плане, деятельность после 1917. Это современное изложение исторических сведений, а не проектный чертёж. Вместимость нельзя преобразовать в точный план."},
+  {"type":"museum exhibition","url":"https://igikm.ru/sobytiya/afisha/2868/","note":"ИГИКМ подтверждает деятельность труппы А.П.Бабенкова и существование летнего театра с 1896 г., сохранившиеся программы театра."},
+  {"type":"modern historical chronicle containing historical press","url":"https://kartaslov.ru/книги/Евгений_Павлович_Иванов_Хроника_концертной_жизни_города_Иваново_Часть_I/3","note":"Цитаты газетных объявлений 1903 года, фотография летнего театра; фотография совпадает с PastVu 1301233. Не считать вторым ракурсом."},
+  {"type":"labor-union newspaper","url":"https://ivanovo-prof.ru/images/2019/pz13_16sent_sayt.pdf#page=2","note":"Профсоюзная защита №13, 16.09.2019, с.2: тот же исторический снимок, театр датирован 1896, утрата подтверждена, учредительное собрание 1906."},
+  {"type":"historic city map","url":"https://etomesto.com/map-ivanovo_voznesensk-1915/","note":"Подписанный зелёный сад как исторический участок: сад, клуб и летний театр. Нет отдельного читаемого пятна театра/плана."},
+  {"type":"excluded later image","url":"https://pastvu.com/p/1293465","date":"1930–1940","note":"Открытая эстрадная раковина архитектурно не похожа на деревянный театр; не использована при реконструкции 1915."},
+  {"type":"excluded later entrance image","url":"https://pastvu.com/p/1293462","date":"1923–1934","note":"Вход в советский сад, а не дореволюционный вход или план. Не использован."}
+ ],
+ "imageEvidence":{
+   "visible":"Фрагмент двухуровневой галереи с наружной лестницей и площадкой, верхняя открытая часть под низкой четырёхскатной кровлей со шпилем, деревянные столбы, диагональные раскосы и декоративный подзор; примыкающее низкое крыло с двумя точно читаемыми прямоугольными окнами и частично скрытым проёмом; за ним несколько уровней кровель. В саду на переднем плане видны столы и скамьи, но их историческое положение не установлено.",
+   "notVisible":"Общий периметр, обратная сторона, зал, сцена, глубина и высота основной части, точная конфигурация лестницы под растительностью, дальнейшая сторона крыла, внутренний план, участок и азимут здания.",
+   "scale":"Оценочные отношения одного ракурса; для наглядности условный модуль видимого окна около 1,8 м, не исторический обмер. Размеры отдельного фрагмента не равны габаритам театра. Данные о 600 местах указывают, что нельзя отождествлять малый видимый фасад с полным театром.",
+   "color":"Раскрашенная открытка даёт впечатление светлого дерева и серо-зеленоватой кровли; фактическая окраска не установлена. Материалы модели условны.",
+   "reuse":"Archive images consulted privately; no source scans, postcards or third-party photos in public assets."
+ },
+ "certainty":{"placeInGarden":"documented","yearBuilt":"supported","materialWood":"documented in modern historical sources and visible photo","capacity600":"reported by regional historical legislation; not independently measured","visibleGallery":"supported","visibleWindowRhythm":"supported two clearly visible openings; third uncertain","rearAndHall":"unknown; omitted","exactModelDimensions":"illustrative","siteLayout":"unknown; no atlas coordinates assigned","pastvuGeopin":"explicitly uncertain, not building position; metadata 57.001638,40.984962 retained only as source note"},
+ "recommendation":"Publish fragment as stand-alone research artifact / link from garden page; do not add to atlas buildings or create a speculative foundation/footprint. Preserve original garden polygon separately. Next: obtain construction/project plan circa 1896, lease plan of garden from Sheremetev estate, or different archival viewpoints."
+}

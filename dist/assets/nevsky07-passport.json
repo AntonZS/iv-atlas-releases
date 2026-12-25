@@ -1,0 +1,528 @@
+{
+  "id": "CT-41",
+  "name": "Церковь Александра Невского",
+  "slice": "1915–1917",
+  "location": "Садовая × Соковская, нынешний Шереметевский проспект",
+  "status": "lost 1924",
+  "evidence": [
+    {
+      "claim": "Историческое место, в середине проезда",
+      "rank": "documented topological identity; position inferred",
+      "sources": [
+        "https://ivarh.ru/kalendar-pamyatnyh-dat/2024-god/oktyabr-2024-1495",
+        "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+        "https://sobory.ru/photo/504386"
+      ],
+      "observation": "Знак на пересечении; открытка показывает торец храма вдоль уличной оси. ГАИО сообщает о выборе места ещё при разрешении часовни.",
+      "limitations": "Знак не индивидуальный точный периметр; поздняя карта и каталог дают остаток около 38–40 м."
+    },
+    {
+      "claim": "Фазы 1875; 1882; 1885–1887; 1891",
+      "rank": "supported",
+      "sources": [
+        "https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame",
+        "https://sobory.ru/photo/263477",
+        "https://sobory.ru/photo/263476"
+      ],
+      "observation": "1910 вид с высокой шатровой колокольней; ранее низкая колокольня.",
+      "limitations": "Датировка фото каталожная; не архивный шифр. Ранняя фаза не моделирована."
+    },
+    {
+      "claim": "Алтарь, высокий четверик, низкая трапезная, западная двухъярусная шатровая башня; ритм видимого фасада",
+      "rank": "supported to inferred",
+      "sources": [
+        "https://sobory.ru/photo/263476",
+        "https://sobory.ru/photo/504386",
+        "https://sobory.ru/photo/263475",
+        "https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame"
+      ],
+      "observation": "Изучены 3 поздних изображения (разные ракурсы); боковой вид показывает портал, рустованные углы, два окна, боковую главку; уличные виды торцы.",
+      "limitations": "Ручная параметрическая модель, не фотограмметрия; источники разных ракурсов не обязательно независимы по происхождению."
+    },
+    {
+      "claim": "Длина 30 м, ширина четверика 12 м, высота 25.6 м",
+      "rank": "inferred working hypothesis",
+      "observation": "Относительная высота колокольни к карнизу по боковой фотографии около 2.6–2.8; грубая метрическая оценка по высоте окон и людей.",
+      "sources": [
+        "https://sobory.ru/photo/263476",
+        "https://sobory.ru/photo/504386"
+      ],
+      "limits": {
+        "lengthM": [
+          25,
+          36
+        ],
+        "widthM": [
+          9,
+          15
+        ],
+        "heightM": [
+          21,
+          32
+        ]
+      },
+      "limitations": "Диапазоны рабочие, не статистическая неопределённость. Абсолютные размеры не документированы."
+    },
+    {
+      "claim": "Цвет, невидимый фасад, апсида, подробности рельефного декора",
+      "rank": "illustrative / partially inferred",
+      "observation": "Чёрно-белая фотография и описания поддерживают светлый тон и некоторые архитектурные признаки.",
+      "sources": [
+        "https://sobory.ru/photo/263476"
+      ],
+      "limitations": "Оттенки неизвестны, профиль и рисунок фасадного декора обобщены; обратная сторона упрощена; интерьера нет."
+    },
+    {
+      "claim": "Западный вход: широкая трехчастная композиция под общим арочным полем",
+      "rank": "supported silhouette / inferred detailing",
+      "sources": [
+        "https://sobory.ru/photo/504386"
+      ],
+      "observation": "Сохранившаяся открытка Соковской улицы показывает широкую группу проёмов на торце храма, а не одиночное окно. Точная разбивка и декор по малому изображению не различимы.",
+      "limitations": "Ручная условная деталировка без изменения габаритов, дверная схема приближенная."
+    },
+    {
+      "claim": "Профили существующих арок, светлых обрамлений, лопаток, архивольтов и пояса барабана",
+      "rank": "inferred / illustrative refinement",
+      "sources": [
+        "https://sobory.ru/photo/263476",
+        "https://sobory.ru/photo/263475",
+        "https://sobory.ru/photo/504386",
+        "https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame"
+      ],
+      "observation": "Сохраняются мотивы исходной фотопроверенной модели (арочный ритм, углы, шатровая башня). Моделирование рельефа приближенное; колоризации использованы для визуального сопоставления, но не являются подтверждением точного декора.",
+      "limitations": "Два архивных изображения недоступны для повторного просмотра; цвет, профиль и орнамент условны. Колокол не добавлен: оригинал не позволяет надежно различить его форму. Ни одной исходной фотографии в пакет не включено."
+    }
+  ],
+  "model": {
+    "file": "nevsky07.glb",
+    "loD": "manual exterior, articulated facade profiles; no true open interior",
+    "physicalXYScale": 1.043231746605853,
+    "verticalScale": 1,
+    "physicalDimensionsApprox": [
+      30,
+      12,
+      25.6
+    ],
+    "originalAssetOnly": true,
+    "refinementQA": {
+      "baseline": {
+        "boundsBlenderXYZ": [
+          [
+            -13.743682861328125,
+            -10.355669975280762,
+            0.0
+          ],
+          [
+            13.723550796508789,
+            10.806690216064453,
+            25.62649917602539
+          ]
+        ],
+        "tris": 3320,
+        "meshes": 207
+      },
+      "refined": {
+        "boundsBlenderXYZ": [
+          [
+            -13.743682861328125,
+            -10.355669975280762,
+            0.0
+          ],
+          [
+            13.723550796508789,
+            10.806690216064453,
+            25.62649917602539
+          ]
+        ],
+        "tris": 8040,
+        "meshes": 282
+      },
+      "groundVerticesAtOrBelow0_65mIdentical": true,
+      "bboxMaxDelta": 0.0,
+      "placementUnchanged": true
+    }
+  },
+  "position": {
+    "historicalFullImagePixelApprox": [
+      4999,
+      5827
+    ],
+    "raw1915": [
+      807,
+      948
+    ],
+    "legacy": [
+      532.9499999999999,
+      -685.52
+    ],
+    "source1920PixelApprox": [
+      2903,
+      3219
+    ],
+    "source1920OffsetM": 38.05,
+    "cataloguePosition": [
+      57.000348,
+      40.986389
+    ],
+    "catalogueOffsetM": 39.8,
+    "orientation": "approx along Sokovskaya, longitudinal positive NE; tower at liturgical west / SW; assumed side orientation",
+    "uncertainty": "Absolute registration unknown, sensitivity 40 m range demonstrated by map/catalogue comparison; retain 1915 symbol preference; not survey control."
+  },
+  "terrain": {
+    "modernProxy": "unchanged Copernicus GLO-30 DSM",
+    "historicElevation": "unknown",
+    "technicalSupport": {
+      "units": [
+        {
+          "prefix": "CT-41",
+          "group": "CT-41",
+          "level": 25.103,
+          "gradeMin": 24.435,
+          "gradeMax": 25.003,
+          "gradeSpan": 0.569,
+          "maxSupport": 1.706,
+          "minClearance": 0.1,
+          "floorArea": 287.39,
+          "layers": [
+            {
+              "localTop": 0.0,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      13.51,
+                      -5.628
+                    ],
+                    [
+                      10.505,
+                      -10.191
+                    ],
+                    [
+                      8.141,
+                      -10.642
+                    ],
+                    [
+                      5.572,
+                      -8.95
+                    ],
+                    [
+                      4.886,
+                      -9.991
+                    ],
+                    [
+                      -4.544,
+                      -3.779
+                    ],
+                    [
+                      -3.832,
+                      -2.698
+                    ],
+                    [
+                      -10.412,
+                      1.636
+                    ],
+                    [
+                      -9.45,
+                      3.097
+                    ],
+                    [
+                      -13.545,
+                      5.794
+                    ],
+                    [
+                      -10.671,
+                      10.157
+                    ],
+                    [
+                      -6.576,
+                      7.459
+                    ],
+                    [
+                      -5.614,
+                      8.92
+                    ],
+                    [
+                      0.966,
+                      4.586
+                    ],
+                    [
+                      1.678,
+                      5.667
+                    ],
+                    [
+                      11.108,
+                      -0.545
+                    ],
+                    [
+                      10.423,
+                      -1.585
+                    ],
+                    [
+                      12.992,
+                      -3.278
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.8,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      4.386,
+                      -9.661
+                    ],
+                    [
+                      4.826,
+                      -9.951
+                    ],
+                    [
+                      4.715,
+                      -10.119
+                    ],
+                    [
+                      4.275,
+                      -9.829
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -4.492,
+                      -3.813
+                    ],
+                    [
+                      -4.052,
+                      -4.103
+                    ],
+                    [
+                      -4.162,
+                      -4.272
+                    ],
+                    [
+                      -4.603,
+                      -3.982
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 1.04,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      5.572,
+                      -8.95
+                    ],
+                    [
+                      5.644,
+                      -8.997
+                    ],
+                    [
+                      4.911,
+                      -10.11
+                    ],
+                    [
+                      4.779,
+                      -10.023
+                    ],
+                    [
+                      4.826,
+                      -9.951
+                    ],
+                    [
+                      4.886,
+                      -9.991
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      4.338,
+                      -9.733
+                    ],
+                    [
+                      -4.099,
+                      -4.175
+                    ],
+                    [
+                      -4.052,
+                      -4.103
+                    ],
+                    [
+                      -4.419,
+                      -3.861
+                    ],
+                    [
+                      4.386,
+                      -9.661
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -4.539,
+                      -3.885
+                    ],
+                    [
+                      -4.663,
+                      -3.804
+                    ],
+                    [
+                      -3.904,
+                      -2.651
+                    ],
+                    [
+                      -3.832,
+                      -2.698
+                    ],
+                    [
+                      -4.544,
+                      -3.779
+                    ],
+                    [
+                      -4.492,
+                      -3.813
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      11.108,
+                      -0.545
+                    ],
+                    [
+                      1.678,
+                      5.667
+                    ],
+                    [
+                      0.966,
+                      4.586
+                    ],
+                    [
+                      0.894,
+                      4.634
+                    ],
+                    [
+                      1.653,
+                      5.786
+                    ],
+                    [
+                      11.228,
+                      -0.52
+                    ],
+                    [
+                      10.495,
+                      -1.633
+                    ],
+                    [
+                      10.423,
+                      -1.585
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "drape": {},
+      "notes": "Technical terrain interface on unchanged modern DSM. Historic floor elevation unmeasured."
+    }
+  },
+  "qa": {
+    "glbNodes": 282,
+    "triangles": 8040,
+    "extentGLBXYZLegacyXZ": [
+      27.467,
+      25.626,
+      21.162
+    ],
+    "bboxFinite": true,
+    "minLocalY": 0.0,
+    "foundationClearanceM": 0.1,
+    "floorAreaM2": 287.39,
+    "conditionalHousesOverlaps": [],
+    "factoryOverlaps": [],
+    "priorLandmarkOverlaps": [],
+    "historicalAxisIntersect": [
+      {
+        "id": "S014",
+        "name": "Садовая",
+        "lengthInsideM": 12.06
+      }
+    ],
+    "kokuyDistancesM": {
+      "researchMask": 542.0,
+      "lowerHistoricGraphicMask": 506.6,
+      "pokrovStudyMask": 543.3,
+      "historic1899ShoulderMaskRaw": 547.8
+    },
+    "crossPlanResidualM": 38.05,
+    "plan1920Legacy": [
+      513.7677512231862,
+      -654.4997055339961
+    ],
+    "plan1920SourcePixel": [
+      2903,
+      3219
+    ],
+    "plan1920Note": "Independent graphic church mark appears at crossing; unlike 1915 detail, 1920 map symbols coarse. Approximate center pixel manually read; source image is not cadastral.",
+    "blockOverlaps": [],
+    "refinementComparedToBaseline": {
+      "baseline": {
+        "boundsBlenderXYZ": [
+          [
+            -13.743682861328125,
+            -10.355669975280762,
+            0.0
+          ],
+          [
+            13.723550796508789,
+            10.806690216064453,
+            25.62649917602539
+          ]
+        ],
+        "tris": 3320,
+        "meshes": 207
+      },
+      "refined": {
+        "boundsBlenderXYZ": [
+          [
+            -13.743682861328125,
+            -10.355669975280762,
+            0.0
+          ],
+          [
+            13.723550796508789,
+            10.806690216064453,
+            25.62649917602539
+          ]
+        ],
+        "tris": 8040,
+        "meshes": 282
+      },
+      "groundVerticesAtOrBelow0_65mIdentical": true,
+      "bboxMaxDelta": 0.0,
+      "placementUnchanged": true
+    }
+  },
+  "nextEvidence": "Architectural plan by Vladimir government architect N.D. Koritskii approved 1885; 1891 bell tower design; historic survey or permit with site plan, additional photographs, floor dimensions. No archive contact made.",
+  "refinement": "R2 architectural detail, source certainty unchanged; archival postcard 504386 visually reviewed; other archival views listed in original passport could not be re-downloaded. User colourisations consulted as interpretive aids only."
+}

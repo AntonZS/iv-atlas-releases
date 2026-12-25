@@ -1,0 +1,302 @@
+{
+  "scope": "Independent 1920 graphical trace; diagnostic only, not a connected 1915 axis. No proposed model position changed.",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "source1899": "https://etomesto.com/map/base/37/ivanovo-1899.jpg",
+  "source1914": "https://etomesto.com/map/base/37/1914ivanovo.jpg",
+  "source1920Crop": [
+    2518,
+    2900,
+    3050,
+    3450
+  ],
+  "source1920DisplayScale": 2,
+  "source1920TraceDisplayPx": [
+    [
+      244,
+      827
+    ],
+    [
+      271,
+      779
+    ],
+    [
+      293,
+      739
+    ],
+    [
+      304,
+      713
+    ],
+    [
+      335,
+      674
+    ],
+    [
+      365,
+      632
+    ],
+    [
+      405,
+      579
+    ],
+    [
+      433,
+      548
+    ],
+    [
+      453,
+      517
+    ],
+    [
+      466,
+      494
+    ],
+    [
+      488,
+      503
+    ],
+    [
+      519,
+      519
+    ],
+    [
+      548,
+      535
+    ],
+    [
+      566,
+      544
+    ],
+    [
+      589,
+      524
+    ],
+    [
+      626,
+      486
+    ],
+    [
+      666,
+      449
+    ],
+    [
+      698,
+      425
+    ],
+    [
+      741,
+      417
+    ],
+    [
+      804,
+      412
+    ],
+    [
+      852,
+      411
+    ]
+  ],
+  "transfer1920": {
+    "rmsM": 6.68,
+    "looRmsM": 9.08,
+    "maxM": 15.22
+  },
+  "transfer1899To1920": {
+    "rmsM": 7.64,
+    "looRmsM": 15.21,
+    "maxM": 23.37,
+    "note": "Topology only; paper seam and period difference, not metric correction"
+  },
+  "independentTraceLegacy": [
+    [
+      -20.587331201909745,
+      -587.9927150980623
+    ],
+    [
+      23.311773358485272,
+      -558.6626756832577
+    ],
+    [
+      59.46368009512828,
+      -534.0041552974723
+    ],
+    [
+      80.1199288539053,
+      -516.5450992818228
+    ],
+    [
+      123.59403350459209,
+      -496.64432058795603
+    ],
+    [
+      167.49692505649315,
+      -473.7450022360624
+    ],
+    [
+      224.74396609728365,
+      -445.77747567743126
+    ],
+    [
+      262.193594512192,
+      -431.4154995063375
+    ],
+    [
+      292.7523365750993,
+      -413.584389361142
+    ],
+    [
+      313.84115922670105,
+      -399.55751475041603
+    ],
+    [
+      328.92065360833726,
+      -416.79232691498123
+    ],
+    [
+      348.7420505137196,
+      -443.91467659380424
+    ],
+    [
+      366.84072583081274,
+      -470.16974277970843
+    ],
+    [
+      378.4747770367107,
+      -485.6699879568447
+    ],
+    [
+      406.8870599327183,
+      -478.5444287259396
+    ],
+    [
+      455.09928011554064,
+      -462.10046648338033
+    ],
+    [
+      505.4655334482749,
+      -447.8123954523524
+    ],
+    [
+      543.3502604170477,
+      -441.1697480611515
+    ],
+    [
+      583.8291684116735,
+      -452.97661541226665
+    ],
+    [
+      640.245144590364,
+      -476.0212156118934
+    ],
+    [
+      682.020511932473,
+      -495.9810534905937
+    ]
+  ],
+  "oldAxisLegacy": [
+    [
+      -20.9,
+      -585.2
+    ],
+    [
+      14.127,
+      -563.336
+    ],
+    [
+      73.925,
+      -536.985
+    ],
+    [
+      151.965,
+      -507.593
+    ],
+    [
+      248.249,
+      -459.958
+    ],
+    [
+      320.208,
+      -435.634
+    ],
+    [
+      350.613,
+      -420.431
+    ],
+    [
+      374.938,
+      -452.864
+    ],
+    [
+      401.289,
+      -472.12
+    ],
+    [
+      428.68,
+      -473.685
+    ],
+    [
+      436.762,
+      -474.147
+    ],
+    [
+      540.14,
+      -456.918
+    ],
+    [
+      592.843,
+      -460.972
+    ],
+    [
+      646.559,
+      -486.31
+    ],
+    [
+      738.788,
+      -528.877
+    ]
+  ],
+  "oldAxisLengthM": 870.83,
+  "independent1920LengthM": 848.86,
+  "previousComparison": {
+    "endpointDistancesM": [
+      2.93,
+      6.34
+    ],
+    "S004": "intersects",
+    "S014MinDistanceM": 2.54,
+    "S021MinDistanceM": 58.06,
+    "nearestDetailedCT63_68ClearanceM": 12.12,
+    "existingDetailedCrossM": 0,
+    "railCrossM": 0,
+    "factoryCrossM": 0,
+    "candidateMetrics": {
+      "CT-69": {
+        "oldAxisCrossM": 0,
+        "independent1920ClearanceM": 4.3,
+        "conditionalCollisionCount": 1
+      },
+      "CT-70": {
+        "oldAxisCrossM": 13.12,
+        "independent1920ClearanceM": 7.9,
+        "conditionalCollisionCount": 0
+      },
+      "CT-71": {
+        "oldAxisCrossM": 11.15,
+        "independent1920ClearanceM": 13.33,
+        "conditionalCollisionCount": 1
+      },
+      "CT-72": {
+        "oldAxisCrossM": 0,
+        "independent1920ClearanceM": 13.28,
+        "conditionalCollisionCount": 2
+      },
+      "CT-73": {
+        "oldAxisCrossM": 13.29,
+        "independent1920ClearanceM": 12.17,
+        "conditionalCollisionCount": 0
+      }
+    },
+    "note": "Previously measured polygons for CT69–73 not present as scene models; this report preserves the verified comparisons, without reconstructing their missing vertices."
+  }
+}

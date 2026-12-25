@@ -1,0 +1,89 @@
+{
+  "oldVersion": "0.7.53",
+  "newVersion": "0.7.54",
+  "oldGridExactlyPreserved": 56120,
+  "newSamples": 14884,
+  "priorNGridMaxDeltaLegacyM": 9.094947017729282e-13,
+  "oldExtentKm2": 34.45561324306864,
+  "newExtentKm2": 43.6337460283402,
+  "oldRawBounds": [
+    0,
+    -693.0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "newRawBounds": [
+    -699.3434343434344,
+    -693.0,
+    2625.40404040404,
+    2067.6393442622953
+  ],
+  "oldMapPixelSize": [
+    2625,
+    2761
+  ],
+  "oldMapTranslationPixels": [
+    699,
+    0
+  ],
+  "oldLabelTextureTranslationPixels": [
+    1049,
+    0
+  ],
+  "newPilotRoutes": 6,
+  "newPilotPolygons": 15,
+  "oldPilotRoutes": 35,
+  "oldPilotPolygons": 26,
+  "newPilotRouteLengthM": 2663.05,
+  "oldMainLandmarks": 43,
+  "oldConditionalHouses": 4295,
+  "oldGraphicBlocks": 564,
+  "footpathOnly": "SO-R05",
+  "sourceQ200NewSouthernAreaM2": 1076.662,
+  "sourceSouthAreaM2": 158481.119,
+  "hydrographicNote": "Source graphic river and Vargin creek, no historical elevations. Southern footpath is not road. Prior building locations untouched.",
+  "priorFoundationUnitsExactlyPreserved": 105,
+  "priorDrapedFenceGroupsExactlyPreserved": 2,
+  "textureQA": {
+    "src/schematic.jpg": {
+      "oldSize": [
+        2625,
+        2761
+      ],
+      "newSize": [
+        3324,
+        2761
+      ],
+      "oldShiftX": 699,
+      "meanRGBDelta": 0.581,
+      "note": "Compression plus explicitly added Vargin source line around old seam."
+    },
+    "dist/assets/streets-all.jpg": {
+      "oldSize": [
+        3938,
+        4142
+      ],
+      "newSize": [
+        4987,
+        4142
+      ],
+      "oldShiftX": 1049,
+      "meanRGBDelta": 0.415,
+      "note": "Compression plus explicitly added Vargin source line around old seam."
+    },
+    "dist/assets/streets-main.jpg": {
+      "oldSize": [
+        3938,
+        4142
+      ],
+      "newSize": [
+        4987,
+        4142
+      ],
+      "oldShiftX": 1049,
+      "meanRGBDelta": 0.4,
+      "note": "Compression plus explicitly added Vargin source line around old seam."
+    }
+  },
+  "maxPriorTriangulatedGroundDeltaM": 1.8474111129762605e-13
+}
