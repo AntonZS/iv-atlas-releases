@@ -1,0 +1,266 @@
+{
+  "status": "PASS exact current geometry, source historical topology, no historical metrology",
+  "baseVersion": "0.8.1",
+  "combinedLengthM": 18682.72175611739,
+  "combinedEdges": 88,
+  "combinedComponents": 12,
+  "combinedCycleRank": 15,
+  "newLengthM": 2168.4195135865593,
+  "newEdges": 12,
+  "prior76RecordsExact": true,
+  "unrelated9MeshesExact": true,
+  "expandedMeshAreaComparison": {
+    "5": {
+      "oldSurfaceLostM2": 2.4441652417529323e-09,
+      "addedSurfaceM2": 1670.6457261189014,
+      "oldAreaM2": 4765.259322024188,
+      "newAreaM2": 6435.9050481406775
+    },
+    "11": {
+      "oldSurfaceLostM2": 4.0516111323471114e-11,
+      "addedSurfaceM2": 940.0805635494366,
+      "oldAreaM2": 10540.003017475656,
+      "newAreaM2": 11480.08358102545
+    }
+  },
+  "graphs": {
+    "5": {
+      "edges": 16,
+      "nodes": 14,
+      "cycleRank": 3,
+      "degree": {
+        "4807976325": 3,
+        "506236206": 2,
+        "506236207": 3,
+        "506236197": 2,
+        "506236226": 3,
+        "506236209": 2,
+        "506236227": 3,
+        "506236193": 3,
+        "506236248": 3,
+        "1344158080": 1,
+        "1341979725": 1,
+        "506236246": 3,
+        "506236198": 2,
+        "4807976323": 1
+      }
+    },
+    "11": {
+      "edges": 20,
+      "nodes": 18,
+      "cycleRank": 3,
+      "degree": {
+        "506236240": 2,
+        "690502399": 3,
+        "688359080": 4,
+        "9067199224": 4,
+        "662762334": 4,
+        "1022723453": 2,
+        "1022724295": 3,
+        "1022724787": 2,
+        "1022722109": 3,
+        "1022725764": 2,
+        "420517827": 2,
+        "4115556294": 1,
+        "4808030456": 1,
+        "11309498243": 1,
+        "1332670770": 1,
+        "688357638": 2,
+        "1022723128": 2,
+        "1022721601": 1
+      }
+    },
+    "12": {
+      "edges": 5,
+      "nodes": 5,
+      "cycleRank": 1,
+      "degree": {
+        "1022724724": 2,
+        "1022721412": 2,
+        "1022724110": 2,
+        "1022722173": 3,
+        "13516573959": 1
+      }
+    }
+  },
+  "actualThreeTriangles": 5415,
+  "actualThreeTerrainProbes": 48735,
+  "actualThreeTerrainMinGapM": 0.07999302341869097,
+  "actualThreeTerrainMaxGapM": 0.08000870321995279,
+  "newToOldExactNodeCrossings": [
+    {
+      "new": "M83",
+      "old": "M63",
+      "sharedSourceNodeIDs": [
+        "1022722109"
+      ],
+      "exactPoint": [
+        -261.3039510688469,
+        2210.886662172776
+      ]
+    },
+    {
+      "new": "M83",
+      "old": "M64",
+      "sharedSourceNodeIDs": [
+        "1022722109"
+      ],
+      "exactPoint": [
+        -261.3039510688469,
+        2210.886662172776
+      ]
+    },
+    {
+      "new": "M85",
+      "old": "M48",
+      "sharedSourceNodeIDs": [
+        "506236248"
+      ],
+      "exactPoint": [
+        -84.70044862613707,
+        676.504736801009
+      ]
+    },
+    {
+      "new": "M85",
+      "old": "M49",
+      "sharedSourceNodeIDs": [
+        "506236248"
+      ],
+      "exactPoint": [
+        -84.70044862613707,
+        676.504736801009
+      ]
+    },
+    {
+      "new": "M87",
+      "old": "M44",
+      "sharedSourceNodeIDs": [
+        "506236227"
+      ],
+      "exactPoint": [
+        10.88855402103192,
+        354.64066560416836
+      ]
+    },
+    {
+      "new": "M87",
+      "old": "M45",
+      "sharedSourceNodeIDs": [
+        "506236227"
+      ],
+      "exactPoint": [
+        10.88855402103192,
+        354.64066560416836
+      ]
+    }
+  ],
+  "allAcceptedConflicts": 0,
+  "allPrior37LabelsRemainClear": true,
+  "nearestExistingLabelRibbonM": [
+    15.24231085892016,
+    "M87",
+    "label-18"
+  ],
+  "nearestByCategoryM": {
+    "actualGLB": [
+      9.459300729780347,
+      "M78",
+      "garelina-ct58"
+    ],
+    "currentOSMBuilding": [
+      2.0165800060687884,
+      "M82A",
+      "1473327204"
+    ],
+    "currentOSMRail": [
+      349.57473972620414,
+      "M79",
+      "29352198"
+    ],
+    "currentOSMWater": [
+      276.6482321334853,
+      "M86",
+      "87983155"
+    ],
+    "foundation": [
+      9.530722587413472,
+      "M78",
+      "garelina-ct58"
+    ],
+    "kokuy": [
+      509.70086404067865,
+      "M88",
+      "researchMask"
+    ],
+    "old1915GraphicDiagnostic": [
+      0.0,
+      "M79",
+      "block540"
+    ],
+    "rail": [
+      294.84200353790436,
+      "M79",
+      "2"
+    ],
+    "water": [
+      230.47940997402816,
+      "M86",
+      "0"
+    ]
+  },
+  "hutorToHospitalMinRibbonClearanceM": 25.193797775628582,
+  "held": {
+    "M82B": {
+      "lengthM": 27.192283077768316,
+      "obstacle": {
+        "id": "1473327204",
+        "centerClearanceM": 0.9221947666412051,
+        "ribbonOverlapM2": 0.036800692109270186,
+        "ribbonClearanceM": 0.0,
+        "kind": "currentOSMBuilding"
+      },
+      "reason": "Current OSM building1473327204, min .922195m center and .036801m² ribbon overlap; split at exact nodes13516573959 and1022721601, keep both sides separate. Margin before building2.01658m, after14.46177m. No reroute."
+    }
+  },
+  "sources": {
+    "primary1915": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+    "crops": [
+      {
+        "rawPixelCrop": [
+          8650,
+          2850,
+          10500,
+          4650
+        ],
+        "finding": "Visible Preobrazhenskaya and Uspenskaya with intersecting 2nd and 3rd present North lanes (historical their names unprinted); 1st Grachevskaya continuous across Granychniy into Petropavlovskaya and next unnamed internal transverse."
+      },
+      {
+        "rawPixelCrop": [
+          5350,
+          4200,
+          7550,
+          6200
+        ],
+        "finding": "Voznesenskaya continuous factory-side parallel to Aleksandrovskaya, crossing Derbenevsky/Babikovsky/Kokushkinsky; Babikovsky printed continuous both sides of historical Alexandrovskaya; western Kokushkinsky offset distinct eastern Kuvaevsky."
+      }
+    ],
+    "corroboratingSources": [
+      "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+      "https://www.ivanovonews.ru/news/1287760/",
+      "https://www.ivanovonews.ru/news/1287978/",
+      "https://www.ivanovonews.ru/news/1287980/",
+      "https://www.ivanovonews.ru/news/1287761/",
+      "https://ivgazeta.ru/article/2026/09/06/po_burylinskoy_volne_nashey_pamyati"
+    ],
+    "hospitalLegalDrawing": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/БОЛЬНИЦА%20ХРОНИКОВ_подпись.pdf#page=83",
+    "hospitalScope": "The GIKЭ p83 protected 1907 fence sits along Detskaya, 1st Napornaya, 2nd Northern and adjacent Det4/6; does not extend to 3rd Northern. The 4-sided source graph is surrounding district street grid, not legal or exact 1907 hospital parcel."
+  },
+  "caveats": [
+    "2m conditional illustrative ribbon, no historic width/grade/paving.",
+    "Hospital model source old site evidence, not recalculated or moved; CT58/61 checked as obstacles. Surrounding street loop does not assert legal parcel.",
+    "Historic 2nd and 3rd North transverse lanes visible but names not printed; use current names and old name unknown, not fabricated historic alias.",
+    "Kokushkinsky current west route ends at other lane of Lenina; historical offset distinct Kuvaevsky not connected by false assertion.",
+    "Existing all six current rigid core models checked as actual obstacles, 37 labels remain collision-free. All previous HOLDs retained."
+  ]
+}

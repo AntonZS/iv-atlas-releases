@@ -1,0 +1,122 @@
+{
+  "title": "Усадьба И.К. Маракушева: проверка фаз 1881–1911, локальная беседка",
+  "scope": "research_only; no placement; no live edits",
+  "sourceRecords": [
+    {
+      "id": "CT-298",
+      "name": "Беседка в парке усадьбы И.К. Маракушева",
+      "address": "Батурина 5, лит. Г, X",
+      "phase": "1911",
+      "state": "local reconstruction only",
+      "measuredProxy": "2013 p3 printed 6.15 × 6.50 m =39.975 m², not 1911 original survey; 2026 p83 present cadastral 35.8m² may be internal or altered; does not resize model. Grey west appendage label 2.10×5.80 excluded, because 2026 p10 says Г1 late.",
+      "evidence": "2026 pp7,10,16–17 historical open colonnades, 25 and137 photos of blocked/ruin condition, paired Ionic pilasters at corners, double Ionic side columns, Tuscan pair at end, northern blank wall, arch openings and attic wreaths/urns, side rail. Interpretive profiles/height/opening clearances, technical flat roof and foundation proxy, not measured heights; no modern infill, no annex. No absolute placement or historical ground."
+    },
+    {
+      "id": "CT-299",
+      "name": "Западная сторожка усадьбы И.К. Маракушева",
+      "address": "Батурина 5, лит. Д",
+      "phase": "1909",
+      "state": "HOLD",
+      "evidence": "2026 pp7,9–10,16,132,134. One storey, brick plaster, street facade windows likely late; north entrance arched panel and rectangular attic, east half gable. 2013 p3 rough 96.19m² 15.76×6.10; uncertain wall inclusion, chart registration RMS1.734m LOO2.49m. No survey / historic window scheme; do not model."
+    },
+    {
+      "id": "CT-300",
+      "name": "Восточная сторожка усадьбы И.К. Маракушева",
+      "address": "Батурина 5, лит. Б",
+      "phase": "1909",
+      "state": "HOLD",
+      "evidence": "2026 pp7,9–10,16,131,134. One storey, street windows likely late, north corner risalits and shallow pediments, arched panels. 2013 p3 rough98.65m², 12.59×8.01 bounding. Chart 1.734m RMS/2.49m LOO, no calibrated measured plan. No model."
+    },
+    {
+      "id": "CT-301",
+      "name": "Главный дом усадьбы И.К. Маракушева",
+      "address": "Батурина 5, лит. А",
+      "phase": "1881; 1909; 1911",
+      "state": "HOLD",
+      "evidence": "2026 pp6–9,129–131: 1881 P.V. Troitsky construction, 1909 neoclassical renovation, west residential wing1911. Two brick floors + high semi-basement. Different from earlier 1974 attribution1913–14. 2013 plan gross914.4m², RMS1.734m/LOO2.49, not measured floorplan. Present EGRN1714.7m² total (p68) doesn't establish exterior. No model yet."
+    }
+  ],
+  "exclusions": [
+    "Both fountains with sculpture constructed 1935, 2026 pp6–7,17 (EGRN dates1910 pp96,114 contradict historical assessment; not accepted as historic phase). Historic parterre and rail1909 independent of fountains.",
+    "Original gates lost; later street windows, north gates, gazebo west annex, post1928 northeastern truncation excluded.",
+    "Stable/coachhouse1910 independent future research: V,V2,V3 p11–12, 128 showing 1973 and138–139 photos, 2013 rough785.6m²; don't use composite modern silhouette."
+  ],
+  "source": "ГИКЭ 23.11.2026, 146 страниц, предложение эксперта (не новый правовой акт)",
+  "sourceURL": "https://nasledie.ivanovoobl.ru/upload/medialibrary/81b/xyytjczyaxqujtg5y1ivig8zpqh6yp32/МАРАКУШЕВ_подпись.pdf",
+  "planURL": "https://culture37.ru/wp-content/uploads/2017/07/Приказ-Департамента-от-09.12.2013-№-294-Об-утверждении-границ-территории-объекта.pdf#page=3",
+  "registryQueue": "OKN-DEC-ensemble-51",
+  "registryDuplicateCheck": "Current actual registry contains ensemble-51 only for these ancillary structures. Existing factory CT26–28 is unrelated. Main house may be separately registered under history name, verify before new CT301 registry entry. Do not remove current ensemble queue until all components assessed. No scene/deployment.",
+  "localGeometry": {
+    "id": 298,
+    "outlineLocal_m": [
+      [
+        -3.075,
+        -3.25
+      ],
+      [
+        3.075,
+        -3.25
+      ],
+      [
+        3.075,
+        3.25
+      ],
+      [
+        -3.075,
+        3.25
+      ]
+    ],
+    "bodyArea_m2": 39.975,
+    "meshCount": 372,
+    "sha256": "22671e22b98b2a1dd826166995980218a0d4bdf094714c863a86dd6f2fcd8f09"
+  },
+  "actualSelfQA": {
+    "id": 298,
+    "sha256": "22671e22b98b2a1dd826166995980218a0d4bdf094714c863a86dd6f2fcd8f09",
+    "bodyArea_m2": 39.97500228881836,
+    "meshCount": 372,
+    "connected": 372,
+    "detached": [],
+    "roofMinz_m": [
+      4.289999961853027
+    ],
+    "bodyTop_m": 0.17000000178813934,
+    "groundMin_m": 0.0,
+    "finite": true
+  },
+  "heightHypothesis_m": 6.4,
+  "explicitModelLimitations": [
+    "All heights, capital/urn and geometric railing detail are schematic; no authentic historical measured height or full roof design. Platform is technical zero at local datum, not historical ground or foundation. Open bays restored interpretively from p10 and current blocked apertures; no exact archival elevation. Roof is technical flat cap not historical proof.",
+    "No original fountain, no modern infills, no late G1, no park vegetation, no historical absolute orientation or datum."
+  ],
+  "files": {
+    "build.py": {
+      "sha256": "eb0d79a6487ae1ab6fac48c0edb0501d0bda65654e73dd83aefbe488f445ee17",
+      "bytes": 11339
+    },
+    "sources.json": {
+      "sha256": "52cc61ba4fe28d6bd4c5bfcfb720d6a304ed5ed42331ee8605d14646f63c3195",
+      "bytes": 3427
+    },
+    "generated.json": {
+      "sha256": "6c95606b8f2333952090833ec4ff900307c47ef5ffb137bf4a8079b89af58ff5",
+      "bytes": 370
+    },
+    "qa.py": {
+      "sha256": "ae46d16c8cd95955e964469c9b3a0b4b066313c26e41d56098a8d5144ef0b927",
+      "bytes": 1551
+    },
+    "qa.json": {
+      "sha256": "da9cfc15ed57b2e8cf8c507163ad389d88e79b347cb3048ec8543ebc45888a34",
+      "bytes": 342
+    },
+    "models/CT298-preview.png": {
+      "sha256": "a710de60a0b276d61b60c8d322dda9d953dbcca6c92c64e96a1831c97a5f14b2",
+      "bytes": 823001
+    },
+    "models/CT298-local.glb": {
+      "sha256": "22671e22b98b2a1dd826166995980218a0d4bdf094714c863a86dd6f2fcd8f09",
+      "bytes": 559268
+    }
+  }
+}

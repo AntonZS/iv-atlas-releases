@@ -1,0 +1,38 @@
+{
+  "id": "CT-97",
+  "sourceQueueId": "OKN-DEC-467",
+  "decision": "source-only metadata augmentation; existing model unchanged. DO NOT duplicate",
+  "sources": [
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2022/08/План-1.pdf",
+      "sha256": "84d27285ddf9b625e07af4d981df4438b54a4b548e43384c06971564d4d9ad36",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual": "1989 Л.Шлычков measured basement, first and second floors, north elevation drawing with tower cap. P2 and p3 bar ~283px/10m. First floor conservative solid core approx trace [[510,290],[724,290],[724,602],[961,602],[961,563],[1129,563],[1129,801],[590,801],[510,722]], area241.407684m², extents21.8728×18.0565m (excluded stairs and rear hatches). P3 [[507,369],[730,369],[730,685],[965,685],[965,642],[1132,642],[1132,883],[595,883],[507,804]], area247.128819m² extents22.0848×18.1625m. Difference ~2.4%, rough traces not as-built historic survey. Prior CT97 localGLB_XZ polygon226.745m², note model earlier graphic proxy, not automatically resize. P4 north elevation 5m graphic scale~286px; datum y938, eave y459 (~8.37m), ridge y384 (~9.69m), original tower crest at y215 (~12.64m) as drawn, not surveyed historic height. First-floor arch represented blocked in p4 (1989 existing state), original open passage documented in GIKЭ."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e55/Акт%20экспертизы%20от%2024.12.2022.pdf",
+      "sha256": "8f2796761e05c28a2b1971657422c2967ec2afcc82d13d42140c92576fee84a0",
+      "pages": [
+        3,
+        4,
+        5,
+        54
+      ],
+      "facts": "Actual p3 dates completion23.08.1910, author inferred stylistically A.F. Snurilov, 1912 proposed addition unrealized. P4 roof raised later, left roof tower removed. P5 NW/SW blank firewalls, late square NW stair volume and one-storey Soviet extension lit.A1 expressly excluded. P54 original hatch shape, late dotted additions; existing canonical CT97 warns proposal coordinate error ≈850m, do not use old proposal coords for placement."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4c2/6zxdysy2jt0ht23j9e3bzlu2xvkbzsue/Акт%20ГИКЭ_ПЗО_Иваново_Дом%20Головина_.pdf",
+      "sha256": "2e75bad0f7ede91bbfa207d395b42ea701c5d1c550a9be4750da8b1b9e12ba5a",
+      "pages": [
+        10,
+        15
+      ],
+      "facts": "2025 GIKЭ confirms 1909 authorization, Soviet extension and site identity."
+    }
+  ]
+}

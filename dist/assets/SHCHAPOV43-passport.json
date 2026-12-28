@@ -1,0 +1,75 @@
+{
+  "key": "SHCHAPOV-PUSHKINA-43",
+  "name": "Жилой дом усадьбы Н.Т. Щапова, Пушкина 43 (Старая Задняя), угол Марии Рябининой",
+  "date": "1870-е; большая пристройка1894 вдоль Марии Рябининой",
+  "status": "Local retained original two-storey house only; world HOLD until independent shared rear seam and actual scene QA",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6ae/34.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%83%D0%BB.%29_compressed.pdf",
+      "date": "18.12.2021",
+      "pages": "7,9,45,74",
+      "facts": "p7 built 1870s, large extension1894 along Maria Ryabinina; p9 rectangular half-stone two-floor house, hip, 5 axes Pushkina, 13 along Ryabinina, brick lower segmental openings, wooden upper boarded and carved window casings/pilasters. Behind house single-floor separate warehouse & old boiler; omit. p45 earlier photo of house, p74 fig11 actual 15.09.2021 street photo partially tree-obscured. Source dates extension pre1917 not all original at1870."
+    },
+    {
+      "url": "https://culture37.ru/object/zastrojka-uliczy-arseniya-kompleks/",
+      "facts": "Municipal ensemble historic phase and location; order23-o 15.03.2022."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/685117070",
+      "facts": "Exact modern four-corner rectangle identified by address and historic start_date1870; rear mapped common edge with neighbor way588709952, distinct attached source volume. No scaling and no historic survey claim."
+    }
+  ],
+  "OSM": {
+    "way": 685117070,
+    "rawWGS84LonLat": [
+      [
+        40.9888518,
+        56.9962278
+      ],
+      [
+        40.9891413,
+        56.9964402
+      ],
+      [
+        40.9892973,
+        56.9963771
+      ],
+      [
+        40.9890078,
+        56.9961647
+      ]
+    ],
+    "UTM37N": [
+      [
+        620820.8908334093,
+        6318724.889512181
+      ],
+      [
+        620830.570662328,
+        6318718.143193386
+      ],
+      [
+        620847.4661371134,
+        6318742.292931508
+      ],
+      [
+        620837.7863326067,
+        6318749.039210746
+      ]
+    ],
+    "area": 347.7468545093888,
+    "frontLength": 11.79880948189912,
+    "depthEdges": [
+      29.473137496706826,
+      29.473155915477662
+    ],
+    "roadWayPushkina": 123056411,
+    "frontEdgeMidpointToRoad": 11.507,
+    "minFrontCornerToRoad": 10.338,
+    "roadWayMariaRyabinina": 1217296450,
+    "sideEdgeMidpointToRoad": 7.727,
+    "minSideCornerToRoad": 6.588,
+    "sharedRearNeighbor": 588709952
+  },
+  "uncertainty": "Modern rectangular body proxy not original metric survey; 1870s and 1894 combined building retained. Adjacent rear structure separate historically attached; no neighbor, gate or boiler geometry. Exact old seam details not surveyed; absolute placement HOLD. Facade five/13 axes from explicit source, shapes and timber casing approximated, roof height and colours estimate. Eave6.60m ridge8.6m approximate; unseen rear/inner openings omitted. No raw source photos distributed."
+}

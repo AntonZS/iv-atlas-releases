@@ -1,0 +1,28 @@
+{
+  "sha": "9e5a6bdda0a2028604ef6a045559da1ccc0e1dee11b8362dd6c5de784ce70138",
+  "nodes": 229,
+  "triangles": 2744,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 190.8319099240107,
+  "sourceArea": 190.8319053864066,
+  "IoU": 0.9999999589547376,
+  "roofGap": 0.0,
+  "full": 197.17779189057288,
+  "bounds": [
+    [
+      -8.385539054870605,
+      0.0,
+      -5.808826446533203
+    ],
+    [
+      8.384832382202148,
+      5.71999979019165,
+      5.968494415283203
+    ]
+  ],
+  "groundConnectedAABB": 229,
+  "detached": [],
+  "world": "candidate only; current main core, inferred rear seam",
+  "preview": "Own model preview inspected; representative faded timber, seven regular front windows and three pilaster-divided bays, exposed plinth, low hip. Visible photographed side is opposite preview angle; rear cut interface has no asserted openings. Historic height/color uncertain."
+}

@@ -1,0 +1,203 @@
+{
+  "id": "CT243",
+  "baseVersion": "0.7.98",
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/7/7e/Passport_3700001431.pdf#page=6",
+  "currentWay": "https://www.openstreetmap.org/way/122911311",
+  "sourceSHA256": "a5506c3d997a50b9ed5d8142f7b996f7742cef3abca810f01b654427b97bff36",
+  "sourceBodyLocalM": [
+    [
+      -5.0,
+      -7.2
+    ],
+    [
+      4.360902255639097,
+      -7.2
+    ],
+    [
+      5.639097744360901,
+      7.160902255639097
+    ],
+    [
+      -5.0,
+      7.198496240601503
+    ]
+  ],
+  "targetUTM": [
+    [
+      619806.4841952041,
+      6320936.5564211
+    ],
+    [
+      619796.5568228316,
+      6320937.594975413
+    ],
+    [
+      619795.084265471,
+      6320923.585157876
+    ],
+    [
+      619805.0116705702,
+      6320922.546599655
+    ]
+  ],
+  "targetNodeIDs": [
+    "1371944058",
+    "1371944063",
+    "1371944050",
+    "1371944044"
+  ],
+  "trainingCorners": [
+    0,
+    1
+  ],
+  "heldOutCorners": [
+    2,
+    3
+  ],
+  "cornerResidualsM": [
+    0.3103232930996069,
+    0.3103232930996069,
+    0.9992663405764564,
+    0.43489332361502686
+  ],
+  "anchorLegacyXN": [
+    324.96745267884717,
+    1194.8728797114265
+  ],
+  "rotationRows": [
+    [
+      -0.9945723383987893,
+      0.10404741078932907
+    ],
+    [
+      -0.104047410789329,
+      -0.9945723383987887
+    ]
+  ],
+  "localPhysicalToLegacyRows": [
+    [
+      -0.8565055858406211,
+      0.4303894110846792
+    ],
+    [
+      -0.43038941108467893,
+      -0.8565055858406204
+    ]
+  ],
+  "targetIoU": 0.9130103616334598,
+  "actualFullM2": 149.62495666217998,
+  "actualBodyM2": 143.80900559669828,
+  "fullOutsideOSMM2": 12.243717513481393,
+  "neighbors": [
+    {
+      "id": "439192862",
+      "distanceM": 27.526647340512827,
+      "overlapM2": 0.0
+    },
+    {
+      "id": "688007864",
+      "distanceM": 14.048893656958974,
+      "overlapM2": 0.0
+    },
+    {
+      "id": "824906677",
+      "distanceM": 12.88564614327923,
+      "overlapM2": 0.0
+    }
+  ],
+  "currentRoadCenters": [
+    {
+      "id": "291790004",
+      "name": "Пограничный переулок",
+      "distanceM": 3.4930188320636013,
+      "overlapM": 0.0
+    },
+    {
+      "id": "483506830",
+      "name": "улица Карла Маркса",
+      "distanceM": 11.077460240354643,
+      "overlapM": 0.0
+    },
+    {
+      "id": "606082269",
+      "name": null,
+      "distanceM": 1.7802929908768874,
+      "overlapM": 0.0
+    },
+    {
+      "id": "606082282",
+      "name": null,
+      "distanceM": 15.065160162374648,
+      "overlapM": 0.0
+    },
+    {
+      "id": "606082284",
+      "name": null,
+      "distanceM": 18.932906721303087,
+      "overlapM": 0.0
+    },
+    {
+      "id": "606082287",
+      "name": "улица Карла Маркса",
+      "distanceM": 5.790098482094772,
+      "overlapM": 0.0
+    },
+    {
+      "id": "1059021933",
+      "name": null,
+      "distanceM": 5.815657034578673,
+      "overlapM": 0.0
+    }
+  ],
+  "activeSceneNearby": [],
+  "V7RibbonChecks": [
+    {
+      "name": "Ильинская сеть: расширенная текущая метрическая геометрия",
+      "distanceM": 2276.695064535205,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Александровская · current corridor",
+      "distanceM": 1007.9794620539899,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Негорелая—Михайловская—Петровская: текущая метрическая геометрия",
+      "distanceM": 2015.7342251228279,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Покровская · current corridor",
+      "distanceM": 1912.789500375235,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Александровская—Пограничный: музейный квартал и северная связка",
+      "distanceM": 623.6363519412987,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Соковская — ограниченная современная линия",
+      "distanceM": 1754.3352651720738,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Большая Шереметевская: левобережная современная ось к станции",
+      "distanceM": 672.8974945839251,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "1-я Кладбищенская и два поперечных проезда: современная неполная сеть",
+      "distanceM": 2950.7859091535975,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Часовенная: отдельный современный клип до утраченной часовни",
+      "distanceM": 2600.8790215244476,
+      "overlapM2": 0.0
+    }
+  ],
+  "conditionalProxyOverlaps": [],
+  "sourcePhase": "1910, two-storey surviving trapezoid brick core, 1988 measured passport p3,5–8; p6 plan approximate ±0.2–0.4m, 2nd floor p7 depth14.76 vs p6 14.40. No claim exact roof/height.",
+  "oldGraphicConflict": "Q218 old block graphic overlap10.732m², not a building or legal parcel. No direct 1915/1920 street trace here; no street shift proposed."
+}

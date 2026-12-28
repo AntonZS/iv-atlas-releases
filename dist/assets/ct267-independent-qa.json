@@ -1,0 +1,61 @@
+{
+  "id": "CT267",
+  "decision": "PASS local research geometry / HOLD absolute placement and exact 1915 body phase",
+  "sha256": "a98664fd0bd3a7f0fdb0cc65f0c2f09d547e8f0cf0d732559d88b8c47a047a87",
+  "nodes": 172,
+  "triangles": 2324,
+  "finite": true,
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4c5/q2g32yqzisgwjocyfskwzy1elj9nc5kf/Акт%20ГИКЭ%20от%2018.12.2025%20Фолькман.pdf",
+  "independentTextReread": {
+    "p4": "ГАИО Ф291 Оп1 Д4327 Л1–6об 1861 inventory square 8×8 sazhen and seven upper window openings front and sides; iron roof and pipes green in 1861, not 1915 color proof.",
+    "p5": "ГАИО Ф23 Оп1 Д99 Л52–52об 1881 inventory length24 arshin, width21 arshin, height10 arshin8 vershok, datum unreported. 1907 remains two-storey; 1909 permit separate wooden sheds/laundry not main extension.",
+    "p6": "Historical body described as two-storey rectangle, seven front axes, three-axis central risalit/attic, six side axes partially blocked; 2008–09 third floor and rear addition excluded."
+  },
+  "sourceDimensions": {
+    "arshinM": 0.7112,
+    "vershokM": 0.04445,
+    "sazhenM": 2.1336,
+    "adopted1881W_D": [
+      17.0688,
+      14.9352
+    ],
+    "adoptedAreaM2": 254.92594176,
+    "alternative1861W_D": [
+      17.0688,
+      17.0688
+    ],
+    "alternativeAreaM2": 291.34393344,
+    "alternativeAreaDifferencePercent": 14.285714286,
+    "reported1881HeightM": 7.4676,
+    "heightDatum": "unknown; not identified eave or ridge and not used as measured model height"
+  },
+  "actualGeometry": {
+    "bodyAreaM2": 254.9259368701,
+    "bodyIoU": 0.999999980818,
+    "groundY0M2": 256.0747374054,
+    "roofM2": 262.6645058724,
+    "roofGapM2": 0,
+    "roofOverhangM2": 7.7385690024,
+    "fullM2": 265.7103083132,
+    "boundsXYZ": [
+      [
+        -8.70940051,
+        0,
+        -7.58760023
+      ],
+      [
+        8.70940051,
+        8.43500042,
+        7.87759978
+      ]
+    ],
+    "bodyTopY": 7.150000095,
+    "roofBottomY": 7.114999771,
+    "roofPeakY": 8.43500042,
+    "roofPitchDegrees": 9.8689,
+    "AABBConnectedCount": 172,
+    "detached": []
+  },
+  "method": "Direct GLB buffer decoding, triangle projection and polygon unions, transformed world node coordinates in local physical meters, AABB attachment broadphase. Not structural engineering collision certification. No map fit.",
+  "preview": "Independently inspected. 7 front axes, 3 central archivolts, 6 upper side openings consistent with later descriptive evidence, lower side intentionally plain; exact 1915 closure and window count unknown. Roof pitch, eaves and peak speculative. No absolute placement or materials claimed measured."
+}

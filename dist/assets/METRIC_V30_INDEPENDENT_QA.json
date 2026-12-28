@@ -1,0 +1,101 @@
+{
+  "status": "PASS bounded current Nikolskaya reference, exact existing interior present junctions, new cycle; no historical metrology",
+  "sourceSHA256": "14505f1b01f6c0599f00741f8ab1f5e63afd2175edb22025e51ebf07fde864d4",
+  "sourceBBox": [
+    40.9708,
+    56.9939,
+    40.977,
+    56.9981
+  ],
+  "currentSourceWays": [
+    123299978,
+    1214266440
+  ],
+  "nodeCount": 18,
+  "startNode": "828500334",
+  "stopNode": "828500333",
+  "sharedNodes": [
+    "828500334",
+    "828500333"
+  ],
+  "exactIncidenceSplits": {
+    "M51": "828500334",
+    "M123": "828500333"
+  },
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M127",
+  "historicalRef": "S006",
+  "toponymID": "TOP0257",
+  "newLengthM": 453.08027270094766,
+  "combinedLengthM": 26742.115470908753,
+  "sourceRecords": 126,
+  "components": 17,
+  "cycleRank": 24,
+  "effectiveComponent": {
+    "id": 1,
+    "edges": 29,
+    "nodes": 23,
+    "cycles": 7
+  },
+  "old125RecordsExact": true,
+  "old16UnrelatedMeshesExact": true,
+  "oldComponentSurfaceLossM2": 8.697371838860716e-10,
+  "addedAreaM2": 902.1415473263618,
+  "minNewComponentClearanceM": 190.7914334796545,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 40.57409472543649,
+  "current107BuildingsOverlapM2": 0,
+  "closestCurrentBuildingM": 10.607238582505705,
+  "currentRailWaterWays": 0,
+  "oldGraphicRailGapM": 1905.2848217759833,
+  "oldGraphicWaterGapM": 420.2573777414098,
+  "KokuyMinGapM": 208.18309813414973,
+  "all95SceneOverlapM2": 0,
+  "closestSceneM": 10.963263162794938,
+  "closestScene": "209",
+  "old59LabelOverlapM2": 0,
+  "old59LabelMinGapM": 85.17364694848581,
+  "actualRoadMesh": {
+    "triangles": 7621,
+    "samples": 68589,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "component1AreaM2": 10669.42014805007
+  },
+  "actualLabelMesh": {
+    "labels": 60,
+    "triangles": 1168,
+    "samples": 10512,
+    "minTerrainGapM": 0.04499317034053263,
+    "maxTerrainGapM": 0.045006300036074975,
+    "SVG": 60,
+    "textureRequests": 60,
+    "old59Exact": true,
+    "newGlyph": {
+      "status": "PASS fixed ground glyph",
+      "label": "label-60",
+      "edge": "M127",
+      "checkedActualScene": 95,
+      "checkedCurrentBuildings": 107,
+      "closestScene": [
+        10.959761407032945,
+        "256"
+      ],
+      "closestCurrentBuildingM": 8.816395598865629,
+      "oldLabelMinGapM": 78.72521461038052,
+      "roadGapM": 0.9463679462740292,
+      "currentMappedPathMinM": 0.5517196112661632,
+      "triangles": 12,
+      "heightM": 8.0,
+      "widthM": 51.23809523809524,
+      "sourceAlongM": 250.17066699824508,
+      "textureSize": [
+        538,
+        84
+      ],
+      "terrainOffsetM": 0.045
+    }
+  },
+  "limits": "18 exact current vertices, existing M51/M123 interior junctions, historical source TOP0257/S006/official GIKЭ2022 p4. Technical 2m ribbon not historic width, grade, measured length or exact former junctions. No claims outside bounds, no other homonymous Nikolskaya."
+}

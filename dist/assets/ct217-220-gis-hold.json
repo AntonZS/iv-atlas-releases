@@ -1,0 +1,199 @@
+{
+  "scope": "Independent diagnostic GIS only; modern position not historical surveyed position; no scene modifications",
+  "scaleFactor": 1.043231746605853,
+  "decision": "HOLD both absolute placements",
+  "CT220": {
+    "localActualQA": "CT217_CT220_CT60_ACTUAL_LOCAL_QA.json",
+    "prelossOSM": {
+      "way": 691533101,
+      "lastEdited": "2019-05-21",
+      "source": "https://www.openstreetmap.org/way/691533101/history",
+      "outlineLegacy": [
+        [
+          -407.39876972,
+          -992.89045027
+        ],
+        [
+          -402.23185966,
+          -1008.67507407
+        ],
+        [
+          -412.47104404,
+          -1012.00376074
+        ],
+        [
+          -417.64141871,
+          -996.2292084
+        ]
+      ],
+      "centroidLegacy": [
+        -409.935773033,
+        -1002.449623371
+      ]
+    },
+    "bodyM2": 194.624609,
+    "fullM2": 205.762168,
+    "direct1915": {
+      "northRedlineRaw": [
+        [
+          4400,
+          4544
+        ],
+        [
+          4470,
+          4521
+        ],
+        [
+          4550,
+          4493
+        ],
+        [
+          4616,
+          4473
+        ]
+      ],
+      "northRedlineBodyCrossM": 17.323149,
+      "northRedlineFullCrossM": 17.71324,
+      "approxAxisRaw": [
+        [
+          4400,
+          4565
+        ],
+        [
+          4470,
+          4541
+        ],
+        [
+          4550,
+          4515
+        ],
+        [
+          4600,
+          4499
+        ],
+        [
+          4650,
+          4485
+        ],
+        [
+          4700,
+          4465
+        ]
+      ],
+      "axisClearM": 5.77073,
+      "Q077BodyOverlapM2": 28.32675
+    },
+    "publishedS007AxisClearM": 12.348243,
+    "direct1920": {
+      "approxAxisRaw": [
+        [
+          2486,
+          3516
+        ],
+        [
+          2526,
+          3558
+        ],
+        [
+          2553,
+          3588
+        ],
+        [
+          2590,
+          3622
+        ],
+        [
+          2637,
+          3668
+        ]
+      ],
+      "axisClearM": 4.905152
+    },
+    "officialSourceP55": {
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=55",
+      "rawRenderedSize": [
+        1628,
+        2480
+      ],
+      "fourCurrentJunctionsRaw": [
+        [
+          840,
+          1943
+        ],
+        [
+          419,
+          1351
+        ],
+        [
+          868,
+          1125
+        ],
+        [
+          1246,
+          1614
+        ]
+      ],
+      "junctionsLegacy": [
+        [
+          -355.02,
+          -1113.6
+        ],
+        [
+          -400.51,
+          -978.72
+        ],
+        [
+          -310.61,
+          -943.65
+        ],
+        [
+          -262.37,
+          -1071.86
+        ]
+      ],
+      "affineResidualEachLegacy": [
+        3.93798,
+        4.1692,
+        4.89181,
+        4.6606
+      ],
+      "warning": "old duty chart, unspecified scale/date; target outline not isolated from parcel; no independent building controls. Not accepted georeference."
+    },
+    "conclusion": "HOLD, redline mismatch rather than axis overlap. Retain exact preloss proxy, not proof of 1915 position."
+  },
+  "CT217": {
+    "localActualQA": "CT217_CT220_CT60_ACTUAL_LOCAL_QA.json",
+    "source": "https://api.openstreetmap.org/api/0.6/way/697027112/full",
+    "wayID": 697027112,
+    "tag": "man_made=water_tower",
+    "version": 1,
+    "timestamp": "2019-06-13T22:09:12Z",
+    "UTMareaM2": 29.6656078,
+    "UTMcentroid": [
+      620141.80284088,
+      6319335.42438342
+    ],
+    "OSMApproxOverallDiameterM": 6.19,
+    "legacyCenter": [
+      90.59227452,
+      -350.53271456
+    ],
+    "raw1915Center": [
+      5471.38097584,
+      5203.49351917
+    ],
+    "raw1920Center": [
+      2636.17263681,
+      3176.57022752
+    ],
+    "graphicBlock1915": "Q169",
+    "nearestPublishedStreet": {
+      "id": "S067",
+      "name": "Крутицкая",
+      "distanceM": 175.25145
+    },
+    "nearestFactoryProxyCenterDistanceM": 515.936362,
+    "sourceNotes": "Current tower outline lies near Uvod in orange parcel adjacent to green labeled industrial parcel in 1915, within 1920 schematic bank-side grounds, no tower glyph. Modern OSM plan does not determine historic factory phase or vertical support. Actual model upper enclosure across corners 5.4m, local support datum 0, transition13.2m; not same observed envelope or world height.",
+    "conclusion": "HOLD: obtain original factory roofing/shaft support architectural plan and historic datum; future independent locator only."
+  }
+}

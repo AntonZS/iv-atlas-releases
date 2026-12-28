@@ -191,5 +191,21 @@
     "footprintNotRepositioned": true
   },
   "status": "research only, no scene",
-  "hold": "HOLD absolute placement and original measured heights/roof detail; no automatic proxy removal."
+  "hold": "HOLD absolute placement and original measured heights/roof detail; no automatic proxy removal.",
+  "gisSourceReview088": {
+    "result": "HOLD",
+    "source": "Проверка открытых источников отдельным исследовательским потоком",
+    "note": "Дополнительная проверка источников: документ 2014 подтверждает 28,3 × 16,4 м; схема 2023, с. 42, 1:4000 фиксирует большой участок в местной системе Иваново, не индивидуальный контур/МСК здания. Муниципальная ГИС 2024, с. 30, без координатной сетки. Независимых опор для конкретного исторического здания нет: локальная GLB сохранена, абсолютная посадка HOLD.",
+    "sources": [
+      {
+        "title": "ГИКЭ 14.03.2023, с. 42 — схема большого участка 1:4000",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=42"
+      },
+      {
+        "title": "ГИКЭ 01.04.2024, с. 30 — муниципальная ГИС без координатной сетки",
+        "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ef4/0woa5no0n6z0g1kteq3dm1ajkbbufyo7/Акт%20экспертизы%20от%2001.04.2024.pdf#page=30"
+      }
+    ],
+    "noNewPose": true
+  }
 }

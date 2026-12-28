@@ -1,0 +1,281 @@
+{
+  "baseVersion": "0.7.86",
+  "assetsNearROI": [
+    {
+      "asset": "assets/pokrov-street.glb",
+      "sha256": "5304902b16f93dc93051edc1bb1e90ab0fde2dad99aa5709031b4d0afcef29d8",
+      "optional": false
+    },
+    {
+      "asset": "assets/ilyin-preserved.glb",
+      "sha256": "4c72a662b48c26b783af3ffadaf331459f77ec9f15d3c625c90da73c793978dd",
+      "optional": false
+    },
+    {
+      "asset": "assets/ct-103.glb",
+      "sha256": "7aadfa40642effe87d2931ef0740a6b2e08c51d8be584644d96498c0c4f6135d",
+      "optional": false
+    }
+  ],
+  "obstacleCounts": {
+    "actualGLB": 3,
+    "foundation": 69,
+    "archivalProxyDiagnostic": 176,
+    "kokuy": 4,
+    "graphicInterior": 28
+  },
+  "candidateEdges": [
+    {
+      "id": "S052-2",
+      "routeId": "S052",
+      "name": "2-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -600.493,
+          -1296.227
+        ],
+        [
+          -677.214,
+          -1008.756
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287760/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1217999290",
+        "1217999291",
+        "493742235",
+        "521338696"
+      ],
+      "modernP90M": 11.20634,
+      "modernMaxM": 13.543621,
+      "lengthM": 310.395523,
+      "nearestM": {
+        "actualGLB": [
+          151.666075,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          151.701752,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          0.0,
+          "867"
+        ],
+        "kokuy": [
+          378.695257,
+          "researchMask"
+        ],
+        "graphicInterior": [
+          0.0,
+          "Q064"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "graphicInterior",
+          "distanceM": 0.0,
+          "id": "Q064",
+          "requiredM": 1.0
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.039671683973225,
+        26.073326728369327
+      ],
+      "maxSampledGradePercent": 1.9742383622434447,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S053-1",
+      "routeId": "S053",
+      "name": "3-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -720.516,
+          -1398.933
+        ],
+        [
+          -732.722,
+          -1357.241
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287761/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254867"
+      ],
+      "modernP90M": 61.910518,
+      "modernMaxM": 66.383733,
+      "lengthM": 45.320097,
+      "nearestM": {
+        "actualGLB": [
+          433.581233,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          433.715745,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          3.837225,
+          "662"
+        ],
+        "kokuy": [
+          418.795136,
+          "researchMask"
+        ],
+        "graphicInterior": [
+          4.612731,
+          "Q045"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 61.910518,
+          "maxM": 66.383733,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        25.891507854465228,
+        26.12799290202123
+      ],
+      "maxSampledGradePercent": 2.3934588213216306,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S054-1",
+      "routeId": "S054",
+      "name": "4-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -856.814,
+          -1372.494
+        ],
+        [
+          -935.759,
+          -1071.867
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254868",
+        "365190847"
+      ],
+      "modernP90M": 8.741982,
+      "modernMaxM": 26.067662,
+      "lengthM": 324.257012,
+      "nearestM": {
+        "actualGLB": [
+          429.309991,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          429.34549,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          5.21526,
+          "561"
+        ],
+        "kokuy": [
+          557.429341,
+          "researchMask"
+        ],
+        "graphicInterior": [
+          6.179162,
+          "Q023"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 8.741982,
+          "maxM": 26.067662,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.38709348073406,
+        25.29646950648061
+      ],
+      "maxSampledGradePercent": 0.9415999306150622,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S060-1",
+      "routeId": "S060",
+      "name": "Воробьевская",
+      "pointsLegacyXN": [
+        [
+          -1042.985,
+          -1087.895
+        ],
+        [
+          -935.759,
+          -1071.867
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1213624482",
+        "1214508940",
+        "1214553005",
+        "1219939379",
+        "518635362",
+        "521338698",
+        "556726811",
+        "556726812"
+      ],
+      "modernP90M": 22.51208,
+      "modernMaxM": 23.167011,
+      "lengthM": 113.104374,
+      "nearestM": {
+        "actualGLB": [
+          429.590985,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          429.624853,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          10.1696,
+          "345"
+        ],
+        "kokuy": [
+          797.481152,
+          "researchMask"
+        ],
+        "graphicInterior": [
+          8.514345,
+          "Q021"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 22.51208,
+          "maxM": 23.167011,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.634515307911528,
+        25.00139192896617
+      ],
+      "maxSampledGradePercent": 0.9700585863227097,
+      "strictPriorS004Clip": false
+    }
+  ],
+  "missing": []
+}

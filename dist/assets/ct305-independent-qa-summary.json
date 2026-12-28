@@ -1,0 +1,26 @@
+{
+  "status": "Independent actual local PASS, transcribed from archival_measurements result supplied by root; no new verification asserted here",
+  "base": {
+    "sha256": "66b4ec83017c76005ade23f73652ad299354f9e6c458749ea054ce3b23ab7ca0",
+    "meshes": 92,
+    "triangles": 14704,
+    "groundedGroups": [
+      29,
+      63
+    ],
+    "clearOpeningM": 3.67
+  },
+  "proposal": {
+    "sha256": "0343683ac391b4cd7a00a735d24387a14821bb6630e6ac219ce116289d2d2ab0",
+    "meshes": 134,
+    "triangles": 24552,
+    "baseNodesUnchanged": 92,
+    "addedLeafNodes": 42
+  },
+  "bothBoundsM": [
+    9.52,
+    4.88,
+    1.13
+  ],
+  "limits": "Local only; alternate 2022 proposed leaves are not proved 1910 gates; no absolute placement."
+}

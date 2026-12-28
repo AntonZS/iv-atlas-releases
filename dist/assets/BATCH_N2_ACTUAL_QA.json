@@ -1,0 +1,28 @@
+{
+  "status": "PASS independent standalone actual CT31; compiled guard pending",
+  "meshCount": 10,
+  "triangles": 1750,
+  "remainderMeshes": 12,
+  "originalMeshes": 22,
+  "originalBINByteExact": true,
+  "actualCapAreaM2": 307.4109786309558,
+  "minTerrainGapM": 0.10204176875628335,
+  "bottomMaxTerrainGapM": -0.1499994402471927,
+  "probes": 396,
+  "exactPreviousWrapperSHAReproduced": true,
+  "crossPrior57": {
+    "count": 57,
+    "overlaps": 0,
+    "nearestM": 217.6372959868571
+  },
+  "roadGapM": 12.933990771246812,
+  "labelGapM": 23.968182511061844,
+  "oldRetainedSiblingGapM": [
+    23.556463343006403,
+    29.209650256485777
+  ],
+  "waterGapM": 866.3047188757597,
+  "railGapM": 2117.341322122997,
+  "currentNeighborAndRoadOverlap": 0,
+  "scope": "Headless actual Three GLTFLoader + generic cap test. Source old roof/gate dimensions estimate retained; no historical grade claim. Cross57 verified before reset against same exact .9.11, wrapper and remainder SHA reproduced. CT32/33 HOLD. No canonical/public changes."
+}

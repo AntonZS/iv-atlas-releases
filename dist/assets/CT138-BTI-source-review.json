@@ -1,0 +1,25 @@
+{
+  "id": "CT-138",
+  "duplicateQueueId": "OKN-DEC-347",
+  "name": "Жилой дом и рогожная мастерская С.О.Сергеева, Дальний тупик 6",
+  "status": "existing .9.4 estimated current site, do not create or move new model",
+  "newEvidence": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ad8/fw408wncq4aul3jbebzdn51oc0t65mpo/2.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%A2%D1%83%D0%BF%D0%B8%D0%BA%20%D1%83%D0%BB.%2C%206%29.pdf",
+    "sha256": "5b751d482dd209002652271cbb74de2109326072bacd03a10acb918ec792c031",
+    "pages": 54,
+    "assessment": "04–07.12.2023; signed 03.02.2024",
+    "p3–6": "28.03.1906 permission for brick workshop; 1910s second residential floor; retained authentic composition and volume; exact date unknown. Ruined one-storey former bath and SE wooden late entrance excluded.",
+    "p13": "2023 descriptive approximate 11.5×26.5m, separate ruined volume",
+    "p28": "actual 1990 BTI plot plan: lit.A two storey brick 10.58×24.90m; H6.70m (datum unspecified); area by product263.442m², prospective volume1765.0614m³.",
+    "p31": "two floors, year до 1917 г. later retrospective generic; average internal ceiling height3.10m; volume visually ~1770m³ (handwriting), consistent with p28. Does not prove precise year of second-floor work.",
+    "p37": "1966 floor plans with changes, matches width10.58 and length24.90 label; no historical roof/eave survey."
+  },
+  "currentExistingModel": {
+    "asset": "sergeev-ct138.glb",
+    "sourcePlanM2": 320.3172,
+    "actualGroundM2": 321.3863,
+    "sourcePlanVsBTI_pct": 21.589268226023183,
+    "currentOSM": 211102787,
+    "conclusion": "Existing mesh is direct current OSM proxy. Measured 1990 BTI dimensions conflict with current gross and 2023 estimate. Do not silently resize or move, and do not claim historic exact. Investigate current source geometry or building phase before any revision. Existing estimated placement remains distinct from source review."
+  }
+}

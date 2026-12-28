@@ -1,0 +1,534 @@
+{
+  "title": "Vitov ensemble CT291–295",
+  "sourceCheckedFrom": "8a941374cc72595eb36038d02072258d96288402",
+  "scope": "Independent local metric studies rebuilt from retained verified source facts after cloud reset. No canonical changes or archive orders.",
+  "sourceFacts": {
+    "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+    "document": "ГИКЭ 22.10.2026, 174p, actually downloaded and visually read before cloud reset; no archival requests",
+    "phase": "Existing second-half XIX Klyunin square body expanded by S.V.Napalkov project 1901–03; A/Б/В/Е/Д in 1915. Blue late/nonheritage excluded; altered stables and cowhouse not included. 2000 south side annex and east silicate annex of Б omitted. Gates/arch lost not reconstructed.",
+    "metrics": {
+      "CT291": {
+        "source": "1988 p39–40 first and second floor scale; approx 294px/10m p39, rectified historical core excluding projections",
+        "adopted": [
+          18.95,
+          28.04,
+          15.36,
+          11.25
+        ],
+        "description": "A main residence, W=front, D=depth, front block depth, rear wing width. Two storeys hipped; original one larger north axis/left balcony and five old narrower axes; later color uncertain."
+      },
+      "CT292": {
+        "source": "1988 p42–43 graphic approx292px/10m; p173 phase comparison",
+        "adopted": [
+          7.36,
+          18.05
+        ],
+        "description": "Б fligel two storeys hip, three front axes, segmental lower, rectangular upper. 1930s photo p160; later lower side and rear additions excluded."
+      },
+      "CT293": {
+        "source": "2026 p173 purple graphic proxy, corroborated phase and 1989 photo p170",
+        "adopted": [
+          20.94,
+          10.39,
+          3.12,
+          10.85
+        ],
+        "description": "В ambar + cellars; width/depth/recess/east wing. Raised west/right risalit, triangular attic and caps supported by photo p170. 3 windows with triangular flanks and segmental central. Cellar not modeled."
+      },
+      "CT294": {
+        "source": "2026 p173 purple graphic proxy, phase and 1989 photo p171",
+        "adopted": [
+          30.87,
+          11.02
+        ],
+        "description": "Е carriage house, gable, three broad segmental gates, small windows. Figurative attic reconstructed as simple interpreted mass; right later door excluded; canopy omitted."
+      },
+      "CT295": {
+        "source": "2026 p173 purple graphic proxy, phase p8 and photo p170",
+        "adopted": [
+          14.9,
+          6.7
+        ],
+        "description": "Д coachman and laundry, hip, 5 axes 3+2. Later rectangular opening treatment reverted to segmental per GIKЭ. No modern canopy."
+      }
+    },
+    "archivalMeasurementAgent": {
+      "p173Crop": "x166..1059,y269..959 on 1191x1684 raster (2x), polygons are crop-local pixels",
+      "polygons": {
+        "A": [
+          [
+            126,
+            393
+          ],
+          [
+            226,
+            382
+          ],
+          [
+            232,
+            435
+          ],
+          [
+            311,
+            426
+          ],
+          [
+            320,
+            496
+          ],
+          [
+            138,
+            516
+          ]
+        ],
+        "Б": [
+          [
+            114,
+            281
+          ],
+          [
+            229,
+            269
+          ],
+          [
+            234,
+            316
+          ],
+          [
+            120,
+            330
+          ]
+        ],
+        "В": [
+          [
+            348,
+            464
+          ],
+          [
+            412,
+            457
+          ],
+          [
+            415,
+            477
+          ],
+          [
+            485,
+            470
+          ],
+          [
+            490,
+            516
+          ],
+          [
+            355,
+            531
+          ]
+        ],
+        "Е": [
+          [
+            475,
+            241
+          ],
+          [
+            546,
+            233
+          ],
+          [
+            568,
+            432
+          ],
+          [
+            496,
+            440
+          ]
+        ],
+        "Д": [
+          [
+            363,
+            254
+          ],
+          [
+            459,
+            243
+          ],
+          [
+            464,
+            286
+          ],
+          [
+            369,
+            298
+          ]
+        ]
+      },
+      "affine": "E=.154173729*x+.000138182426*y+2215047.48; N=.000138182426*x−.154173729*y+306230.620",
+      "rms_m": 0.097,
+      "loo_m": 0.117,
+      "graphicAreas_m2": {
+        "A": 432.285,
+        "Б": 132.337,
+        "В": 182.36,
+        "Е": 342.294,
+        "Д": 100.248
+      },
+      "warning": "Local graphic registration to 12 legal parcel controls only; not historical positional survey. Model rectifies graphic service polygons to conservative orthogonal proxies, no absolute placement."
+    }
+  },
+  "items": [
+    {
+      "id": "CT291",
+      "name": "Главный дом лит. А",
+      "address": "Иваново, пр. Ленина 60 лит. А (Александровская)",
+      "historicPhase": "1901–1903 reconstruction; A contains older second-half XIX core",
+      "status": "local-model-review",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "sourceMetricBasis": {
+        "source": "1988 p39–40 first and second floor scale; approx 294px/10m p39, rectified historical core excluding projections",
+        "adopted": [
+          18.95,
+          28.04,
+          15.36,
+          11.25
+        ],
+        "description": "A main residence, W=front, D=depth, front block depth, rear wing width. Two storeys hipped; original one larger north axis/left balcony and five old narrower axes; later color uncertain."
+      },
+      "localShape": [
+        [
+          -9.475,
+          -14.02
+        ],
+        [
+          9.475,
+          -14.02
+        ],
+        [
+          9.475,
+          14.02
+        ],
+        [
+          -1.7750000000000004,
+          14.02
+        ],
+        [
+          -1.7750000000000004,
+          1.3399999999999999
+        ],
+        [
+          -9.475,
+          1.3399999999999999
+        ]
+      ],
+      "actualBodyArea_m2": 433.7220230102539,
+      "sourceGraphicArea_m2": 432.285,
+      "heightsHypothesis_m": {
+        "wall": 7.65,
+        "hipRises": [
+          1.95,
+          1.45
+        ]
+      },
+      "heightWarning": "All vertical levels, ornamental projections and roof pitches visual estimates, not surveyed dimensions.",
+      "historicFacadeEvidence": "A main residence, W=front, D=depth, front block depth, rear wing width. Two storeys hipped; original one larger north axis/left balcony and five old narrower axes; later color uncertain.",
+      "glb": "models/CT291-local.glb",
+      "preview": "models/CT291-preview.png",
+      "sha256": "b281dfbaac66d663af791902fe5c23e0aceeeff989166046be49c8867f96224b",
+      "qa": {
+        "id": 291,
+        "sha256": "b281dfbaac66d663af791902fe5c23e0aceeeff989166046be49c8867f96224b",
+        "bodyArea_m2": 433.7220230102539,
+        "meshCount": 778,
+        "connected": 778,
+        "detached": [],
+        "roofMinz_m": [
+          7.605000019073486,
+          7.605000019073486
+        ],
+        "bodyTop_m": 7.650000095367432,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "uncertainties": [
+        "Rebuilt after cloud reset, new SHA not previous artifact.",
+        "A/Б metric 1988 graphic scaled with 2026 phase corroboration; services local rectified current protection diagram, not historic survey. Minor wall jogs not asserted exact.",
+        "Paint subdued illustrative, not confirmed 1915. Details schematic, windows non-boolean. No absolute position, no DSM, no scene or proxy deletion.",
+        "Lower side openings omitted; balcony supports and rail estimated, no exact historic courtyard canopy."
+      ]
+    },
+    {
+      "id": "CT292",
+      "name": "Флигель лит. Б",
+      "address": "Иваново, пр. Ленина 60 лит. Б (Александровская)",
+      "historicPhase": "1901–1903",
+      "status": "local-model-review",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "sourceMetricBasis": {
+        "source": "1988 p42–43 graphic approx292px/10m; p173 phase comparison",
+        "adopted": [
+          7.36,
+          18.05
+        ],
+        "description": "Б fligel two storeys hip, three front axes, segmental lower, rectangular upper. 1930s photo p160; later lower side and rear additions excluded."
+      },
+      "localShape": [
+        [
+          -3.68,
+          -9.025
+        ],
+        [
+          3.68,
+          -9.025
+        ],
+        [
+          3.68,
+          9.025
+        ],
+        [
+          -3.68,
+          9.025
+        ]
+      ],
+      "actualBodyArea_m2": 132.84799194335938,
+      "sourceGraphicArea_m2": 132.337,
+      "heightsHypothesis_m": {
+        "wall": 6.95,
+        "hipRise": 1.5
+      },
+      "heightWarning": "All vertical levels, ornamental projections and roof pitches visual estimates, not surveyed dimensions.",
+      "historicFacadeEvidence": "Б fligel two storeys hip, three front axes, segmental lower, rectangular upper. 1930s photo p160; later lower side and rear additions excluded.",
+      "glb": "models/CT292-local.glb",
+      "preview": "models/CT292-preview.png",
+      "sha256": "2db61acff88b0447008f64c25a8a3c0a4848de97d57f32bc4156f1969f528f5d",
+      "qa": {
+        "id": 292,
+        "sha256": "2db61acff88b0447008f64c25a8a3c0a4848de97d57f32bc4156f1969f528f5d",
+        "bodyArea_m2": 132.84799194335938,
+        "meshCount": 442,
+        "connected": 442,
+        "detached": [],
+        "roofMinz_m": [
+          6.914999961853027
+        ],
+        "bodyTop_m": 6.949999809265137,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "uncertainties": [
+        "Rebuilt after cloud reset, new SHA not previous artifact.",
+        "A/Б metric 1988 graphic scaled with 2026 phase corroboration; services local rectified current protection diagram, not historic survey. Minor wall jogs not asserted exact.",
+        "Paint subdued illustrative, not confirmed 1915. Details schematic, windows non-boolean. No absolute position, no DSM, no scene or proxy deletion.",
+        "South and east late annexes omitted; five side axes and central axis rhythm inferred from drawings."
+      ]
+    },
+    {
+      "id": "CT293",
+      "name": "Амбар с погребами лит. В",
+      "address": "Иваново, пр. Ленина 60 лит. В (Александровская)",
+      "historicPhase": "1901–1903",
+      "status": "local-model-review",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "sourceMetricBasis": {
+        "source": "2026 p173 purple graphic proxy, corroborated phase and 1989 photo p170",
+        "adopted": [
+          20.94,
+          10.39,
+          3.12,
+          10.85
+        ],
+        "description": "В ambar + cellars; width/depth/recess/east wing. Raised west/right risalit, triangular attic and caps supported by photo p170. 3 windows with triangular flanks and segmental central. Cellar not modeled."
+      },
+      "localShape": [
+        [
+          -10.47,
+          -2.075
+        ],
+        [
+          0.379999999999999,
+          -2.075
+        ],
+        [
+          0.379999999999999,
+          -5.195
+        ],
+        [
+          10.47,
+          -5.195
+        ],
+        [
+          10.47,
+          5.195
+        ],
+        [
+          -10.47,
+          5.195
+        ]
+      ],
+      "actualBodyArea_m2": 183.7146110534668,
+      "sourceGraphicArea_m2": 182.36,
+      "heightsHypothesis_m": {
+        "wall": 3.85,
+        "westernRisalitWall": 4.35,
+        "hipRises": [
+          1.05,
+          1.2
+        ]
+      },
+      "heightWarning": "All vertical levels, ornamental projections and roof pitches visual estimates, not surveyed dimensions.",
+      "historicFacadeEvidence": "В ambar + cellars; width/depth/recess/east wing. Raised west/right risalit, triangular attic and caps supported by photo p170. 3 windows with triangular flanks and segmental central. Cellar not modeled.",
+      "glb": "models/CT293-local.glb",
+      "preview": "models/CT293-preview.png",
+      "sha256": "9637d685645266ee6d4c4c79562d2c815c39daf18c477bc4f0ffd3279ae93968",
+      "qa": {
+        "id": 293,
+        "sha256": "9637d685645266ee6d4c4c79562d2c815c39daf18c477bc4f0ffd3279ae93968",
+        "bodyArea_m2": 183.7146110534668,
+        "meshCount": 207,
+        "connected": 207,
+        "detached": [],
+        "roofMinz_m": [
+          3.815000057220459,
+          4.315000057220459
+        ],
+        "bodyTop_m": 3.8499999046325684,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "uncertainties": [
+        "Rebuilt after cloud reset, new SHA not previous artifact.",
+        "A/Б metric 1988 graphic scaled with 2026 phase corroboration; services local rectified current protection diagram, not historic survey. Minor wall jogs not asserted exact.",
+        "Paint subdued illustrative, not confirmed 1915. Details schematic, windows non-boolean. No absolute position, no DSM, no scene or proxy deletion.",
+        "Raised west/right risalit, attic and caps supported by 1989 photo. Upper roof rests on raised layer z4.35; cellar omitted. Left minor openings illustrative."
+      ]
+    },
+    {
+      "id": "CT294",
+      "name": "Каретный сарай лит. Е",
+      "address": "Иваново, пр. Ленина 60 лит. Е (Александровская)",
+      "historicPhase": "1901–1903",
+      "status": "local-model-review",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "sourceMetricBasis": {
+        "source": "2026 p173 purple graphic proxy, phase and 1989 photo p171",
+        "adopted": [
+          30.87,
+          11.02
+        ],
+        "description": "Е carriage house, gable, three broad segmental gates, small windows. Figurative attic reconstructed as simple interpreted mass; right later door excluded; canopy omitted."
+      },
+      "localShape": [
+        [
+          -15.435,
+          -5.51
+        ],
+        [
+          15.435,
+          -5.51
+        ],
+        [
+          15.435,
+          5.51
+        ],
+        [
+          -15.435,
+          5.51
+        ]
+      ],
+      "actualBodyArea_m2": 340.1874084472656,
+      "sourceGraphicArea_m2": 342.294,
+      "heightsHypothesis_m": {
+        "wall": 3.95,
+        "gableRise": 1.8
+      },
+      "heightWarning": "All vertical levels, ornamental projections and roof pitches visual estimates, not surveyed dimensions.",
+      "historicFacadeEvidence": "Е carriage house, gable, three broad segmental gates, small windows. Figurative attic reconstructed as simple interpreted mass; right later door excluded; canopy omitted.",
+      "glb": "models/CT294-local.glb",
+      "preview": "models/CT294-preview.png",
+      "sha256": "66b602d42215d61b251ef2042cf82cbdacab623f6620e693f06bd8f73bac208a",
+      "qa": {
+        "id": 294,
+        "sha256": "66b602d42215d61b251ef2042cf82cbdacab623f6620e693f06bd8f73bac208a",
+        "bodyArea_m2": 340.1874084472656,
+        "meshCount": 243,
+        "connected": 243,
+        "detached": [],
+        "roofMinz_m": [
+          3.9149999618530273
+        ],
+        "bodyTop_m": 3.950000047683716,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "uncertainties": [
+        "Rebuilt after cloud reset, new SHA not previous artifact.",
+        "A/Б metric 1988 graphic scaled with 2026 phase corroboration; services local rectified current protection diagram, not historic survey. Minor wall jogs not asserted exact.",
+        "Paint subdued illustrative, not confirmed 1915. Details schematic, windows non-boolean. No absolute position, no DSM, no scene or proxy deletion.",
+        "Three gate leaves as non-boolean superficial relief; no through-passage claimed. Precise door/window positions and attic proportional, end gable color illustrative."
+      ]
+    },
+    {
+      "id": "CT295",
+      "name": "Кучерская и прачечная лит. Д",
+      "address": "Иваново, пр. Ленина 60 лит. Д (Александровская)",
+      "historicPhase": "1901–1903",
+      "status": "local-model-review",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "sourceMetricBasis": {
+        "source": "2026 p173 purple graphic proxy, phase p8 and photo p170",
+        "adopted": [
+          14.9,
+          6.7
+        ],
+        "description": "Д coachman and laundry, hip, 5 axes 3+2. Later rectangular opening treatment reverted to segmental per GIKЭ. No modern canopy."
+      },
+      "localShape": [
+        [
+          -7.45,
+          -3.35
+        ],
+        [
+          7.45,
+          -3.35
+        ],
+        [
+          7.45,
+          3.35
+        ],
+        [
+          -7.45,
+          3.35
+        ]
+      ],
+      "actualBodyArea_m2": 99.82999420166016,
+      "sourceGraphicArea_m2": 100.248,
+      "heightsHypothesis_m": {
+        "wall": 3.72,
+        "hipRise": 1.3
+      },
+      "heightWarning": "All vertical levels, ornamental projections and roof pitches visual estimates, not surveyed dimensions.",
+      "historicFacadeEvidence": "Д coachman and laundry, hip, 5 axes 3+2. Later rectangular opening treatment reverted to segmental per GIKЭ. No modern canopy.",
+      "glb": "models/CT295-local.glb",
+      "preview": "models/CT295-preview.png",
+      "sha256": "d97bde39cc80dd024d329b481274a53308424392dd1402763fa7eec565c7ce17",
+      "qa": {
+        "id": 295,
+        "sha256": "d97bde39cc80dd024d329b481274a53308424392dd1402763fa7eec565c7ce17",
+        "bodyArea_m2": 99.82999420166016,
+        "meshCount": 195,
+        "connected": 195,
+        "detached": [],
+        "roofMinz_m": [
+          3.684999942779541
+        ],
+        "bodyTop_m": 3.7200000286102295,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "uncertainties": [
+        "Rebuilt after cloud reset, new SHA not previous artifact.",
+        "A/Б metric 1988 graphic scaled with 2026 phase corroboration; services local rectified current protection diagram, not historic survey. Minor wall jogs not asserted exact.",
+        "Paint subdued illustrative, not confirmed 1915. Details schematic, windows non-boolean. No absolute position, no DSM, no scene or proxy deletion.",
+        "Historically segmental openings supported by text, modern rectilinear state not replicated. Frieze simplified."
+      ]
+    }
+  ]
+}

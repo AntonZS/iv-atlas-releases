@@ -1,0 +1,71 @@
+{
+  "key": "KUVAEV-ARSENIA-37",
+  "name": "Жилой дом усадьбы Товарищества Куваевской мануфактуры, Арсения 37 (Воскресенская)",
+  "date": "Первая половина XIX века (паспорт 1988, оригинальный лист в ГИКЭ2021 p22)",
+  "status": "Local preserved original shell; direct site candidate after independent actual QA",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6ae/34.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%83%D0%BB.%29_compressed.pdf",
+      "date": "18.12.2021",
+      "pages": "6,8,15,22–23,37–38,69",
+      "facts": "Actual p22 1988 passport explicitly house37 first half XIX, ensemble unchanged substantially; lost third floors only industrial. p23 brick two floors. p8/p15 current historic body rectangular, plastered brick, hip, smooth frieze profiled cornice, rectangular unframed windows. Actual individual 2013 insert p37–38 confirms and street photo five windows each level. p69 fig4 15.09.2021 side photo: retained body but modern altered entrance hood. Historical hood wood/iron photograph p38, dimensions not measured, omitted."
+    },
+    {
+      "url": "https://culture37.ru/object/zastrojka-uliczy-arseniya-kompleks/",
+      "facts": "Municipal ensemble, current legal recognition 15.03.2022 №23-o and protection order30.03.2022 №38-o. Distinct from adjacent Bury lina35A and corner39/27."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/504051193",
+      "facts": "Four-corner current mapped building #37, no attached modern gross. Exact current proxy; not a historical survey."
+    }
+  ],
+  "OSM": {
+    "way": 504051193,
+    "rawWGS84LonLat": [
+      [
+        40.9889897,
+        56.997542
+      ],
+      [
+        40.9891403,
+        56.9976461
+      ],
+      [
+        40.9892945,
+        56.9975799
+      ],
+      [
+        40.9891439,
+        56.9974758
+      ]
+    ],
+    "UTM37N": [
+      [
+        620825.0071440127,
+        6318871.388166566
+      ],
+      [
+        620834.5873775374,
+        6318864.293682957
+      ],
+      [
+        620843.3969207075,
+        6318876.145202266
+      ],
+      [
+        620833.81669719,
+        6318883.239665489
+      ]
+    ],
+    "area": 176.0392709731309,
+    "frontLength": 11.921097771178431,
+    "depthEdges": [
+      14.767076921245675,
+      14.767066529620795
+    ],
+    "roadWay": 82443501,
+    "frontEdgeMidpointToRoad": 18.662,
+    "minBodyCornerToRoad": 18.369
+  },
+  "uncertainty": "Modern exact rectangular footprint used unscaled (not historic measured plan). Five front axes in 2013 photo, side five upper axes approximated from partial 2021 photo; lower side openings unknown and omitted, historical hood omitted because extent/dimensions and phase not measured; no modern entry or porch. Approx eave6.55 and crest8.05m, historic hues/height unknown. Hip form and cornice supported. Absolute placement only after independent QA."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "CT120/T19",
+  "status": "source-only; historical envelope documented, exact pre1917 footprint/absolute location HOLD",
+  "passport": {
+    "url": "https://upload.wikimedia.org/wikivoyage/ru/4/40/Passport_3710023000.pdf#page=3",
+    "number": "3710023000",
+    "date": "29.10.1983",
+    "page3": {
+      "overallLengthEastWestM": 43.37,
+      "widthM": 8.46,
+      "includesBellTower": true
+    },
+    "page2": "1905 relocation, adaptation of west side chapel, guardhouse and bell tower, 1962 restoration",
+    "page1": "older XVI century dating interpretation; newer GIKЭ late XVII–early XVIII not overwritten; lists one measured facade",
+    "pages5–6": "actual prefire views; no orthometric photo scale",
+    "pages7–11": "images not verified, measured drawing not observed"
+  },
+  "postFireModernOSM": {
+    "way": "675662389",
+    "lengthM": 28.824750513698685,
+    "widthM": 6.198121649287082,
+    "lengthDifferenceM": -14.545249486301316,
+    "widthDifferenceM": -2.2618783507129185,
+    "derivedModernBearingDeg": 98.87,
+    "note": "Modern 2019 post-fire incomplete polygon, neither historic measured perimeter nor historical azimuth."
+  },
+  "measuredDrawingLead": {
+    "description": "Ополовников, Сокровища Русского Севера (1989), printed pp278–279 captions plan/longitudinal section, target actual graphic not observed; no geometry digitized",
+    "publicIndex": "https://tehne.com/library/opolovnikov-v-sokrovishcha-russkogo-severa-moskva-1989"
+  },
+  "siteContinuity": "2019 GIKЭ pp18–19 preservation/foundation works and government 2020 completion report p65; does not identify historical outline dimensions/center/azimuth",
+  "limits": "Measured envelope of 1983 passport is evidence of then-recorded former church including belfry, not exact pre1917 building footprint or proof of changes between 1905 and 1983. Existing local geometry and phase remain unchanged pending measured source drawing."
+}

@@ -1,0 +1,28 @@
+{
+  "sha": "14bed346743216f0a25a90c31fcccaa5ce4506b92d5be5f4ec20907ef3daf47a",
+  "nodes": 454,
+  "triangles": 5508,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 407.9870920661924,
+  "sourceArea": 407.9871,
+  "IoU": 0.9999999506785202,
+  "roofGap": 0.0,
+  "full": 420.7498804446849,
+  "bounds": [
+    [
+      -10.133000373840332,
+      0.0,
+      -10.36299991607666
+    ],
+    [
+      10.175000190734863,
+      10.0,
+      10.404999732971191
+    ]
+  ],
+  "groundConnectedAABB": 454,
+  "detached": [],
+  "world": "HOLD until independent current pose and scene QA",
+  "preview": "Own final rendered and visually checked: 7 axes main (left of preview), 10 square (right of preview) with six ornate near front corner, classical pilasters, consoles, plain later-source four axes, low hip and no contemporary canopy or dormers. Exact body dimensions remained unchanged, roof/height estimated; upper radius schematic. No photo textures."
+}

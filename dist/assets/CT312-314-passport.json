@@ -1,0 +1,99 @@
+{
+  "id": "CT312",
+  "queueId": "OKN-DEC-358",
+  "name": "Главный жилой дом усадьбы С.В. Лаханина (Ермака 14)",
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf",
+  "sourceSha256": "81be0235bd94e9cf8f518214c788447e70b17095a2511c3c7d56aa1f3f4cb792",
+  "historicalPhase": "1879 inferred by 1878 and1880 assessments; 1886 approved addition and reconstruction, completed preserved volumes confirmed expert p5–6; archival F2 op1 D2033 L6–7 facsimile p64",
+  "planNativeXref": 293,
+  "nativeSizePx": [
+    1429,
+    1073
+  ],
+  "planScale": {
+    "unit": "arshin",
+    "length": 24,
+    "ticksX": [
+      792.5,
+      1144.5
+    ],
+    "metricLengthM": 17.0688,
+    "mPerPx": 0.04849090909090909
+  },
+  "bodyTrace": {
+    "sourcePixelsWidth": 265,
+    "sourcePixelsDepth": 465,
+    "phaseSeamPixelsFrontDepth": 227,
+    "notes": "outer wall approx x609–874,y549–1014; seam around y787; older front at bottom facing south/Всесвятская. Trace from original approved PROJECT, not a survey; ±0.2–0.3m graphic model inputs, execution uncertainty additional."
+  },
+  "independentSource": "1989 BTI p58 native small XREF250 second floor &251 ground, confirms rectangular body and same transverse wall/phase with ratio approximately1.79, project1.755; unclear handwritten digits not assigned exact values. P84 current all 4 photos29.11.2025 confirm surviving five-axis street front, phase material split, same body and descriptive facade detail. Project p64 elevation y430 approximate ground line, y361 interstorey, y275 eave, y218 crest. Not historic as-built measured levels. Actual 2025 roof current material excluded.",
+  "OSM": {
+    "way": 718929647,
+    "grossM2": 358.188,
+    "sidesM": [
+      23.72,
+      15.1
+    ],
+    "warning": "current gross 24% larger than primary approx289.6m², no verified actual core rigid fit, no scaling or placement."
+  },
+  "modelStatus": "local proposal from original 1886 scaled drawing and extant 2025 surfaces; estimated details/decorative heights/colours, no interiors, no precise historic roof statement, no gate/late annex, no absolute placement",
+  "otherCandidates": {
+    "CT313": {
+      "name": "Жилой дом для прислуги",
+      "queueId": "OKN-DEC-359",
+      "address": "Ермака12",
+      "phase": "1899 confirmed p5–6; north silicate annex2004 explicitly excluded, modern door/canopy not original. p59 XREF260 basement/XREF261 ground original B vs B1 phase, width label visually around5.6 m, side old around9.9m and later north ~4m BUT low-res digits uncertain; no adopted exact dimension. p85 actual 29.11.2025 photo distinguishes brick and silicate portions. OSM718929648 gross156.277m², 14.7×10.63m, current generalized tag14Б, not direct historical footprint.",
+      "status": "HOLD source-only, no model or placement until independently read metric labels and original facade phase."
+    },
+    "CT314": {
+      "name": "Склад товаров",
+      "queueId": "OKN-DEC-360",
+      "address": "Академика Мальцева3 стр1",
+      "phase": "1885 stone shed and 1899 two-storey extension to same warehouse, p4–7. Primary p63 XREF290 drawing 0–18 arshin, approx403px, scale .031766m/px, original single-storey project plan x730..1281 y1184..1464 =17.50×8.89m, NOT entire final 1915 volume. 2005 BTI p62 XREF287 actual phase labels unreadable for confident full contour; east silicate 1994 excluded, p86 current photos. OSM718929649 gross390.482m² 22.11×17.67m (gross current), no reliable 1899 phase geometry.",
+      "status": "HOLD source-only, no model/placement."
+    }
+  },
+  "rights": "Own trace/model only; no original photos or scans in public output.",
+  "derivedMetric": {
+    "widthM": 12.85009090909091,
+    "depthM": 22.54827272727273,
+    "frontDepthM": 11.007436363636366,
+    "rearDepthM": 11.540836363636364,
+    "projectInterstoreyM": 3.3458727272727278,
+    "projectEaveM": 7.51609090909091,
+    "projectRidgeM": 10.28007272727273,
+    "bodyM2": 289.74735438842987,
+    "roofOverhangAssumedM": 0.42
+  },
+  "actualQA": {
+    "actualSHA256": "534df83e6aeb53652578cd5dfbd52fc15a6442b74d104be4f6462513aa7a140e",
+    "bodyProjectionM2": 289.74736061597105,
+    "fullProjectionM2": 320.18759209002565,
+    "roofProjectionM2": 320.18759209002565,
+    "bodyUncoveredM2": 0,
+    "nodeCount": 1157,
+    "AABBGroundedConnectedNodes": 1157,
+    "degenerateTriangles": 0,
+    "triangles": 13880,
+    "finite": true,
+    "gltfBoundsM": [
+      [
+        -6.84504557,
+        0,
+        -11.69413662
+      ],
+      [
+        6.84504557,
+        10.28007317,
+        11.69413662
+      ]
+    ],
+    "visual": "Own preview inspected. Brick lower and rear, boarded wood upper front, recurring five front axes, simplified period segmental heads and pilasters. Not survey or photoreal, no source photos republished. West/east positions estimated by observed axis count, actual detailed profile simplified. No watertight claim; AABB connectivity technical only.",
+    "independentQA": "Independent archival agent PASS: 1157 nodes /13880 triangles, zero degenerate, 22 directly grounded, all AABB-connected (not watertight), body289.74736m², roof320.18759m², zero uncovered; native p64 project scale and p5–6/84 phase corroborated. Project not as-built; local only."
+  },
+  "independentGIS0856": {
+    "status": "HOLD",
+    "report": "CT312_INDEPENDENT_GIS_QA.json",
+    "detail": "Transferred CT108 fit approx 250m: held variant target deviations 5.58m; neighboring CT313/314 later annexes; no absolute wrapper."
+  }
+}

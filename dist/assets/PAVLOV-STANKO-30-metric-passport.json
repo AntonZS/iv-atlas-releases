@@ -1,0 +1,85 @@
+{
+  "id": "PAVLOV-STANKO-30",
+  "name": "Дом Д.С. Павлова — условный двухэтажный объём до надстройки",
+  "address": "Панская, ныне ул. Станко, 30",
+  "date": "первая половина XIX в.; Павлов с 1890-х; третий этаж 1930-е",
+  "status": "local massing proxy ONLY / world HOLD / early facade not recovered",
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+      "sha256": "369f19281c22f2350b626d2cf17d588310380f174e7c03bd360d8eb4899b3e92",
+      "pages": "2,3,7,16–17",
+      "evidence": "1988 ensemble passport: #30 Pavlov D.S. first half XIX, third floor 1930s. p3 groups this house among plain first-half XIX facades. Plan p7 independent rectangle; p16 photograph after addition, p17 signed house #30 Alexandrov V.A. May1988."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=31",
+      "sha256": "1a9c4da2d07c732e893d863238a4b0ac5646d39dac861a79b06ac9b787f20142",
+      "pages": "PDF31 nested40 photo15",
+      "evidence": "Official GIKЭ 2026 calls it valuable element of Pan monument group #485; 3F, 9 windows on front, hip roof, third added Soviet. Entire present simplified provincial classical decoration (corner rusticated pilasters, belt between second and third floors, horizontal hoods on third, plain crowning cornice) resulted from Soviet reconstruction. Present surface plastered; no measured historic facade, roof, material/colour chronology."
+    }
+  ],
+  "plan": {
+    "render": "p7 2380×1628 @140dpi",
+    "scale": "279px/100m",
+    "traceApproxRawOuterPx": [
+      [
+        1100,
+        391.7
+      ],
+      [
+        1149.5,
+        394
+      ],
+      [
+        1148.7,
+        439.2
+      ],
+      [
+        1098.5,
+        438
+      ]
+    ],
+    "note": "Thick graphic rectangle width~17.9 and depth~16.4m, measurement uncertainty at least ±1m; 1988 plan not historic survey."
+  },
+  "modern": {
+    "way": "109920317",
+    "url": "https://www.openstreetmap.org/way/109920317",
+    "legacyRing": [
+      [
+        -372.0854947191708,
+        -1515.5040027736263
+      ],
+      [
+        -382.30833253417507,
+        -1529.9033327650866
+      ],
+      [
+        -394.4541620428722,
+        -1521.2949993560817
+      ],
+      [
+        -384.2312780341721,
+        -1506.8957047876493
+      ]
+    ],
+    "F": 1.043231746605853,
+    "edgeLengthsM": [
+      18.42263134140625,
+      15.530654414704822,
+      18.422629106241367,
+      15.530593728956822
+    ],
+    "source": "existing V6 current OSM grid",
+    "note": "~18.42×15.52m, present same-site rectangle supports approximate proxy but cannot prove pre-1917 outline or exact frontage orientation; no world transfer."
+  },
+  "model": {
+    "widthM": 18.0,
+    "depthM": 16.0,
+    "areaM2": 288.0,
+    "eavesM": 6.4,
+    "beltM": 3.1,
+    "ridgeM": 8.0,
+    "footprint": "regular rectangle, lower/upper same; local only",
+    "uncertainty": "rough envelope conditional ±1m or more; heights entirely illustrative, neutral hip roof not historical source; nine window rhythms per floor copied only as late facade proxy, all Soviet ornament removed; side/rear neutral, no conjectural entrances/interior, original roof and original window pattern unknown; colour illustrative, no exact historic appearance."
+  }
+}

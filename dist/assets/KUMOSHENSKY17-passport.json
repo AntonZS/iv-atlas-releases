@@ -1,0 +1,81 @@
+{
+  "key": "KUMOSHENSKY-APTECHNYI-17",
+  "name": "Жилой дом Д.И. Кумошенского, Аптечный переулок 17",
+  "date": "XIX век, середина XIX по краеведческому источнику; заселение семьи с1876",
+  "status": "Local retained shell; direct candidate only after independent GIS checks",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/bf8/Иваново.%20Застройка%20Аптечного%202019.pdf",
+      "date": "26.12.2019",
+      "pages": "6,20",
+      "facts": "p6 confirms #17 among buildings constructed before 1917; p20 fig7 actual photo shows timber upper tier, hip, lower largely refaced retail. Five street upper window axes inferred from photo, four visible side. No historical original lower opening sizes available."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a2/Passport_3700001352.pdf",
+      "pages": "3,16",
+      "facts": "1987 Soviet ensemble passport p3 explicitly #17 wooden upper, predominant rectangular two-floor buildings, historic lower trade and upstairs residential as ensemble context; p16 historic street view partial."
+    },
+    {
+      "url": "https://1000inf.ru/news/53826/",
+      "facts": "Secondary local history: house erected mid-XIX by priest D.I. Kumoshensky, ground floor rented to shoe shop and family upstairs from 1876."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/266274463",
+      "facts": "Mapped detached rectangular building, exact current metric proxy not historic survey. Historic owner name and mid-XIX start_date consistent with historical source."
+    }
+  ],
+  "OSM": {
+    "way": 266274463,
+    "rawWGS84LonLat": [
+      [
+        40.979071,
+        56.9948108
+      ],
+      [
+        40.9788512,
+        56.994731
+      ],
+      [
+        40.9787304,
+        56.9948296
+      ],
+      [
+        40.9789502,
+        56.9949094
+      ]
+    ],
+    "UTM37N": [
+      [
+        620231.3824651912,
+        6318549.935613549
+      ],
+      [
+        620223.7269151927,
+        6318560.696009839
+      ],
+      [
+        620210.6332538769,
+        6318551.428357844
+      ],
+      [
+        620218.2887843659,
+        6318540.667937727
+      ]
+    ],
+    "area": 211.8422196203478,
+    "frontLength": 13.205815919124076,
+    "depthEdges": [
+      16.041612766376872,
+      16.041642456684396
+    ],
+    "roadWay": 497932379,
+    "frontEdgeMidpointToRoad": 4.465,
+    "minimumBodyCornerToRoad": 3.823,
+    "nearestCurrentBuildingsApprox": {
+      "way266274471": 6.34,
+      "way266274473": 6.517,
+      "way88559625": 9.844
+    }
+  },
+  "uncertainty": "Current four corners proxy, not historic survey. Historical lower commerce confirmed but exact configuration unavailable; 2019-derived two large display openings and central door schematic, no modern signage/canopy. Upper boarded morphology, hip supported by photos/passport, five front and four side windows approximated, no unseen openings asserted. Eave6.7m crest8.5m assumed, colours representative not historical proof. Modern road body edge 3.823m minimum diagnostic only; no scene placement unless independent actual GIS clear."
+}

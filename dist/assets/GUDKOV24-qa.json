@@ -1,0 +1,37 @@
+{
+  "sha": "8b8e934c6a2fc39e880affd93d044a68d06b4875b3dd351dcd113974985145d4",
+  "nodes": 534,
+  "triangles": 6404,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 260.03590437810317,
+  "sourceArea": 260.035897550955,
+  "IoU": 0.9999999670243763,
+  "roofGap": 0.0,
+  "full": 269.86118146517435,
+  "bounds": [
+    [
+      -8.314505577087402,
+      0.0,
+      -8.131975173950195
+    ],
+    [
+      8.318551063537598,
+      9.550000190734863,
+      8.143174171447754
+    ]
+  ],
+  "groundConnectedAABB": 534,
+  "detached": [],
+  "world": "candidate only; current mapped footprint, no historic survey",
+  "preview": "Own final inspected. Seven street axes in both levels, 2+3+2 divisions, simplified carved upper casing and lower segmental heads, representative color, no late-state dormer or unsupported side/rear openings.",
+  "orientationRoad": {
+    "OSM": 1214553004,
+    "edgeMidpointDistancesM": [
+      16.326,
+      24.153,
+      32.279,
+      24.453
+    ]
+  }
+}

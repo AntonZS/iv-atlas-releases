@@ -1,0 +1,110 @@
+{
+  "id": "CT-318",
+  "sourceQueueId": "OKN-DEC-299",
+  "name": "Дом С. О. Ясинского",
+  "address": "ул. Арсения, 29",
+  "historicalStreet": "Воскресенская",
+  "date": "1910",
+  "status": "local research, world HOLD",
+  "originalUse": "Жилой особняк; незадолго до/после революции передан под Высшее начальное училище №3 (основано 1915; точная дата переезда не доказана)",
+  "sources": [
+    {
+      "title": "Предмет охраны 20.01.2015 №15, pp2–3 (actual viewed)",
+      "url": "https://culture37.ru/wp-content/uploads/2017/07/Распоряжение-от-20.01.2015-№-15-Об-утверждении-ПО.pdf#page=2"
+    },
+    {
+      "title": "Официальная карточка, описание сохранности/фаз",
+      "url": "https://culture37.ru/object/dom-s-o-yasinskogo/"
+    },
+    {
+      "title": "Фото сохранившегося фасада, 30.09.2024, MutantRat, CC BY-SA 4.0; только визуальная сверка, не включено в модель",
+      "url": "https://commons.wikimedia.org/wiki/File:Ivanovo,_S.O._Yasinsky_House,_Arseniy_Street,_29.jpg"
+    },
+    {
+      "title": "Современный OSM",
+      "url": "https://www.openstreetmap.org/way/119084109"
+    }
+  ],
+  "geometry": {
+    "sourceGabaritM": [
+      19,
+      17
+    ],
+    "sourceGabaritMeaning": "Размеры основной части без задней пристройки, охрана 2015, не исторический обмер",
+    "estimatedOrientation": "19m along facade, 17m depth (present OSM street-aligned edge21.226m, short17.708m; no exact absolute placement)",
+    "estimatedRisalitFrontY": [
+      -8.5,
+      -6.72,
+      -7.88
+    ],
+    "estimatedEaveM": 7.65,
+    "estimatedMainRidgeM": 9.5,
+    "historicalRoofShape": "main gable, transverse short gables behind attics per order, metric ridge heights unknown",
+    "facade": "2+4+2 source axes, left carriage portal and principal door; trapezoidal attic two narrow openings; curved right attic and slit openings; shallow curved balcony with 9 posts, brick metopes, sills, cornices; decorative sizes/proportions interpretive",
+    "arch": "shallow open recess with dark internal plane, actual passage length/clear opening unknown, not navigable route",
+    "laterExcluded": "rear annex, modern fence, signage, air-conditioning, porch canopy, interior changes",
+    "sideRear": "neutral; no independent facade count, no speculative embellishment",
+    "currentOSM": {
+      "way": 119084109,
+      "grossM2": 375.98,
+      "edgeLengthsM": [
+        17.70827,
+        21.22571,
+        17.7083,
+        21.22574
+      ],
+      "frontStreetParallel": true
+    },
+    "worldDecision": "HOLD current gross rectangular simplification vs 19m legal core; no exact lateral anchor and uncertain rear addition, no forced scale"
+  },
+  "localGeometryQA": {
+    "id": "CT-318",
+    "sha256": "c8d90de487c30b4b521e4e6cf4d2d26c393199ac31f07bc4845282d53ac5ff01",
+    "nodes": 426,
+    "triangles": 7496,
+    "bodyAreaM2": 306.2789991054535,
+    "groundAreaM2": 305.94710043945315,
+    "fullProjectionM2": 315.5430121689367,
+    "roofAreaM2": 306.2789991054535,
+    "bodyRoofGapM2": 0.0,
+    "groundDecorativeRoofOverhangDifferenceM2": 0.8904524882316309,
+    "AABBConnectedGroundedNodes": 426,
+    "degenerateTriangles": 0,
+    "finite": true,
+    "boundsM": [
+      [
+        -9.5,
+        0.0,
+        -8.5
+      ],
+      [
+        9.555297575822062,
+        10.0,
+        8.729999542236328
+      ]
+    ],
+    "sourceGabaritM": [
+      19,
+      17
+    ],
+    "caveat": "Ground-only projection excludes shallow arch entrance; main body footprint roof fully covers. Small external plinth and decorative details beyond roof projection; not body roof gap. AABB graph is not watertight proof. Side/rear neutral inferred, metric heights not surveyed."
+  },
+  "modelState": "research_not_placed",
+  "modelLinks": [
+    {
+      "title": "Локальная метрическая модель",
+      "url": "full-glb-downloads.html#download-CT318-local.glb",
+      "delivery": "full_glb_gzip_exact",
+      "downloadFilename": "CT318-local.glb"
+    },
+    {
+      "title": "Авторское превью",
+      "url": "CT318-preview.png"
+    },
+    {
+      "title": "Авторское фронтальное превью",
+      "url": "CT318-front.png"
+    }
+  ],
+  "note": "Охранный габарит19×17м (2015, без позднего заднего объёма), не исторический обмер. 2 этажа; асимметричные ризалиты и центральная лоджия, балкон с 9 пилончиками по описанию, арка показана как неглубокий портал (проходная глубина неизвестна). Точные высоты, вынос ризалитов, ритм боковых/дворового фасада не обмерены. Боковые и задние стены нейтральны. Современный OSM gross 375.98м², фасадная длина21.226м против охранного19м; абсолютная посадка HOLD."
+}

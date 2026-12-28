@@ -1,0 +1,26 @@
+{
+  "id": "CT-323",
+  "sha256": "1fea0a52ae997750273ff93428951a8fd4be2690e2fc649d660a4f9c53f20276",
+  "nodeCount": 226,
+  "triangleCount": 3636,
+  "finite": true,
+  "degenerateTriangles": 0,
+  "bodyArea": 348.01200909423824,
+  "bodyIoU": 0.9999999602587796,
+  "roofGap": 0.0,
+  "groundConnectedAABB": 226,
+  "bounds": [
+    [
+      -7.215000152587891,
+      0.0,
+      -12.90999984741211
+    ],
+    [
+      7.215000152587891,
+      5.480000019073486,
+      12.90999984741211
+    ]
+  ],
+  "fullProjection": 370.39810037555753,
+  "note": "local-only; AABB graph not proof of watertightness or historic construction; roof and details schematic"
+}

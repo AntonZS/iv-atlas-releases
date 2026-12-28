@@ -1,0 +1,17 @@
+{
+  "segments": [
+    {
+      "id": "M127",
+      "lengthUTMM": 453.08027270094766,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 10.607238582505705,
+        "actualScene": 10.963263162794938,
+        "labels": 85.17364694848581,
+        "Kokuy": 208.18309813414973
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m technical current ribbon; exact present shared interior junctions only. Current20m coverage complete; no historical width/measurement."
+}

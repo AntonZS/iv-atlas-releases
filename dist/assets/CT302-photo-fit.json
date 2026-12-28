@@ -1,0 +1,105 @@
+{
+  "method": "single-photo planar metric rectification only; orthogonal front/side vanishing points, square pixels, assumed principal range, 1949 area interpreted as whole late footprint; not 1915 measurement",
+  "coordinateSpace": "p3 rendered 465×698; crop (46,432,432,677) resized1100×680; hand-picked pixel landmarks",
+  "points": {
+    "corner_ground": [
+      552.0,
+      486.0
+    ],
+    "left_ground": [
+      123.0,
+      464.0
+    ],
+    "right_ground": [
+      842.0,
+      478.0
+    ],
+    "corner_upperwall": [
+      556.0,
+      209.0
+    ],
+    "left_upperwall": [
+      129.0,
+      306.0
+    ],
+    "right_upperwall": [
+      842.0,
+      254.0
+    ],
+    "seam_ground": [
+      248.0,
+      470.0
+    ],
+    "belt_corner": [
+      552.0,
+      350.0
+    ]
+  },
+  "principalCentral": [
+    550,
+    340
+  ],
+  "lateAreaCentral": 214.2,
+  "columns": [
+    "late_width_m",
+    "late_depth_m",
+    "early_width_fraction",
+    "early_width_m",
+    "eaves_m",
+    "belt_m"
+  ],
+  "central": [
+    23.52427042390897,
+    9.105489613072,
+    0.5798481770843489,
+    13.640505322542879,
+    5.507840931252256,
+    2.6785854028536957
+  ],
+  "perturbation": {
+    "n": 3000,
+    "pointUniformPx": 4,
+    "seamAdditionalUniformPx": 8,
+    "principalRange": [
+      [
+        480,
+        270
+      ],
+      [
+        620,
+        410
+      ]
+    ],
+    "lateAreaAssumedRange": [
+      204,
+      224
+    ]
+  },
+  "sensitivityQuantiles": {
+    "p05": [
+      22.077634214762078,
+      8.531400109618247,
+      0.5535155066213171,
+      12.6852165105523,
+      5.315740028492431,
+      2.547539607525329
+    ],
+    "p50": [
+      23.528793123966288,
+      9.09786007312712,
+      0.5803126507735252,
+      13.657250516199603,
+      5.501699450362342,
+      2.67374611863617
+    ],
+    "p95": [
+      25.106751424896565,
+      9.673805199889545,
+      0.6068779850231071,
+      14.637527846113613,
+      5.684808987591955,
+      2.8027408218224235
+    ]
+  },
+  "limitations": "Ranges conditional on assumed late footprint interpretation and rectangle. Not total uncertainties. Historical early depth retention, roof, unseen facades, plinth and measurement datum remain assumptions; no world placement."
+}

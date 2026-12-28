@@ -1,0 +1,109 @@
+{
+  "id": "CT316",
+  "queueId": "OKN-DEC-ensemble-100",
+  "component": "A69 (old administrative building, not new A81/A83)",
+  "name": "Старый административный корпус фабрики Кокушкиных и Маракушевых",
+  "address": "Жиделёва 1, лит. А69",
+  "date": "1900-е, documented pre-revolutionary body by GIKЭ 2026 proposed protection p52 and historical description pp33–34. No primary construction year claimed.",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/Акт%20ГИКЭ%20Иваново_НИМ_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf",
+    "sha256": "e14d1db21c4631e912a439ef91b93d800ef3bd019d7d554ab950e417aad19499",
+    "pages": "33–34 current north/south facade photos and descriptive architecture; p50 identifies A69; p52 explicit protection describes 1900s two-storey red prerevolutionary brick, hip roof, one-storey central north vestibule marking principal entrance and paired narrow arched second-floor windows; p56 actual technical inventory base with numeric labels (not merely graphic scaling). Native XREF203 886×1632; crop x370..600 y1265..1470 inspected enlarged. Label A69 2кн H=8.45, length21.20, width17.15, vestibule 4.22×3.05, flank segments6.33/6.37 sum16.92 vs17.15 = .23m drafting inconsistency; adopt single main width17.15 and nominal centered vestibule. This is present/2010 inventory, not historical as-built survey. The expert p6 cites A69 protection sheet05.04.2010 and14.01.2009; no original measured section. P33 actual rear south seven visible axes; north 2+2 rect windows each floor, paired narrow arched above vestibule. P34 east metric row interrupted by pilaster, no exact visible count; model approximate8 axes, west not described so only plain bands/no invented openings. Frieze, pilasters, sandriks and cornices observed, details simplified. Vestibule observed original historical composition in p52; no modern canopy, cars, HVAC, signage, pipes or adjacent A73/others."
+  },
+  "metric": {
+    "mainWidthEastWestM": 17.15,
+    "mainLengthNorthSouthM": 21.2,
+    "vestibuleWidthM": 4.22,
+    "vestibuleDepthM": 3.05,
+    "mainAreaM2": 363.58,
+    "vestibuleAreaM2": 12.871,
+    "totalBodyM2": 376.451,
+    "inventoryHeightUnspecifiedDatumM": 8.45,
+    "adoptedInterpretiveEaveM": 8.3,
+    "adoptedInterpretiveRidgeM": 10.55,
+    "vestibuleEaveEstimateM": 4.3,
+    "note": "No exact original elevation/height/roof profile. H8.45 likely inventory height but datum ambiguous; not exact original eaves. Model approximate8.3 + hip2.25."
+  },
+  "currentOSM": {
+    "candidateWay": 123324699,
+    "reason": "within same factory west of existing mapped entrance 123324708; consistent isolated rectangle and official inventory dimensions. Not surveyed building position or phase proof; nearby mapping and shape context only.",
+    "WGS84LonLat": [
+      [
+        40.9696579,
+        57.0065851
+      ],
+      [
+        40.969682,
+        57.0063945
+      ],
+      [
+        40.969409,
+        57.0063843
+      ],
+      [
+        40.9693848,
+        57.0065749
+      ]
+    ],
+    "UTM37N": [
+      [
+        619621.8212147739,
+        6319843.751496827
+      ],
+      [
+        619623.8964744394,
+        6319822.58208219
+      ],
+      [
+        619607.3518707801,
+        6319820.968800137
+      ],
+      [
+        619605.270623259,
+        6319842.138046876
+      ]
+    ],
+    "grossAreaM2": 353.65,
+    "edgesM": [
+      21.27,
+      16.62,
+      21.27,
+      16.63
+    ],
+    "interpretation": "OSM rectangle omits visible historic vestibule; body area difference ~2.8%; no scale change, no absolute placement."
+  },
+  "modelStatus": "standalone local metric, model phase 1900s core plus original vestibule; all ornament and visual colors interpretive, roof estimated, west apertures unknown, east count approximate. No interior or external late elements. Absolute HOLD.",
+  "noDuplicate": "CT22 BIM administrative separate complex Lenina21; CT26 A61 old weaving, CT27 A38, CT28 A43, CT315 A50 partial all distinct. Link A69 to existing ensemble OKN-DEC-ensemble-100, no replacement or map edit.",
+  "rights": "Own original model and render; no source images or scans in deliverable.",
+  "actualQA": {
+    "sha256": "c2a9aafd9a75c1b12b224baa1b89de9e30393b67a7740147ef435e64a23c9630",
+    "nodes": 1087,
+    "groundedAABBConnectedNodes": 1087,
+    "triangles": 13040,
+    "finite": true,
+    "degenerateTriangles": 0,
+    "bodyM2": 376.45100113773333,
+    "roofProjectionM2": 400.14020348052964,
+    "fullProjectionM2": 401.32310365858075,
+    "bodyUncoveredByRoofM2": 0.0,
+    "boundsGLTFM": [
+      [
+        -8.88500023,
+        0,
+        -13.85499954
+      ],
+      [
+        8.88500023,
+        10.55000019,
+        10.90999985
+      ]
+    ],
+    "visual": "Own render inspected; historically protected central vestibule and arched upper central pair visible, N two+two, side repeated rectangular openings, simplified cornice/frieze. No source images. AABB contact technical only, no watertight or historic metric heights claim. East count approximate, west apertures unknown omitted.",
+    "independentQA": "Independent archival + geometry PASS local only: exact GLB, 1087 nodes/13040 tris finite zero degenerate; 2 direct grounds, all AABB-connected, body363.580005+vestibule12.870996=376.451001m², roof400.140203m², uncovered0, full401.323104, model eave8.30/ridge10.55/vestibule4.30 estimates. Source p50/52 historic A69 1900s and p33–34 actual photos/text; p56 native inventory dimensions in expert report, NOT original 1910 survey, H8.45 datum unspecified, flank discrepancy0.23m. Local, no pose."
+  },
+  "independentGIS087": {
+    "status": "HOLD",
+    "report": "CT316_INDEPENDENT_GIS_HOLD.json",
+    "detail": "Adjacent current A71 compound overlap in selected fit body5.356/full12.043 m², all alternatives also overlap. Service line .796m less than 3.107m uncertainty. No wrapper or pose."
+  }
+}

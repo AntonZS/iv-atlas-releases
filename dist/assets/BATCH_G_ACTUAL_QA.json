@@ -1,0 +1,105 @@
+{
+  "status": "PASS standalone actual selected-component placement, integration toggle guard still requires final compiled independent QA",
+  "baseVersion": "0.9.8 gallery-only",
+  "actualCapProbes": 3753,
+  "capQA": [
+    {
+      "id": 22,
+      "areaM2": 485.38258016765315,
+      "minTerrainGapM": 0.09999955608103583,
+      "bottomMaxGapM": -0.15000005673496375,
+      "probes": 747
+    },
+    {
+      "id": 25,
+      "areaM2": 187.4404796674926,
+      "minTerrainGapM": 0.10918796808784492,
+      "bottomMaxGapM": -0.15000065458928447,
+      "probes": 234
+    },
+    {
+      "id": 27,
+      "areaM2": 1234.1818892149784,
+      "minTerrainGapM": 0.09999961485802267,
+      "bottomMaxGapM": -0.14999965373106683,
+      "probes": 387
+    },
+    {
+      "id": 23,
+      "areaM2": 3004.3681846640634,
+      "minTerrainGapM": 0.09999975123386307,
+      "bottomMaxGapM": -0.15000020149970617,
+      "probes": 2385
+    }
+  ],
+  "actualSourceBINExactAll": true,
+  "actualGuardRemainders": [
+    {
+      "group": "kokushkin07",
+      "nodes": 14,
+      "exclude": [
+        "CT-27"
+      ]
+    },
+    {
+      "group": "kuvaev07",
+      "nodes": 8,
+      "exclude": [
+        "CT-22",
+        "CT-23"
+      ]
+    },
+    {
+      "group": "yamanovsky07",
+      "nodes": 8,
+      "exclude": [
+        "CT-25"
+      ]
+    }
+  ],
+  "crossQA": [
+    {
+      "name": "G vs existing 51",
+      "pairs": 204,
+      "overlaps": 0,
+      "minM": 133.18505352318516
+    },
+    {
+      "name": "G internal",
+      "pairs": 6,
+      "overlaps": 0,
+      "minM": 15.461155195158923
+    },
+    {
+      "name": "G vs roads",
+      "pairs": 56,
+      "overlaps": 0,
+      "minM": 11.37789644793482
+    },
+    {
+      "name": "G vs labels",
+      "pairs": 208,
+      "overlaps": 0,
+      "minM": 93.75137104879721
+    },
+    {
+      "name": "G vs old retained Kokushkin",
+      "pairs": 4,
+      "overlaps": 0,
+      "minM": 12.247050421800305
+    },
+    {
+      "name": "G vs old retained Kuvaev",
+      "pairs": 4,
+      "overlaps": 0,
+      "minM": 22.09984048577205
+    },
+    {
+      "name": "G vs old retained Yamanov",
+      "pairs": 4,
+      "overlaps": 0,
+      "minM": 46.47174667565837
+    }
+  ],
+  "scope": "Three GLTFLoader and actual generic technical support adapter; no WebGL/browser claim. Current grade proxy only, translucent where span >1.5m. CT23 source component only, no standalone registry addition. Do not integrate source guard until exact full/remainder mutual exclusion tests. No canonical changes."
+}

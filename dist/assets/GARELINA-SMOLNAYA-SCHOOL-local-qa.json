@@ -1,0 +1,25 @@
+{
+  "id": "GARELINA-SMOLNAYA-SCHOOL",
+  "status": "PASS LOCAL GEOMETRY; source uncertainty and world HOLD",
+  "sha256": "76ec8f06f761c2031b5bfd80a693cbadd1e525b7f1f7277e7f939d09d636b30a",
+  "meshNodes": 124,
+  "triangles": 1480,
+  "aabbConnected": 124,
+  "boundsMin": [
+    -10.170000076293945,
+    0.0,
+    -9.569999694824219
+  ],
+  "boundsMax": [
+    10.170000076293945,
+    9.25,
+    10.595000267028809
+  ],
+  "mainBodyM2": 364.4500141143799,
+  "roofProjectedM2": 389.30759050598135,
+  "bodyRoofUncoveredM2": 0.0,
+  "porchM2": 4.599998474121094,
+  "porchRoofUncoveredM2": 0.0,
+  "bodyPorchOverlapM2": 0.15999984741210938,
+  "worldPlacement": false
+}

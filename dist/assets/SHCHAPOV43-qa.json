@@ -1,0 +1,28 @@
+{
+  "sha": "f48d01b28cec526430c5c6a4481d0c8da102e47d3b88231e9d48f47040e75546",
+  "nodes": 1152,
+  "triangles": 13820,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 347.74685114220824,
+  "sourceArea": 347.7468545093888,
+  "IoU": 0.9999999719085537,
+  "roofGap": 0.0,
+  "full": 360.4461147869312,
+  "bounds": [
+    [
+      -6.08970832824707,
+      0.0,
+      -14.886558532714844
+    ],
+    [
+      6.075814723968506,
+      8.600000381469727,
+      14.901549339294434
+    ]
+  ],
+  "groundConnectedAABB": 1152,
+  "detached": [],
+  "world": "HOLD shared rear neighbor, local only",
+  "preview": "Own final visually checked after correcting U/V handedness: five Pushkina and 13 Maria Ryabinina axes, wooden upper with simplified casing, brick lower with segmental heads, hip. Rear neighbor omitted, historical height and colors estimated."
+}

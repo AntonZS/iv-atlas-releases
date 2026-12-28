@@ -1,0 +1,22 @@
+{
+  "id": "OKN-DEC-429",
+  "status": "PASS LOCAL GEOMETRY; source uncertainty and world HOLD",
+  "sha256": "708518076dc453062f446771067aad955c03b13a7eb392ca6ceb26a7eed93d8c",
+  "meshNodes": 182,
+  "triangles": 3588,
+  "aabbConnected": 182,
+  "boundsMin": [
+    -10.609999656677246,
+    0.0,
+    -6.210000038146973
+  ],
+  "boundsMax": [
+    10.609999656677246,
+    12.399999618530273,
+    6.210000038146973
+  ],
+  "mainBodyM2": 246.33000118255586,
+  "roofProjectedM2": 263.55239309082026,
+  "bodyRoofUncoveredM2": 0.0,
+  "worldPlacement": false
+}

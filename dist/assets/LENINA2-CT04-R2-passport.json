@@ -1,0 +1,97 @@
+{
+  "id": "CT-04",
+  "registryId": "PR-C2",
+  "revision": "R2-local",
+  "key": "LENINA2-CT04-R2",
+  "name": "Дом усадьбы Ильинского, проспект Ленина 2, литера Б, Георгиевская / площадь Революции",
+  "date": "XIX век: первая половина по советскому паспорту 1988, вторая половина по другой описи в ГИКЭ 2023; точная датировка спорна, обе до1917. Усадьба Ф.И.Ильинского с1901.",
+  "status": "R2 local revision of existing CT04 only; old source assets retained; world independent QA pending",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=16",
+      "facts": "Actual p16 fig14 current and fig15 archival (not dated; likely later than 1917), brick plaster 2F hipped, upper slightly rounded corners, classical upper pilasters, cornice and console frieze; street 7 axes. p112 expressly main 7 windows each floor, square-facing 10 axes of which six left have same frames/pilasters/entablature; protection general cutoff1962, not measured 1917. #2A/#2В separate excluded."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/105191199",
+      "facts": "Modern rectangular footprint current v4 407.088021m²; independent old CT04 rigid fit IoU.997696. For this local revision retain original 19.97×20.43m dimensions exactly, no scale/translation. Current anchor only orientation hint, not approved world placement."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/4/49/Passport_3700001410.pdf#page=2",
+      "facts": "Original 1988 passport visually independently reviewed by archive agent; #2,2а,2б ensemble; main #2 residential/commercial first half XIX; F.I. Ilyinsky estate since 1901. Distinguish original old address nomenclature from current lit.Б. Another embedded inventory GIKЭ dates second half XIX, not harmonized."
+    }
+  ],
+  "priorModel": {
+    "asset": "center07.glb",
+    "rootIndices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "bodyRoot": 24,
+    "actualBodyArea": 407.987093,
+    "width": 19.97,
+    "depth": 20.43,
+    "eaveHeight": 7.7,
+    "ridgeHeight": 10.0,
+    "geometryRetained": "exact original rectangular horizontal metric envelope at lower body, upper corner rounding slight estimated radius .20m within exact envelope; no change of width/depth/height. Original source roots not changed."
+  },
+  "localOutline": [
+    [
+      -9.985,
+      -10.215
+    ],
+    [
+      9.985,
+      -10.215
+    ],
+    [
+      9.985,
+      10.215
+    ],
+    [
+      -9.985,
+      10.215
+    ]
+  ],
+  "currentSiteControl": {
+    "way": 105191199,
+    "verticesUTM37N": [
+      [
+        620198.6486758944,
+        6318685.173558927
+      ],
+      [
+        620212.0503457804,
+        6318670.369388213
+      ],
+      [
+        620227.1929616766,
+        6318684.018049439
+      ],
+      [
+        620213.7912764293,
+        6318698.822171621
+      ]
+    ],
+    "onlyOrientationHint": {
+      "anchorUTM": [
+        620212.9208149451,
+        6318684.5957920505
+      ],
+      "U": [
+        0.6711176223818573,
+        -0.7413508865095682
+      ],
+      "V": [
+        0.7413508865095682,
+        0.6711176223818573
+      ]
+    },
+    "front": "negative local y; 7 axes along Georgievskaya, +X edge square facing (10 axes); first 6 from front corner leftward in square view."
+  },
+  "uncertainty": "No directly measured historical plan, heights/roof pitch/colors relief dimensions estimates retained from existing CT04. Main lower openings represented framed; square left six ornate upper and lower, four remaining plain as protection-described current evidence not exact original 1917. Upper corners slightly rounded with schematic .20m radius; roofing unchanged type and estimated height; no contemporary dormers, canopies, rear shops, attached #2A/#2В or invented rear fenestration. Absolute estimated site after independent actual QA only."
+}

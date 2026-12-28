@@ -1,0 +1,353 @@
+{
+  "baseVersion": "0.9.56",
+  "records": [
+    {
+      "id": "ILYIN-BOGADELNYA17",
+      "sourceHeritageId": "OKN-DEC-381",
+      "name": "Богадельня комплекса храма Ильи Пророка, ул. Кольцова 17/1",
+      "address": "Кольцова, 17/1",
+      "phase": "конец XIX века по ГИКЭ; присутствует в церковном владении 1906",
+      "phaseCaveat": "Сохранившаяся богадельня конца XIX в. в церковном владении 1906 г. Одноэтажный Г-образный объём с круглой башней. Модель в современном метрическом контуре с оценочным радиусом2.2м; скругление меняет площадь около1м². Нынешний OSM не историческая съёмка, высота и крыша оценочные. Не сдвигать здание для современного осевого графика дороги112243132: центр линии приблизительно 0.7м от корпуса, реальная ширина и край неизвестны, этот отрезок дороги HOLD. Техническое основание по современному DSM.",
+      "asset": "ILYIN-BOGADELNYA17-local.glb",
+      "sourceAsset": "ILYIN-BOGADELNYA17-local.glb",
+      "sourceSHA256": "ae1022d26fad8e8e1e93471ab706eb54183ea5b264db523ef983666821bfe162",
+      "wrapper": "ILYIN-BOGADELNYA17-legacy-rigid.glb",
+      "wrapperSHA256": "7f28b802fcc429ef875b30e5661eb134eb75ffa3f75c5839e1e20704a68fdf7c",
+      "sourceBINSHA256": "c21806db546f9adc1acaacdebf2208300f0150d59c2a4db11f1459459021f8d7",
+      "originalBINByteExact": true,
+      "activeMeshes": 317,
+      "activeTriangles": 5034,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -1960.2851965057805,
+        -1447.6825009647575
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.46581747302330445,
+          0.8377654478290365
+        ],
+        [
+          -0.8377654478290366,
+          -0.46581747302330445
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.46581747302330445,
+        0.0,
+        -0.8377654478290365,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.8377654478290366,
+        0.0,
+        -0.46581747302330445,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 270.6863588019054,
+      "groundM2": 276.3455806906538,
+      "fullM2": 283.8774291343676,
+      "groundTIN": {
+        "minM": 25.79331237107226,
+        "maxM": 26.131381359560223,
+        "samples": 78
+      },
+      "terrainGround": {
+        "minM": 25.79331237107226,
+        "maxM": 26.131381359560223
+      },
+      "technicalFoundation": {
+        "level": 26.231381359560224,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -0.9991464540439201,
+                    0.2961175644609022
+                  ],
+                  [
+                    -1.058838816614784,
+                    0.26547288337235253
+                  ],
+                  [
+                    -1.0036570543723493,
+                    0.30364682197194937
+                  ],
+                  [
+                    -1.1605925247635651,
+                    0.5305026832227056
+                  ],
+                  [
+                    -1.2157743613238285,
+                    0.49232869321111844
+                  ],
+                  [
+                    -1.166047327039821,
+                    0.537378785411605
+                  ],
+                  [
+                    -1.3512507651802235,
+                    0.741809637805482
+                  ],
+                  [
+                    -1.4009779082303924,
+                    0.6967595308836185
+                  ],
+                  [
+                    -1.400977909216442,
+                    0.6967595317205921
+                  ],
+                  [
+                    -1.357556454842901,
+                    0.747914945403649
+                  ],
+                  [
+                    -1.5678590315945744,
+                    0.926422951207888
+                  ],
+                  [
+                    -1.61128054693322,
+                    0.8752675680613836
+                  ],
+                  [
+                    -1.5749076637075488,
+                    0.9316529694184629
+                  ],
+                  [
+                    -1.8067110316323258,
+                    1.0811838072803868
+                  ],
+                  [
+                    -1.8430836692592016,
+                    1.024798909353467
+                  ],
+                  [
+                    -1.8105955127383253,
+                    1.0835078952327262
+                  ],
+                  [
+                    -22.731808635146727,
+                    12.66079833446112
+                  ],
+                  [
+                    -22.764296480608127,
+                    12.602088534002867
+                  ],
+                  [
+                    -22.822935564746516,
+                    12.634701989215634
+                  ],
+                  [
+                    -26.60169426542085,
+                    5.8404844513350564
+                  ],
+                  [
+                    -26.543054967426016,
+                    5.807871067863034
+                  ],
+                  [
+                    -26.575541731290624,
+                    5.749161017330179
+                  ],
+                  [
+                    -11.487683213940588,
+                    -2.5997124828610394
+                  ],
+                  [
+                    -14.101880859543485,
+                    -7.29524009641086
+                  ],
+                  [
+                    -14.043254947532507,
+                    -7.327879594793549
+                  ],
+                  [
+                    -14.075744937900563,
+                    -7.386587764273762
+                  ],
+                  [
+                    -6.4526674223712135,
+                    -11.605297222000177
+                  ],
+                  [
+                    -6.420177423654418,
+                    -11.546588795814293
+                  ],
+                  [
+                    -6.361533842453969,
+                    -11.579196018843863
+                  ],
+                  [
+                    -0.9661548812654718,
+                    -1.8756912484221056
+                  ],
+                  [
+                    -1.0247984628631779,
+                    -1.8430840251716498
+                  ],
+                  [
+                    -1.0247984384593036,
+                    -1.8430839736033342
+                  ],
+                  [
+                    -0.964147765751235,
+                    -1.8717858485265233
+                  ],
+                  [
+                    -0.8461526084713825,
+                    -1.6224478937112536
+                  ],
+                  [
+                    -0.9068032419259716,
+                    -1.5937459637778075
+                  ],
+                  [
+                    -0.8429251095293754,
+                    -1.6142858133559554
+                  ],
+                  [
+                    -0.7584845501940812,
+                    -1.3516795037140463
+                  ],
+                  [
+                    -0.8223626469187906,
+                    -1.3311395960261612
+                  ],
+                  [
+                    -0.8223626465228726,
+                    -1.3311395947948743
+                  ],
+                  [
+                    -0.7563500173381422,
+                    -1.3431659690499276
+                  ],
+                  [
+                    -0.7069088676212452,
+                    -1.0717845776020536
+                  ],
+                  [
+                    -0.7729213966478772,
+                    -1.0597581584565534
+                  ],
+                  [
+                    -0.7059038516703642,
+                    -1.0630653120295577
+                  ],
+                  [
+                    -0.6923080345691065,
+                    -0.7875521954487247
+                  ],
+                  [
+                    -0.7593254892886878,
+                    -0.7842450463297308
+                  ],
+                  [
+                    -0.6924497225363062,
+                    -0.7787763673675441
+                  ],
+                  [
+                    -0.71493187225107,
+                    -0.5038456349313762
+                  ],
+                  [
+                    -0.7818078328372708,
+                    -0.509314366837304
+                  ],
+                  [
+                    -0.7162178240776489,
+                    -0.4951633892165822
+                  ],
+                  [
+                    -0.7743933167074855,
+                    -0.22551928269109706
+                  ],
+                  [
+                    -0.8399833011908563,
+                    -0.23967029194882228
+                  ],
+                  [
+                    -0.8399833029793622,
+                    -0.2396702836590729
+                  ],
+                  [
+                    -0.8399833058345978,
+                    -0.23967027567369092
+                  ],
+                  [
+                    -0.7768015141559341,
+                    -0.21707916397428584
+                  ],
+                  [
+                    -0.8696749272900084,
+                    0.042664673795696495
+                  ],
+                  [
+                    -0.932856722895085,
+                    0.02007352241229421
+                  ],
+                  [
+                    -0.8731641677370087,
+                    0.05071826081362568
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "{'18': 'Late XIX, single-storey L-shaped brick almshouse, white round tower at elbow and two exposed brick wings. Tower one true and two blind arched openings, window half surrounds, multilevel brick cornice; no measured tower dimensions.', '44': 'Almshouse expressly present in 1906 church holding.', '128–129': 'Actual contemporary photos Fig13.1/13.2, red single-storey wings, white round tower, four visible red window bays in each view. Winter roof silhouette, exact dates of roof material/height unknown. Source photos read before environment reset, not redistributed.', '175–176': 'Orange #13 distinct L in current district graphic, not instrument measurement.'}",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/309/71z4xbiye8bap1p9vjpvifcu9vs3w7u4/ГИКЭ_Иван_УсГарел_терОКН_04.pdf"
+        },
+        {
+          "title": "Order69-o #13, second half XIX, current address17/1.",
+          "url": "https://ivgazeta.ru/document/2026/11/26/prikaz_komiteta_ivanovskoy_oblasti_po_gosudarstvennoy_ohrane_obektov_kulturnogo_naslediya_ot_25_11_2026_69_o#page=4"
+        },
+        {
+          "title": "Current exact source L six vertices, mapped levels2 conflicts with official explicit one-storey; use primary description. Current squared corner simplified, actual tower cylinder photo confirmed. Raw OSM was personally fetched before reset; exact WGS84 and UTM preserved.",
+          "url": "https://www.openstreetmap.org/way/481231212"
+        },
+        {
+          "title": "Official district history and descriptive heritage information.",
+          "url": "https://culture37.ru/object/czerkov-byvshaya-ilinskaya/"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all95ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 34.08161396140657,
+        "nearestScene": "CT130",
+        "roadSurfaces17NoOverlap": true,
+        "minRoadClearanceM": 1019.113860108667,
+        "labels60NoOverlap": true,
+        "minLabelClearanceM": 1022.1555670066264,
+        "currentBuildingNoOverlap": true,
+        "minCurrentBuildingClearanceAtLeastM": 5.413501423280486,
+        "currentPathsNoCross": true,
+        "currentPathClearanceAtLeastM": 0.45289667728098404,
+        "currentLaneUnverifiedWidthHOLD": "112243132 residential, no current axis overlap; prioritize retained verified building",
+        "bodyIoUCurrentOSM": 0.9959653762606113,
+        "noSupportClip": true,
+        "grossOSMVersion": 2,
+        "grossAreaM2": 271.6803131742454,
+        "sourceFootprintExactFresh": true,
+        "sourceBbox": "40.9498,56.9852,40.9514,56.9865"
+      },
+      "decision": "PASS conditional direct retained current-site estimate, lane width unknown HOLD. No historical exact dimensions or grade.",
+      "meshNodeCount": 316,
+      "meshCountExplanation": "GLTFLoader splits one multi-material glTF mesh node into two actual render meshes; 316 glTF nodes, 317 render meshes, 5034 triangles unchanged."
+    }
+  ]
+}

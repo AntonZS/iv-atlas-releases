@@ -1,0 +1,127 @@
+{
+  "CT217": {
+    "sha256": "bea89b2a35c38269c9c21426542e0c5e1a533203af23f2a6d34deeea6ebc89d1",
+    "shaftPlanM2": 8.019529,
+    "shaftDiamApproxM": 3.2,
+    "transitionTopY": 13.199999809265137,
+    "transitionBottomY": 11.270000457763672,
+    "enclosureBottomY": 13.180000305175781,
+    "enclosureTopY": 15.899999618530273,
+    "enclosureAcrossCornersM": 5.4,
+    "tankEnclosurePlanM2": 20.619233,
+    "roofGapAgainstEnclosureM2": 0.0,
+    "roofM2": 22.174871,
+    "bracketNodeCount": 8,
+    "columnNodeCount": 8,
+    "localDatum": "support structural origin, not ground or roof; 13.2 is transition top, enclosure lower lip overlaps 0.02m. Roof and diameter approximate. No anchor or tank capacity verification.",
+    "groundedAABBCount": 25,
+    "detached": [],
+    "boundsXYZ": [
+      [
+        -2.586862802505493,
+        0.0,
+        -2.586862802505493
+      ],
+      [
+        2.586862802505493,
+        16.600000381469727,
+        2.586862802505493
+      ]
+    ]
+  },
+  "CT220": {
+    "scope": "Local pre-demolition OSM2019 approximate proxy; actual 2022 demolition documented, unknown 1915 roof, technical closure only, no placement.",
+    "sha256": "232ce74e628a069c620671a6ab229482398cca784291155391dd2979d3c7ef8d",
+    "nodes": 104,
+    "planM2": 194.624609,
+    "bodyM2": 194.624609,
+    "floorM2": 194.624609,
+    "baseM2": 194.624609,
+    "bodyIoUPlan": 1.0,
+    "bodySymdiffPlanM2": 7e-06,
+    "roofM2": 194.624609,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 0.0,
+    "roofBottomY": 8.5600004196167,
+    "wallTopY": 8.600000381469727,
+    "fullM2": 205.762168,
+    "boundsM": [
+      [
+        -8.863149642944336,
+        0.0,
+        -5.8160786628723145
+      ],
+      [
+        8.86758041381836,
+        8.649999618530273,
+        5.812727451324463
+      ]
+    ],
+    "AABBConnectedCount": 104,
+    "detached": []
+  },
+  "garelina-ct60-chapel-completion": {
+    "sha256": "a9ffefd3190fa98cb07ecfaa767270005d549100ba7718cd13b31cad082a518f",
+    "bodySourceM2": 24.354334,
+    "actualBodyM2": 24.354331,
+    "bodySymdiffM2": 3e-06,
+    "porchSourceM2": 7.950003,
+    "actualPorchM2": 7.950001,
+    "porchSymdiffM2": 3e-06,
+    "mainRoofM2": 27.348969,
+    "bodyRoofGapM2": 0.0,
+    "porchRoofM2": 9.0312,
+    "porchRoofGapM2": 0.0,
+    "groundM2": 33.294089,
+    "fullM2": 35.508146,
+    "bodyWallTopY": 3.5,
+    "mainRoofBottomY": 3.445,
+    "source": "Local 1988 plan and graphic porch dimensions; 1904 plan proposed, not executed exact measurement. Historic dome uncertain, optional completion only.",
+    "groundedAABBCount": 340,
+    "detached": [],
+    "boundsXYZ": [
+      [
+        -1.9401665925979614,
+        0.0,
+        -0.15000000596046448
+      ],
+      [
+        5.265828609466553,
+        6.754999965429306,
+        7.218740940093994
+      ]
+    ]
+  },
+  "garelina-ct60-chapel": {
+    "sha256": "22c877b0c013107bab569514e39046665b25859f2187c0f38d3e0af7ba3ac27a",
+    "bodySourceM2": 24.354334,
+    "actualBodyM2": 24.354331,
+    "bodySymdiffM2": 3e-06,
+    "porchSourceM2": 7.950003,
+    "actualPorchM2": 7.950001,
+    "porchSymdiffM2": 3e-06,
+    "mainRoofM2": 27.348969,
+    "bodyRoofGapM2": 0.0,
+    "porchRoofM2": 9.0312,
+    "porchRoofGapM2": 0.0,
+    "groundM2": 33.294089,
+    "fullM2": 35.508146,
+    "bodyWallTopY": 3.5,
+    "mainRoofBottomY": 3.445,
+    "source": "Local 1988 plan and graphic porch dimensions; 1904 plan proposed, not executed exact measurement. Historic dome uncertain, optional completion only.",
+    "groundedAABBCount": 333,
+    "detached": [],
+    "boundsXYZ": [
+      [
+        -1.9401665925979614,
+        0.0,
+        -0.15000000596046448
+      ],
+      [
+        5.265828609466553,
+        5.425000190734863,
+        7.218740940093994
+      ]
+    ]
+  }
+}

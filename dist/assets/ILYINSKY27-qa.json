@@ -1,0 +1,28 @@
+{
+  "sha": "b06b4f333ced862b457304e3eb2b5608e74dbdd740ac1e080102482298189f7b",
+  "nodes": 448,
+  "triangles": 5372,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 223.0744761340427,
+  "sourceArea": 223.07446361497173,
+  "IoU": 0.9999999329705671,
+  "roofGap": 0.0,
+  "full": 232.0111396888866,
+  "bounds": [
+    [
+      -6.518542766571045,
+      0.0,
+      -8.879402160644531
+    ],
+    [
+      6.551277160644531,
+      8.449999809265137,
+      8.95790958404541
+    ]
+  ],
+  "groundConnectedAABB": 448,
+  "detached": [],
+  "world": "HOLD until independent adjacent #25/#29 and actual scene QA",
+  "preview": "Own final rendered, visually checked six street axes each floor, straight sandriks, schematic upper cartouches and paired frieze consoles, low hip (modern mansard excluded), two visible right upper side apertures; no unsupported rear features. Ground datum, height and colors estimates."
+}

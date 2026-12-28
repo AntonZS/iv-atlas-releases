@@ -1,0 +1,175 @@
+{
+  "baseVersion": "0.9.18",
+  "records": [
+    {
+      "id": "GLEBOV-FLIGEL-10AVG-13",
+      "sourceQueueId": "OKN-DEC-275",
+      "name": "Флигель усадьбы Ф. Е. Глебова",
+      "address": "10 Августа, 13",
+      "phase": "конец XIX века (1899 — вторичное сообщение)",
+      "phaseCaveat": "Сохранившийся одноэтажный корпус, современный контур OSM, не исторический обмер; высота, кровля, цвет и невидимые фасады оценочные. Соседний дом 13А, современные ворота и кабели исключены. Техническое основание по нынешнему DSM, не историческая отметка.",
+      "asset": "GLEBOV-FLIGEL-local.glb",
+      "sourceAsset": "GLEBOV-FLIGEL-local.glb",
+      "sourceSHA256": "48d98073a04d41377b4006729a9edf919de08ab934566cccc47bd176a0561c39",
+      "wrapper": "GLEBOV-FLIGEL-legacy-rigid.glb",
+      "wrapperSHA256": "a91705e588f6a2562e6bf06898127316537bf9a8cca848e0aefd678e2c1d9625",
+      "sourceBINSHA256": "360ae2dcffbcd2c9a47e9df1b3a90851041fdd10f48753443ec5635f134d8541",
+      "originalBINByteExact": true,
+      "activeMeshes": 163,
+      "activeTriangles": 1952,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        17.78678312963059,
+        -711.2079319502468
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.2865092536968211,
+          -0.9147400238844333
+        ],
+        [
+          0.9147400238844333,
+          0.2865092536968211
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.2865092536968211,
+        0.0,
+        0.9147400238844333,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.9147400238844333,
+        0.0,
+        0.2865092536968211,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 86.66586220550244,
+      "groundM2": 89.39520357971705,
+      "fullM2": 91.80663597936028,
+      "groundTIN": {
+        "minM": 19.883215006044765,
+        "maxM": 20.935417193898353,
+        "samples": 23
+      },
+      "terrainGround": {
+        "minM": 19.883215006044765,
+        "maxM": 20.935417193898353
+      },
+      "technicalFoundation": {
+        "level": 21.035417193898354,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -6.830641149514143,
+                    -1.3197547332116917
+                  ],
+                  [
+                    -6.7666094091636175,
+                    -1.3398103617637616
+                  ],
+                  [
+                    -6.7865147728294035,
+                    -1.4038891674403335
+                  ],
+                  [
+                    4.781050076476849,
+                    -4.99724192783809
+                  ],
+                  [
+                    4.800955406243971,
+                    -4.933163231287177
+                  ],
+                  [
+                    4.864982057820273,
+                    -4.953235107700146
+                  ],
+                  [
+                    6.829629248985584,
+                    1.3137408519539568
+                  ],
+                  [
+                    6.765602597261844,
+                    1.333812728413146
+                  ],
+                  [
+                    6.785571609753291,
+                    1.3978714786521218
+                  ],
+                  [
+                    -4.779979479937831,
+                    5.003219942185885
+                  ],
+                  [
+                    -4.799948526436405,
+                    4.939161082855181
+                  ],
+                  [
+                    -4.863980267042831,
+                    4.959216711487403
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/678845934"
+        },
+        {
+          "title": "actual official protection registration includes #13 and #13а as distinct addresses, XIX–earlyXX ensemble",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=39"
+        },
+        {
+          "title": "secondary architectural description referencing Svod: one-storey brick basement three street windows, sill lines, frieze, corner pilasters; #13A separate main with lost mezzanine",
+          "url": "https://ru.wikipedia.org/wiki/Улица_10_Августа"
+        },
+        {
+          "title": "secondary local historical account reports trading stall 1899 adjacent reconstructed residential #13A; precise commercial function not taken as proven",
+          "url": "https://ok.ru/group/52789770453227/topic/153672240724971"
+        },
+        {
+          "title": "actual viewed Jan2023, 3-axis front, one-storey brick shell, shallow hip roof, visible plain cornice and corner blades",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_13_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "actual viewed opposite side, no attached adjacent body, side former openings obscured or altered, distinct neighboring main 13A",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_13_-_2023-01-04_-_f2.jpg"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all79ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 30.842523511155377,
+        "nearestScene": "CT206",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 8.391807416286692,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 11.406446383146767,
+        "currentBuilding59NoOverlap": true,
+        "minCurrentBuildingClearanceM": 7.47017825437941,
+        "nearestCurrentBuilding": "107709584",
+        "currentPaths82NoCross": true,
+        "minCurrentPathClearanceM": 2.4302058032053093,
+        "bodyIoUCurrentOSM": 0.9999999561212595,
+        "noSupportClip": true
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. No guessed CT number."
+    }
+  ]
+}

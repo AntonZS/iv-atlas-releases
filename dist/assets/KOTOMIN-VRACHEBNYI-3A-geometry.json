@@ -1,0 +1,34 @@
+{
+  "id": "KOTOMIN-VRACHEBNYI-3A",
+  "localFootprintXY_m": [
+    [
+      -6.175000190734863,
+      -6.724999904632568
+    ],
+    [
+      6.175000190734863,
+      -6.724999904632568
+    ],
+    [
+      6.175000190734863,
+      6.724999904632568
+    ],
+    [
+      -6.175000190734863,
+      6.724999904632568
+    ]
+  ],
+  "footprintArea_m2": 166.1075,
+  "edgeLengths_m": [
+    12.350000271816482,
+    13.449999863862104,
+    12.350000271816482,
+    13.449999863862104
+  ],
+  "sourceWGS_lon_lat": null,
+  "heightHypothesis_m": 9.5,
+  "modelMeshCount": 61,
+  "triangles": 728,
+  "noWorldPlacement": true,
+  "glbSha256": "1daaa1afa0fc92bb35170dcb86e1ce961508b0fa48c65e505481db9de56ddb02"
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS current bounded historical 2-я Борисовская reference, separate component, no historical metrology",
+  "sourceSHA256": "42f563f24336590ca0313242eb01e2d5a9824d393305be7af451c5e6aae18b01",
+  "sourceBBox": [
+    40.9965,
+    56.9959,
+    41.0007,
+    56.9987
+  ],
+  "currentSourceWay": 82582324,
+  "nodeCount": 11,
+  "startNode": "506589967",
+  "stopNode": "5414019595",
+  "sharedNodes": [],
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M120",
+  "historicalRef": "S043",
+  "toponymID": "TOP0219",
+  "newLengthM": 265.2292356922696,
+  "combinedLengthM": 25424.56326363893,
+  "sourceRecords": 119,
+  "components": 16,
+  "cycleRank": 22,
+  "newSeparateComponent": {
+    "id": 18,
+    "edges": 1,
+    "nodes": 2,
+    "cycles": 0
+  },
+  "old118RecordsExact": true,
+  "old15MeshesExact": true,
+  "minNewComponentClearanceM": 108.77921896612594,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 36.41804096860337,
+  "current31BuildingsOverlapM2": 0,
+  "closestCurrentBuildingM": 5.371864567238889,
+  "currentRailWaterWays": 0,
+  "oldGraphicRailGapM": 655.9416150494412,
+  "oldGraphicWaterGapM": 248.38858408692937,
+  "KokuyMinGapM": 928.3738047887969,
+  "all95SceneOverlapM2": 0,
+  "closestSceneM": 43.72837399114749,
+  "closestScene": "CT76",
+  "old57LabelOverlapM2": 0,
+  "old57LabelMinGapM": 146.06948422324686,
+  "actualRoadMesh": {
+    "triangles": 7194,
+    "samples": 64746,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "newComponentAreaM2": 533.5203974438325
+  },
+  "actualLabelMesh": {
+    "labels": 58,
+    "triangles": 1146,
+    "samples": 10314,
+    "minGapM": 0.04499317034053263,
+    "maxGapM": 0.045006300036074975,
+    "SVG": 58,
+    "textureRequests": 58,
+    "old57Exact": true,
+    "newGlyph": {
+      "status": "PASS new one ground glyph only",
+      "old57Exact": true,
+      "label": "label-58",
+      "edge": "M120",
+      "checkedActualScene": 95,
+      "checkedCurrentBuildings": 31,
+      "closestScene": [
+        85.83040309901739,
+        "242"
+      ],
+      "closestCurrentBuildingM": 4.706456086850939,
+      "oldLabelMinGapM": 241.54833058268014,
+      "roadGapM": 0.9996136485002273,
+      "currentMappedPathMinM": 1.4754149025242838,
+      "triangles": 12,
+      "heightM": 8.0,
+      "widthM": 58.21782178217822,
+      "sourceAlongM": 157.4910445848962,
+      "textureSize": [
+        735,
+        101
+      ],
+      "terrainOffsetM": 0.045
+    }
+  },
+  "limits": "Current exact axis only; historic directory TOP0219 supports bounded previous Preobrazhenskaya merged into 2-я Борисовская in 1899; formal Elizavetinskaya alias. No historic width, grade, measured length, or geodetic junction claim. No forced joins to Bubnova or western Sakko."
+}

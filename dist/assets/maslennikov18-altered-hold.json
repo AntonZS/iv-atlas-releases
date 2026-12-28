@@ -1,0 +1,53 @@
+{
+  "name": "Дом О.К. Масленникова",
+  "historicStreet": "Никольская",
+  "address": "Театральная 18",
+  "status": "preserved altered; roof loss only",
+  "built": 1912,
+  "evidence": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=6",
+      "note": "Построен О.К. Масленниковым в 1912; каменно-деревянный, исходная фигурная кровля."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=9",
+      "note": "Кирпичный оштукатуренный низ, бревенчатый обшитый тесом второй; три прясла; кровля кубаревидная и бочкообразная, заменена вальмовой."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=17",
+      "note": "Два боковых прясла верхнего фасада со сдвоенными окнами, центральное одиночные с малыми промежутками; профилированный фриз, наличники, пилястры; предписано восстановление формы кровли."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=59",
+      "note": "20 июля 2022, фото №7, сохранившиеся два этажа и фасадные композиция/резьба."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=65",
+      "note": "Архивный вид (лист с заголовком фото 1930-х), справа характерная объемная кровля, слева другая форма видна лишь фрагментарно. Снимок не вмещает весь фасад/крышу и не измеряет высоту."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/591569886",
+      "note": "Существующий контур; в GIS проекта CENTRAL_GRID_AUDIT.json уже есть, не обмер 1912."
+    }
+  ],
+  "legacyPolygonDiagnostic": [
+    [
+      -366.308,
+      -692.864
+    ],
+    [
+      -387.083,
+      -700.457
+    ],
+    [
+      -382.868,
+      -711.928
+    ],
+    [
+      -362.092,
+      -704.335
+    ]
+  ],
+  "hold": "Не создавать полную реконструкцию неизвестной второй части крыши без дополнительного вида/чертежа. Не регистрировать как снесенный дом. Передать сохраненному потоку.",
+  "assets": "none; no external image copied"
+}

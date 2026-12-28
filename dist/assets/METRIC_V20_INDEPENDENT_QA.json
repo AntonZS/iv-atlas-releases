@@ -1,0 +1,68 @@
+{
+  "status": "PASS current source bounded historical Napalkovskaya semantic correspondence; exact shared endpoint",
+  "currentWays": [
+    "1214553004",
+    "87678878"
+  ],
+  "sourceSHA256": "b0ca7f0c3117cae15576dfaba5e1bd2011f2ec79f6b77a5cd17701f55572e5ad",
+  "currentNodeCount": 18,
+  "currentSourcePairs": 17,
+  "waySeam": "11252925233",
+  "sharedNodes": {
+    "M51": "1019691837"
+  },
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M116",
+  "historicalRef": "S005",
+  "toponymID": "TOP0248",
+  "aliases": [
+    "Воздвиженская",
+    "Широкая"
+  ],
+  "distinctLane": "TOP0224",
+  "combinedSourceRecords": 115,
+  "combinedComponents": 14,
+  "combinedCycleRank": 22,
+  "mainGraphEdges": 25,
+  "mainGraphNodes": 21,
+  "mainGraphCycleRank": 5,
+  "newLengthM": 459.91172029749015,
+  "combinedLengthM": 24273.45332326417,
+  "prior114Exact": true,
+  "prior13UnrelatedMeshesExact": true,
+  "oldSurfaceLostM2": 4.2072250749198945e-11,
+  "addedSurfaceM2": 919.5403551300127,
+  "nearestOtherCompM": 2.7766231622292943,
+  "currentCoverage20mMissingM2": 0,
+  "current107BuildingOverlapM2": 0,
+  "currentRailWaterWaysInBoundedExtract": 0,
+  "closestCurrentBuildingM": 9.668832108739386,
+  "all91ActualSceneOverlapM2": 0,
+  "closestSceneM": 14.488569006878972,
+  "closestScene": "CT254",
+  "GudkovClearanceM": 15.028530369743926,
+  "old54LabelsOverlapM2": 0,
+  "old54LabelMinClearanceM": 90.18340371396998,
+  "KokuyMaskMinClearanceM": 177.00675299666125,
+  "oldGraphicRailMinM": 1795.7220049159464,
+  "oldGraphicWaterMinM": 352.3158254010804,
+  "actualRoadMesh": {
+    "triangles": 6904,
+    "samples": 62136,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "mergedComponentAreaM2": 9332.627562483443
+  },
+  "actualLabelMesh": {
+    "labels": 55,
+    "triangles": 1108,
+    "samples": 9972,
+    "minGapM": 0.04499317034053263,
+    "maxGapM": 0.045006300036074975,
+    "SVG": 55,
+    "textureRequests": 55,
+    "old54Exact": true
+  },
+  "limits": "No historic measured length, axis, width or grade. Current endpoint exact, no extrapolation past bounding streets, no WebGL. Original source rows and unrelated meshes immutable."
+}

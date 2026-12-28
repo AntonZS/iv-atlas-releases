@@ -1,0 +1,1128 @@
+{
+  "baseVersion": "0.8.0",
+  "segments": [
+    {
+      "id": "M68",
+      "historicalRef": "S003",
+      "lengthUTMM": 190.0161940852612,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "474040304",
+          "centerClearanceM": 15.849972748495007,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 14.858539143858208
+        },
+        "currentOSMRail": {
+          "id": "172150896",
+          "centerClearanceM": 440.3240827841299,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 439.32597289965304
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 579.6165268560111,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 578.6285157753257
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 549.9324495948846,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 548.937397211992
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 21.838780055092883,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.848294483435147
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 21.865888749720657,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.8758472146632
+        },
+        "actualGLB": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 135.49588844185973,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 134.51113845537867
+        },
+        "foundation": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 135.4958067049078,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 134.51105732470373
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 725.6978367995187,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 724.7124665658432
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 508.3440643718911,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 507.3613869071186
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 399.4838336675663,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 398.4841155020759
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1481.7011196634892,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1480.7014901153134
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q182",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 293.7581530111085,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M69",
+      "historicalRef": "S003",
+      "lengthUTMM": 544.1303724813715,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "474040304",
+          "centerClearanceM": 12.780455125797522,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 11.780455125797506
+        },
+        "currentOSMRail": {
+          "id": "29352198",
+          "centerClearanceM": 143.50382524843408,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 142.50474330929546
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 687.553472568468,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 686.558168201984
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 656.4459698973565,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 655.4561140943681
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 208.8920939998874,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 207.8960774417804
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 209.04599506291405,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 208.04918095271353
+        },
+        "actualGLB": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 21.92995760338364,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.929957603383624
+        },
+        "foundation": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 21.929987861615185,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.929987861615167
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 713.4617232666575,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 712.4617232666575
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 625.9811442213878,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 624.9813512009063
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 70.6864788609819,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 69.68702489019087
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1671.5874324650981,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1670.5892455694793
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q186",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 443.96396328335743,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M70",
+      "historicalRef": "S062",
+      "lengthUTMM": 183.01267067805486,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "980609320",
+          "centerClearanceM": 18.57495881103403,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 17.574958811033945
+        },
+        "currentOSMRail": {
+          "id": "29352198",
+          "centerClearanceM": 154.25529616108724,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 153.27322854203746
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 1082.981407202861,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1081.9848906608224
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 1045.2185939080653,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1044.2196685461095
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 744.1063292393648,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 743.112877674382
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 746.8472724391314,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 745.8657413502503
+        },
+        "actualGLB": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 299.62667820359934,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 298.6290329070363
+        },
+        "foundation": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 299.6262783807387,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 298.62863319588064
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 764.2862867096898,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 763.2873951546366
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 1048.2709445364078,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1047.2709445364078
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 81.45725334557041,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 80.47586415623695
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 2209.390533147102,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2208.4088460093026
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q175",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 210.43207267300514,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M71A",
+      "historicalRef": "S046",
+      "lengthUTMM": 353.6275171144137,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "116798712",
+          "centerClearanceM": 14.75947057357559,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 13.759470580852282
+        },
+        "currentOSMRail": {
+          "id": "116798714",
+          "centerClearanceM": 17.50732900293461,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 16.51445838913346
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 139.36953432504654,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 138.37831485865013
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 123.00500785147491,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 122.01136889605017
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 727.5491804713959,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 726.549180471396
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 829.0056263829398,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 828.0056263829398
+        },
+        "actualGLB": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 723.4214095746777,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 722.4337454105053
+        },
+        "foundation": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 723.4218824689494,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 722.4342182526533
+        },
+        "factory": {
+          "id": "10",
+          "centerClearanceM": 23.86816394138638,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 22.868163941386435
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 125.2992834725637,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 124.30689234148647
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 822.2729276008656,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 821.2904860839675
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1842.2412451080636,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1841.2440259642983
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q053",
+          "centerClearanceM": 22.54992119255357,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 21.549921192553526
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M71B",
+      "historicalRef": "S046",
+      "lengthUTMM": 119.46505661290473,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "118499209",
+          "centerClearanceM": 23.283395018589346,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 22.297160658993118
+        },
+        "currentOSMRail": {
+          "id": "116798714",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 5.350744492477231,
+          "ribbonClearanceM": 0.0
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 22.223264137364428,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 21.223625372285138
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 10.694148163527444,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 9.695244086174627
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 774.5937850366972,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 773.5938608529233
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 891.3683602689445,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 890.369192963188
+        },
+        "actualGLB": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 936.7796927443069,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 935.7799862051444
+        },
+        "foundation": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 936.7796611187326,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 935.7799545802364
+        },
+        "factory": {
+          "id": "10",
+          "centerClearanceM": 115.7174813383024,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 114.71785453954017
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 23.23167325895563,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 22.23470752282612
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 1125.2943039016566,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1124.2950211711075
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1801.7491678517576,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1800.7640535718763
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q082",
+          "centerClearanceM": 339.07909480270854,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 338.0798591911574
+        }
+      },
+      "conflicts": [
+        {
+          "id": "116798714",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 5.350744492477231,
+          "ribbonClearanceM": 0.0,
+          "kind": "currentOSMRail"
+        }
+      ],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M72",
+      "historicalRef": "S029",
+      "lengthUTMM": 336.562081380791,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "300536182",
+          "centerClearanceM": 21.226818489946222,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.226818490021742
+        },
+        "currentOSMRail": {
+          "id": "116798714",
+          "centerClearanceM": 321.1141455296196,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 320.11416649569054
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 395.85632523767293,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 394.8563252391788
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 375.9907818497537,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 375.00127984844426
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 733.6458741523865,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 732.654990903125
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 829.3538574106873,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 828.3548277814473
+        },
+        "actualGLB": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 723.4214095746777,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 722.4301543979102
+        },
+        "foundation": {
+          "id": "hutoro-hospital07",
+          "centerClearanceM": 723.4218824689494,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 722.4306272482576
+        },
+        "factory": {
+          "id": "10",
+          "centerClearanceM": 141.9344212757736,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 140.9534540766469
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 382.08678329516675,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 381.08678329564015
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 822.2729276008656,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 821.2861500210407
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 2041.900325322881,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2040.9053390879792
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q053",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 629.2011602553364,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M73",
+      "historicalRef": "C-TROIT2",
+      "lengthUTMM": 194.03718698330667,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "474040304",
+          "centerClearanceM": 10.212401664830272,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 9.212401664830349
+        },
+        "currentOSMRail": {
+          "id": "172150896",
+          "centerClearanceM": 315.34497710483095,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 314.3555823515342
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 687.553472568468,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 686.5535157034327
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 656.4459698973565,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 655.4474763545281
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 208.8920939998874,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 207.8920950984432
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 209.0394038969005,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 208.0394038969005
+        },
+        "actualGLB": {
+          "id": "CT243-actual",
+          "centerClearanceM": 11.903434767242485,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 10.90547367416263
+        },
+        "foundation": {
+          "id": "CT243-actual",
+          "centerClearanceM": 11.903434767242485,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 10.90547367416263
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 725.6978367995187,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 724.7038112538689
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 625.9811442213878,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 624.9834092446533
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 279.0412872628164,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 278.04260745984834
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1671.2906219722975,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1670.2907952702358
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q210",
+          "centerClearanceM": 9.65859698846892,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 8.658596988468924
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M74",
+      "historicalRef": "C-POG",
+      "lengthUTMM": 86.81140511528652,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "122911311",
+          "centerClearanceM": 4.419385308802378,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 3.4193853088023958
+        },
+        "currentOSMRail": {
+          "id": "172150896",
+          "centerClearanceM": 315.34497710483095,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 314.3476558677797
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 768.7924826225288,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 767.7959318594168
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 739.1033958662478,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 738.1040282617878
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 208.46359939467237,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 207.46970469205885
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 208.5185159981301,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 207.52459548918497
+        },
+        "actualGLB": {
+          "id": "CT243-actual",
+          "centerClearanceM": 3.4930188320636244,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2.493018832063645
+        },
+        "foundation": {
+          "id": "CT243-actual",
+          "centerClearanceM": 3.5100651909566887,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2.510065190956709
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 907.5390006214848,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 906.5427551278055
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 697.3606660101109,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 696.3655950390215
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 279.0412872628164,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 278.04151400706
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1588.763514523051,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1587.7822148008936
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q218",
+          "centerClearanceM": 1.4521419263237476,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 0.45214192632377487
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M75",
+      "historicalRef": "C-TROIT1",
+      "lengthUTMM": 699.4269236067784,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "118409828",
+          "centerClearanceM": 5.045736911252474,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 4.045736911252543
+        },
+        "currentOSMRail": {
+          "id": "395298311",
+          "centerClearanceM": 79.0179425157721,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 78.02958504053132
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 768.7924826225288,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 767.7925407494223
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 739.1033958662478,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 738.105094819182
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 208.46359939467237,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 207.46373602036536
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 208.5185159981301,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 207.51864878183065
+        },
+        "actualGLB": {
+          "id": "CT243-actual",
+          "centerClearanceM": 60.151377133211426,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 59.15137713321133
+        },
+        "foundation": {
+          "id": "CT243-actual",
+          "centerClearanceM": 60.151377133211426,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 59.15137713321133
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 907.5390006214848,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 906.5390263406348
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 697.3606660101109,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 696.3606809119049
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 143.8577213903007,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 142.87673951543928
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1578.9043082378287,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1577.904308237829
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q223",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 636.0401636983948,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M76A",
+      "historicalRef": "C-POG",
+      "lengthUTMM": 105.70203675389105,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "88106456",
+          "centerClearanceM": 15.18181892507369,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 14.199795036306993
+        },
+        "currentOSMRail": {
+          "id": "172150896",
+          "centerClearanceM": 394.95387629570865,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 393.95438002172534
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 692.300834156568,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 691.3193931508658
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 666.0211537842911,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 665.0362481955937
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 143.1781271991234,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 142.19180045803674
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 143.24940098344908,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 142.26309440696457
+        },
+        "actualGLB": {
+          "id": "CT243-actual",
+          "centerClearanceM": 61.63463330199882,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 60.63799098509613
+        },
+        "foundation": {
+          "id": "CT243-actual",
+          "centerClearanceM": 61.63463330199882,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 60.63799098509613
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 903.4056831177367,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 902.4056831177365
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 620.0245347441019,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 619.0431929718454
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 361.6760298370443,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 360.6782958723324
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1485.1371940618992,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1484.137429445352
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q218",
+          "centerClearanceM": 16.363729743222247,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 15.370215499378219
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M76B",
+      "historicalRef": "C-POG",
+      "lengthUTMM": 158.2966703258586,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "88106456",
+          "centerClearanceM": 5.126743859203691,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 4.12674385920372
+        },
+        "currentOSMRail": {
+          "id": "172150896",
+          "centerClearanceM": 492.9535765821872,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 491.96265692683096
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 628.7993150566708,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 627.8001199912472
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 608.5817106113454,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 607.5947182548026
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 138.93165718777445,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 137.93165718777448
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 142.55961227806415,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 141.55961227806418
+        },
+        "actualGLB": {
+          "id": "CT243-actual",
+          "centerClearanceM": 167.0705456028533,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 166.07210411395704
+        },
+        "foundation": {
+          "id": "CT243-actual",
+          "centerClearanceM": 167.0705456028533,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 166.07210411395704
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 905.5044678806746,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 904.5053664747634
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 561.2223417486941,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 560.2344175855133
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 462.0553240367499,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 461.068148227213
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1327.5502327680733,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1326.5576838464378
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q208",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 206.38480456558432,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M77",
+      "historicalRef": "C-OCT",
+      "lengthUTMM": 131.83459209449197,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "88106456",
+          "centerClearanceM": 13.549607296136028,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 12.549607296136028
+        },
+        "currentOSMRail": {
+          "id": "172150896",
+          "centerClearanceM": 492.9535765821872,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 491.9657905617629
+        },
+        "currentOSMWaterway": {
+          "id": "29978469",
+          "centerClearanceM": 579.6165268560111,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 578.6217088618577
+        },
+        "currentOSMWater": {
+          "id": "87983155",
+          "centerClearanceM": 549.9324495948846,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 548.9448377653177
+        },
+        "sourceOnlyIllustrative": {
+          "id": "voznesensk",
+          "centerClearanceM": 21.838780055092883,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.83878055929925
+        },
+        "sourceOnlyIllustrativeFoundation": {
+          "id": "voznesensk",
+          "centerClearanceM": 21.865888749720657,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 20.865891149282884
+        },
+        "actualGLB": {
+          "id": "CT243-actual",
+          "centerClearanceM": 167.0705456028533,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 166.0735449622289
+        },
+        "foundation": {
+          "id": "CT243-actual",
+          "centerClearanceM": 167.0705456028533,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 166.0735449622289
+        },
+        "factory": {
+          "id": "11",
+          "centerClearanceM": 780.3017839842774,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 779.3153308107036
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 508.3440643718911,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 507.34656264672765
+        },
+        "rail": {
+          "id": "0",
+          "centerClearanceM": 462.0553240367499,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 461.07182069973186
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 1479.611215653665,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1478.6112173619385
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q182",
+          "centerClearanceM": 13.973891665317929,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 12.9738916653179
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    }
+  ],
+  "actualObstacleCounts": {
+    "currentOSMBuilding": 99,
+    "currentOSMRail": 85,
+    "currentOSMWaterway": 3,
+    "currentOSMWater": 5,
+    "sourceOnlyIllustrative": 1,
+    "sourceOnlyIllustrativeFoundation": 29,
+    "actualGLB": 3,
+    "foundation": 130,
+    "factory": 2,
+    "water": 2,
+    "rail": 4,
+    "kokuy": 4,
+    "old1915GraphicDiagnostic": 18
+  },
+  "graphExactEndpointNodeDegree": {
+    "506236240": [
+      "M68",
+      "M77"
+    ],
+    "420517827": [
+      "M68",
+      "M69",
+      "M73"
+    ],
+    "4115556294": [
+      "M69"
+    ],
+    "9067199224": [
+      "M70"
+    ],
+    "4808030456": [
+      "M70"
+    ],
+    "688359080": [
+      "M71A",
+      "M72"
+    ],
+    "11309498243": [
+      "M71A",
+      "M71B"
+    ],
+    "662762328": [
+      "M71B"
+    ],
+    "1332670770": [
+      "M72"
+    ],
+    "1255970792": [
+      "M73",
+      "M74"
+    ],
+    "506236231": [
+      "M74",
+      "M75",
+      "M76A"
+    ],
+    "506236233": [
+      "M75"
+    ],
+    "506236241": [
+      "M76A",
+      "M76B",
+      "M77"
+    ],
+    "506236244": [
+      "M76B"
+    ]
+  },
+  "unsharedIntersections": [],
+  "policy": "Current metric source; no historical raw pixel distances, no automatic deformation or 1915 block rejection. Actual surviving buildings, current OSM buildings, factories, water/rail, Kokuy clearance 2m center/1m ribbon. Hysteresis: any failed edge excluded pending exact evidence, no reroute."
+}

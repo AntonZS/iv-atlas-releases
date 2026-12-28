@@ -1,0 +1,17 @@
+{
+  "segments": [
+    {
+      "id": "M120",
+      "lengthUTMM": 265.2292356922696,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 5.371864567238889,
+        "actualScene": 43.72837399114749,
+        "labels": 146.06948422324686,
+        "Kokuy": 928.3738047887969
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m technical current ribbon, separate component; current20m coverage full, no historic measurement."
+}

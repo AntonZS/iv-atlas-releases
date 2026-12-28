@@ -1,0 +1,322 @@
+{
+  "id": "CT-22",
+  "status": "HOLD absolute placement",
+  "baseVersion": "0.9.0",
+  "reportState": "Recovered compact observed independent metrics after cloud reset; official PDF/OSM raw downloads lost in reset. No retest claimed. No original images redistributed.",
+  "historicalSource": {
+    "order42URL": "https://culture37.ru/wp-content/uploads/2019/08/Приказ-от-29.07.2016-№-42-о.pdf#page=12",
+    "order42SHA256": "04d10035f4b742bb07b00042317601d15e05eeccd3c2438d973e62bf5a5cc62a",
+    "pages": [
+      12,
+      13,
+      14
+    ],
+    "system": "local city Ivanovo X,Y, not MSK37",
+    "targetHeldLegalNE": [
+      1101.92,
+      -386.57
+    ],
+    "targetHeldLegalSE": [
+      1079.37,
+      -386.65
+    ],
+    "targetNorthPartialAnnexPoint": [
+      1101.93,
+      -396.26
+    ],
+    "targetEastEdgeM": 22.550142,
+    "legalNonTargetT4": [
+      1120.62,
+      -397.26
+    ],
+    "note": "Legal territory coordinates do not equal survey of all original building walls. p12 chart p13 descriptions p14 table.",
+    "protectionURL": "https://culture37.ru/wp-content/uploads/2019/09/Распоряжение-от-13.09.2016-№-217-о-Об-утверждении-ПО.pdf#page=8",
+    "protectionSHA256": "869e33f494f119a345111c10abab4277763f640f6b339d3c1d945485f62115f6",
+    "protectionObserved": "p8 actual two-storey 22×22m rectangular body, pre-revolutionary brick, hip roof, 7 façade axes, centre stepped attic and triangular pediment toward Lenin. No historical survey datum or exact roof heights."
+  },
+  "freshCurrentOSM": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.964,57.001,40.979,57.007",
+    "rawSHA256": "e5ff9321e65b8c2add8adec8f7be4158136608c1383a7cc68318c3c9fa32b1dd",
+    "way": 115089571,
+    "version": 2,
+    "timestamp": "2020-02-13T09:28:27Z",
+    "nodeIDs": [
+      "1301776657",
+      "1301776830",
+      "1301776664",
+      "1301776738"
+    ],
+    "WGS84_lonlat": [
+      [
+        40.9733754,
+        57.0037919
+      ],
+      [
+        40.9730143,
+        57.0037865
+      ],
+      [
+        40.9730034,
+        57.0040008
+      ],
+      [
+        40.9733646,
+        57.0040062
+      ]
+    ],
+    "UTM37N_EN": [
+      [
+        619856.5403533991,
+        6319539.4176330175
+      ],
+      [
+        619834.6291776574,
+        6319538.1830397565
+      ],
+      [
+        619833.2781871331,
+        6319562.013055369
+      ],
+      [
+        619855.1953095042,
+        6319563.247818529
+      ]
+    ],
+    "edgeLengthsM": [
+      21.94592998,
+      23.86828061,
+      21.95187676,
+      23.86811439
+    ],
+    "areaM2": 523.8807432185945
+  },
+  "existingSharedAsset": {
+    "name": "kuvaev07.glb",
+    "sha256": "6b471b8ee5ac16388e1c80a373e7b1299168c1e57edb130730cfe3536458ff5c",
+    "activeCT22RootNodes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "plinthM2": 484.00156925711366,
+    "roofM2": 498.18428612840336,
+    "fullProjectionM2": 514.0239657713159,
+    "modelEstimatedMaxHeightM": 12.300000190734863,
+    "legacyGroupAnchorXN": [
+      -229.28533296929842,
+      -29.3579243355711
+    ],
+    "oldDeliberateGraphicShiftLegacyXN": [
+      10,
+      10
+    ],
+    "oldDeliberateGraphicShiftM": 14.753524847481694,
+    "note": "Root IDs separable but no standalone GLB/extraction produced, no change to original group; source default-OFF. Do not merely subtract shift; earlier shape derives from current target."
+  },
+  "chartApproximateCalib": {
+    "pagePixels": "register p12 rendered at fitz 1.7x 1014×1432, points approximated manually (not measurement surveyed)",
+    "controlIDs": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      26,
+      28
+    ],
+    "pixelsXY": [
+      [
+        364,
+        615
+      ],
+      [
+        432,
+        615
+      ],
+      [
+        432,
+        673
+      ],
+      [
+        364,
+        673
+      ],
+      [
+        364,
+        768
+      ],
+      [
+        532,
+        891
+      ],
+      [
+        901,
+        890
+      ]
+    ],
+    "legalXY": [
+      [
+        1074.65,
+        -639.32
+      ],
+      [
+        1074.53,
+        -606.82
+      ],
+      [
+        1049.43,
+        -606.91
+      ],
+      [
+        1049.55,
+        -639.41
+      ],
+      [
+        999.55,
+        -639.61
+      ],
+      [
+        941.24,
+        -562.26
+      ],
+      [
+        941.78,
+        -387.12
+      ]
+    ],
+    "matrixRowsPxToLegalEN": [
+      [
+        0.472903483,
+        0.000754814448
+      ],
+      [
+        -0.00833221337,
+        -0.48841428
+      ],
+      [
+        -805.916759,
+        1375.8993
+      ]
+    ],
+    "RMSM": 1.4263382951876895,
+    "targetExcluded": true,
+    "note": "Affine chart calibration only, not modern world geofit. Approximate raster marks rather than definitive control equality."
+  },
+  "nonTargetCandidates": {
+    "CT21_upperFour": {
+      "pixelsXY": [
+        [
+          373,
+          560
+        ],
+        [
+          373,
+          605
+        ],
+        [
+          800,
+          559
+        ],
+        [
+          800,
+          602
+        ]
+      ],
+      "currentWay": 118409800,
+      "currentNodeIDs": [
+        "1331946179",
+        "1331946001",
+        "1331946096",
+        "1331946197"
+      ]
+    },
+    "CT23_eastTwo": {
+      "pixelsXY": [
+        [
+          897,
+          645
+        ],
+        [
+          897,
+          815
+        ]
+      ],
+      "currentWay": 118409760,
+      "currentNodeIDs": [
+        "1028751004",
+        "1028750252"
+      ]
+    },
+    "auxT4_candidatesCurrentWay115089580": [
+      "1301776777",
+      "1301776658",
+      "1301776716"
+    ],
+    "note": "Only approximate graphic correspondences, not independently surveyed common points. Fit uses proper rigid rotation without rescale/reflection. Target entirely held out."
+  },
+  "diagnosticFits": [
+    {
+      "train": "CT21 four only",
+      "trainRMSM": 3.1772952934311647,
+      "heldCT23M": [
+        7.34727675,
+        8.94855018
+      ],
+      "heldTargetNE_SE_M": [
+        6.04001578,
+        6.44094995
+      ],
+      "auxT4CandidateResidualM": [
+        17.688848404750505,
+        7.116591423860142,
+        5.975016319070005
+      ]
+    },
+    {
+      "train": "CT23 two only",
+      "trainRMSM": 1.1014122228649663,
+      "heldCT21M": [
+        10.49688199,
+        10.34572863,
+        3.03582786,
+        3.21941097
+      ],
+      "heldTargetNE_SE_M": [
+        2.72139392,
+        4.07957999
+      ],
+      "auxT4CandidateResidualM": [
+        13.35920668010578,
+        7.576493913303198,
+        3.997960254186361
+      ]
+    },
+    {
+      "train": "both non-target groups",
+      "trainRMSM": 4.390651349067244,
+      "individualResidualM": [
+        5.82756212,
+        5.51091976,
+        0.84043906,
+        2.20046823,
+        4.22578591,
+        5.28493462
+      ],
+      "heldTargetNE_SE_M": [
+        4.84979888,
+        5.58181958
+      ],
+      "auxT4CandidateResidualM": [
+        16.63823410111427,
+        8.010035977729641,
+        3.511521801224766
+      ]
+    }
+  ],
+  "decision": "Independent non-target groups contradictory, auxiliary point identification not secure. No absolute placement, no transform/scale, no extraction or duplicate guard yet. Exact phase/size and local geometry can enrich existing source record. No actual terrain/collision approval because no defensible pose, no canonical changes. Existing group remains default-off source layer."
+}

@@ -1,0 +1,124 @@
+{
+  "CT234": {
+    "hash": "9540db10b65fe3750195b4635d30937786ef2efeb189806ae12b561b07d019dc",
+    "bytes": 83792,
+    "nodes": 55,
+    "triangles": 656,
+    "finite": true,
+    "sourcePlanM2": 165.62,
+    "bodyM2": 165.620014,
+    "bodyIoU": 1.0,
+    "bodyBoundsM": [
+      -4.550000190734863,
+      -9.100000381469727,
+      4.550000190734863,
+      9.100000381469727
+    ],
+    "floorAtY0M2": 166.850541,
+    "roofM2": 173.342398,
+    "roofGapM2": 0.0,
+    "roofBottomY": 6.764999866485596,
+    "bodyTopY": 6.800000190734863,
+    "fullM2": 173.507397,
+    "xyzBounds": [
+      [
+        -4.690000057220459,
+        0.0,
+        -9.239999771118164
+      ],
+      [
+        4.690000057220459,
+        8.864999771118164,
+        9.269999578595161
+      ]
+    ],
+    "AABBConnectedCount": 55,
+    "detached": [],
+    "scope": "New rebuilt bytes. Local metre review only, broad-phase AABB connectivity; not historic geofit or original survey.",
+    "decision": "PASS local geometry / HOLD historic absolute placement",
+    "preview": "Independently opened preview; front count visible, side blank intentionally, no visible rooftop gap.",
+    "sourceLimit": "1988 thick-line front rectangle only, incompatible modern gross. Roof and heights assumed; later rear extent unresolved."
+  },
+  "CT235": {
+    "hash": "4f38a52810df1142086c511fa17f8231d1960677936dec7af0ef87a76956b5ca",
+    "bytes": 53600,
+    "nodes": 35,
+    "triangles": 416,
+    "finite": true,
+    "sourcePlanM2": 209.76,
+    "bodyM2": 209.76,
+    "bodyIoU": 1.0,
+    "bodyBoundsM": [
+      -3.799999952316284,
+      -13.800000190734863,
+      3.799999952316284,
+      13.800000190734863
+    ],
+    "floorAtY0M2": 211.346028,
+    "roofM2": 219.694397,
+    "roofGapM2": 0.0,
+    "roofBottomY": 6.965000152587891,
+    "bodyTopY": 7.0,
+    "fullM2": 219.8186,
+    "xyzBounds": [
+      [
+        -3.940000057220459,
+        0.0,
+        -13.9399995803833
+      ],
+      [
+        3.940000057220459,
+        8.96500015258789,
+        13.970000341534615
+      ]
+    ],
+    "AABBConnectedCount": 35,
+    "detached": [],
+    "scope": "New rebuilt bytes. Local metre review only, broad-phase AABB connectivity; not historic geofit or original survey.",
+    "decision": "PASS local geometry / HOLD historic absolute placement",
+    "preview": "Independently opened preview; front count visible, side blank intentionally, no visible rooftop gap.",
+    "sourceLimit": "Modern envelope supported by rough 1988 graphic, rear phase not separately established; roof and heights assumed."
+  },
+  "CT236": {
+    "hash": "e332a515fa9e53d26b4031823d74e53768382a39755ae348022e328255b2d0dd",
+    "bytes": 183664,
+    "nodes": 120,
+    "triangles": 1436,
+    "finite": true,
+    "sourcePlanM2": 156.7102,
+    "bodyM2": 156.710208,
+    "bodyIoU": 1.0,
+    "bodyBoundsM": [
+      -5.945000171661377,
+      -6.590000152587891,
+      5.945000171661377,
+      6.590000152587891
+    ],
+    "floorAtY0M2": 157.840385,
+    "roofM2": 163.808201,
+    "roofGapM2": 0.0,
+    "roofBottomY": 6.465000152587891,
+    "bodyTopY": 6.5,
+    "fullM2": 163.9732,
+    "xyzBounds": [
+      [
+        -6.085000038146973,
+        0.0,
+        -6.730000019073486
+      ],
+      [
+        6.085000038146973,
+        8.765000343322754,
+        6.759999826550484
+      ]
+    ],
+    "AABBConnectedCount": 120,
+    "detached": [],
+    "scope": "New rebuilt bytes. Local metre review only, broad-phase AABB connectivity; not historic geofit or original survey.",
+    "upperStoreyM2": 157.337574,
+    "upperRoofGapM2": 0.0,
+    "decision": "PASS local geometry / HOLD historic absolute placement",
+    "preview": "Independently opened preview; front count visible, side blank intentionally, no visible rooftop gap.",
+    "sourceLimit": "1896/1897 date discrepancy retained; 2+3 upper windows source-supported, model lower 2+3 windows interpretive (not explicitly supported by retained manifest); roof and heights assumed."
+  }
+}

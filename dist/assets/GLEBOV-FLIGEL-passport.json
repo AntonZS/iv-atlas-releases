@@ -1,0 +1,14 @@
+{
+ "identity":"GLEBOV-FLIGEL-10AVG-13","queue":"OKN-DEC-275","heritageId":"3730483002",
+ "name":"Флигель усадьбы Ф. Е. Глебова","address":"10 Августа, 13","date":"конец XIX в. (1899 торговая палатка по вторичному историческому сообщению)",
+ "status":"surviving documented one-storey brick wing, current OSM footprint proxy, pending world QA",
+ "OSM":{"way":678845934,"timestamp":"2026-12-26T09:51:07Z","license":"ODbL OpenStreetMap contributors","WGSLatLon":[[56.9984603,40.9786938],[56.9984107,40.9787609],[56.998478,40.9789284],[56.9985275,40.9788614]],"UTM37N":[[620196.703162925,6318955.41837647],[620200.9384664944,6318950.016558233],[620210.8946687126,6318957.801046927],[620206.6657550376,6318963.191902275]],"frontEdge":[0,1],"source":"https://www.openstreetmap.org/way/678845934"},
+ "sources":[
+ {"url":"https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=39","evidence":"actual official protection registration includes #13 and #13а as distinct addresses, XIX–earlyXX ensemble"},
+ {"url":"https://ru.wikipedia.org/wiki/Улица_10_Августа","evidence":"secondary architectural description referencing Svod: one-storey brick basement three street windows, sill lines, frieze, corner pilasters; #13A separate main with lost mezzanine"},
+ {"url":"https://ok.ru/group/52789770453227/topic/153672240724971","evidence":"secondary local historical account reports trading stall 1899 adjacent reconstructed residential #13A; precise commercial function not taken as proven"},
+ {"url":"https://commons.wikimedia.org/wiki/File:10_August_street_-_house_13_-_2023-01-04_-_f1.jpg","evidence":"actual viewed Jan2023, 3-axis front, one-storey brick shell, shallow hip roof, visible plain cornice and corner blades"},
+ {"url":"https://commons.wikimedia.org/wiki/File:10_August_street_-_house_13_-_2023-01-04_-_f2.jpg","evidence":"actual viewed opposite side, no attached adjacent body, side former openings obscured or altered, distinct neighboring main 13A"}
+ ],
+ "limits":"Exact present mapped outline, not historical survey. Street facade and roof general form from photographs; height/roof pitch and historical colors estimated, no old sign or specific commercial equipment. Side/rear openings unspecified, no current gates, no later utility cables, no #13A. Basement is known but not volumetrically reconstructed below ground. Current photo yellow painted brick not evidence of 1917 finish."
+}

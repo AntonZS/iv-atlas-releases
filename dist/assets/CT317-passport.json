@@ -1,0 +1,60 @@
+{
+  "id": "CT317",
+  "queueId": "OKN-DEC-ensemble-100",
+  "component": "central new-weaving part of A61, #10; partial main longitudinal production block only",
+  "name": "Новоткацкий корпус фабрики Кокушкиных и Маракушевых, 1912 — только основной производственный блок",
+  "address": "Жиделёва 1, центральная часть лит.А61",
+  "date": "1912, official GIKЭ 27.11.2026 p22 and p54; no claimed original building permit drawing",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf",
+    "sha256": "e14d1db21c4631e912a439ef91b93d800ef3bd019d7d554ab950e417aad19499",
+    "pages": "22 explicit description of new weaving 1912; two 3F production blocks33×16 and49×29m perpendicular, tower12×33m adjacent east end, additional old-weaving north block. Column transverse spans5.3+6.1+5.75+5.04+5.62, step3.5, storey heights4.55+4.75+4.75. p23 current long north facade from eastern tower and west 4-storey cross block partly due relief. p24 current south long facade + west cross risalit, 2010 close-up original-style segmental lintels and pilasters; no current cars/railing/pipes/modern lighting copies. p32 native XREF118 1160×1641 author plan based on GPI-6 and Dryazgov measured documentation 1980–90, visually right long hall x629–978,y260–462 between vertical circulation blocks; aspect1.73 vs text49/29=1.69 confirms generic identity but graphic bar153px/20m yields45.6×26.4 (about7–9% discrepancy) so use explicit text dimensions, never scale graphic to force. p50/p54 specifically identify new weaving central A61 and 1912, pitched roofs brick pilasters, large segmental apertures, flat cornice; p56 technical inventory group A61 includes old/new mass, H12.62 ambiguous/current datum, no measured isolated original footprint. No exact end division or historic ground level proven."
+  },
+  "geometry": {
+    "mainLengthM": 49.0,
+    "mainWidthM": 29.0,
+    "bodyAreaM2": 1421.0,
+    "sourceStoreyHeightsM": [
+      4.55,
+      4.75,
+      4.75
+    ],
+    "sumM": 14.05,
+    "heightDatum": "Storey height sum source, NOT original exterior eave elevation, first floor partly buried due relief. Local flat base study only.",
+    "roofRiseEstimatedM": 1.65,
+    "modelHeightM": 15.7,
+    "longBaysSchematic": 14,
+    "basis": "source step3.5m, 49/3.5=14, count not original measured facade; current north/south photos support repeated broad glazing, brick structural pilasters, light segmental lintels and flat pale cornice. Both E/W faces are neutral CUT INTERFACES (NOT actual facades)."
+  },
+  "exclusions": "Omit tower 12×33 (6F), perpendicular cross-block33×16 with partially exposed fourth storey, north linking part, CT26 old western A61 entirely, ancillary additions, current restoration details; no original join or ground datum assumed. This is only partial main production rectangle, NOT full new weaving factory and NOT independent current building object.",
+  "currentGeometry": "Current OSM complex grouped/adjacent building records, no reliable individual main rectangle isolated in this pass; no world coordinates, no scale-to-current. Current photos prove extant but not historic measured plot.",
+  "status": "local research-only partial reconstruction, absolute HOLD. Own model in metres, no interior, neutral cut ends, roof pitch/details/colour estimated.",
+  "duplicateCheck": "CT26 old weaving western A61 1880s distinct; CT27 A38, CT28 south A43, CT315 A50 partial, CT316 A69 different. Crosslink same ensemble with explicit partial label; no canonical edits.",
+  "rights": "Own original model/preview and factual source data only, no source scan/photograph/drawing redistributed.",
+  "actualQA": {
+    "sha256": "523f76c9700b2d39c87e56940e6f8a2f2d5c6b173c75eac24c4e8a70ca482d1d",
+    "nodes": 2474,
+    "groundedAABBConnectedNodes": 2474,
+    "triangles": 29684,
+    "finite": true,
+    "degenerateTriangles": 0,
+    "bodyM2": 1421.0,
+    "roofProjectionM2": 1458.6703638549807,
+    "fullProjectionM2": 1460.6326087783818,
+    "bodyUncoveredByRoofM2": 0.0,
+    "boundsGLTFM": [
+      [
+        -24.73999977,
+        0,
+        -14.76000023
+      ],
+      [
+        24.73999977,
+        15.69999981,
+        14.76000023
+      ]
+    ],
+    "visual": "Own render of exact existing GLB, neutral cut ends and N/S glazing/pilaster rhythm visible, caption explicitly partial. No source photos. Technical AABB contact only, not historical metric elevation or watertight claim.",
+    "independentQA": "Independent archival final PASS local partial only. Exact GLB/ZIP, 2474 nodes/29684 triangles finite, zero degenerate, body49×29=1421m², roof1458.670364 zero uncovered, full1460.632609m². Source p22/54 explicit dimensions and 4.55+4.75+4.75 storeys, not exterior datum; p32 graphic discrepancy −6.9/−8.9%, no forced scale. p23/24 relief-induced exposed extra level and tower omitted. Model base14.05 and ridge15.70 estimated exterior, neutral cuts, tower/transverse/link omitted. No complete historic A61 or placement."
+  }
+}

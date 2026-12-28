@@ -33,7 +33,7 @@
     "package": "ivanovo-city-0.7.36.tar.gz",
     "anchors": "dist/assets/ryabchikov07-anchors.json",
     "model": "dist/assets/ryabchikov07.glb",
-    "publicCard": "https://ivanovo-voznesensk-1917-1920.anton-finishing.chatgpt.site/assets/ryabchikov07.html",
+    "publicCard": "ryabchikov07.html",
     "modelSource": "https://nasledie.ivanovoobl.ru/upload/medialibrary/08e/go73bo2h102pmcrmbvlabhonujvxhrr3/%D0%A0%D0%AF%D0%91%D0%A7%D0%98%D0%9A%D0%9E%D0%92%20_merged_2_merged_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf",
     "currentFitRmsM": 0.23821935664888502,
     "method": "Calculate closed legacy polygon perimeter edge Euclidean lengths and compare source rounded body width/depth and inferred rectangular area. Working frame not equal to actual edge lengths. GLB nodes verified containing material groups for CT31–33, not independent footprint measurements; values are anchor polygons."

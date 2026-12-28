@@ -1,0 +1,195 @@
+{
+  "baseVersion": "0.9.41",
+  "records": [
+    {
+      "id": "DURINGER-OLD35",
+      "sourceHeritageId": "OKN-DEC-ensemble-168",
+      "name": "«Старый» дом усадьбы А.Я. Дюрингера",
+      "address": "3 Интернационала, 35/31",
+      "phase": "сер. XIX в., 1910 г.",
+      "phaseCaveat": "Сохранившийся старый дом, ГИКЭ2026 с.6–8 подтверждает расширение в две оси в 1910 г. и нынешний облик 1910, поздняя восточная пристройка исключена. Современный контур 15,251×22,211м; графические планы1988 с.55/56 примерно14,05×20,72 и14,59×20,88 (разница площади 16,4% и11,2% соответственно). Это современная контурная оценка, не исторический обмер; площадь, высота, крыша, обшивка и цвета не утверждаются как точная форма 1910. Современный DSM, техническое основание.",
+      "asset": "DURINGER-OLD35-local.glb",
+      "sourceAsset": "DURINGER-OLD35-local.glb",
+      "sourceSHA256": "cb499d63d7d705432dde1bd321162617150e16d0bdac30c011d8231dea3a3b89",
+      "wrapper": "DURINGER-OLD35-legacy-rigid.glb",
+      "wrapperSHA256": "038ffb625c37b4edc277910b62bdc57fca389e9ec4e5bd6abc7d0534187eef73",
+      "sourceBINSHA256": "c590d4fa03aab822ae1262a6f430a3f4e1b9c0e5c1f2dbaee45dad2c0bae9274",
+      "originalBINByteExact": true,
+      "activeMeshes": 414,
+      "activeTriangles": 4964,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        824.5293292410404,
+        -909.4529026318266
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.5262895495505315,
+          -0.8011592686750255
+        ],
+        [
+          0.8011592686750255,
+          0.5262895495505316
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.5262895495505315,
+        0.0,
+        0.8011592686750255,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8011592686750255,
+        0.0,
+        0.5262895495505316,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 338.74769186005506,
+      "groundM2": 342.9207749258145,
+      "fullM2": 350.308622728493,
+      "groundTIN": {
+        "minM": 22.697378161220904,
+        "maxM": 23.01406350373117,
+        "samples": 41
+      },
+      "terrainGround": {
+        "minM": 22.697378161220904,
+        "maxM": 23.01406350373117
+      },
+      "technicalFoundation": {
+        "level": 23.11406350373117,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -12.95036659383561,
+                    -0.32515809738303414
+                  ],
+                  [
+                    4.866107848930329,
+                    -11.981674878281378
+                  ],
+                  [
+                    4.89497173992933,
+                    -11.937557426782199
+                  ],
+                  [
+                    4.894971930995108,
+                    -11.93755755178793
+                  ],
+                  [
+                    4.939035935266639,
+                    -11.966503637624033
+                  ],
+                  [
+                    12.965563616407191,
+                    0.25207362101984376
+                  ],
+                  [
+                    12.921499803679739,
+                    0.2810195810287226
+                  ],
+                  [
+                    12.95036394515485,
+                    0.32513741537190377
+                  ],
+                  [
+                    4.507367417429975,
+                    5.849031277351483
+                  ],
+                  [
+                    4.530983339967944,
+                    5.885127047801593
+                  ],
+                  [
+                    3.600507633622569,
+                    6.493897804943585
+                  ],
+                  [
+                    3.5768916923241934,
+                    6.457802005819124
+                  ],
+                  [
+                    -4.866104949295155,
+                    11.981695942315017
+                  ],
+                  [
+                    -4.894969260750134,
+                    11.937578766510292
+                  ],
+                  [
+                    -4.9390330356314625,
+                    11.966524701657674
+                  ],
+                  [
+                    -12.965566516042365,
+                    -0.25209468505348287
+                  ],
+                  [
+                    -12.921502702604482,
+                    -0.2810406455290524
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "1910 original pre-revolutionary extension +2 axes northeast; rectangular hip, lower plaster brick upper timber, re-cladding not original measured pattern. 8 axes on 3 Интернационала and 9 on Марии Рябининой, central paired lower windows and three bays. Later east single-sloped annex excluded. Original roof metal finish lost; 2026 photos verify survival.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf"
+        },
+        {
+          "title": "ensemble and original old house distinction, lower retained decor, upper reclad",
+          "url": "https://culture37.ru/object/usadba-dyuringera-ansambl/"
+        },
+        {
+          "title": "2019 both street faces actual; source images not redistributed",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/DSC_1054-scaled.jpg"
+        },
+        {
+          "title": "2019 façade actual",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/DSC_1058-scaled.jpg"
+        },
+        {
+          "title": "current detached outline, modern non-survey proxy at real size, original east stairs excluded",
+          "url": "https://api.openstreetmap.org/api/0.6/way/471115318/full"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all94ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 274.91726701940354,
+        "nearestScene": "KUVAEV-ARSENIA-37",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 294.69711195058665,
+        "labels56NoOverlap": true,
+        "minLabelClearanceM": 329.1046703658377,
+        "currentBuilding10NoOverlap": true,
+        "minCurrentBuildingClearanceM": 7.455026276924711,
+        "nearestCurrentBuilding": "471115317",
+        "currentPathsNoCross": true,
+        "minCurrentPathClearanceM": 5.10972463338938,
+        "bodyIoUCurrentOSM": 0.9999999850544301,
+        "noSupportClip": true,
+        "grossOSMVersion": 3,
+        "grossAreaM2": 338.74769194736916,
+        "currentRyabininaRoadClearanceM": 11.290971100569852,
+        "historicPlanDiscrepancy": "1988 p55/p56 graphic, current larger; no historical metrology"
+      },
+      "decision": "PASS direct current-site estimated retained building; current geometry and technical terrain only. Historic heights and roof details not measured; no guessed CT number."
+    }
+  ]
+}

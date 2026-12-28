@@ -1,0 +1,228 @@
+{
+  "id": "CT205",
+  "result": "HOLD absolute placement, no new wrapper, existing local gallery unchanged",
+  "sourceScope": "Independent bounded placement study: old Pokrovskaya historical street identity semantic only, no 1915 metric transfer. No target-only fit, no scale fit.",
+  "freshOSM": {
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9775,56.9955,40.9820,56.9990",
+    "way": 105191334,
+    "version": 5,
+    "timestamp": "2019-05-23T22:37:12Z",
+    "nodeIds": [
+      "1212179345",
+      "1212178896",
+      "1212178584",
+      "1212178978",
+      "1212179345"
+    ],
+    "wgsLatLon": [
+      [
+        56.9973912,
+        40.9797974
+      ],
+      [
+        56.9972093,
+        40.9800471
+      ],
+      [
+        56.9971209,
+        40.9798302
+      ],
+      [
+        56.9973028,
+        40.9795804
+      ],
+      [
+        56.9973912,
+        40.9797974
+      ]
+    ],
+    "unchangedVsExistingLocalModel": true,
+    "areaM2": 416.3295694414614,
+    "edgesM": [
+      25.304999185863377,
+      16.44888951895876,
+      25.308663313284168,
+      16.453706393361674
+    ],
+    "note": "The geometry is the same input used to build the local model, not an independent historic/modern geometric comparison."
+  },
+  "localAsset": {
+    "sha256": "74a9eaea7d545cea7c8858cdabd1f8784dd4925a3c563792b51897bef742f970",
+    "existingLocalQA": {
+      "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+      "sha256": "74a9eaea7d545cea7c8858cdabd1f8784dd4925a3c563792b51897bef742f970",
+      "nodes": 709,
+      "planM2": 416.329569,
+      "bodyM2": 416.329561,
+      "floorM2": 418.668022,
+      "baseM2": 416.329561,
+      "bodyIoUPlan": 1.0,
+      "bodySymdiffPlanM2": 1e-05,
+      "roofM2": 416.329561,
+      "roofGapM2": 0.0,
+      "roofOverhangM2": 0.0,
+      "roofBottomY": 10.0,
+      "wallTopY": 10.0,
+      "fullM2": 451.537171,
+      "boundsM": [
+        [
+          -14.599328994750977,
+          0.0,
+          -15.286062240600586
+        ],
+        [
+          14.59634780883789,
+          13.199999809265137,
+          15.28594970703125
+        ]
+      ],
+      "AABBConnectedCount": 709,
+      "detached": []
+    },
+    "status": "no modification"
+  },
+  "sources": [
+    {
+      "url": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/",
+      "observed": "Official heritage description: constructed 1913, rectangular body two floors street side and three rear due relief; relevant continuity and morphology but no metric individual site controls."
+    },
+    {
+      "url": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/pasport.pdf",
+      "observed": "Direct PDF request timed out, no claims about pages."
+    },
+    {
+      "url": "https://ru.wikivoyage.org/wiki/Файл:Passport_3700001359.pdf",
+      "observed": "Official monument passport file page identifies 18pp source 2.11MB."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/1/11/Passport_3700001359.pdf",
+      "observed": "PDF file identified in public catalog, actual direct download HTTP403; contents not examined; no retrial or bypass."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=42",
+      "observed": "Prior verified broad area 1:4000 local city scheme, not individual footprint survey."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ef4/0woa5no0n6z0g1kteq3dm1ajkbbufyo7/Акт%20экспертизы%20от%2001.04.2024.pdf#page=30",
+      "observed": "Prior verified municipal GIS raster without coordinate grid."
+    }
+  ],
+  "independentControls": {
+    "number": 0,
+    "train": "not performed",
+    "holdout": "not available",
+    "reason": "No verified individual legal coordinate table or independent neighboring building-corner tie source. Existing OSM shape exact agreement is circular because model used OSM."
+  },
+  "previousDiagnosticNotFreshSurvey": {
+    "anchorDiagnosticLegacy": [
+      30.739887556996543,
+      -852.6383743209259
+    ],
+    "bodyAreaM2": 416.329561,
+    "fullAreaM2": 451.537171,
+    "modernAreaM2": 416.329569,
+    "modernIntersectionM2": 416.32956,
+    "modernIoU": 1.0,
+    "centroidDistanceM": 0.0,
+    "legacyBodyOutline": [
+      [
+        26.937333984377837,
+        -866.5843439660224
+      ],
+      [
+        19.51925787703739,
+        -843.4864375852909
+      ],
+      [
+        34.545173133678205,
+        -838.6933719170928
+      ],
+      [
+        41.957784912230125,
+        -861.7893436940844
+      ],
+      [
+        26.937333984377837,
+        -866.5843439660224
+      ]
+    ],
+    "modernRoads": [
+      {
+        "id": "41422254",
+        "name": "улица 10 Августа",
+        "distM": 7.247366,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "119505338",
+        "name": "бульвар Кокуй",
+        "distM": 8.654292,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "646048649",
+        "name": "бульвар Кокуй",
+        "distM": 34.718707,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "646048650",
+        "name": "бульвар Кокуй",
+        "distM": 48.047345,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "historicalAxes": [
+      {
+        "id": "S004",
+        "name": "Покровская",
+        "distM": 11.906053,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S020",
+        "name": "Петровская",
+        "distM": 121.270608,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S001",
+        "name": "Георгиевская",
+        "distM": 188.091176,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      },
+      {
+        "id": "S010",
+        "name": "Рождественская",
+        "distM": 213.40512,
+        "crossM": 0.0,
+        "fullCrossM": 0.0
+      }
+    ],
+    "currentDSMRelativeRange": [
+      15.34230021007121,
+      16.491814993443302
+    ],
+    "currentDSMSpanApprox": 1.1495147833720925,
+    "waterDistanceM": 496.385264,
+    "railDistanceM": 1561.491807,
+    "kokuyMaskOverlapM2": {
+      "rawMask": 10.616507,
+      "lowerHistoricGraphicMask": 451.537171,
+      "pokrovStudyMask": 0.0,
+      "historic1899ShoulderMaskRaw": 0.0
+    },
+    "massIntersectNodeAreaSum_NOTUnionM2": {},
+    "1915GraphicBlocks": []
+  },
+  "additionalTerrainReason": "The full diagnostic projected model lies inside earlier lowerHistoricGraphicMask of Kokuy, current DSM does not certify original historical street/rear level. Technical B2.35 flat base is not historically measured. No new terrain/support approval or actual world collision certification because horizontal controls absent.",
+  "nextNeeded": "Original 18pp official passport page(s) with measurable plan and independently surveyed current historic-core corner or adjacent stable legal control, and historical grade datum / separately justified technical platform. No private archive request.",
+  "sceneChanged": false
+}

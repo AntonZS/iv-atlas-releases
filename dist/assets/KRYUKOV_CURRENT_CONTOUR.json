@@ -1,0 +1,175 @@
+{
+  "baseVersion": "0.9.19",
+  "records": [
+    {
+      "id": "KRYUKOV-MAIN-10AVG-21",
+      "sourceQueueId": "OKN-DEC-275",
+      "name": "Главный дом усадьбы П. П. Крюкова",
+      "address": "10 Августа, 21",
+      "phase": "вторая половина XIX века; декор конца XIX века",
+      "phaseCaveat": "Сохранившийся и реставрированный двухэтажный главный дом, современный контур OSM, не исторический обмер; высота, кровля, цвет и невидимые фасады оценочные. Новый гостиничный корпус и соединительная часть исключены; историческая фаза боковой пристройки не установлена, она не включена. Техническое основание по нынешнему DSM, не историческая отметка.",
+      "asset": "KRYUKOV-MAIN-local.glb",
+      "sourceAsset": "KRYUKOV-MAIN-local.glb",
+      "sourceSHA256": "5916d7dd9bf7c9b890c81f44eab0119649d0e245e89daeaae391bc3868de960f",
+      "wrapper": "KRYUKOV-MAIN-legacy-rigid.glb",
+      "wrapperSHA256": "dc5b72ffb767640d1a8ad49fee56bd23717bdab9d6ac6023b0c31fa571584683",
+      "sourceBINSHA256": "2865f3935586218a1047068c6225ff4fe8984e7a2992fcd5a7e015f6582cb3ca",
+      "originalBINByteExact": true,
+      "activeMeshes": 541,
+      "activeTriangles": 6488,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        49.77674578875067,
+        -808.1963672301371
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.30410716880457933,
+          -0.9090410846775111
+        ],
+        [
+          0.9090410846775111,
+          0.3041071688045794
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.30410716880457933,
+        0.0,
+        0.9090410846775111,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.9090410846775111,
+        0.0,
+        0.3041071688045794,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 253.84632330818835,
+      "groundM2": 259.59055908533367,
+      "fullM2": 267.19679534362547,
+      "groundTIN": {
+        "minM": 18.368543008617852,
+        "maxM": 20.187181069242193,
+        "samples": 44
+      },
+      "terrainGround": {
+        "minM": 18.368543008617852,
+        "maxM": 20.187181069242193
+      },
+      "technicalFoundation": {
+        "level": 20.287181069242195,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -9.501626633126108,
+                    -5.335940493436259
+                  ],
+                  [
+                    -9.41981279748315,
+                    -5.363310184802023
+                  ],
+                  [
+                    -9.44705288248627,
+                    -5.445167379231229
+                  ],
+                  [
+                    4.274151355624171,
+                    -10.011273707863554
+                  ],
+                  [
+                    4.301391296304372,
+                    -9.929416947128633
+                  ],
+                  [
+                    4.38319715710611,
+                    -9.95681047927533
+                  ],
+                  [
+                    9.504383723613904,
+                    5.336857365428811
+                  ],
+                  [
+                    9.42257793453485,
+                    5.364250391606141
+                  ],
+                  [
+                    9.449798297586828,
+                    5.4461141837423455
+                  ],
+                  [
+                    -4.276935925981174,
+                    10.010340966155004
+                  ],
+                  [
+                    -4.304156072300867,
+                    9.928477101514002
+                  ],
+                  [
+                    -4.385969908630505,
+                    9.955846793109485
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/107709594"
+        },
+        {
+          "title": "official register of protected ensemble includes house21 as valuable historical street fabric",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "actual viewed prehotel street image, two masonry floors, seven street axes, central decorative attic, rustication, right side annex not included in mapped rectangular main",
+          "url": "https://commons.wikimedia.org/wiki/File:Усадьба_П.П._Крюкова,_улица_10_Августа,_21,_Иваново.jpg"
+        },
+        {
+          "title": "secondary historical architectural description citing Svod: rectangular two-storey main, second half XIX, rustication, pilasters, profiled interstorey belt, decorative frieze/modillions, central figural attic; new hotel wing replaces lost service",
+          "url": "https://ru.wikipedia.org/wiki/Улица_10_Августа"
+        },
+        {
+          "title": "2025 news with regional tourism department confirms historic mansion restored and hotel second new building distinct",
+          "url": "https://www.ivanovonews.ru/news/1359044/"
+        },
+        {
+          "title": "today hotel in operation, no historical interior modeled",
+          "url": "https://media.visitivanovo.ru/alchemist"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all80ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 23.90517717905254,
+        "nearestScene": "CT205",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 37.619735430483985,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 101.80324770619333,
+        "currentBuilding59NoOverlap": true,
+        "minCurrentBuildingClearanceM": 6.368136427331539,
+        "nearestCurrentBuilding": "678845931",
+        "currentPaths82NoCross": true,
+        "minCurrentPathClearanceM": 2.0693014897635535,
+        "bodyIoUCurrentOSM": 0.9999999589462872,
+        "noSupportClip": true
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. No guessed CT number."
+    }
+  ]
+}

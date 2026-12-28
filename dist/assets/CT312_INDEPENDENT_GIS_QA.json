@@ -1,0 +1,316 @@
+{
+  "sourceGLBSHA": "534df83e6aeb53652578cd5dfbd52fc15a6442b74d104be4f6462513aa7a140e",
+  "bodyM2": 289.74736061597105,
+  "fullM2": 320.18759209002565,
+  "fits": {
+    "CT109": {
+      "anchorLegacyXN": [
+        -38.66465884211471,
+        1526.171611438741
+      ],
+      "bodyCoverageCurrent": 0.9999999999999998,
+      "fullCoverageCurrent": 0.9868575667302855,
+      "bodyCoverageLegal": 0.9942720826553751,
+      "legalAreaM2": 306.8453436296057,
+      "currentGrossAreaM2": 358.1879662560308,
+      "nearestCurrentRoads": [
+        [
+          6.860879697385189,
+          "696879663",
+          null,
+          "footway"
+        ],
+        [
+          20.592338542423008,
+          "488513882",
+          "улица Ермака",
+          "secondary"
+        ],
+        [
+          20.605215406876212,
+          "484597806",
+          null,
+          "service"
+        ]
+      ],
+      "nearestCurrentBuildings": [
+        [
+          14.491360723538934,
+          "718929648",
+          0.0
+        ],
+        [
+          27.56755809540727,
+          "484594014",
+          0.0
+        ],
+        [
+          32.457378795460464,
+          "1475208666",
+          0.0
+        ]
+      ],
+      "nearestV13Ribbon": [
+        [
+          143.47639692992038,
+          11,
+          0.0
+        ],
+        [
+          491.5122232168479,
+          7,
+          0.0
+        ]
+      ],
+      "nearestLabel": [
+        [
+          147.05831362049918,
+          "label-31",
+          0.0
+        ],
+        [
+          249.5499819775296,
+          "label-29",
+          0.0
+        ]
+      ],
+      "groundTIN": {
+        "minM": 27.143162172642032,
+        "maxM": 27.28194721035658,
+        "spanM": 0.1387850377145483
+      }
+    },
+    "474040290": {
+      "anchorLegacyXN": [
+        -40.14458648751371,
+        1525.6708720745614
+      ],
+      "bodyCoverageCurrent": 0.9487784457454065,
+      "fullCoverageCurrent": 0.9044739539234036,
+      "bodyCoverageLegal": 0.994272082680871,
+      "legalAreaM2": 306.845343640666,
+      "currentGrossAreaM2": 358.1879662560308,
+      "nearestCurrentRoads": [
+        [
+          5.405401885777107,
+          "696879663",
+          null,
+          "footway"
+        ],
+        [
+          19.15288968184467,
+          "488513882",
+          "улица Ермака",
+          "secondary"
+        ],
+        [
+          19.181930295725095,
+          "484597806",
+          null,
+          "service"
+        ]
+      ],
+      "nearestCurrentBuildings": [
+        [
+          15.938403323792375,
+          "718929648",
+          0.0
+        ],
+        [
+          28.412187871034657,
+          "484594014",
+          0.0
+        ],
+        [
+          31.60185713166093,
+          "1475208666",
+          0.0
+        ]
+      ],
+      "nearestV13Ribbon": [
+        [
+          142.6205369071399,
+          11,
+          0.0
+        ],
+        [
+          492.3460768196491,
+          7,
+          0.0
+        ]
+      ],
+      "nearestLabel": [
+        [
+          146.34732571504745,
+          "label-31",
+          0.0
+        ],
+        [
+          248.64409914431766,
+          "label-29",
+          0.0
+        ]
+      ],
+      "groundTIN": {
+        "minM": 27.142686612759235,
+        "maxM": 27.266754167645363,
+        "spanM": 0.1240675548861283
+      }
+    },
+    "474040288": {
+      "anchorLegacyXN": [
+        -34.765259867211356,
+        1525.0344352543468
+      ],
+      "bodyCoverageCurrent": 0.7856148667658616,
+      "fullCoverageCurrent": 0.7534186511458675,
+      "bodyCoverageLegal": 0.9942720826525864,
+      "legalAreaM2": 306.84534362944055,
+      "currentGrossAreaM2": 358.1879662560308,
+      "nearestCurrentRoads": [
+        [
+          8.892479659605034,
+          "696879663",
+          null,
+          "footway"
+        ],
+        [
+          20.133690252761642,
+          "1294713503",
+          null,
+          "service"
+        ],
+        [
+          22.397831003317048,
+          "488513882",
+          "улица Ермака",
+          "secondary"
+        ]
+      ],
+      "nearestCurrentBuildings": [
+        [
+          12.795169394703464,
+          "718929648",
+          0.0
+        ],
+        [
+          23.69272299883314,
+          "484594014",
+          0.0
+        ],
+        [
+          36.341876036579464,
+          "1475208666",
+          0.0
+        ]
+      ],
+      "nearestV13Ribbon": [
+        [
+          147.40182288116145,
+          11,
+          0.0
+        ],
+        [
+          487.55105537491494,
+          7,
+          0.0
+        ]
+      ],
+      "nearestLabel": [
+        [
+          150.9788562193634,
+          "label-31",
+          0.0
+        ],
+        [
+          249.49508895579504,
+          "label-29",
+          0.0
+        ]
+      ],
+      "groundTIN": {
+        "minM": 27.145325514849816,
+        "maxM": 27.30262544596755,
+        "spanM": 0.1572999311177341
+      }
+    },
+    "ALL": {
+      "anchorLegacyXN": [
+        -38.30393785817544,
+        1525.7659065935775
+      ],
+      "bodyCoverageCurrent": 1.0,
+      "fullCoverageCurrent": 0.9926688711054431,
+      "bodyCoverageLegal": 0.9942720826273547,
+      "legalAreaM2": 306.8453436275705,
+      "currentGrossAreaM2": 358.1879662560308,
+      "nearestCurrentRoads": [
+        [
+          6.8316845634760135,
+          "696879663",
+          null,
+          "footway"
+        ],
+        [
+          20.552208800739113,
+          "488513882",
+          "улица Ермака",
+          "secondary"
+        ],
+        [
+          20.55688249449495,
+          "484597806",
+          null,
+          "service"
+        ]
+      ],
+      "nearestCurrentBuildings": [
+        [
+          14.570762736719928,
+          "718929648",
+          0.0
+        ],
+        [
+          26.996650222964405,
+          "484594014",
+          0.0
+        ],
+        [
+          33.038419018212906,
+          "1475208666",
+          0.0
+        ]
+      ],
+      "nearestV13Ribbon": [
+        [
+          144.0887674708829,
+          11,
+          0.0
+        ],
+        [
+          490.94425893593245,
+          7,
+          0.0
+        ]
+      ],
+      "nearestLabel": [
+        [
+          147.67146596508417,
+          "label-31",
+          0.0
+        ],
+        [
+          249.23738406281907,
+          "label-29",
+          0.0
+        ]
+      ],
+      "groundTIN": {
+        "minM": 27.143480652946828,
+        "maxM": 27.281740269104077,
+        "spanM": 0.13825961615724935
+      }
+    }
+  },
+  "decision": "HOLD: official p81/p82 confirms legal contemporary protected core for CT312, but local non-target chart controls not independently reliable (CT313/314 gross includes later annexes, separate black building unmapped). Transferred CT108 control alternatives extrapolate approx250m; one group-held fit predicts target vertices up to5.58m. No force-fitting or absolute wrapper; diagnostics only. Existing local gallery retained."
+}

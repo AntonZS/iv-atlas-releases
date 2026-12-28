@@ -1,0 +1,62 @@
+{
+  "scope": "conditional corner-photo height proxy, assumes orthogonal walls, square pixels and arbitrary principal point; side belt estimate partially obscured, noncalibrated, not a historical measured height or statistically bounded fit",
+  "source": "1988 p14 actual photograph; 2103x1490 rendered then downsampled to1000x709",
+  "points": {
+    "C": [
+      315,
+      551
+    ],
+    "R": [
+      691,
+      541
+    ],
+    "E": [
+      312,
+      151
+    ],
+    "ER": [
+      695,
+      194
+    ],
+    "B": [
+      315,
+      382
+    ],
+    "EL": [
+      115,
+      240
+    ],
+    "BL": [
+      139,
+      421
+    ]
+  },
+  "vanishing": [
+    [
+      3193.022602260226,
+      474.45684568456846,
+      1.0
+    ],
+    [
+      -694.4253852900639,
+      605.6794887858664,
+      1.0
+    ]
+  ],
+  "principal": [
+    410,
+    350
+  ],
+  "fPx": 1744.0813476130274,
+  "widthM": 8.0,
+  "heights": {
+    "eave": {
+      "meters": 6.6249734987368765,
+      "residualScaledM": 0.12680023812802838
+    },
+    "belt": {
+      "meters": 2.7518107731634487,
+      "residualScaledM": 0.07342091080330988
+    }
+  }
+}

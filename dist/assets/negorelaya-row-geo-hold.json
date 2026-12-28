@@ -1,0 +1,41 @@
+{
+  "scope": "Retained independent QA observations from 25 Dec 2026, after cloud reset; no new transform/calculation; graphic HOLD, no scene edits.",
+  "CT221": {
+    "map1915LabeledPlotM2": 2246.22,
+    "modernGrossM2": 720.524,
+    "overlapM2": 572.0,
+    "centroidDiffM": 14.077,
+    "iou": 0.238856,
+    "decision": "Plot not building footprint; 1920 clips gross ~3.65m. HOLD"
+  },
+  "CT222": {
+    "fixedFrontRigidBodyM2": 86.713199,
+    "contemporaryOSMIoU": 0.979347,
+    "S011BodyCrossM": 7.880543,
+    "S011FullCrossM": 8.407941,
+    "direct1915CenterFullCrossM": 0.923,
+    "direct1915RedlineDistM": [
+      17.304,
+      5.67
+    ],
+    "direct1920AxisClearM": 30.431,
+    "decision": "Inside 1915 graphical white roadway. Same measured local model, no placement"
+  },
+  "CT223": {
+    "currentCompositeM2": 198.663,
+    "S011CrossM": 13.561,
+    "direct1915CenterCrossM": 13.375,
+    "direct1920AxisClearM": 33.69,
+    "decision": "Historic depth and current redline conflict, source-only HOLD"
+  },
+  "CT226": {
+    "OSMUTMareaM2": 225.211892,
+    "localRigidBodyM2": 120.888887,
+    "iou": 0.536778,
+    "S016BodyCrossM": 7.310586,
+    "direct1915CenterBodyCrossM": 7.257726,
+    "direct1920AxisClearM": 22.08,
+    "Q165OverlapM2": 19.345,
+    "decision": "Graphic metric conflict, no placement"
+  }
+}

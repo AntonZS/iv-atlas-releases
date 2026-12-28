@@ -1,0 +1,517 @@
+{
+  "baseVersion": "0.9.5",
+  "status": "PASS actual full/ground/cross pair tests",
+  "strictSupportConservativeEnvelope": [
+    "CT291",
+    "CT214",
+    "CT206"
+  ],
+  "pairsExisting": [
+    {
+      "I": "CT184",
+      "other": "CT204",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 919.721603579749,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 920.0069375753486,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT205",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 886.9239773040716,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 887.3077337944327,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT309",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1686.6430596323253,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1686.8985979634087,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT125",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1384.7269977886308,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1384.9614494509337,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT132",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1384.6593087740935,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1384.8699911096264,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT134",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2672.1249485614194,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2673.209361833702,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT135",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2558.4362681390166,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2559.528444519358,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT160",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1707.3874710346286,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1707.5821673150672,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT168",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1499.5493088243811,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1499.6787414398361,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT196",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 156.20725921819303,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 156.50784204446182,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT242",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1771.7779824154043,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1771.946831474722,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT74",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1040.9970549291531,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1041.186535965663,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT75",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 816.0102390722309,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 816.0841544780326,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT76",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1827.3781082430912,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1827.472878054289,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT130",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2578.1187498635104,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2579.33382235157,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT291",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 170.04732317323854,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 170.12567493034445,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT214",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1500.9079357582282,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1500.974216873431,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT206",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 702.6761272938148,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 702.7547955262489,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT200",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1202.287764967498,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1202.5920053982088,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT243",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1228.4115795905639,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1228.4915711195604,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT194",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 916.2141940504888,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 917.1836568641497,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT108",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1273.2883512296166,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1273.4763465271735,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT254",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 801.4603506445068,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 801.5390853545063,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT256",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 957.0466146327404,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 957.1262815647248,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT235",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1414.083988256455,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1414.3263280004287,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT236",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1450.0298799846112,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1450.2723303735268,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT175",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1634.899055749142,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1635.080357748775,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT191",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2095.5555732772887,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2095.9750040461645,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT197",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 546.7937587951853,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 546.9690024169103,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT222",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1365.9903479020847,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1366.3523982948418,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT151",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2294.2241796974095,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2294.4709216686597,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT159",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1625.7564867257115,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1625.9562587761934,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT79",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1064.9143393360011,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1065.1196641372903,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT80",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1061.9495226823049,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1062.0148614982895,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT150",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2026.398128977317,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2026.6613068524382,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT158",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1752.7030436823934,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1752.8932122188817,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT209",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1165.042244630988,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1165.3214894559108,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT109",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1294.7437281238279,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1294.8915873074632,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT124",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1400.6475822518619,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1400.9081192517724,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT147",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2609.9207711357444,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2610.9629061142346,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT148",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2554.7891722048053,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2555.8071402114842,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT116",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1388.1610603893203,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1388.2551903241297,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT117",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1397.2373781541305,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1397.4361353366448,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT66",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 666.7274674499772,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 666.9956630658672,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT68",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 513.8575342161112,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 514.1372346971237,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT312",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1528.2453781795102,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1528.8442796744885,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT138",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 2771.4107519206814,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 2772.323946736292,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT165",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 1418.2586299118584,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 1418.3335029235564,
+      "crossFullSupportOverlapM2": 0.0
+    }
+  ],
+  "pairsProspective": [
+    {
+      "I": "CT184",
+      "other": "CT22",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 133.18505352318516,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 134.4064453075402,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT25",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 585.3736037156389,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 586.5752984539882,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT27",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 467.2169108502571,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 467.53333741668774,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT23",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 164.1517929581441,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 165.2511517476235,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT67",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 655.9720598703317,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 656.2485232629175,
+      "crossFullSupportOverlapM2": 0.0
+    },
+    {
+      "I": "CT184",
+      "other": "CT63",
+      "fullOverlapM2": 0.0,
+      "fullClearanceM": 724.7048833636752,
+      "supportOverlapM2": 0.0,
+      "supportClearanceM": 724.9881083395082,
+      "crossFullSupportOverlapM2": 0.0
+    }
+  ],
+  "minimumExisting": {
+    "I": "CT184",
+    "other": "CT196",
+    "fullOverlapM2": 0.0,
+    "fullClearanceM": 156.20725921819303,
+    "supportOverlapM2": 0.0,
+    "supportClearanceM": 156.50784204446182,
+    "crossFullSupportOverlapM2": 0.0
+  },
+  "minimumProspective": {
+    "I": "CT184",
+    "other": "CT22",
+    "fullOverlapM2": 0.0,
+    "fullClearanceM": 133.18505352318516,
+    "supportOverlapM2": 0.0,
+    "supportClearanceM": 134.4064453075402,
+    "crossFullSupportOverlapM2": 0.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS new one ground glyph only",
+  "old52Exact": true,
+  "label": "label-53",
+  "edge": "M114",
+  "checkedActualScene": 89,
+  "checkedCurrentBuildings": 112,
+  "closestScene": [
+    27.86274326815798,
+    "VOLKOV-VI-STANKO-23"
+  ],
+  "closestCurrentBuildingM": 5.901005572919412,
+  "oldLabelMinGapM": 261.17904429821834,
+  "roadGapM": 0.999999999664731,
+  "triangles": 14,
+  "heightM": 8.0,
+  "widthM": 36.38095238095238,
+  "sourceAlongM": 199.5683057902865,
+  "textureSize": [
+    382,
+    84
+  ],
+  "terrainOffsetM": 0.045
+}

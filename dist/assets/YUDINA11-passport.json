@@ -1,0 +1,103 @@
+{
+  "key": "YUDINA-DZERZHINSKOGO-11",
+  "name": "Дом Юдиной, Дзержинского 11 (Сретенская); сохранившийся главный объём, частичная модель",
+  "parentEnsemble": "ОКН-DEC-353 candidate component, no new CT assigned",
+  "date": "mid-XIX per GIKЭ; no exact year",
+  "status": "Local partial retained core, world candidate only after independent QA",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf",
+      "date": "15.12.2023",
+      "pages": "12,41",
+      "facts": "p12 actual front/rear photos fig5–6 and original late-classical mid-XIX timber boarded house with semi-basement and three bays; p41 prior 2013 assessment. Rear projection visible separately, no verified date."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/474791035",
+      "facts": "Mapped modern gross including rear, original three main walls used without global scaling."
+    }
+  ],
+  "OSM": {
+    "way": 474791035,
+    "grossUTM37N": [
+      [
+        619378.6603395293,
+        6320826.521987901
+      ],
+      [
+        619394.02356239,
+        6320820.70478435
+      ],
+      [
+        619387.5442633287,
+        6320803.699625341
+      ],
+      [
+        619377.4880403855,
+        6320807.52000998
+      ],
+      [
+        619379.8270350347,
+        6320813.646500518
+      ],
+      [
+        619374.5254202409,
+        6320815.665773497
+      ]
+    ],
+    "grossArea": 261.57688086351556,
+    "grossWGS84LatLon": [
+      [
+        57.0154715,
+        40.9661224
+      ],
+      [
+        57.0154153,
+        40.9663725
+      ],
+      [
+        57.0152643,
+        40.9662578
+      ],
+      [
+        57.0153012,
+        40.9660941
+      ],
+      [
+        57.0153556,
+        40.9661355
+      ],
+      [
+        57.0153751,
+        40.9660492
+      ]
+    ],
+    "UTM37N": [
+      [
+        619394.02356239,
+        6320820.70478435
+      ],
+      [
+        619378.6603395293,
+        6320826.521987901
+      ],
+      [
+        619374.5254202409,
+        6320815.665773497
+      ],
+      [
+        619389.8873223525,
+        6320809.8490700405
+      ]
+    ],
+    "derivedG": [
+      619389.8873223525,
+      6320809.8490700405
+    ],
+    "coreArea": 190.83190538640653,
+    "omittedRearApproxArea": 70.74497547710902,
+    "frontLength": 16.427674023684432,
+    "sideLength": 11.617011177965248,
+    "frontStreet": "Dzerzhinskogo / Sretenskaya OSM88106583"
+  },
+  "uncertainty": "Three exterior modern mapped edges/partial edge are proxy, not historical survey; fourth rear separation seam inferred across existing B-C through F, photographic rear projection supports distinction but no historical date. Omit uncertain rear volume, not assert it was absent in 1917. Low basement and timber one-floor photo-supported; estimated 0.95m exposed basement, 4.02m wall eave and 5.72m ridge, colour unverified; visible facade seven axes (3+2+2) and three side axes inferred by photograph; rear/cut interface blank; no modern attachments or source photographs copied. 11A rebuilt service and 11B uncertain separate omitted."
+}

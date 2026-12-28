@@ -1,0 +1,154 @@
+{
+  "scope": "Local metric supported interpretation, not world placement. No canonical edits.",
+  "siteChecked": "8ff1ba92f5fe9b4d42267df6c936d7ccc13c65ed",
+  "items": [
+    {
+      "id": "CT267",
+      "title": "Дом Фолькмана",
+      "address": "Иваново, ул. Якова Гарелина, 2",
+      "status": "local-model-review",
+      "historicPhase": "1844–1859 construction range; 1881 measured body, confirmed two storeys in 1907; 1915 rendering hypothesis",
+      "sources": [
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4c5/q2g32yqzisgwjocyfskwzy1elj9nc5kf/Акт%20ГИКЭ%20от%2018.12.2025%20Фолькман.pdf",
+          "pages": "4–6",
+          "evidence": "GIKЭ 18.12.2025: GAIO Ф291 Оп1 Д4327 Л1–6об 1861 inventory square 8×8 sazhen; GAIO Ф23 Оп1 Д99 Л52–52об 1881 inventory length24 arshin width21 arshin height10 arshin8 vershok datum unknown. 1907 still stone two-storey; March23 1909 Ф2 Оп1 Д4469 Л4–4об permit separate wooden sheds A, B and laundry V, not a main building extension. Third floor and rear annex 2008–09 excluded."
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4c5/q2g32yqzisgwjocyfskwzy1elj9nc5kf/Акт%20ГИКЭ%20от%2018.12.2025%20Фолькман.pdf",
+          "pages": "11–15",
+          "evidence": "1988 passport and pre-alteration 1988/2008 images establish seven front axes, central shallow three-axis composition, shallow stepped attic, mouldings and low hip roof. Six side upper axes read from description; 1861 says seven, so adopted pattern is later supported but not exact 1915."
+        }
+      ],
+      "metrics": {
+        "adopted_1881_m": [
+          17.0688,
+          14.9352
+        ],
+        "alternative_1861_m": [
+          17.0688,
+          17.0688
+        ],
+        "reported_1881_height_m": 7.4676,
+        "heightDatum": "unknown; not eave or ridge",
+        "modelWallHeight_m": 7.15,
+        "modelHipRise_m": 1.32,
+        "modelHeights": "illustrative proportional; roof footprint includes estimated 0.12m overhang",
+        "bodyArea_m2": 254.92594176
+      },
+      "localOutline_m": [
+        [
+          -8.5344,
+          -7.4676
+        ],
+        [
+          8.5344,
+          -7.4676
+        ],
+        [
+          8.5344,
+          7.4676
+        ],
+        [
+          -8.5344,
+          7.4676
+        ]
+      ],
+      "orientation": "front toward -Y, no GIS transform or absolute position; present footprint altered",
+      "uncertainties": [
+        "1881 rectangle differs from 1861 square; adopt later measured dimension without fitting modern OSM",
+        "Precise ridge/eave/attic heights and front details are estimates; model wall surfaces and fenestration are non-boolean relief, not surveyed apertures",
+        "Side rear fenestration and outbuildings not invented; rear blank and lower sides omitted",
+        "Color in 1861 green roof and pipes only; render subdued grey-green material is illustrative not a statement for 1915",
+        "No historical absolute registration or ground DSM used"
+      ],
+      "glb": "models/CT267-local.glb",
+      "preview": "models/CT267-preview.png",
+      "sha256": "a98664fd0bd3a7f0fdb0cc65f0c2f09d547e8f0cf0d732559d88b8c47a047a87",
+      "qa": {
+        "id": 267,
+        "sha256": "a98664fd0bd3a7f0fdb0cc65f0c2f09d547e8f0cf0d732559d88b8c47a047a87",
+        "bodyArea_m2": 254.92593383789062,
+        "meshCount": 172,
+        "connected": 172,
+        "detached": [],
+        "roofVerticalGaps_m": [
+          -0.03500032424926758
+        ],
+        "groundMin_m": 0.0,
+        "finite": true
+      }
+    },
+    {
+      "id": "CT268",
+      "title": "Дом А.Ф. Полушина",
+      "address": "Рабфаковская 2/1 лит. Б, Б1",
+      "status": "HOLD",
+      "sources": [
+        {
+          "url": "https://culture37.ru/object/dom-a-f-polushina/",
+          "evidence": "1830–1840s, main two-storey brick, later yard porch; adjacent lit.A Soviet third floor not protected"
+        },
+        {
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/Распоряжение-Комитета-от-22.09.2017-№-100-о-Об-утверждении-ПО.pdf",
+          "pages": "2",
+          "evidence": "Protected two-storey rectangular body hip roof and lower four-axis rear volume"
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/00b/ga1rm8t584vxvm3u4pi3unhfbsh91dlq/Акт%20ГИКЭ_ПЗО_Иваново_Дом%20Полушина%20(1).pdf",
+          "pages": "22",
+          "evidence": "Red current protected polygon contains combined Б/Б1; rough 31.5×13m from rendered scale, not independent historic phase."
+        }
+      ],
+      "blocker": "Cannot separate actual historic core from lower yard extension and adjacent lit.А. Hold no model or GIS."
+    },
+    {
+      "id": "CT269",
+      "title": "Дом В.П. Дурденевского, позднее А.Д. Витова",
+      "address": "Рабфаковская 8А",
+      "status": "HOLD",
+      "sources": [
+        {
+          "url": "https://culture37.ru/object/zhiloj-dom-v-p-durdenevskogo/",
+          "evidence": "Stylistic 1830s, mid XIX, Vitov from 1896; original U with later filled courtyard, two rear canopies."
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/42b/Приказ%20от%2006.12.2022%20№%2061-о%20Об%20утверждении%20границ%20территории.pdf",
+          "pages": "2–3",
+          "evidence": "Modern legal boundary and filled outline; legal parcel is not historical footprint."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/4/4d/Passport_3700001456.pdf",
+          "pages": "2–7",
+          "evidence": "1988 passport text mentions filling gap between yard risalits but does not date. Actual floor plans p5/6 show now filled rectangular outline with 10m graphic bar; p7 mezzanine U-outline does not prove historic lower-storey U geometry. Source file downloaded/read."
+        }
+      ],
+      "blocker": "Unknown date of courtyard filling and independent original footprint of lower floors; no 1915 U claim or model.",
+      "measuredPassportReview088": {
+        "sourceSHA256": "3b629f5a3dc9f155221459f9c020a71199160bbbeb43a150d592100f7d7f9ce1",
+        "sourceURL": "https://upload.wikimedia.org/wikivoyage/ru/4/4d/Passport_3700001456.pdf",
+        "pages": [
+          2,
+          5,
+          6,
+          7
+        ],
+        "note": "Уточнение измеренного паспорта 1988: с. 5–6 — прямоугольники нижних этажей, с. 7 — П-образный план мезонина приблизительно 21,75 × 19,7 м, выемка 10,1 × 5,2 м. С. 2 упоминает заполнение между дворовыми ризалитами без даты. Это графические оценки по позднему паспорту, не обмер состояния 1917 г.; источник не снимает HOLD фазировки и размещения.",
+        "status": "HOLD"
+      }
+    },
+    {
+      "id": "CT270",
+      "title": "Дом Калашникова",
+      "address": "Якова Гарелина 6",
+      "status": "HOLD",
+      "sources": [
+        {
+          "url": "https://prawdom.ru/dom.php?hm=yakova-garelina-60008697_6",
+          "evidence": "Secondary PO transcription dimensions 13×16 m, L shape, 2 storeys 5+1 axes; 1917 housing inventory not building date"
+        }
+      ],
+      "blocker": "No direct official measured plan or shape of L recess; phase end XIX from register but exact shape unsupported."
+    }
+  ]
+}

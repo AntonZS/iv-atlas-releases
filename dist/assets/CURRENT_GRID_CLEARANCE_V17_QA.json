@@ -1,0 +1,25 @@
+{
+  "baseVersion": "0.9.21",
+  "segments": [
+    {
+      "id": "M113",
+      "lengthUTMM": 177.91228761460113,
+      "conflicts": [],
+      "nearest": {
+        "all82ObjectsAndTechnicalSupportsOverlapM2": 0,
+        "minSceneClearanceM": 11.782075035359519,
+        "nearestScene": "TSIPERKUS-VARENTSOVOI-33",
+        "current18MappedBuildingsOverlapM2": 0,
+        "minCurrentBuildingClearanceM": 8.145516049755841,
+        "existing52LabelsOverlapM2": 0,
+        "minLabelClearanceM": 136.49472727720644,
+        "currentInfraInLocalExtract": 0,
+        "oldGraphicWaterMinM": 538.9901764578486,
+        "oldGraphicRailMinM": 2043.6428464918174,
+        "KokuyMaskMinM": 305.9632097497891
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "Technical modern reference ribbon only; no historical width, grade, distance or precise historic centerline. Current final node is clipping boundary, not asserted historic intersection. No new cycle or new historical junction. 52 legacy labels unchanged, existing Piatnitskaya glyph may be associated with this extension; no duplicate label. Actual Three.js CPU geometry, no WebGL."
+}

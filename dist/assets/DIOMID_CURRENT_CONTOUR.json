@@ -1,0 +1,185 @@
+{
+  "baseVersion": "0.9.23",
+  "records": [
+    {
+      "id": "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9",
+      "sourceHeritageId": "OKN-DEC-485",
+      "name": "Дом О.А. Селивановской — частная женская гимназия П.А. Диомидовской (главный корпус)",
+      "address": "Маяковского,9 (историческая окраина Панской)",
+      "phase": "1901, главный двухэтажный корпус",
+      "phaseCaveat": "Сохранившийся главный двухэтажный корпус 1901 г.; примыкающий объём неизвестной фазы исключён. Современный контур OSM, три стены непосредственно по карте, четвёртая линия примыкания оценочная, не исторический обмер. Высота, кровля, цвет и невидимые фасады оценочные. Техническое основание по современному DSM частично обрезано только за пределами несущего тела у условного шва (около 0,645 м²); модель не изменена. Проекция карниза и декора перекрывает условный контур несмоделированной пристройки примерно на 1,481 м². Не утверждается полный облик 1901 г.",
+      "asset": "DIOMID-local.glb",
+      "sourceAsset": "DIOMID-local.glb",
+      "sourceSHA256": "35e7f9a6fb2fba6a6a5d3468847ba4b04fc3a8c95f46935225ac3bcc53d73bdb",
+      "wrapper": "DIOMID-legacy-rigid.glb",
+      "wrapperSHA256": "d24e1cbf3b1116ac9f304edbeed9bb2f71f8c46fe3a5ade8af14ca51360e9994",
+      "sourceBINSHA256": "07f5d7d8d631803a6cf29817e015621f6ef5674cf9b88ba5e4ed44605407ad5d",
+      "originalBINByteExact": true,
+      "activeMeshes": 807,
+      "activeTriangles": 9792,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -479.2048211219551,
+        -1682.0996823569435
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.5955866063046755,
+          0.7510748685320809
+        ],
+        [
+          -0.7510748685320809,
+          -0.5955866063046755
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.5955866063046755,
+        0.0,
+        -0.7510748685320809,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.7510748685320809,
+        0.0,
+        -0.5955866063046755,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 450.0931936963898,
+      "groundM2": 456.698983335305,
+      "fullM2": 466.9906853909614,
+      "groundTIN": {
+        "minM": 24.170657437968185,
+        "maxM": 25.646895747981716,
+        "samples": 46
+      },
+      "terrainGround": {
+        "minM": 24.170657437968185,
+        "maxM": 25.646895747981716
+      },
+      "technicalFoundation": {
+        "level": 25.746895747981718,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -3.1383900269974347,
+                    14.175096369104576
+                  ],
+                  [
+                    -3.202231061333489,
+                    14.225720969362474
+                  ],
+                  [
+                    -10.70556501954581,
+                    4.7635109287731545
+                  ],
+                  [
+                    -10.641642955968393,
+                    4.712988317908794
+                  ],
+                  [
+                    -14.541600572833216,
+                    -0.20512119242527227
+                  ],
+                  [
+                    -13.755278056963803,
+                    -0.8264840717736517
+                  ],
+                  [
+                    -13.805837252142382,
+                    -0.8903776718460158
+                  ],
+                  [
+                    3.0873897269912183,
+                    -14.239634084173622
+                  ],
+                  [
+                    3.1379060947039514,
+                    -14.175706640356243
+                  ],
+                  [
+                    3.2017471290400055,
+                    -14.226331240614142
+                  ],
+                  [
+                    14.605925726569085,
+                    0.15510690823813889
+                  ],
+                  [
+                    14.542084692233031,
+                    0.20573150849603739
+                  ],
+                  [
+                    14.592596762260893,
+                    0.26966236028731316
+                  ],
+                  [
+                    -3.0878779569695727,
+                    14.239027220895851
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "p5 1901 and historic owner/use. P7 Shlychkov/Tikhomirov 1988 graph with 100m=400px bar; shows separate short projection attached to main rectangle; rough main street frontage approximately17m, depth23m, not precise survey. p8 May1988 front photo seven axes, central three, brick cornice and round attic opening hip; p9 attribution.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf"
+        },
+        {
+          "title": "2026 document says #9 unchanged since2013; two storeys hip, 7 front axes; slightly projecting central three-axis risalit with high attic and round opening; segmental lower windows with plastered surround/keystones, rectangular upper with curved pediments, brick neoclassical pilasters, developed cornice consoles. Current facade and western side photos viewed. Fence and piers separate excluded.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33"
+        },
+        {
+          "title": "official ensemble and order96-o 11.12.2018",
+          "url": "https://culture37.ru/object/panskaya-ulicza/"
+        },
+        {
+          "title": "current complete gross has distinct attached side projection; main 3 directly mapped wall lines and fourth seam inferred geometrically, unchanged units. Front adjacent way1219943095.",
+          "url": "https://www.openstreetmap.org/way/88699335"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/88699335"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all84ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 143.79965460542675,
+        "nearestScene": "CT34",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 369.2875972861745,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 384.090620046322,
+        "currentBuilding19NoOverlap": true,
+        "minCurrentBuildingClearanceM": 30.39938157047724,
+        "nearestCurrentBuilding": "88699336",
+        "currentPaths28NoCross": true,
+        "minCurrentPathClearanceM": 13.016734351375499,
+        "bodyIoUCurrentOSM": 0.9999999613159084,
+        "noSupportClip": false,
+        "inferredAnnexAreaM2": 56.36713721330359,
+        "annexDecorativeProjectionOverlapM2": 1.4807142353382294,
+        "originalGroundM2": 457.3444306860465,
+        "technicalClipM2": 0.645447350741472,
+        "structuralUndercutM2": 0.0,
+        "technicalSupportAnnexOverlapM2": 1.5707659789214523e-07
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. No guessed CT number."
+    }
+  ]
+}

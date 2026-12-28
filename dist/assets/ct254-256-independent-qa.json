@@ -1,0 +1,512 @@
+{
+  "CT254": {
+    "decision": "PASS local metric research only / HOLD absolute historical geometry",
+    "sha256": "c45d34b80173dae866c74f6a833f41f6bc72711ae121664418aa0844a9fff6bd",
+    "matchesBuilderSHA": true,
+    "bytes": 525576,
+    "nodes": 334,
+    "triangles": 4012,
+    "finite": true,
+    "sourcePlanM2": 306.88114333219227,
+    "bodyM2": 306.8811340938886,
+    "bodyIoU": 0.999999947918254,
+    "bodyPolygonXY": [
+      [
+        -0.6468531489372253,
+        13.863636016845703
+      ],
+      [
+        -0.6118881106376648,
+        18.513986587524414
+      ],
+      [
+        9.493006706237793,
+        18.479021072387695
+      ],
+      [
+        9.35314655303955,
+        -0.017482517287135124
+      ],
+      [
+        -9.35314655303955,
+        0.017482517287135124
+      ],
+      [
+        -9.35314655303955,
+        13.863636016845703
+      ],
+      [
+        -0.6468531489372253,
+        13.863636016845703
+      ]
+    ],
+    "independentVisualReread": {
+      "source": "1988 passport 3700001487 p7 original full raster1600×1135",
+      "rawExteriorTrace": [
+        [
+          534,
+          774
+        ],
+        [
+          1046,
+          775
+        ],
+        [
+          1047,
+          271
+        ],
+        [
+          773,
+          271
+        ],
+        [
+          772,
+          398
+        ],
+        [
+          534,
+          397
+        ]
+      ],
+      "rulerPxPer10M": 274,
+      "approxAreaM2": 303.523762587245,
+      "approxBoundsSizeM": [
+        18.72262773722628,
+        18.394160583941606
+      ],
+      "differencePercentOfAdopted": -1.094032923786703,
+      "warning": "Independent approximate reading of outer wall ink; not survey. Same archival sheet, not a distinct source."
+    },
+    "groundY0M2": 310.620349643159,
+    "fullM2": 319.66619668261194,
+    "boundsXYZ": [
+      [
+        -9.528147072609539,
+        0.0,
+        -18.686120355258033
+      ],
+      [
+        9.659635718789454,
+        9.015000343322754,
+        1.4075174927711487
+      ]
+    ],
+    "roofUnionM2": 306.96519780970783,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 0.08406371581919689,
+    "hippedRoofOnlyM2": 305.6621722154274,
+    "technicalBaseOnlyExposedBodyM2": 1.3030255942804243,
+    "roofParts": [
+      {
+        "node": "roof_continuous_base",
+        "projectionM2": 306.881134,
+        "minY": 7.215000152587891,
+        "maxY": 7.315000057220459,
+        "trianglePitchDegrees": [
+          0.0,
+          90.0
+        ]
+      },
+      {
+        "node": "roof_main_hypothesis",
+        "projectionM2": 259.010206,
+        "minY": 7.215000152587891,
+        "maxY": 9.015000343322754,
+        "trianglePitchDegrees": [
+          0.0,
+          14.5742
+        ]
+      },
+      {
+        "node": "roof_return_hypothesis",
+        "projectionM2": 47.648464,
+        "minY": 7.215000152587891,
+        "maxY": 8.71500015258789,
+        "trianglePitchDegrees": [
+          0.0,
+          32.4651
+        ]
+      }
+    ],
+    "AABBConnectedCount": 334,
+    "detached": [],
+    "preview": "Preview independently opened; stepped rear volume, 9 upper axes, simplified porch. Historical redesign precise completion date unknown, colors not proven.",
+    "sourceLimit": "Source p7 1988 plan and p8 independent floor shape, 1910s redesign phase incomplete; height and roof assumptions. No absolute pose."
+  },
+  "CT256": {
+    "decision": "PASS local metric research only / HOLD absolute historical geometry",
+    "sha256": "1f78baccd6ceaa4e10136d6c9956ca819de96d60d6df877d0ae6a54072d271f2",
+    "matchesBuilderSHA": true,
+    "bytes": 1596460,
+    "nodes": 1013,
+    "triangles": 12612,
+    "finite": true,
+    "sourcePlanM2": 1748.0048533687416,
+    "bodyM2": 1748.0049027468935,
+    "bodyIoU": 0.9999999470042275,
+    "bodyPolygonXY": [
+      [
+        -22.00956916809082,
+        19.37799072265625
+      ],
+      [
+        -22.00956916809082,
+        35.45454406738281
+      ],
+      [
+        -23.06220054626465,
+        35.45454406738281
+      ],
+      [
+        -23.06220054626465,
+        45.1196174621582
+      ],
+      [
+        -25.119617462158203,
+        45.1196174621582
+      ],
+      [
+        -25.119617462158203,
+        54.11483383178711
+      ],
+      [
+        -10.047846794128418,
+        54.11483383178711
+      ],
+      [
+        -10.047846794128418,
+        23.39712905883789
+      ],
+      [
+        -6.507176876068115,
+        19.37799072265625
+      ],
+      [
+        6.411483287811279,
+        19.37799072265625
+      ],
+      [
+        10.047846794128418,
+        23.492822647094727
+      ],
+      [
+        10.047846794128418,
+        54.11483383178711
+      ],
+      [
+        25.119617462158203,
+        54.11483383178711
+      ],
+      [
+        25.119617462158203,
+        45.1196174621582
+      ],
+      [
+        23.20574188232422,
+        45.1196174621582
+      ],
+      [
+        23.20574188232422,
+        35.26315689086914
+      ],
+      [
+        22.15311050415039,
+        35.26315689086914
+      ],
+      [
+        22.15311050415039,
+        19.138755798339844
+      ],
+      [
+        23.20574188232422,
+        19.138755798339844
+      ],
+      [
+        23.20574188232422,
+        9.425837516784668
+      ],
+      [
+        21.770334243774414,
+        9.425837516784668
+      ],
+      [
+        21.770334243774414,
+        2.2966506481170654
+      ],
+      [
+        11.483253479003906,
+        2.2966506481170654
+      ],
+      [
+        11.483253479003906,
+        -0.0
+      ],
+      [
+        -11.196172714233398,
+        -0.0
+      ],
+      [
+        -11.196172714233398,
+        2.2488038539886475
+      ],
+      [
+        -21.483253479003906,
+        2.2488038539886475
+      ],
+      [
+        -21.483253479003906,
+        9.37799072265625
+      ],
+      [
+        -23.157894134521484,
+        9.37799072265625
+      ],
+      [
+        -23.157894134521484,
+        19.37799072265625
+      ],
+      [
+        -22.00956916809082,
+        19.37799072265625
+      ]
+    ],
+    "independentVisualReread": {
+      "source": "1988 passport 3700001485 p6 original full raster1231×1800",
+      "rawExteriorTrace": [
+        [
+          370,
+          1510
+        ],
+        [
+          848,
+          1510
+        ],
+        [
+          848,
+          1462
+        ],
+        [
+          1059,
+          1462
+        ],
+        [
+          1059,
+          1312
+        ],
+        [
+          1090,
+          1312
+        ],
+        [
+          1090,
+          1107
+        ],
+        [
+          1068,
+          1107
+        ],
+        [
+          1068,
+          774
+        ],
+        [
+          1090,
+          774
+        ],
+        [
+          1090,
+          566
+        ],
+        [
+          1129,
+          566
+        ],
+        [
+          1129,
+          381
+        ],
+        [
+          815,
+          381
+        ],
+        [
+          815,
+          1022
+        ],
+        [
+          743,
+          1107
+        ],
+        [
+          466,
+          1107
+        ],
+        [
+          395,
+          1022
+        ],
+        [
+          395,
+          381
+        ],
+        [
+          81,
+          381
+        ],
+        [
+          81,
+          567
+        ],
+        [
+          123,
+          567
+        ],
+        [
+          123,
+          772
+        ],
+        [
+          145,
+          772
+        ],
+        [
+          145,
+          1107
+        ],
+        [
+          121,
+          1107
+        ],
+        [
+          121,
+          1312
+        ],
+        [
+          156,
+          1312
+        ],
+        [
+          156,
+          1464
+        ],
+        [
+          370,
+          1464
+        ]
+      ],
+      "rulerPxPer10M": 209,
+      "approxAreaM2": 1742.1705089169204,
+      "approxBoundsSizeM": [
+        50.14354066985646,
+        54.01913875598087
+      ],
+      "differencePercentOfAdopted": -0.3337716391677792,
+      "warning": "Independent approximate reading of outer wall ink; not survey. Same archival sheet, not a distinct source."
+    },
+    "groundY0M2": 1777.4541987488694,
+    "fullM2": 1811.5723092590058,
+    "boundsXYZ": [
+      [
+        -25.294618007256375,
+        0.0,
+        -54.289834343519466
+      ],
+      [
+        25.294618007256375,
+        12.364999771118164,
+        5.455000013113022
+      ]
+    ],
+    "roofUnionM2": 1748.6250267668563,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 0.6201240199627486,
+    "hippedRoofOnlyM2": 1692.1133132482073,
+    "technicalBaseOnlyExposedBodyM2": 56.51171351864899,
+    "roofParts": [
+      {
+        "node": "roof_continuous_base",
+        "projectionM2": 1748.004903,
+        "minY": 9.5649995803833,
+        "maxY": 9.664999961853027,
+        "trianglePitchDegrees": [
+          0.0,
+          90.0
+        ]
+      },
+      {
+        "node": "roof_central_hypothesis",
+        "projectionM2": 440.566827,
+        "minY": 9.5649995803833,
+        "maxY": 12.364999771118164,
+        "trianglePitchDegrees": [
+          0.0,
+          16.081
+        ]
+      },
+      {
+        "node": "roof_front_left_hypothesis",
+        "projectionM2": 176.209329,
+        "minY": 9.5649995803833,
+        "maxY": 11.664999961853027,
+        "trianglePitchDegrees": [
+          0.0,
+          22.2092
+        ]
+      },
+      {
+        "node": "roof_front_right_hypothesis",
+        "projectionM2": 175.717125,
+        "minY": 9.5649995803833,
+        "maxY": 11.664999961853027,
+        "trianglePitchDegrees": [
+          0.0,
+          22.2092
+        ]
+      },
+      {
+        "node": "roof_left_wing_hypothesis",
+        "projectionM2": 427.531416,
+        "minY": 9.5649995803833,
+        "maxY": 11.96500015258789,
+        "trianglePitchDegrees": [
+          0.0,
+          21.8646
+        ]
+      },
+      {
+        "node": "roof_right_wing_hypothesis",
+        "projectionM2": 432.082619,
+        "minY": 9.5649995803833,
+        "maxY": 11.96500015258789,
+        "trianglePitchDegrees": [
+          0.0,
+          21.6294
+        ]
+      },
+      {
+        "node": "roof_left_terminal_hypothesis",
+        "projectionM2": 135.573838,
+        "minY": 9.5649995803833,
+        "maxY": 11.664999961853027,
+        "trianglePitchDegrees": [
+          0.0,
+          25.0286
+        ]
+      },
+      {
+        "node": "roof_right_terminal_hypothesis",
+        "projectionM2": 135.573838,
+        "minY": 9.5649995803833,
+        "maxY": 11.664999961853027,
+        "trianglePitchDegrees": [
+          0.0,
+          25.0286
+        ]
+      }
+    ],
+    "AABBConnectedCount": 1013,
+    "detached": [],
+    "preview": "Preview independently opened; coherent two-storey main body, interpretive facade and hip roofs. Technical flat base visible at joins; historic roof not established. CT256 U form and porch clear; ramps, railings and fligels omitted.",
+    "sourceLimit": "Source p6 1988 second-floor scaled plan, lower porch details not demonstrated, 1904 opening; header 1905 not a plan date. Roof base closure 56.51m² not historically documented roof segment; heights/pitches assumed. No absolute pose."
+  }
+}

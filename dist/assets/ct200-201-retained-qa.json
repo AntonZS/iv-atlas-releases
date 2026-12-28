@@ -1,0 +1,198 @@
+{
+  "status": "Recovered compact findings after cloud reset; original detailed audit lost before durable save, values transcribed from actual executed output; not claim existing wrapper produced.",
+  "baseVersion": "0.7.95",
+  "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/994/b1nqf0f10e4t3qp3xt40u27upsa6dx5o/ПАССАЖ%20СОКОЛОВА.pdf",
+  "sourcePages": "4–6 historical phase1911–13, proposed aerial arches not constructed; p22–23 1988 photographed measured plans; p63 2025 chart. Modern external east appendage late; exact Sinyova boundary requires further study.",
+  "sourceGLBSHA256": "c97b5551bf2ea3c2078de9a0224debb7b4481491edd9370e8b6e60c1c6a41b92",
+  "sourceLocalBodyOutlineXY": [
+    [
+      17.760842630639672,
+      16.705289403675124
+    ],
+    [
+      22.565206073224545,
+      9.237191124469973
+    ],
+    [
+      -17.760842630639672,
+      -16.705289403675124
+    ],
+    [
+      -22.565206073224545,
+      -9.237191124469973
+    ]
+  ],
+  "sourceMSKCenterNE": [
+    304771.908617107,
+    2215414.370382268
+  ],
+  "osmWay": 266274482,
+  "osmWayVersion": 4,
+  "osmCornersUTM_EN": [
+    [
+      620261.8183596419,
+      6318506.833064124
+    ],
+    [
+      620266.8695758868,
+      6318499.5169023555
+    ],
+    [
+      620227.8830362927,
+      6318472.234572681
+    ],
+    [
+      620222.811433399,
+      6318479.416531292
+    ]
+  ],
+  "osmCornerNodeIDs": [
+    "2718556379",
+    "2718556372",
+    "2718556342",
+    "2718556348"
+  ],
+  "trainingIndices": [
+    0,
+    3
+  ],
+  "holdoutIndices": [
+    1,
+    2
+  ],
+  "rotationDegreesUTM": 2.348058459947445,
+  "anchorUTM_EN": [
+    620244.8680448753,
+    6318489.492300842
+  ],
+  "anchorLegacyXN": [
+    -103.71259917283095,
+    -1143.959813793919
+  ],
+  "localPhysicalToLegacyMatrixRows": [
+    [
+      0.9097710104016427,
+      -0.301916499023783
+    ],
+    [
+      0.3019164990237826,
+      0.9097710104016432
+    ]
+  ],
+  "localPhysicalToViewerMatrixRows": [
+    [
+      0.9491020001926773,
+      -0.31496887660570544
+    ],
+    [
+      0.314968876605705,
+      0.9491020001926779
+    ]
+  ],
+  "outlineUTM_EN": [
+    [
+      620261.9295614638,
+      6318506.911223792
+    ],
+    [
+      620267.0358581735,
+      6318499.646230061
+    ],
+    [
+      620227.8065282869,
+      6318472.073377892
+    ],
+    [
+      620222.7002315772,
+      6318479.338371623
+    ]
+  ],
+  "outlineLegacyXN": [
+    [
+      -82.51069693511569,
+      -1134.12411720062
+    ],
+    [
+      -80.39456843850434,
+      -1142.3688931086253
+    ],
+    [
+      -124.91450141054622,
+      -1153.795510387218
+    ],
+    [
+      -127.03062990715749,
+      -1145.5507344792127
+    ]
+  ],
+  "residualM": [
+    0.1359219585250072,
+    0.2106548224023297,
+    0.1784299154608895,
+    0.13592195906054882
+  ],
+  "bodyAreaM2": 425.796,
+  "ownOSMAreaM2": 416.289244225095,
+  "bodyIoU": 0.9776552574120037,
+  "actualGLBGroundAreaM2": 433.2756574952461,
+  "actualGLBFullAreaM2": 451.58921781684603,
+  "terrainGroundSpanM": 1.1455991341969778,
+  "terrainGroundMinM": 21.09440086580302,
+  "terrainGroundMaxM": 22.24,
+  "technicalLevelM": 22.34,
+  "currentMetricRoads": "V5 actual ribbons all overlap0; min center M13/M14 239.84110917843105m; current pedestrian OSM688503391 center2.1359322340371047m; no crossing.",
+  "historicalRawAxis": "S009 center clearance45.62229506836035m",
+  "modernNeighbor": {
+    "way": 266274488,
+    "name": "Дом А.Ф. Синёвой, Аптечный 7",
+    "bodyOverlapM2": 1.9261321622242442,
+    "actualGroundOverlapM2": 2.3969131460987407,
+    "actualFullOverlapM2": 2.3969131460987407,
+    "note": "Tiny structural discrepancy at shared boundary; do not shift or remove neighbor; separate source verification pending."
+  },
+  "sceneConflict": {
+    "georg": "GP-06-R01 торговый ряд 1, original early massing 1915 source; actual projected overlap21.323020590534778m², existing foundation14.657078032200301m²; separate historic row not proved same as CT200, preserve original, propose optional graphic layer only pending review.",
+    "conditionalHouse": {
+      "index": 1520,
+      "record": {
+        "c": [
+          -118.16,
+          -1142.0
+        ],
+        "a": 1.7234,
+        "w": 19.67,
+        "d": 9.24,
+        "h": 7.32,
+        "roof": 3.27,
+        "style": "city",
+        "block": "Q135",
+        "color": 2
+      },
+      "actualFullOverlapM2": 88.69196662661938
+    }
+  },
+  "CT201_HOLD": {
+    "anchorLegacyXN": [
+      -107.26311666657278,
+      -1131.0065482679504
+    ],
+    "cornerResidualM": [
+      1.425953590394337,
+      0.23127893591586163,
+      0.23127893601247643,
+      0.32421125091071834
+    ],
+    "bodyIoU": 0.8978345720839536,
+    "modernNeighborWay266274487BodyOverlapM2": 35.83787910562584,
+    "fullOverlapM2": 36.80089328919087,
+    "GP06_R02OverlapM2": 59.07645771301974,
+    "pairIndependentBodyGapM": 4.577807707098648,
+    "pairFullGapM": 3.8578855112660513,
+    "pairOverlapM2": 0,
+    "historical1988GapGraphicApproxM": [
+      7.1,
+      7.3
+    ]
+  },
+  "decision": "CT200 strong metric registration only; scene HOLD until GP06-R01 and shared neighbor reviewed. No group transform, no rescale, no automatic removal. CT201 HOLD."
+}

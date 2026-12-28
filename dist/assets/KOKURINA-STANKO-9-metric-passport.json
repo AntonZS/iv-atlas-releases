@@ -1,0 +1,123 @@
+{
+  "id": "KOKURINA-STANKO-9",
+  "name": "Дом А.Н. Кокуриной — нижняя двухэтажная фаза",
+  "address": "Панская, ныне ул. Станко, 9",
+  "date": "1910 (ГИКЭ 2026; паспорт 1988 — 1910-е, архитектор А.Ф.Снурилов), третий этаж 1934",
+  "status": "partial local proxy, no full original silhouette or world placement",
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+      "sha256": "369f19281c22f2350b626d2cf17d588310380f174e7c03bd360d8eb4899b3e92",
+      "pages": "2,3,7",
+      "evidence": "Actual 1988 passport p2: house A.N.Kokurina 1910s architect A.F.Snurilov, third floor 1934, some facade changes; p3 two Art Nouveau houses 9/25 Snurilov; p7 individually numbered thick-line L plan #9, scale 100m."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=32",
+      "sha256": "1a9c4da2d07c732e893d863238a4b0ac5646d39dac861a79b06ac9b787f20142",
+      "pages": "PDF32 nested44–45, photo25 and following",
+      "evidence": "Actual 2026 assessment explicitly 1910 redbrick Art Nouveau original two-storeys, one added1930s; five compositional axes: 3 single left, central triple narrower side lights, right paired upper and triple entrance lower rounded outlines. Horizontal lintels, cornices, square niches between first and second floors and upper pilasters, elongated keystones over first-floor windows. Horizontal cornice remains at 2nd/3rd boundary in side wings, omitted central section previously attic. Recent photo25 shows current surviving lower facade and overbuilt upper. Original attic dimensions/elevation unknown."
+    }
+  ],
+  "plan": {
+    "sourceRender": "1988 p7 2380×1628 pixels at 140dpi",
+    "scaleApprox": "279 px /100m (graphic, thick outline)",
+    "rawGraphicOuterPx": [
+      [
+        1746.077,
+        583.754
+      ],
+      [
+        1787.708,
+        592.454
+      ],
+      [
+        1774.169,
+        639.969
+      ],
+      [
+        1738.462,
+        633.5
+      ],
+      [
+        1745.4,
+        606.731
+      ],
+      [
+        1736.431,
+        604.5
+      ]
+    ],
+    "frontAlignedGraphicM": [
+      [
+        0,
+        0
+      ],
+      [
+        15.244,
+        0
+      ],
+      [
+        13.978,
+        17.663
+      ],
+      [
+        0.976,
+        18.011
+      ],
+      [
+        1.447,
+        8.111
+      ],
+      [
+        -1.863,
+        7.986
+      ]
+    ],
+    "note": "Line skew and thick drawing. Front span 15.2–17.1m, overall depth17.7–18.0m, rear ~13.0m and notch3.3m after8.1m; ±1m or more. Not individual survey or independent 1910 footprint. Rear step actual phase not established."
+  },
+  "modern": {
+    "way": "120776123",
+    "url": "https://www.openstreetmap.org/way/120776123",
+    "source": "Cached current atlas OSM source map 2019; actual Stanko road direction confirms short edge frontage",
+    "utmRaw": [
+      [
+        620224.9303,
+        6318237.802
+      ],
+      [
+        620248.8715,
+        6318226.4999
+      ],
+      [
+        620241.7381,
+        6318211.4572
+      ],
+      [
+        620217.7972,
+        6318222.7481
+      ]
+    ],
+    "retainedFrontageM": 16.65,
+    "grossDepthM": 26.47,
+    "note": "Gross deeper than 1988 graphic, no evidence for 1910 depth; do not transfer current whole. Short edge frontage supported by road axis."
+  },
+  "model": {
+    "widthM": 16.6,
+    "depthM": 17.8,
+    "frontDepthM": 8.1,
+    "rearNotchWidthM": 3.3,
+    "bodyAreaM2": 263.47,
+    "eavesM": 7.6,
+    "beltM": 3.65,
+    "ridgeM": 9.4,
+    "roof": "Simplified connected hip surfaces on regularized L proxy; both exact original roof and central attic shape/height unknown, attic omitted, no claim absent",
+    "front": "Five compositional axes supported by 2026 text and retained lower facade; original material redbrick, grouped original openings, ornament schematic only",
+    "sides": "Streetward side details approximate; deep rear neutral surfaces and unproven rear step modeled only as 1988 plan proxy, not original surveyed form"
+  },
+  "limit": "Only two-primary-floor partial historical proxy; 1934 third floor excluded. Old L form regularized, no world placement, no claim all rear extent or exact roof/height original. No protected source scans included. Existing Pan source relation; provisional key only pending builder ID.",
+  "sourceOnlyCorrection": {
+    "source": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=6",
+    "finding": "Уточнение источника: паспорт ансамбля 1988 с.6 прямо описывает трапециевидный аттик центрального ризалита с тремя щелевидными окнами; музейный негатив №283 указан, но сам снимок не просмотрен. Точные габариты и форма кровли не подтверждены; локальная геометрия без аттика сохранена.",
+    "geometryChanged": false
+  }
+}

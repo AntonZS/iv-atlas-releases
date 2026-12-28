@@ -1,0 +1,213 @@
+{
+  "baseVersion": "0.9.31",
+  "records": [
+    {
+      "id": "KUMOSHENSKY-APTECHNYI-17",
+      "sourceHeritageId": "OKN-DEC-294",
+      "name": "Жилой дом Д.И. Кумошенского, Аптечный переулок 17",
+      "address": "Аптечный переулок, 17",
+      "phase": "XIX век, середина XIX по краеведческому источнику; заселение семьи с1876",
+      "phaseCaveat": "Сохранившийся дом Д.И. Кумошенского, до 1917 (ГИКЭ2019 с6/20), деревянный второй этаж подтверждён советским паспортом с3. Современный контур OSM, не исторический обмер. Торговый первый этаж исторический по функции, однако композиция проёмов условно по позднему фото 2019, без утверждения исторического вида. Высота, кровля, цвет и точные профили оценочные. Современный DSM, техническое основание.",
+      "asset": "KUMOSHENSKY17-local.glb",
+      "sourceAsset": "KUMOSHENSKY17-local.glb",
+      "sourceSHA256": "4002962607de18b3ec9159f05b17edb9b427f8db02da8cf9f7800d1073356bdf",
+      "wrapper": "KUMOSHENSKY17-legacy-rigid.glb",
+      "wrapperSHA256": "7fc4ea9b92da3d259e7b9cb8e29e3968779d985290f667cf06d512b03b75823f",
+      "sourceBINSHA256": "12a01a2656d51f4c359cff779690727d2bfc0ce6a688589a49f40548f8c90fa9",
+      "originalBINByteExact": true,
+      "activeMeshes": 188,
+      "activeTriangles": 2252,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -104.3671463393878,
+        -1081.0077602997917
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.2436173975920941,
+          0.9270854477018063
+        ],
+        [
+          -0.9270854477018063,
+          -0.24361739759209414
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.2436173975920941,
+        0.0,
+        -0.9270854477018063,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.9270854477018063,
+        0.0,
+        -0.24361739759209414,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 211.84222257637157,
+      "groundM2": 215.12334337023123,
+      "fullM2": 220.61645129877945,
+      "groundTIN": {
+        "minM": 22.309461084949184,
+        "maxM": 22.564735957083286,
+        "samples": 35
+      },
+      "terrainGround": {
+        "minM": 22.309461084949184,
+        "maxM": 22.564735957083286
+      },
+      "technicalFoundation": {
+        "level": 22.664735957083288,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    7.318734475737514,
+                    -2.6075383224382205
+                  ],
+                  [
+                    7.360453391615102,
+                    -2.6185011239163973
+                  ],
+                  [
+                    7.70639010026168,
+                    -1.3020397727074249
+                  ],
+                  [
+                    7.664671184384092,
+                    -1.291076971229248
+                  ],
+                  [
+                    9.100286075495177,
+                    4.1721522037313346
+                  ],
+                  [
+                    9.049296092947552,
+                    4.185551234945029
+                  ],
+                  [
+                    9.049296043888393,
+                    4.185551247836683
+                  ],
+                  [
+                    9.062571228734138,
+                    4.2365733018555805
+                  ],
+                  [
+                    -5.818867581521788,
+                    8.108398173762655
+                  ],
+                  [
+                    -5.832142225749784,
+                    8.05737597895931
+                  ],
+                  [
+                    -5.832142717308374,
+                    8.057376106852104
+                  ],
+                  [
+                    -5.832142762484157,
+                    8.057375934934146
+                  ],
+                  [
+                    -5.883131931884246,
+                    8.070774463665353
+                  ],
+                  [
+                    -9.100272974786336,
+                    -4.172159899656929
+                  ],
+                  [
+                    -9.049283412496289,
+                    -4.185558531630166
+                  ],
+                  [
+                    -9.062558128025296,
+                    -4.236580997781174
+                  ],
+                  [
+                    5.818854480812947,
+                    -8.10839047783706
+                  ],
+                  [
+                    5.832129665658691,
+                    -8.057368423818163
+                  ],
+                  [
+                    5.883119599147157,
+                    -8.070767442140204
+                  ]
+                ],
+                "holes": [
+                  [
+                    [
+                      -0.04492018884884219,
+                      6.551667390736016
+                    ],
+                    [
+                      -0.04492018884887816,
+                      6.551667390736026
+                    ],
+                    [
+                      9.062571228734138,
+                      4.2365733018555805
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "p6 confirms #17 among buildings constructed before 1917; p20 fig7 actual photo shows timber upper tier, hip, lower largely refaced retail. Five street upper window axes inferred from photo, four visible side. No historical original lower opening sizes available.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/bf8/Иваново.%20Застройка%20Аптечного%202019.pdf"
+        },
+        {
+          "title": "1987 Soviet ensemble passport p3 explicitly #17 wooden upper, predominant rectangular two-floor buildings, historic lower trade and upstairs residential as ensemble context; p16 historic street view partial.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a2/Passport_3700001352.pdf"
+        },
+        {
+          "title": "Secondary local history: house erected mid-XIX by priest D.I. Kumoshensky, ground floor rented to shoe shop and family upstairs from 1876.",
+          "url": "https://1000inf.ru/news/53826/"
+        },
+        {
+          "title": "Mapped detached rectangular building, exact current metric proxy not historic survey. Historic owner name and mid-XIX start_date consistent with historical source.",
+          "url": "https://www.openstreetmap.org/way/266274463"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all91ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 52.20228347631458,
+        "nearestScene": "CT200",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 73.29407706525726,
+        "labels55NoOverlap": true,
+        "minLabelClearanceM": 248.5588923844137,
+        "currentBuilding247NoOverlap": true,
+        "minCurrentBuildingClearanceM": 6.189617774011497,
+        "nearestCurrentBuilding": "266274471",
+        "currentPaths243NoCross": true,
+        "minCurrentPathClearanceM": 2.507673850505806,
+        "bodyIoUCurrentOSM": 0.9999999731192197,
+        "noSupportClip": true,
+        "grossOSMVersion": 5,
+        "grossAreaM2": 211.8422196203478,
+        "currentAptechnyiRoadClearanceM": 3.6736116944307766
+      },
+      "decision": "PASS direct current-site estimated retained building; current geometry and technical terrain only. Historic heights and roof details not measured; no guessed CT number."
+    }
+  ]
+}

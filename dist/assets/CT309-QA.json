@@ -1,0 +1,59 @@
+{
+  "sha256": "eb42c393bba9da676e7a193f7bd7a1e51da4f918db304eef6df4323b8a3bf9ba",
+  "nodes": 265,
+  "triangles": 3176,
+  "allFinite": true,
+  "AABBConnected": 265,
+  "bodyM2": 157.22202499564446,
+  "roofM2": 164.3919665068479,
+  "roofGapM2": 0.0,
+  "fullM2": 165.9487949071372,
+  "groundM2": 160.3187903471513,
+  "boundsM": [
+    [
+      -7.387979507446289,
+      0.0,
+      -5.615499973297119
+    ],
+    [
+      7.387979507446289,
+      4.619999885559082,
+      5.615499973297119
+    ]
+  ],
+  "targetBodyM2": 157.2220248482039,
+  "degenerateTriangles": 0,
+  "sourceFootprintComparisonOnly": {
+    "currentWay": 678765756,
+    "OSMUTM": [
+      [
+        618896.9411897983,
+        6321050.142284587
+      ],
+      [
+        618910.8322418587,
+        6321045.818182207
+      ],
+      [
+        618914.0760340512,
+        6321056.213951271
+      ],
+      [
+        618900.1910826473,
+        6321060.538216579
+      ]
+    ],
+    "currentAreaM2": 158.4175341132301,
+    "trainFrontOnlyResidualM": [
+      0.056276494185120686,
+      0.056276494296275105
+    ],
+    "heldOtherCornersM": [
+      0.06365939788491723,
+      0.043136595406253773
+    ],
+    "bodyIoU": 0.992416023805059,
+    "warning": "Current depth of model taken from current mapped shape; rear corner correspondence validates consistency only, NOT independent historical measurement. No geographic pose produced. Front legal measured width independently agrees."
+  },
+  "scope": "Local exact geometry QA, no placement. AABB connected is broad-phase contact only, no watertight claim. Ground foot not historic terrain."
+}

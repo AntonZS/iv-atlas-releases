@@ -1,0 +1,93 @@
+{
+  "status": "PASS V4 central connected modern metric component, no historical metrology",
+  "baseVersion": "0.7.93",
+  "currentOSMSource": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9800,56.9880,41.0015,57.0000",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "all17PreviousSourceRecordsExact": true,
+  "previousOtherMeshComponents1_2_4Exact": true,
+  "oldCT214GuideRecordExact": true,
+  "oldCT214RetainedMeshAreaMissingM2": 6.630216048744131e-11,
+  "centralAdditionalMeshAreaM2": 2120.7523604693824,
+  "triangleSumMinusUnionM2": -1.1166457625222392e-07,
+  "centralGraphEdges": 7,
+  "centralGraphNodes": 6,
+  "centralCycleRank": 2,
+  "centralLengthM": 1351.450142937247,
+  "mainGraphLengthM": 2573.4162610551803,
+  "newFullLengthM": 4227.9110967363395,
+  "newEdges": [
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20"
+  ],
+  "segmentsTotal": 23,
+  "componentsTotal": 4,
+  "actualTriangles": 1245,
+  "actualTerrainProbes": 11205,
+  "minTerrainGapM": 0.07999607067521097,
+  "maxTerrainGapM": 0.08000386421451466,
+  "actualCT214SourceMetadataCorrection": {
+    "historicGuideId": "S011-CORR-NEGOR-PILOT",
+    "priorAdjacencyIdentifiersAreWayIDs": [
+      "1214339401",
+      "477935825"
+    ],
+    "actualStartNode": "506589923",
+    "actualEndNode": "506589924",
+    "sourceWay": [
+      "1217288009"
+    ],
+    "freshVsRetainedPointsMaxDeltaM": 3.3545631703149624e-13,
+    "scope": "metadata amendment only; original source record and coordinates kept unchanged"
+  },
+  "tightestNewCenterClearanceM": {
+    "GLB": 2.518,
+    "foundation": 2.637,
+    "OSMBuilding": 3.023,
+    "edge": "M19",
+    "GLBRibbonClearanceM": 1.518
+  },
+  "actualCollisionObstacleCounts": {
+    "currentOSMBuilding": 67,
+    "actualGLB": 4,
+    "foundation": 26,
+    "water": 2,
+    "rail": 4,
+    "kokuy": 4,
+    "old1915GraphicDiagnostic": 13
+  },
+  "semanticEvidence": {
+    "M15": {
+      "modern": "Бубнова",
+      "1915Label": "Краснопрудная",
+      "alternateRetrospective": "Предтеченская",
+      "status": "historical topology verified; name attribution dispute explicit (not two streets); 1915 label may be shown only with source qualifier",
+      "primaryPlan": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+      "retrospective": "https://culture37.ru/object/negorelaya-ulicza/",
+      "registry": "https://www.ivanovonews.ru/news/1287746/"
+    },
+    "M17": {
+      "modern": "Марии Рябининой",
+      "1915Label": "Фроловский переулок",
+      "registryName": "Фроловская, 1899 объединение",
+      "scope": "map label and later register differ, preserve both"
+    },
+    "M19": {
+      "modern": "Поэта Ноздрина",
+      "1915Label": "Никитский переулок",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/48e/ИКИсследования_Иваново_Усадьба_Буркова_11_09_.pdf#page=86",
+      "scope": "1927 renamed/combined Nikitsky and Vvedensky, beyond Voskresenskaya not included"
+    },
+    "M16_M20": "Михайловская → Пушкина, direct 1915 topology verified",
+    "M18": "Негорелая historic street bounded Krutitskaya→Bubnova, only new bounded N2→N0; no later southeast extension"
+  },
+  "limits": [
+    "Historical source documents only identity/topology, no graphic coordinates used for metric frame",
+    "Modern exact current OSM one-way source routes may differ from historical center, visual band 2m is not measured width or pavement",
+    "Current DSM only, no historical vertical statement",
+    "Headless actual Three.js, not a WebGL screenshot"
+  ]
+}

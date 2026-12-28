@@ -1,0 +1,28 @@
+{
+  "sha": "cb499d63d7d705432dde1bd321162617150e16d0bdac30c011d8231dea3a3b89",
+  "nodes": 414,
+  "triangles": 4964,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 338.74769186005506,
+  "sourceArea": 338.74769194736916,
+  "IoU": 0.9999999850544292,
+  "roofGap": 0.0,
+  "full": 350.308622728493,
+  "bounds": [
+    [
+      -7.791199207305908,
+      0.0,
+      -11.250651359558105
+    ],
+    [
+      7.809072494506836,
+      9.100000381469727,
+      11.305641174316406
+    ]
+  ],
+  "groundConnectedAABB": 414,
+  "detached": [],
+  "world": "HOLD pending independent exact current road/scene/support checks. 1988 traced scales differ from modern; modern proxy retained.",
+  "preview": "Own final rendered and visually checked. 8/9 documented upper axes with central paired lower arch on III International. No later rear stair/lean-to, canopy, dormer, antennas, gates. Roof and heights estimated, stylistic colors representative."
+}

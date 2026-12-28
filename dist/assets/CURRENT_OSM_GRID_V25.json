@@ -1,0 +1,272 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9910,56.9961,40.9951,56.9986",
+  "sourceSHA256": "1ea2198d5822d5eea0d56c556ca2ece6a065deb41c16019f82e56137ea8344d0",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M121",
+      "historicalRef": "S014",
+      "historicalSemantics": {
+        "names": [
+          "Садовая"
+        ],
+        "aliases": [
+          "Старая Волостная",
+          "Основа",
+          "Екатерининская (официальное название 1899 не закрепилось)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "toponymSource": "https://www.ivanovonews.ru/news/1287980/",
+        "scope": "TOP0218/S014 historical Садовая since1877, earlier Старая Волостная/Основа, formal Екатерининская did not persist; bounded current east clipped single carriageway from Maria Ryabinina823318255 to Bubnova506589939. Two contemporary ways in reverse traversal, NOT a travel direction claim. Modern centerline display only, no western divided extension, no forced Ryabinina connector, no historical width or alignment, length, grade or intersection coordinates."
+      },
+      "currentName": "Садовая улица",
+      "startHistoricalNode": "823318255",
+      "endHistoricalNode": "506589939",
+      "sourceWayIds": [
+        "1214339397",
+        "68424137"
+      ],
+      "nodes": [
+        {
+          "id": "823318255",
+          "wgsLonLat": [
+            40.9916925,
+            56.9980239
+          ],
+          "utmEN": [
+            620987.602985019,
+            6318929.802223383
+          ],
+          "viewerPhysicalXN": [
+            742.2473939432666,
+            -1044.171824601194
+          ],
+          "legacyXN": [
+            711.4885032574624,
+            -1000.9011209622403
+          ]
+        },
+        {
+          "id": "4461563853",
+          "wgsLonLat": [
+            40.9918083,
+            56.9979667
+          ],
+          "utmEN": [
+            620994.8218978858,
+            6318923.641680104
+          ],
+          "viewerPhysicalXN": [
+            746.821670934062,
+            -1052.4869305230086
+          ],
+          "legacyXN": [
+            715.873221231851,
+            -1008.8716471170162
+          ]
+        },
+        {
+          "id": "1142361045",
+          "wgsLonLat": [
+            40.9919484,
+            56.9978974
+          ],
+          "utmEN": [
+            621003.5560032971,
+            6318916.177614015
+          ],
+          "viewerPhysicalXN": [
+            752.3523490124227,
+            -1062.5571082728184
+          ],
+          "legacyXN": [
+            721.1747068282725,
+            -1018.5245145480286
+          ]
+        },
+        {
+          "id": "11251085130",
+          "wgsLonLat": [
+            40.9923865,
+            56.997681
+          ],
+          "utmEN": [
+            621030.8672178806,
+            6318892.871117692
+          ],
+          "viewerPhysicalXN": [
+            769.6583619867519,
+            -1094.014971006494
+          ],
+          "legacyXN": [
+            737.7635549251927,
+            -1048.6787567248255
+          ]
+        },
+        {
+          "id": "4461563934",
+          "wgsLonLat": [
+            40.9940538,
+            56.9968512
+          ],
+          "utmEN": [
+            621134.8299759595,
+            6318803.480078989
+          ],
+          "viewerPhysicalXN": [
+            835.2975276601846,
+            -1214.3915168848655
+          ],
+          "legacyXN": [
+            800.6826195404992,
+            -1164.0668728073888
+          ]
+        },
+        {
+          "id": "5622301183",
+          "wgsLonLat": [
+            40.9940866,
+            56.9968348
+          ],
+          "utmEN": [
+            621136.8754765401,
+            6318801.713128417
+          ],
+          "viewerPhysicalXN": [
+            836.5861163831964,
+            -1216.7675905477836
+          ],
+          "legacyXN": [
+            801.9178088713495,
+            -1166.3444814697484
+          ]
+        },
+        {
+          "id": "5622301850",
+          "wgsLonLat": [
+            40.9942932,
+            56.996732
+          ],
+          "utmEN": [
+            621149.7580504629,
+            6318790.639161333
+          ],
+          "viewerPhysicalXN": [
+            844.7208542051329,
+            -1231.6813257744018
+          ],
+          "legacyXN": [
+            809.7154414188661,
+            -1180.640188320254
+          ]
+        },
+        {
+          "id": "5622301830",
+          "wgsLonLat": [
+            40.9943528,
+            56.9967023
+          ],
+          "utmEN": [
+            621153.4745738386,
+            6318787.439625514
+          ],
+          "viewerPhysicalXN": [
+            847.065972708205,
+            -1235.9882962491454
+          ],
+          "legacyXN": [
+            811.9633777098215,
+            -1184.7686770177618
+          ]
+        },
+        {
+          "id": "11279208924",
+          "wgsLonLat": [
+            40.994429,
+            56.9966644
+          ],
+          "utmEN": [
+            621158.2260100689,
+            6318783.3569777375
+          ],
+          "viewerPhysicalXN": [
+            850.0668909153894,
+            -1241.4872642458508
+          ],
+          "legacyXN": [
+            814.8399372249512,
+            -1190.0397666050912
+          ]
+        },
+        {
+          "id": "506589939",
+          "wgsLonLat": [
+            40.9944698,
+            56.9966441
+          ],
+          "utmEN": [
+            621160.770113006,
+            6318781.170206646
+          ],
+          "viewerPhysicalXN": [
+            851.6734287957581,
+            -1244.4323387098084
+          ],
+          "legacyXN": [
+            816.3798998321049,
+            -1192.8627965536518
+          ]
+        }
+      ],
+      "lengthUTMM": 228.20706088579465,
+      "lengthViewerPhysicalM": 228.20706088579468,
+      "tagsByWay": {
+        "1214339397": {
+          "highway": "tertiary",
+          "lanes": "2",
+          "maxspeed": "60",
+          "name": "Садовая улица",
+          "oneway": "yes",
+          "priority_road": "end",
+          "surface": "asphalt"
+        },
+        "68424137": {
+          "highway": "tertiary",
+          "lanes": "2",
+          "maxspeed": "60",
+          "name": "Садовая улица",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      }
+    }
+  ],
+  "note": "Current exact bounded geometry; historical identity TOP0218/S014, explicit bounded street-name directory."
+}

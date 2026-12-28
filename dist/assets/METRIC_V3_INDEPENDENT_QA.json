@@ -1,0 +1,53 @@
+{
+  "status": "PASS current metric graph v3 — no historical metrology",
+  "baseVersion": "0.7.92",
+  "previousSourceRecordsAndThreeGuideMeshesExact": true,
+  "freshSource": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9585,56.9878,40.9785,56.9965",
+  "newEdges": [
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14"
+  ],
+  "mainGraphEdges": 14,
+  "mainGraphNodes": 12,
+  "cycleRank": 3,
+  "mainLengthM": 2573.4162610551803,
+  "fullLengthM": 3163.480449473376,
+  "segmentsTotal": 17,
+  "componentsTotal": 4,
+  "meshOldSurfaceMissingM2": 3.2936582680784465e-09,
+  "meshNewSurfaceAddedM2": 2325.7177546642392,
+  "meshTriangleSumMinusUnionM2": 1.1169777280883864e-07,
+  "actualTriangles": 951,
+  "actualTINProbes": 8559,
+  "minTerrainGapM": 0.0799971467545113,
+  "maxTerrainGapM": 0.08000314604658953,
+  "closestCurrentPlacedGLBNewEdgesCenterM": {
+    "CT291": 1225.188773337934,
+    "CT214": 971.1184207277867,
+    "CT206": 508.5659816235961
+  },
+  "newEdgeClearanceMinM": {
+    "currentOSM": 3.968,
+    "actualSceneGLB": 11.754,
+    "water": 620.527,
+    "rail": 2009.44,
+    "Kokuy": 309.053
+  },
+  "I04Resolved": "Current source larger bbox discloses exact shared node 577287620 and named connecting Bagaeva way248261230 omitted from earlier query. Actual common OSM endpoint, no snap. Historical I04 = 1st Ilyinskaya/Pavlovskaya supported in original 1899/1915/1920 source graph and GIKЭ Smirnova86 p11.",
+  "I18IndependentSource": "https://nasledie.ivanovoobl.ru/upload/medialibrary/8e9/f5iu42wsf1uwotkgrmbhnejuyweksi62/%D0%94%D0%9E%D0%9C%20%D0%93%D0%9E%D0%9B%D0%A3%D0%91%D0%95%D0%92%D0%90.pdf#page=4",
+  "I04NamesSource": "https://nasledie.ivanovoobl.ru/upload/medialibrary/102/69fr7fvlvp4q391t34lq7gm830871woa/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D1%83%D0%BB_%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0_86.pdf#page=11",
+  "holds": [
+    "I12 current Kuznechnaya does not reach historic Ponomarevskaya; no invented connection.",
+    "I21 5th Ilyinskaya extension not included beyond the meeting with Vorobyevskaya; semantic evidence for individual clips still required."
+  ],
+  "limitations": [
+    "Modern exact OSM node geometry, not historical road width/position or measured roadway pavement. Some modern carriageway references not original historic street center.",
+    "Modern DSM only; no historical vertical claims.",
+    "No WebGL; actual headless Three and TIN mesh QA."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sha": "4002962607de18b3ec9159f05b17edb9b427f8db02da8cf9f7800d1073356bdf",
+  "nodes": 188,
+  "triangles": 2252,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 211.84222257637157,
+  "sourceArea": 211.84221962034783,
+  "IoU": 0.99999997311922,
+  "roofGap": 0.0,
+  "full": 220.61645129877948,
+  "bounds": [
+    [
+      -6.772426128387451,
+      0.0,
+      -8.170804977416992
+    ],
+    [
+      6.772429943084717,
+      8.5,
+      8.17078971862793
+    ]
+  ],
+  "groundConnectedAABB": 188,
+  "detached": [],
+  "world": "current detached body proxy candidate, GIS required due nearest road3.823m",
+  "preview": "Own final inspected: five front and four photographed side windows upstairs, timber boarding and low hip, lower simplified 2019-state shop entrance and display openings (not proof of original position). No new canopy/signage or unseen openings."
+}

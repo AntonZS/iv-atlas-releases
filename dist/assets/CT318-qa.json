@@ -1,0 +1,32 @@
+{
+  "id": "CT-318",
+  "sha256": "c8d90de487c30b4b521e4e6cf4d2d26c393199ac31f07bc4845282d53ac5ff01",
+  "nodes": 426,
+  "triangles": 7496,
+  "bodyAreaM2": 306.2789991054535,
+  "groundAreaM2": 305.94710043945315,
+  "fullProjectionM2": 315.5430121689367,
+  "roofAreaM2": 306.2789991054535,
+  "bodyRoofGapM2": 0.0,
+  "groundDecorativeRoofOverhangDifferenceM2": 0.8904524882316309,
+  "AABBConnectedGroundedNodes": 426,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "boundsM": [
+    [
+      -9.5,
+      0.0,
+      -8.5
+    ],
+    [
+      9.555297575822062,
+      10.0,
+      8.729999542236328
+    ]
+  ],
+  "sourceGabaritM": [
+    19,
+    17
+  ],
+  "caveat": "Ground-only projection excludes shallow arch entrance; main body footprint roof fully covers. Small external plinth and decorative details beyond roof projection; not body roof gap. AABB graph is not watertight proof. Side/rear neutral inferred, metric heights not surveyed."
+}

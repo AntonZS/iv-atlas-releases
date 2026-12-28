@@ -1,0 +1,1019 @@
+{
+  "sourceGIKЭ": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+  "sourcePlan": "1988 measured plan p39–40 for core; 2026 p173 purple phase graphic, not survey",
+  "sourceOSM": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9714,57.0057,40.9760,57.0080",
+  "osmWay": "119505315",
+  "sourceGLBSHA256": "b281dfbaac66d663af791902fe5c23e0aceeeff989166046be49c8867f96224b",
+  "baseVersion": "0.7.87",
+  "anchorLegacyXN": [
+    15.130464864283653,
+    223.4133047362879
+  ],
+  "localPhysicalToLegacyMatrixRows": [
+    [
+      -0.19934429999273207,
+      -0.937602641746711
+    ],
+    [
+      0.9376026417467116,
+      -0.19934429999273218
+    ]
+  ],
+  "localPhysicalToViewerHorizontalMatrixRows": [
+    [
+      -0.207962302257339,
+      -0.9781368415716831
+    ],
+    [
+      0.9781368415716838,
+      -0.2079623022573391
+    ]
+  ],
+  "horizontalScaleAppliedOnce": true,
+  "modelGroundProjectionM2": 434.6063299202451,
+  "modelFullProjectionM2": 453.53559280220435,
+  "historicalBodyAreaM2": 433.72200000000055,
+  "modernOsmAreaM2": 386.8179727512117,
+  "sourceBodyIoU": 0.8918569331296576,
+  "actualFullOutCurrentOSMM2": 66.71762005099274,
+  "sourceBodyOutlineLegacyXN": [
+    [
+      3.874063069425892,
+      235.09189685273608
+    ],
+    [
+      0.09648858456361964,
+      217.3243267916359
+    ],
+    [
+      26.38686665914141,
+      211.7347126198397
+    ],
+    [
+      28.62949003405965,
+      222.2827423394902
+    ],
+    [
+      16.740688536711346,
+      224.81042806339806
+    ],
+    [
+      18.27563964665538,
+      232.02996840484772
+    ]
+  ],
+  "modelGroundSupport": {
+    "minM": 21.826114826828928,
+    "maxM": 22.65738026673589,
+    "spanM": 0.8312654399069608,
+    "sampleCount": 78,
+    "technicalBaseProposedM": 22.70738026673589
+  },
+  "modelFullTerrainRange": {
+    "minM": 21.824429789845503,
+    "maxM": 22.658853368611062,
+    "spanM": 0.8344235787655592,
+    "sampleCount": 801,
+    "technicalBaseProposedM": 22.708853368611063
+  },
+  "frontTrainingRMSM": 0.5396293260528788,
+  "heldOutModelCornersM": [
+    2.0831291292089573,
+    2.0121838973372825,
+    0.19434855351750285,
+    0.584369962159288
+  ],
+  "actualSceneChecks": [
+    {
+      "kind": "water",
+      "id": 0,
+      "distanceM": 421.9125615057955,
+      "overlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 1,
+      "distanceM": 1223.7386404887725,
+      "overlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 0,
+      "distanceM": 1268.6713319106966,
+      "overlapM2": 0.0
+    },
+    {
+      "kind": "water",
+      "id": 1,
+      "distanceM": 1754.154483410541,
+      "overlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 2,
+      "distanceM": 1815.9496963394317,
+      "overlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 3,
+      "distanceM": 1815.9515576389886,
+      "overlapM2": 0.0
+    }
+  ],
+  "missingAssets": [],
+  "nearbyCurrentOSM": [
+    {
+      "way": "119505346",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "60",
+        "addr:street": "проспект Ленина",
+        "building": "yes",
+        "building:levels": "2",
+        "emergency": "ambulance_station",
+        "name": "Станция скорой медицинской помощи"
+      },
+      "distanceM": 0.0,
+      "overlapM2": 0.04776233532508419,
+      "actualGroundOverlapM2": 0.025132726722657674,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "110307366",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "distanceM": 5.479293267746777,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "119505341",
+      "tags": {
+        "addr:housenumber": "60",
+        "addr:street": "проспект Ленина",
+        "building": "garage",
+        "building:levels": "1",
+        "capacity": "50",
+        "description": "Гараж Ив ССМП"
+      },
+      "distanceM": 8.857974665551382,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "110263405",
+      "tags": {
+        "addr:housenumber": "9",
+        "addr:street": "улица Демидова",
+        "amenity": "hospital",
+        "building": "yes",
+        "building:levels": "5",
+        "name": "Госпиталь инвалидов войны"
+      },
+      "distanceM": 10.101365229731703,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "119505305",
+      "tags": {
+        "addr:housenumber": "62",
+        "addr:street": "проспект Ленина",
+        "building": "residential",
+        "building:levels": "5"
+      },
+      "distanceM": 17.76970066650558,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "110263403",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "25",
+        "addr:postcode": "153000",
+        "addr:street": "проспект Ленина",
+        "amenity": "courthouse",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Ивановская областная прокуратура",
+        "name:ru": "Прокуратура Ивановской области",
+        "opening_hours": "Mo-Fr 09:00-13:00, 13:45-18:00"
+      },
+      "distanceM": 40.94636666196281,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "110263410",
+      "tags": {
+        "building": "yes"
+      },
+      "distanceM": 43.53243850871302,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "119505307",
+      "tags": {
+        "addr:housenumber": "60",
+        "addr:street": "проспект Ленина",
+        "building": "yes"
+      },
+      "distanceM": 44.30391519486116,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    },
+    {
+      "way": "110263426",
+      "tags": {
+        "addr:housenumber": "9",
+        "addr:street": "улица Демидова",
+        "amenity": "hospital",
+        "building": "yes",
+        "building:levels": "4"
+      },
+      "distanceM": 48.78074017109454,
+      "overlapM2": 0.0,
+      "actualGroundOverlapM2": 0.0,
+      "actualBodyOverlapM2": 0.0
+    }
+  ],
+  "priorSourceAxes": [
+    {
+      "id": "S002",
+      "name": "Александровская",
+      "bodyClearanceM": 10.478590198680784,
+      "fullClearanceM": 10.245800928370587,
+      "crossingM": 0.0
+    },
+    {
+      "id": "S025",
+      "name": "Кокушкинский",
+      "bodyClearanceM": 83.51983273291117,
+      "fullClearanceM": 83.29157827876784,
+      "crossingM": 0.0
+    },
+    {
+      "id": "S026",
+      "name": "Куваевский",
+      "bodyClearanceM": 74.04126645825752,
+      "fullClearanceM": 73.83888164449186,
+      "crossingM": 0.0
+    }
+  ],
+  "currentModernRoads": [
+    {
+      "way": "606089789",
+      "name": null,
+      "bodyClearanceM": 3.543605822762226,
+      "fullClearanceM": 3.306016728850424
+    },
+    {
+      "way": "1220214080",
+      "name": null,
+      "bodyClearanceM": 3.9744180962159414,
+      "fullClearanceM": 3.7737470421324764
+    },
+    {
+      "way": "124009796",
+      "name": null,
+      "bodyClearanceM": 5.412404235824175,
+      "fullClearanceM": 5.209378836550974
+    },
+    {
+      "way": "1329833754",
+      "name": "проспект Ленина",
+      "bodyClearanceM": 18.861156455243055,
+      "fullClearanceM": 17.76063411024444
+    },
+    {
+      "way": "488513868",
+      "name": "проспект Ленина",
+      "bodyClearanceM": 29.1785471136966,
+      "fullClearanceM": 28.256440911803413
+    },
+    {
+      "way": "569114171",
+      "name": null,
+      "bodyClearanceM": 29.6997904774166,
+      "fullClearanceM": 29.48805588258328
+    },
+    {
+      "way": "569114173",
+      "name": null,
+      "bodyClearanceM": 29.6997904774166,
+      "fullClearanceM": 29.48805588258328
+    },
+    {
+      "way": "1214775562",
+      "name": "проспект Ленина",
+      "bodyClearanceM": 30.493795431432666,
+      "fullClearanceM": 29.778124510573665
+    },
+    {
+      "way": "606089800",
+      "name": null,
+      "bodyClearanceM": 39.55299550836107,
+      "fullClearanceM": 38.53946597582235
+    },
+    {
+      "way": "700326518",
+      "name": null,
+      "bodyClearanceM": 40.088206727292324,
+      "fullClearanceM": 39.168306574013606
+    },
+    {
+      "way": "700326522",
+      "name": null,
+      "bodyClearanceM": 40.088206727292324,
+      "fullClearanceM": 39.168306574013606
+    },
+    {
+      "way": "119505319",
+      "name": null,
+      "bodyClearanceM": 43.770662005853794,
+      "fullClearanceM": 43.544700278342816
+    }
+  ],
+  "guideAxis": {
+    "id": "S002-CORR-VITOV-PILOT",
+    "pointsLegacyXN": [
+      [
+        -35.600532068925666,
+        157.3416
+      ],
+      [
+        -34.02853198346605,
+        165.05117124594702
+      ],
+      [
+        -33.69694619373724,
+        166.70754444124614
+      ],
+      [
+        -28.425652244972795,
+        192.59836466377538
+      ],
+      [
+        -23.363055267704382,
+        217.47306450340588
+      ],
+      [
+        -17.717739485024374,
+        245.23529146349784
+      ],
+      [
+        -17.160845084863574,
+        247.94004540559249
+      ],
+      [
+        -14.90438721880016,
+        258.6350793451328
+      ],
+      [
+        -10.446543645237858,
+        279.7735
+      ]
+    ],
+    "sourceWaysNorthbound": [
+      "1217331401",
+      "488513868",
+      "1214775562"
+    ],
+    "sourceWaysSouthbound": [
+      "1425355421",
+      "1329833754"
+    ],
+    "method": "paired separate modern one-way trunk lines midpoint at common N stations; assumed representative modern corridor; not historic center or width measurement; no extrapolation or invented joins",
+    "lengthM": 130.39332027877245,
+    "priorSourceAxisDistancesM": [
+      18.164737973253388,
+      17.60213902411433,
+      17.487629063986912,
+      15.606445914194575,
+      13.800972190266144,
+      11.791045061458052,
+      11.58809587972444,
+      10.729340345176878,
+      9.03408185450627
+    ],
+    "bodyClearanceM": 24.01384484606717,
+    "fullClearanceM": 23.00239961869172,
+    "fullCrossingM": 0.0,
+    "strictV2Unchanged": true,
+    "status": "source-linked corrected corridor guide, no connection at endpoints; baseline 1915 kept, no measured historic width or level"
+  },
+  "decision": "Candidate placement CT291: historic preserved main core rigid modern-front tie only; uncertainty approx 2–3m, original model scale retained. Actual structural floor adjacent overlap zero if report shows zero; minor roof projection against current schematic neighbor noted. Corrected S002 guide separate, not historical measured center, endpoints not connected. Other CT292–295 known historic phase but absolute model-position not proven in merged OSM and local chart uncertainty; HOLD pending individual source corroboration.",
+  "sourceLegal": {
+    "source": "official GIKЭ p172, p173, read actual PDF",
+    "legalMSK37Zone2_NE": [
+      [
+        306150.62,
+        2215068.26
+      ],
+      [
+        306169.68,
+        2215065.79
+      ],
+      [
+        306187.73,
+        2215063.51
+      ],
+      [
+        306190.58,
+        2215088.64
+      ],
+      [
+        306199.76,
+        2215169.72
+      ],
+      [
+        306191.39,
+        2215169.04
+      ],
+      [
+        306183.76,
+        2215169.26
+      ],
+      [
+        306176.33,
+        2215169.29
+      ],
+      [
+        306161.19,
+        2215169.86
+      ],
+      [
+        306155.88,
+        2215170.48
+      ],
+      [
+        306148.05,
+        2215097.78
+      ],
+      [
+        306154.12,
+        2215095.91
+      ]
+    ],
+    "rawP173FullPixels": [
+      [
+        301,
+        789
+      ],
+      [
+        285,
+        666
+      ],
+      [
+        270,
+        549
+      ],
+      [
+        432,
+        529
+      ],
+      [
+        958,
+        469
+      ],
+      [
+        954,
+        525
+      ],
+      [
+        956,
+        574
+      ],
+      [
+        956,
+        622
+      ],
+      [
+        960,
+        719
+      ],
+      [
+        963,
+        753
+      ],
+      [
+        493,
+        805
+      ],
+      [
+        479,
+        767
+      ]
+    ],
+    "cropP173RelativePixels": [
+      [
+        135.0,
+        520.0
+      ],
+      [
+        119.0,
+        397.0
+      ],
+      [
+        104.0,
+        280.0
+      ],
+      [
+        266.0,
+        260.0
+      ],
+      [
+        792.0,
+        200.0
+      ],
+      [
+        788.0,
+        256.0
+      ],
+      [
+        790.0,
+        305.0
+      ],
+      [
+        790.0,
+        353.0
+      ],
+      [
+        794.0,
+        450.0
+      ],
+      [
+        797.0,
+        484.0
+      ],
+      [
+        327.0,
+        536.0
+      ],
+      [
+        313.0,
+        498.0
+      ]
+    ],
+    "independentAffineToNE": [
+      [
+        -0.0002668027335325861,
+        0.15421028595432618
+      ],
+      [
+        -0.15446304508441244,
+        -0.00024477244369336404
+      ],
+      [
+        306230.9835483147,
+        2215047.5896791597
+      ]
+    ],
+    "rmsM": 0.13399139584817438,
+    "looRmsM": 0.17734115406117404,
+    "residualsM": [
+      0.02185353408190832,
+      0.07326878696810257,
+      0.05450820540306745,
+      0.19618664904933333,
+      0.12771990436972744,
+      0.15930180282396134,
+      0.12758739611766384,
+      0.09158874824330264,
+      0.09635528590321375,
+      0.1665997832941925,
+      0.11834063077498831,
+      0.22524936737662324
+    ],
+    "looResidualsM": [
+      0.030679044246791385,
+      0.09429254505355175,
+      0.08578169397704502,
+      0.2710835317909079,
+      0.18786257902204134,
+      0.20492006582577552,
+      0.15477241952275203,
+      0.10924641394877828,
+      0.12597689583276367,
+      0.23588470116628588,
+      0.157987298873659,
+      0.27762552320131384
+    ],
+    "approxUTM": [
+      [
+        619838.2582974994,
+        6319852.7433021935
+      ],
+      [
+        619835.0793222763,
+        6319871.693286725
+      ],
+      [
+        619832.1278594905,
+        6319889.641306641
+      ],
+      [
+        619857.1279821998,
+        6319893.426451253
+      ],
+      [
+        619937.7895301664,
+        6319905.623642053
+      ],
+      [
+        619937.4225219651,
+        6319897.236096235
+      ],
+      [
+        619937.9270558475,
+        6319889.621444703
+      ],
+      [
+        619938.2343035891,
+        6319882.199515536
+      ],
+      [
+        619939.368770443,
+        6319867.094951464
+      ],
+      [
+        619940.1863507373,
+        6319861.813056657
+      ],
+      [
+        619867.8465780473,
+        6319851.277342899
+      ],
+      [
+        619865.7518060717,
+        6319857.27187718
+      ]
+    ],
+    "approxLegacy": [
+      [
+        -6.239080754909172,
+        216.19715242999794
+      ],
+      [
+        -2.666633661570101,
+        234.2658921824227
+      ],
+      [
+        0.7702075586027316,
+        251.35912051416352
+      ],
+      [
+        24.469181850871678,
+        246.27957679690172
+      ],
+      [
+        100.92743373085821,
+        229.87691778180098
+      ],
+      [
+        97.75551732497054,
+        222.48072063590277
+      ],
+      [
+        95.62702024354526,
+        215.48213244550612
+      ],
+      [
+        93.386949566024,
+        208.723213804832
+      ],
+      [
+        89.28467151146654,
+        194.79538080958673
+      ],
+      [
+        88.22751936829292,
+        189.7823274015775
+      ],
+      [
+        19.794019398545828,
+        204.85417830615532
+      ],
+      [
+        19.947532697801712,
+        210.93909762355756
+      ]
+    ],
+    "warning": "Proposal legal boundary matches cadastral parcel according to p172, not historical building survey. Public approximate CRS datum, not official transformation.",
+    "documentPhaseNote": "Official p172 expressly says historical territory coincides current parcel 37:24:020111:8, boundary proposal legal only, p173 purple historically valuable bodies, blue late/non-value. Actual p6–8, 10 official text confirms A/B red-line western façades retained, B late 2000 south and east silicate attachments. Modern OSM B levels=1 contradicts official two-storey original core, tag not authoritative; CT292 pending core-level tie.",
+    "publicProjectionParametersSource": "https://terraingis.ru/msk-37.html and https://osm2cdr.ru/msk-37/",
+    "approxCRSProj4": "+proj=tmerc +lat_0=0 +lon_0=41.55 +k=1 +x_0=2250000 +y_0=-6014743.504 +ellps=krass +towgs84=23.57,-140.95,-79.8,0,0.35,0.79,-0.22 +units=m +no_defs",
+    "bodyOutsideApproxLegalM2": 0,
+    "oldS002DistanceToApproxFrontLineM": 4.082514,
+    "guideDistanceToApproxFrontLineM": 17.566969,
+    "legalAreaApproxM2": 4337.503443,
+    "printedLegalAreaM2": 4339.58,
+    "independentOSMLocalFit": {
+      "trainAFront2Points": {
+        "RMSM": 0.5878586,
+        "shiftAtA_E_N_M": [
+          5.028565,
+          3.116064
+        ],
+        "rotDeg": 0.9619776,
+        "holdoutAResidualsM": [
+          0.863,
+          0.511,
+          1.854,
+          2.209
+        ],
+        "holdoutBResidualsM": [
+          1.859,
+          3.248
+        ]
+      },
+      "separateBOnlyFit": {
+        "RMSM": 0.772379,
+        "shiftAtA_E_N_M": [
+          1.69697,
+          2.941554
+        ],
+        "rotDeg": -0.892256,
+        "heldOutAResidualsM": [
+          3.326,
+          2.912,
+          2.836,
+          1.444,
+          1.487,
+          3.647
+        ]
+      },
+      "warning": "Approx public datum not official survey, local fitting excludes target B while training A. B source boundary and OSM merged physical shape differ; no ensemble-wide survey precision claim."
+    }
+  },
+  "wrapper": {
+    "file": "CT291-legacy-rigid.glb",
+    "sha256": "581d6f31522596ea48e49a983205a285777d709678637056a2ccd9097667cdc0",
+    "matrixColumnMajor": [
+      -0.19934429999273207,
+      0,
+      0.937602641746711,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.9376026417467116,
+      0,
+      -0.19934429999273218,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "sourceGLB_BINPreserved": true,
+    "maxActualVertexErrorM": 0.0,
+    "actualGroundAreaM2": 434.606329920245,
+    "actualFullAreaM2": 453.5355928022047,
+    "legacyAnchorSeparate": [
+      15.130464864283653,
+      223.4133047362879
+    ],
+    "foundationPolygonsLocalXZ": [
+      {
+        "outer": [
+          [
+            -15.106248719140341,
+            5.691417801303578
+          ],
+          [
+            -14.956232439527676,
+            5.7233128588848885
+          ],
+          [
+            -12.408612291323847,
+            -6.259248875813052
+          ],
+          [
+            -12.558628570936511,
+            -6.291143933394363
+          ],
+          [
+            -12.466930137808088,
+            -6.722441407906442
+          ],
+          [
+            -12.316913858195424,
+            -6.690546350325131
+          ],
+          [
+            -11.334146493450971,
+            -11.312927213186256
+          ],
+          [
+            -11.484162773063638,
+            -11.344822270767567
+          ],
+          [
+            -11.3924643874626,
+            -11.776119521737757
+          ],
+          [
+            -11.308080006638585,
+            -11.758178504320885
+          ],
+          [
+            -11.290138989221713,
+            -11.842562885144897
+          ],
+          [
+            -10.858841738251524,
+            -11.750864499543859
+          ],
+          [
+            -10.890736795832835,
+            -11.600848219931194
+          ],
+          [
+            2.7795098169572334,
+            -8.694408305600383
+          ],
+          [
+            2.8114048745385443,
+            -8.844424585213048
+          ],
+          [
+            3.242702069623262,
+            -8.752726211493856
+          ],
+          [
+            3.22476105220639,
+            -8.668341830669844
+          ],
+          [
+            3.309145321259458,
+            -8.650400837016663
+          ],
+          [
+            3.21744693565842,
+            -8.219103586046474
+          ],
+          [
+            3.067430544274811,
+            -8.250998667391478
+          ],
+          [
+            1.6879679731163413,
+            -1.7627883149708319
+          ],
+          [
+            1.8379843644999507,
+            -1.7308932336258285
+          ],
+          [
+            1.7921351716994316,
+            -1.515244608140734
+          ],
+          [
+            2.0077837971845263,
+            -1.469395415340215
+          ],
+          [
+            1.975888715839523,
+            -1.3193790239566057
+          ],
+          [
+            13.133360242042146,
+            1.0528181649678612
+          ],
+          [
+            13.16525532338715,
+            0.9028017735842518
+          ],
+          [
+            13.59655257435734,
+            0.9945001591852902
+          ],
+          [
+            13.578611604467852,
+            1.078884316467414
+          ],
+          [
+            13.662995985291866,
+            1.0968253338842862
+          ],
+          [
+            13.571297599690828,
+            1.5281225848544755
+          ],
+          [
+            13.421281320078162,
+            1.4962275272731644
+          ],
+          [
+            11.334146493450971,
+            11.312927213186256
+          ],
+          [
+            11.484162773063638,
+            11.344822270767567
+          ],
+          [
+            11.3924643874626,
+            11.776119521737757
+          ],
+          [
+            11.308080006638585,
+            11.758178504320885
+          ],
+          [
+            11.290138989221713,
+            11.842562885144897
+          ],
+          [
+            10.858841738251524,
+            11.750864499543859
+          ],
+          [
+            10.890736795832835,
+            11.600848219931194
+          ],
+          [
+            -14.668311432782739,
+            6.166722556503025
+          ],
+          [
+            -14.70020649036405,
+            6.3167388361156895
+          ],
+          [
+            -15.131503741334239,
+            6.225040450514651
+          ],
+          [
+            -15.113562723917367,
+            6.140656069690639
+          ],
+          [
+            -15.19794710474138,
+            6.122715052273767
+          ]
+        ],
+        "holes": [
+          [
+            [
+              1.6796228210613444,
+              -1.539165931289635
+            ],
+            [
+              1.6796228210613446,
+              -1.539165931289635
+            ],
+            [
+              1.8379843644999507,
+              -1.7308932336258285
+            ]
+          ],
+          [
+            [
+              -14.986798810978387,
+              5.867079751752365
+            ],
+            [
+              -14.986798810978387,
+              5.867079751752364
+            ],
+            [
+              -15.19794710474138,
+              6.122715052273767
+            ]
+          ],
+          [
+            [
+              -11.122723052958337,
+              -11.571772212942877
+            ],
+            [
+              -11.122723052958339,
+              -11.571772212942877
+            ],
+            [
+              1.543209988878291,
+              -1.4506726442163014
+            ]
+          ]
+        ]
+      }
+    ],
+    "suggestedLocalBaseRelativeM": 22.70738026673589,
+    "warning": "Support floor exact, proposed current DSM technical base only, historic floor level unknown. No engineering claim."
+  }
+}

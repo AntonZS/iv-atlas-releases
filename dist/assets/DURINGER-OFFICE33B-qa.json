@@ -1,0 +1,28 @@
+{
+  "sha": "3152a91be3fcdb9983738ad333663af47797d56ca5a976d2ee6d92bdafad6b16",
+  "nodes": 262,
+  "triangles": 3140,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 83.88100260162355,
+  "sourceArea": 83.881,
+  "IoU": 0.9999999689843532,
+  "roofGap": 0.0,
+  "full": 90.93950099754329,
+  "bounds": [
+    [
+      -5.414999961853027,
+      0.0,
+      -4.230000019073486
+    ],
+    [
+      5.414999961853027,
+      5.650000095367432,
+      4.235000133514404
+    ]
+  ],
+  "groundConnectedAABB": 262,
+  "detached": [],
+  "world": "HOLD; late east and rear porch excluded from measured 1988 phase proxy, OSM gross larger, no direct fit.",
+  "preview": "Own render visually checked; paired outer windows and small central window, rustication and shared trim from official protected description. Approximate profiles, unmeasured height/hip pitch color, no source photo redistribution."
+}

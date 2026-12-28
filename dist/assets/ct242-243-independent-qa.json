@@ -1,0 +1,263 @@
+{
+  "CT242": {
+    "sourceManifest": "city-stream-preserved/next_grachev/manifest.json",
+    "decision": "PASS actual local geometry / HOLD historic absolute location",
+    "sha256": "f6e7f6b4ba89a7c9b65786e892072983daabcfde8132c49b6686d4814bcc1f42",
+    "matchesBuilderSHA": true,
+    "bytes": 338128,
+    "nodes": 217,
+    "triangles": 2724,
+    "finite": true,
+    "bodyPolygonXY": [
+      [
+        -15.03499984741211,
+        11.074999809265137
+      ],
+      [
+        -10.664999961853027,
+        11.074999809265137
+      ],
+      [
+        -10.664999961853027,
+        6.15500020980835
+      ],
+      [
+        4.304999828338623,
+        6.15500020980835
+      ],
+      [
+        4.304999828338623,
+        11.074999809265137
+      ],
+      [
+        15.03499984741211,
+        11.074999809265137
+      ],
+      [
+        15.03499984741211,
+        -11.074999809265137
+      ],
+      [
+        -15.03499984741211,
+        -11.074999809265137
+      ],
+      [
+        -15.03499984741211,
+        11.074999809265137
+      ]
+    ],
+    "sourceBodyM2": 592.3980999999998,
+    "bodyM2": 592.3980887979508,
+    "bodyIoU": 0.9999999670015398,
+    "groundY0M2": 594.1594934711161,
+    "roofUnionM2": 605.6770781902314,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 13.278989392280664,
+    "roofParts": [
+      {
+        "node": "roof_main_hypothesis",
+        "projectionM2": 528.909485,
+        "minY": 6.514999866485596,
+        "maxY": 8.614999771118164,
+        "trianglePitchDegrees": [
+          0.0,
+          13.533
+        ]
+      },
+      {
+        "node": "roof_left_return_hypothesis",
+        "projectionM2": 24.2352,
+        "minY": 6.514999866485596,
+        "maxY": 7.465000152587891,
+        "trianglePitchDegrees": [
+          0.0,
+          22.4868
+        ]
+      },
+      {
+        "node": "roof_right_return_hypothesis",
+        "projectionM2": 57.815996,
+        "minY": 6.514999866485596,
+        "maxY": 7.914999961853027,
+        "trianglePitchDegrees": [
+          0.0,
+          27.9371
+        ]
+      }
+    ],
+    "fullM2": 607.8121942196469,
+    "boundsXYZ": [
+      [
+        -15.154999732971191,
+        0.0,
+        -11.194999694824219
+      ],
+      [
+        15.21000037235645,
+        8.614999771118164,
+        11.420000342652202
+      ]
+    ],
+    "AABBConnectedCount": 217,
+    "detached": [],
+    "ringSupports": [],
+    "preview": "actual preview opened; CT242 U return hips and central pediment visible, CT243 five arch rings visible. Geometry is simplified and colors not historical.",
+    "caveat": "CT242 official 2012 plan labels dimensions, no roof survey; actual U footprint conservative, no later wings. Roof overlaps are technical approximation, pitch/eaves not established."
+  },
+  "CT243": {
+    "sourceManifest": "city-stream-preserved/next_grachev/manifest.json",
+    "decision": "PASS actual local geometry / HOLD historic absolute location",
+    "sha256": "a5506c3d997a50b9ed5d8142f7b996f7742cef3abca810f01b654427b97bff36",
+    "matchesBuilderSHA": true,
+    "bytes": 224940,
+    "nodes": 134,
+    "triangles": 2042,
+    "finite": true,
+    "bodyPolygonXY": [
+      [
+        -5.0,
+        7.198496341705322
+      ],
+      [
+        5.639097690582275,
+        7.16090202331543
+      ],
+      [
+        4.360902309417725,
+        -7.199999809265137
+      ],
+      [
+        -5.0,
+        -7.199999809265137
+      ],
+      [
+        -5.0,
+        7.198496341705322
+      ]
+    ],
+    "sourceBodyM2": 143.80900559669848,
+    "bodyM2": 143.80900313878612,
+    "bodyIoU": 0.9999999787068796,
+    "groundY0M2": 144.4565169800158,
+    "roofUnionM2": 143.80900313878612,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 0.0,
+    "roofParts": [
+      {
+        "node": "roof_hypothesis",
+        "projectionM2": 143.809003,
+        "minY": 7.364999771118164,
+        "maxY": 8.399999618530273,
+        "trianglePitchDegrees": [
+          0.0,
+          8.1904,
+          8.1916,
+          11.6951,
+          11.7381
+        ]
+      }
+    ],
+    "fullM2": 149.62495666218052,
+    "boundsXYZ": [
+      [
+        -5.085000845486875,
+        0.0,
+        -7.283548639182081
+      ],
+      [
+        5.828897371066583,
+        8.824999809265137,
+        7.395000159740448
+      ]
+    ],
+    "AABBConnectedCount": 134,
+    "detached": [],
+    "ringSupports": [
+      {
+        "name": "open_arc_attic",
+        "baseY": 7.710000038146973,
+        "contact": [
+          {
+            "pier": "attic_pier",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          },
+          {
+            "pier": "attic_pier.001",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          }
+        ]
+      },
+      {
+        "name": "open_arc_attic.001",
+        "baseY": 7.710000038146973,
+        "contact": [
+          {
+            "pier": "attic_pier.002",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          },
+          {
+            "pier": "attic_pier.003",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          }
+        ]
+      },
+      {
+        "name": "open_arc_attic.002",
+        "baseY": 7.710000038146973,
+        "contact": [
+          {
+            "pier": "attic_pier.004",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          },
+          {
+            "pier": "attic_pier.005",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          }
+        ]
+      },
+      {
+        "name": "open_arc_attic.003",
+        "baseY": 7.710000038146973,
+        "contact": [
+          {
+            "pier": "attic_pier.006",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          },
+          {
+            "pier": "attic_pier.007",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          }
+        ]
+      },
+      {
+        "name": "open_arc_attic.004",
+        "baseY": 7.710000038146973,
+        "contact": [
+          {
+            "pier": "attic_pier.008",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          },
+          {
+            "pier": "attic_pier.009",
+            "verticalExtentAboveRingBaseM": 0.43,
+            "sectionContactM2": 0.062
+          }
+        ]
+      }
+    ],
+    "preview": "actual preview opened; CT242 U return hips and central pediment visible, CT243 five arch rings visible. Geometry is simplified and colors not historical.",
+    "caveat": "CT243 1988 scaled plans support trapezoid with ~0.4m cross-plan depth variation; roof pitch and heights not measured, metal railing intentionally omitted. Pier/arch dimensions interpretive. Ring contacts checked using projected section and overlapping vertical extent, broad-phase for other nodes."
+  },
+  "CT244": {
+    "decision": "HOLD source-only, no model or historic dimensioned plan."
+  }
+}

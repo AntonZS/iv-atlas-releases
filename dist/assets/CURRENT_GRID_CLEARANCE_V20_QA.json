@@ -1,0 +1,18 @@
+{
+  "baseVersion": "0.9.30",
+  "segments": [
+    {
+      "id": "M116",
+      "lengthUTMM": 459.91172029749015,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 9.668832108739386,
+        "actualScene": 14.488569006878972,
+        "labels": 90.18340371396998,
+        "Kokuy": 177.00675299666125
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m modern technical ribbon; exact source shared M51 endpoint, no extrapolation past current Krasnoy Armii or Pochtovaya; no historic width/length/grade."
+}

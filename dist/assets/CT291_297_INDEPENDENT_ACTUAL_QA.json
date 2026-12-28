@@ -1,0 +1,358 @@
+[
+  {
+    "id": 291,
+    "sha256": "b281dfbaac66d663af791902fe5c23e0aceeeff989166046be49c8867f96224b",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 778,
+    "triangles": 9860,
+    "groundConnectedAABB": 778,
+    "detached": [],
+    "bodyAreaM2": 433.72203033495,
+    "sourceAreaM2": 433.722,
+    "bodyIoU": 0.9999999286649573,
+    "groundProjectionAreaM2": 434.6063299202444,
+    "roofUnionAreaM2": 444.43860511198045,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 453.5355928022037,
+    "boundsPhysicalXYZM": [
+      19.350000381469727,
+      9.555000305175781,
+      29.380000114440918
+    ],
+    "verticalRangeM": [
+      0.0,
+      9.555000305175781
+    ],
+    "roofs": [
+      {
+        "name": "roof_front_hypothesis",
+        "yMin": 7.605000019073486,
+        "yMax": 9.555000305175781,
+        "projectedM2": 298.8603041145325
+      },
+      {
+        "name": "roof_rear_hypothesis",
+        "yMin": 7.605000019073486,
+        "yMax": 9.055000305175781,
+        "projectedM2": 149.59980127472878
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "page": 173,
+      "graphicAreaM2": 432.285,
+      "metricModelMinusGraphicPercent": 0.3324266016516697,
+      "source": "1988 p39–40 first and second floor scale; approx 294px/10m p39, rectified historical core excluding projections",
+      "registration": "Legal chart local fit, not 1915 georeference."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  },
+  {
+    "id": 292,
+    "sha256": "2db61acff88b0447008f64c25a8a3c0a4848de97d57f32bc4156f1969f528f5d",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 442,
+    "triangles": 6316,
+    "groundConnectedAABB": 442,
+    "detached": [],
+    "bodyAreaM2": 132.84799679470052,
+    "sourceAreaM2": 132.848,
+    "bodyIoU": 0.9999999395913443,
+    "groundProjectionAreaM2": 133.56439772663134,
+    "roofUnionAreaM2": 137.96999895572662,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 142.08012086239592,
+    "boundsPhysicalXYZM": [
+      7.78000020980835,
+      8.414999961853027,
+      18.494999885559082
+    ],
+    "verticalRangeM": [
+      0.0,
+      8.414999961853027
+    ],
+    "roofs": [
+      {
+        "name": "roof_hypothesis",
+        "yMin": 6.914999961853027,
+        "yMax": 8.414999961853027,
+        "projectedM2": 137.96999895572662
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "page": 173,
+      "graphicAreaM2": 132.337,
+      "metricModelMinusGraphicPercent": 0.3861329746786879,
+      "source": "1988 p42–43 graphic approx292px/10m; p173 phase comparison",
+      "registration": "Legal chart local fit, not 1915 georeference."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  },
+  {
+    "id": 293,
+    "sha256": "9637d685645266ee6d4c4c79562d2c815c39daf18c477bc4f0ffd3279ae93968",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 207,
+    "triangles": 2500,
+    "groundConnectedAABB": 207,
+    "detached": [],
+    "bodyAreaM2": 183.71461057462707,
+    "sourceAreaM2": 183.71460000000002,
+    "bodyIoU": 0.9999999424399235,
+    "groundProjectionAreaM2": 183.85521055694238,
+    "roofUnionAreaM2": 189.8088000332832,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 194.24170826158235,
+    "boundsPhysicalXYZM": [
+      21.290000915527344,
+      5.514999866485596,
+      10.824999809265137
+    ],
+    "verticalRangeM": [
+      0.0,
+      5.514999866485596
+    ],
+    "roofs": [
+      {
+        "name": "roof_east_hypothesis",
+        "yMin": 3.815000057220459,
+        "yMax": 4.864999771118164,
+        "projectedM2": 82.54350174093247
+      },
+      {
+        "name": "roof_west_risalit_hypothesis",
+        "yMin": 4.315000057220459,
+        "yMax": 5.514999866485596,
+        "projectedM2": 108.75929820902343
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "page": 173,
+      "graphicAreaM2": 182.36,
+      "metricModelMinusGraphicPercent": 0.7428222058713851,
+      "source": "2026 p173 purple graphic proxy, corroborated phase and 1989 photo p170",
+      "registration": "Legal chart local fit, not 1915 georeference."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  },
+  {
+    "id": 294,
+    "sha256": "66b602d42215d61b251ef2042cf82cbdacab623f6620e693f06bd8f73bac208a",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 243,
+    "triangles": 3700,
+    "groundConnectedAABB": 243,
+    "detached": [],
+    "bodyAreaM2": 340.187423379517,
+    "sourceAreaM2": 340.1874,
+    "bodyIoU": 0.9999999312745994,
+    "groundProjectionAreaM2": 340.4484226814275,
+    "roofUnionAreaM2": 348.60540487251274,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 354.369426319622,
+    "boundsPhysicalXYZM": [
+      31.219999313354492,
+      5.715000152587891,
+      11.454999923706055
+    ],
+    "verticalRangeM": [
+      0.0,
+      5.715000152587891
+    ],
+    "roofs": [
+      {
+        "name": "roof_gable_hypothesis",
+        "yMin": 3.9149999618530273,
+        "yMax": 5.715000152587891,
+        "projectedM2": 348.60540487251274
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "page": 173,
+      "graphicAreaM2": 342.294,
+      "metricModelMinusGraphicPercent": -0.6154290231447201,
+      "source": "2026 p173 purple graphic proxy, phase and 1989 photo p171",
+      "registration": "Legal chart local fit, not 1915 georeference."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  },
+  {
+    "id": 295,
+    "sha256": "d97bde39cc80dd024d329b481274a53308424392dd1402763fa7eec565c7ce17",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 195,
+    "triangles": 2968,
+    "groundConnectedAABB": 195,
+    "detached": [],
+    "bodyAreaM2": 99.82999460220344,
+    "sourceAreaM2": 99.83,
+    "bodyIoU": 0.9999999459301157,
+    "groundProjectionAreaM2": 99.99829485250723,
+    "roofUnionAreaM2": 104.19000407218937,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 107.15995397539209,
+    "boundsPhysicalXYZM": [
+      15.25,
+      4.985000133514404,
+      7.0950000286102295
+    ],
+    "verticalRangeM": [
+      0.0,
+      4.985000133514404
+    ],
+    "roofs": [
+      {
+        "name": "roof_hypothesis",
+        "yMin": 3.684999942779541,
+        "yMax": 4.985000133514404,
+        "projectedM2": 104.19000407218937
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6fb/c3lk2pjtceau8icbrg6q2vsv8da5m9sg/УСАДЬБА%20ВИТОВА%20_подпись.pdf",
+      "page": 173,
+      "graphicAreaM2": 100.248,
+      "metricModelMinusGraphicPercent": -0.4169713089503646,
+      "source": "2026 p173 purple graphic proxy, phase p8 and photo p170",
+      "registration": "Legal chart local fit, not 1915 georeference."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  },
+  {
+    "id": 296,
+    "sha256": "058996ba8ef8f4a2308de7e9b973ca612529e0faa9c29abd9fde3231c8cc8246",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 906,
+    "triangles": 10880,
+    "groundConnectedAABB": 906,
+    "detached": [],
+    "bodyAreaM2": 387.2173529767158,
+    "sourceAreaM2": 387.2173521433583,
+    "bodyIoU": 0.9999999374090085,
+    "groundProjectionAreaM2": 396.03647873027614,
+    "roofUnionAreaM2": 395.1636947554961,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 409.032787563429,
+    "boundsPhysicalXYZM": [
+      24.81648540496826,
+      10.920000076293945,
+      20.710776329040527
+    ],
+    "verticalRangeM": [
+      0.0,
+      10.920000076293945
+    ],
+    "roofs": [
+      {
+        "name": "roof_front_hypothesis",
+        "yMin": 7.90500020980835,
+        "yMax": 9.5649995803833,
+        "projectedM2": 332.745233966677
+      },
+      {
+        "name": "roof_rear_hypothesis",
+        "yMin": 7.90500020980835,
+        "yMax": 9.28499984741211,
+        "projectedM2": 61.17517399504254
+      },
+      {
+        "name": "roof_bay_technical_base",
+        "yMin": 7.90500020980835,
+        "yMax": 8.03499984741211,
+        "projectedM2": 6.081834337747978
+      },
+      {
+        "name": "roof_faceted_cupola_hypothesis",
+        "yMin": 8.279999732971191,
+        "yMax": 10.920000076293945,
+        "projectedM2": 18.03375579301769
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://culture37.ru/wp-content/uploads/2022/08/План.pdf",
+      "sheet": 1,
+      "independentTraceAreaM2": 390.83,
+      "ensembleSheet3AreaM2": 401.56,
+      "sourceScale": "10/309 m/px",
+      "note": "Independent source reads differ, no absolute locations. Approximate heights and dome morphology."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  },
+  {
+    "id": 297,
+    "sha256": "9e12d363f8e89677feb798f37709cc88b7a33096e07d8935f38f71a3bdb104a0",
+    "shaMatches": true,
+    "finite": true,
+    "meshCount": 359,
+    "triangles": 4312,
+    "groundConnectedAABB": 359,
+    "detached": [],
+    "bodyAreaM2": 157.69405283619676,
+    "sourceAreaM2": 157.6940443798086,
+    "bodyIoU": 0.9999999334374102,
+    "groundProjectionAreaM2": 158.2779526654412,
+    "roofUnionAreaM2": 164.7368934006206,
+    "bodyRoofGapM2": 0.0,
+    "fullProjectionM2": 167.80496562006795,
+    "boundsPhysicalXYZM": [
+      9.470958709716797,
+      8.255000114440918,
+      25.97431468963623
+    ],
+    "verticalRangeM": [
+      0.0,
+      8.255000114440918
+    ],
+    "roofs": [
+      {
+        "name": "roof_narrow_link_hypothesis",
+        "yMin": 3.555000066757202,
+        "yMax": 4.315000057220459,
+        "projectedM2": 28.61920790490359
+      },
+      {
+        "name": "roof_middle_link_hypothesis",
+        "yMin": 3.555000066757202,
+        "yMax": 4.605000019073486,
+        "projectedM2": 73.12638453931868
+      },
+      {
+        "name": "roof_core_hypothesis",
+        "yMin": 6.804999828338623,
+        "yMax": 8.255000114440918,
+        "projectedM2": 65.09328372670734
+      }
+    ],
+    "scope": "local metric actual mesh test, source proxy not georegistration; absolute HOLD. AABB attached broadphase, not survey or contact mechanics.",
+    "graphicProxyComparison": {
+      "sourceURL": "https://upload.wikimedia.org/wikivoyage/ru/d/d0/Passport_3710013000.pdf",
+      "page": 3,
+      "sourceScale": "25/292 m/px",
+      "alternateUnconfirmedEstimateM2": 175,
+      "note": "Conservative overall graphical footprint accepted as proxy; phase split source, not historical surveyed coordinates."
+    },
+    "visualCheck": "Generated preview inspected; no obvious missing roof, uncontrolled detached object or overlay. One visual angle only; not archival morphology validation.",
+    "decision": "PASS local geometric QA, absolute GIS HOLD, estimated height and surface; no claim of surveyed historical shape."
+  }
+]

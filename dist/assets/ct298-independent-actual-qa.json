@@ -1,0 +1,32 @@
+{
+  "id": 298,
+  "sha256": "22671e22b98b2a1dd826166995980218a0d4bdf094714c863a86dd6f2fcd8f09",
+  "finite": true,
+  "meshCount": 372,
+  "triangles": 7728,
+  "AABBGroundAttached": 372,
+  "bodyTechnicalPlatformM2": 39.975000619888306,
+  "groundM2": 39.975000619888306,
+  "roofM2": 41.24999940395355,
+  "roofGapToPlatformM2": 0.0,
+  "fullProjectionM2": 47.76499927997588,
+  "boundsPhysicalXYZM": [
+    6.75,
+    6.400000095367432,
+    7.099999904632568
+  ],
+  "verticalRangeM": [
+    0.0,
+    6.400000095367432
+  ],
+  "sectionAtY2MNearPerimeterFractionSouthEastNorthWest": [
+    0.693069306930693,
+    0.6534653465346535,
+    1.0,
+    0.6534653465346535
+  ],
+  "roofNodes": [
+    "roof_technical_flat_cap"
+  ],
+  "scope": "technical platform 6.15×6.50m; open colonnade; section proximity diagnostic not literal wall coverage; flat roof inferred; local only, absolute HOLD"
+}

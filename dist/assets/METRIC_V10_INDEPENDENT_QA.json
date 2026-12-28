@@ -1,0 +1,304 @@
+{
+  "status": "PASS source/current metric geometry; no historical survey",
+  "baseVersion": "0.8.0",
+  "combinedLengthM": 16514.30224253083,
+  "combinedEdges": 76,
+  "combinedComponents": 11,
+  "combinedCycleRank": 13,
+  "newLengthM": 2657.5858715417066,
+  "newEdges": 9,
+  "prior67RecordsExact": true,
+  "unrelated9MeshesExact": true,
+  "expandedMeshAreaComparison": {
+    "7": {
+      "oldSurfaceLostM2": 9.81178618701409e-10,
+      "addedSurfaceM2": 2099.76328082452,
+      "oldAreaM2": 2278.5533905423745,
+      "newAreaM2": 4378.316671366248
+    },
+    "11": {
+      "oldSurfaceLostM2": 4.853521507504121e-10,
+      "addedSurfaceM2": 3212.4138958555604,
+      "oldAreaM2": 7327.589121620121,
+      "newAreaM2": 10540.003017475656
+    }
+  },
+  "graphs": {
+    "7": {
+      "edges": 6,
+      "nodes": 7,
+      "cycleRank": 0,
+      "degree": {
+        "506236214": 1,
+        "506236194": 2,
+        "506236233": 2,
+        "1255970792": 1,
+        "506236231": 3,
+        "506236241": 2,
+        "506236244": 1
+      }
+    },
+    "11": {
+      "edges": 17,
+      "nodes": 15,
+      "cycleRank": 3,
+      "degree": {
+        "506236240": 2,
+        "690502399": 3,
+        "688359080": 4,
+        "9067199224": 4,
+        "662762334": 4,
+        "1022723453": 2,
+        "1022724295": 3,
+        "1022724787": 2,
+        "1022722109": 2,
+        "1022725764": 2,
+        "420517827": 2,
+        "4115556294": 1,
+        "4808030456": 1,
+        "11309498243": 1,
+        "1332670770": 1
+      }
+    }
+  },
+  "actualThreeTriangles": 4827,
+  "actualThreeTerrainProbes": 43443,
+  "actualThreeTerrainMinGapM": 0.07999302341869097,
+  "actualThreeTerrainMaxGapM": 0.08000870321995279,
+  "newToOldExactNodeCrossings": [
+    {
+      "new": "M68",
+      "old": "M55",
+      "sharedSourceNodeIDs": [
+        "506236240"
+      ],
+      "exactPoint": [
+        116.97138787953966,
+        1076.1047577329284
+      ]
+    },
+    {
+      "new": "M70",
+      "old": "M57",
+      "sharedSourceNodeIDs": [
+        "9067199224"
+      ],
+      "exactPoint": [
+        86.48890197515858,
+        1890.443507953774
+      ]
+    },
+    {
+      "new": "M70",
+      "old": "M58",
+      "sharedSourceNodeIDs": [
+        "9067199224"
+      ],
+      "exactPoint": [
+        86.48890197515858,
+        1890.443507953774
+      ]
+    },
+    {
+      "new": "M70",
+      "old": "M60",
+      "sharedSourceNodeIDs": [
+        "9067199224"
+      ],
+      "exactPoint": [
+        86.48890197515858,
+        1890.443507953774
+      ]
+    },
+    {
+      "new": "M71A",
+      "old": "M56",
+      "sharedSourceNodeIDs": [
+        "688359080"
+      ],
+      "exactPoint": [
+        -480.9807783400573,
+        1611.079038474518
+      ]
+    },
+    {
+      "new": "M71A",
+      "old": "M59",
+      "sharedSourceNodeIDs": [
+        "688359080"
+      ],
+      "exactPoint": [
+        -480.9807783400573,
+        1611.079038474518
+      ]
+    },
+    {
+      "new": "M72",
+      "old": "M56",
+      "sharedSourceNodeIDs": [
+        "688359080"
+      ],
+      "exactPoint": [
+        -480.9807783400573,
+        1611.079038474518
+      ]
+    },
+    {
+      "new": "M72",
+      "old": "M59",
+      "sharedSourceNodeIDs": [
+        "688359080"
+      ],
+      "exactPoint": [
+        -480.9807783400573,
+        1611.079038474518
+      ]
+    },
+    {
+      "new": "M75",
+      "old": "M47",
+      "sharedSourceNodeIDs": [
+        "506236233"
+      ],
+      "exactPoint": [
+        914.1036363336696,
+        917.9270790991098
+      ]
+    }
+  ],
+  "allAcceptedConflicts": 0,
+  "allPrior34LabelsRemainClear": true,
+  "nearestExistingLabelRibbonM": [
+    206.9069966919232,
+    "M68",
+    "label-29"
+  ],
+  "nearestByCategoryM": {
+    "actualGLB": [
+      3.4930188320636244,
+      "M74",
+      "CT243-actual"
+    ],
+    "currentOSMBuilding": [
+      4.419385308802378,
+      "M74",
+      "122911311"
+    ],
+    "currentOSMRail": [
+      17.50732900293461,
+      "M71A",
+      "116798714"
+    ],
+    "currentOSMWater": [
+      123.00500785147491,
+      "M71A",
+      "87983155"
+    ],
+    "currentOSMWaterway": [
+      139.36953432504654,
+      "M71A",
+      "29978469"
+    ],
+    "factory": [
+      23.86816394138638,
+      "M71A",
+      "10"
+    ],
+    "foundation": [
+      3.5100651909566887,
+      "M74",
+      "CT243-actual"
+    ],
+    "kokuy": [
+      1327.5502327680733,
+      "M76B",
+      "researchMask"
+    ],
+    "old1915GraphicDiagnostic": [
+      0.0,
+      "M68",
+      "Q182"
+    ],
+    "rail": [
+      70.6864788609819,
+      "M69",
+      "0"
+    ],
+    "sourceOnlyIllustrative": [
+      21.838780055092883,
+      "M68",
+      "voznesensk"
+    ],
+    "sourceOnlyIllustrativeFoundation": [
+      21.865888749720657,
+      "M68",
+      "voznesensk"
+    ],
+    "water": [
+      125.2992834725637,
+      "M71A",
+      "0"
+    ]
+  },
+  "hutorToLeftBankMinRibbonClearanceM": 129.74294400879677,
+  "held": {
+    "M71B": {
+      "lengthM": 119.46505661290473,
+      "reason": "Actual modern industrial rail116798714 crossing; ribbon overlap5.350744m²; M71A stops at supplied exact node11309498243 with actual rail center18.507329m and buffered obstacle17.507329m."
+    },
+    "M73": {
+      "lengthM": 194.03718698330667,
+      "reason": "1915 2nd Troitskaya ends at Pogr; offset separate Nikolaevsky lane. Modern Karl Marx not historically continuous west."
+    },
+    "M77": {
+      "lengthM": 131.83459209449197,
+      "reason": "Toshchilovsky known historic lane, but current endpoint LS is Nikolayevskaya/Sretenskaya mouth, historic departure plaza edge and altered square. No asserted connection."
+    }
+  },
+  "sources": {
+    "primary1915": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+    "crops": [
+      {
+        "rawPixelCrop": [
+          7342,
+          3480,
+          10284,
+          5585
+        ],
+        "finding": "Nikolaevskaya begins Sretenskaya mouth, passes 1st Grachevskaya toward Hutorovskaya. Sretenskaya continues west from Khudyakovsky toward Lepeshkinsky. Zubkovsky opposite Khudyakovsky toward factory and river."
+      },
+      {
+        "rawPixelCrop": [
+          7000,
+          4900,
+          8300,
+          6650
+        ],
+        "finding": "Pogr crosses distinct 1st and 2nd Troitskaya; 1st extends east to Bolshaya Sheremetevskaya. 2nd ends at Pogr; opposite offset Nikolaevsky lane not same street, HOLD M73."
+      },
+      {
+        "rawPixelCrop": [
+          6800,
+          4500,
+          8300,
+          6000
+        ],
+        "finding": "Toshchilovsky lane from Voznesenskaya plaza edge to Pogr; onward Nikonovskaya. Current LS exact junction not historical proof, HOLD M77."
+      }
+    ],
+    "corroboratingSources": [
+      "https://culture37.ru/object/sretenskaya-ulicza-fragment/",
+      "https://culture37.ru/object/vokzalnaya-ploshhad-1933-1977-gg/",
+      "https://www.ivanovonews.ru/news/1287761/",
+      "https://www.ivanovonews.ru/news/1287980/",
+      "https://www.ivanovonews.ru/news/1287978/",
+      "https://www.ivanovonews.ru/news/1287981/"
+    ]
+  },
+  "caveats": [
+    "Exact WGS84→UTM37N modern geometry; no historical width, deck, paving, grade or measured red lines.",
+    "No artificial bridge across divided roads; LY and YL endpoints distinct current lane ends.",
+    "All six actual placed cores checked incl CT243 adjacent and CT194 far. Prior label geometry may remain unchanged since no new road collision.",
+    "No current industrial rail crossing or historic/new station plaza transferred."
+  ]
+}

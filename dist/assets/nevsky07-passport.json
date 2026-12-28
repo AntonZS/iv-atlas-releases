@@ -524,5 +524,41 @@
     }
   },
   "nextEvidence": "Architectural plan by Vladimir government architect N.D. Koritskii approved 1885; 1891 bell tower design; historic survey or permit with site plan, additional photographs, floor dimensions. No archive contact made.",
-  "refinement": "R2 architectural detail, source certainty unchanged; archival postcard 504386 visually reviewed; other archival views listed in original passport could not be re-downloaded. User colourisations consulted as interpretive aids only."
+  "refinement": "R2 architectural detail, source certainty unchanged; archival postcard 504386 visually reviewed; other archival views listed in original passport could not be re-downloaded. User colourisations consulted as interpretive aids only.",
+  "sourceOnlySupplement082": {
+    "id": "CT41",
+    "name": "Церковь Александра Невского, Садовая/Соковская",
+    "source": {
+      "type": "official scanned archive inventory, not actual case",
+      "url": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-14.pdf#page=13",
+      "pdfPage1Based": 13,
+      "printedPage": 1712,
+      "fund": 40,
+      "inventory": 1,
+      "case": 18167,
+      "department": "Строительное отделение",
+      "date": "09.06.1887",
+      "catalogExtentSheets": 4,
+      "directScanRead": true
+    },
+    "findings": [
+      {
+        "phase": "1887",
+        "claim": "В описи записано дело по отношению Владимирской духовной консистории о рассмотрении проекта теплой Александро-Невской церкви в Иваново-Вознесенске."
+      }
+    ],
+    "hold": [
+      "Видна только запись описи, не проект. Не установлены чертежи в составе дела, реализация, фаза 1915, идентичность конкретного объема, метрика и посадка.",
+      "Никаких запросов и заказов архиву; резерв открытой описи."
+    ],
+    "existingSiteEvidence": {
+      "status": "junction-context only; exact center and azimuth HOLD",
+      "urls": [
+        "https://sobory.ru/photo/504386",
+        "https://russian-church.ru/viewpage.php?page=674",
+        "https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame"
+      ],
+      "note": "Два независимо наблюденных вида поддерживают ось вдоль магистрали качественно; не обеспечивают современных метрических контролей."
+    }
+  }
 }

@@ -1,0 +1,32 @@
+{
+  "id": "CT-319",
+  "sha256": "524f332a2fd7abf8180b4c95e1c5ec099975983889a52754b03881fd4c83af71",
+  "nodes": 332,
+  "triangles": 4072,
+  "bodyAreaM2": 52.98107714073586,
+  "groundAreaM2": 53.06438210720599,
+  "fullProjectionM2": 56.362430733198835,
+  "roofAreaM2": 52.98107714073586,
+  "bodyRoofGapM2": 0.0,
+  "groundDecorativeRoofOverhangDifferenceM2": 0.0833049664701232,
+  "AABBConnectedGroundedNodes": 332,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "boundsM": [
+    [
+      -3.283813953399658,
+      0.0,
+      -4.398522853851318
+    ],
+    [
+      3.2885653972625732,
+      7.349999904632568,
+      4.401443958282471
+    ]
+  ],
+  "sourceGabaritM": [
+    6.27,
+    8.44
+  ],
+  "caveat": "Ground projection includes front pilasters; main body footprint roof fully covers. Small external plinth and decorative details beyond roof projection; not body roof gap. AABB graph is not watertight proof. Side/rear neutral inferred, metric heights not surveyed."
+}

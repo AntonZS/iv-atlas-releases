@@ -1,0 +1,31 @@
+{
+  "status": "PASS direct current-site retained main only, inferred seam and attached structure excluded, no historical survey",
+  "sourceBodyIoU": 0.9999999613159084,
+  "all84SceneOverlapM2": 0,
+  "currentBuilding19OverlapM2": 0,
+  "currentPaths28CrossM": 0,
+  "V17Roads14OverlapM2": 0,
+  "labels52OverlapM2": 0,
+  "mainBodyAreaM2": 450.0931936963898,
+  "grossOSMAreaM2": 506.4263029860067,
+  "mainOutsideGrossM2": 0.03403942297309728,
+  "inferredAnnexM2": 56.36713721330359,
+  "fullDecorativeProjectionOverlapAnnexM2": 1.4807142353382294,
+  "unclippedGroundM2": 457.3444306860465,
+  "clipM2": 0.645447350741472,
+  "structuralUndercutMathM2": 0,
+  "renderedBodyUndercutNumericalM2": 3.388348287461389e-07,
+  "renderedCapAnnexOverlapNumericalM2": 1.7616966288976477e-08,
+  "technicalOutlineNormalization": "Submicrometre spike only removed after make_valid, symmetric area diff <2e-6m²; original model unchanged.",
+  "actualGLTFLoader": {
+    "meshes": 807,
+    "triangles": 9792,
+    "capAreaM2": 456.69899347059703,
+    "capMinM": 0.10158530003050714,
+    "bottomMaxM": -0.1500008581536676,
+    "probes": 108,
+    "modelY": 25.746895747981718
+  },
+  "sourceHeritage": "OKN-DEC-485 official district includes Mayakovskogo9, not curated queue; no guessed CT",
+  "sourceVisual": "Actually viewed 1988 p7 map main and attachment, p9 reverse and 2026 GIKЭ outer33 embedded58–59 text/photos. Retained main only."
+}

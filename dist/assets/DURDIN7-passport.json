@@ -1,0 +1,63 @@
+{
+  "key": "DURDIN-DZERZHINSKOGO-7",
+  "name": "Дом И.И. Дурдина",
+  "address": "Дзержинского,7 (Сретенская)",
+  "phase": "конец XIX века — одноэтажный кирпичный дом; деревянный второй этаж надстроен в начале XX века, до 1917 по официальному описанию",
+  "queue": "OKN-DEC-353",
+  "legalParcel2013": "37:24:020129:21",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41",
+      "evidence": "2013 official assessment attached to 15.12.2023 report, explicit identity and original phase"
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11",
+      "evidence": "15.12.2023 act current photo actually inspected; fig3: brick lower with brick belts, higher timber-clad upper floor and corner boards, approximate five street axes partially tree-obscured, two visible side upper windows and lower opening, hip roof; modern canopy excluded"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/119551392",
+      "evidence": "12.37×17.11m, 2 storeys, all original phase retained as supported by 2013 and 2023 exam; historical width/depth not measured; street way88106583"
+    }
+  ],
+  "OSM": {
+    "way": 119551392,
+    "WGS84LatLon": [
+      [
+        57.0152286,
+        40.9671862
+      ],
+      [
+        57.015271,
+        40.9669979
+      ],
+      [
+        57.015129,
+        40.9668901
+      ],
+      [
+        57.0150867,
+        40.9670784
+      ]
+    ],
+    "UTM37N": [
+      [
+        619444.0204517057,
+        6320801.350073
+      ],
+      [
+        619432.4531047676,
+        6320805.7393868845
+      ],
+      [
+        619426.3639699903,
+        6320789.747833588
+      ],
+      [
+        619437.931032533,
+        6320785.369631236
+      ]
+    ],
+    "front": "A-B faces northeast street"
+  },
+  "uncertainty": "Modern original body proxy (not measured 1917 dimensions), no later gross noted; roof form/photo 2023, heights/angles/colors, partial side and obscured window pattern interpretive, rear blank. No entrance canopy, signs, fences or additions. Current building confirmed on source 2023 and mapped present; world pending independent fit and terrain QA."
+}

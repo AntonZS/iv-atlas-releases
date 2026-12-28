@@ -1,0 +1,118 @@
+{
+  "status": "PASS standalone actual subset+clipped support, compiled guard integration pending",
+  "actualLoader": {
+    "meshes": 11,
+    "triangles": 6122,
+    "retainedTowerMeshes": 9,
+    "originalMeshes": 20,
+    "originalBINExact": true,
+    "actualCapAreaM2": 855.0134908477971,
+    "minTerrainGapM": 0.11041780005350432,
+    "bottomMaxGapM": -0.15000084135282066,
+    "probes": 63
+  },
+  "currentDiagnostics": {
+    "existingAndIncoming69": {
+      "count": 69,
+      "overlapM2": 0,
+      "nearestID": 243,
+      "nearestM": 631.2843065273734
+    },
+    "incoming4": {
+      "count": 4,
+      "overlapM2": 0,
+      "nearestID": 58,
+      "nearestM": 2187.8917219105288
+    },
+    "roads": {
+      "count": 14,
+      "nearestM": 124.34009758589994,
+      "overlapM2": 0
+    },
+    "labels": {
+      "count": 52,
+      "nearestM": 318.0945160079166,
+      "overlapM2": 0
+    },
+    "water": {
+      "nearestM": 1116.5977418854366,
+      "overlapM2": 0
+    },
+    "retainedTower": {
+      "nearestM": 83.72343197335869,
+      "overlapM2": 0
+    },
+    "currentRail": {
+      "nearestM": 8.245015141792967,
+      "id": "51970804",
+      "overlapM2": 0
+    },
+    "currentRoad": {
+      "nearestM": 2.4767515884975264,
+      "overlapM2": 0
+    },
+    "otherCurrentBuilding": {
+      "nearestM": 10.104233615066574,
+      "overlapM2": 0
+    }
+  },
+  "incomingFourPairQA": {
+    "pairs": 6,
+    "overlapM2": 0,
+    "nearestM": 4.379752840384891
+  },
+  "sharedWall": {
+    "way": "110310060",
+    "grossM2": 989.4675401700973,
+    "currentSharedWallM": 14.95856425527786,
+    "bodyOverlapM2": 0.0,
+    "supportOverlapM2": 0.0,
+    "fullProjectedOverlapM2": 2.137130012740613,
+    "note": "2021 view shows separate low blue metal-clad annex to east, date unverified; 2020 legal hatching excludes it. Original roof/eaves unchanged, projected cross not a claim historical solid collision."
+  },
+  "railDisplayGuard": {
+    "routeID": "RW-01",
+    "segmentIndicesZeroBased": [
+      26,
+      27
+    ],
+    "rawPoints": [
+      [
+        1635,
+        1160
+      ],
+      [
+        1647,
+        1140
+      ],
+      [
+        1664,
+        1120
+      ]
+    ],
+    "legacyPoints": [
+      [
+        976.03,
+        1045.0
+      ],
+      [
+        934.2299999999999,
+        1070.08
+      ],
+      [
+        892.43,
+        1105.61
+      ]
+    ],
+    "suppressedSourceOnlyDisplayLengthM": 108.0858713031031,
+    "originalRawSourceRetained": true,
+    "oldGraphicFullUnionOverlapM2": 12.722098414066432,
+    "oldGraphicCenterlineGapM": 1.0180366991805585,
+    "remainingDisplayOverlapM2": 0.0,
+    "remainingDisplayGapM": 3.879500408796952,
+    "policy": "Suppress precisely RW-01 segments 26 and 27 in source-only rail display only while estimated CT12 successfully visible. Source raw route and audit unchanged. No historical rail removal/reroute/gap claim. Restore both on estimate off or load failure. Other three source routes untouched."
+  },
+  "technicalClipRemovedM2": 0.6189094873308452,
+  "sourceStructuralBodyUnsupportedM2": 9.154515912812538e-05,
+  "qualification": "Technical support clipped only past shared modern wall; original GLB eaves unchanged, projected overlap of modern low annex disclosed, no actual historical collision claim. Current source reference, not historical survey. No canonical or public changes."
+}

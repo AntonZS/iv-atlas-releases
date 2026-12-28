@@ -1,0 +1,78 @@
+{
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf#page=7",
+  "sourceRender": "190 dpi PNG 3415×2215 px",
+  "scaleBar": {
+    "rawEndpointsApprox": [
+      [
+        2045.5,
+        1327
+      ],
+      [
+        2421.5,
+        1331
+      ]
+    ],
+    "horizontalPx": 376,
+    "meters": 100,
+    "pxPerM": 3.76
+  },
+  "objectNumber": 20,
+  "traceRawOuterGraphicPx": [
+    [
+      2183.0,
+      831.0
+    ],
+    [
+      2213.0,
+      831.0
+    ],
+    [
+      2213.0,
+      850.5
+    ],
+    [
+      2225.5,
+      850.5
+    ],
+    [
+      2225.5,
+      894.25
+    ],
+    [
+      2187.25,
+      894.25
+    ]
+  ],
+  "localGraphicMeters": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      7.9787234042553195,
+      0.0
+    ],
+    [
+      7.9787234042553195,
+      5.1861702127659575
+    ],
+    [
+      11.303191489361703,
+      5.1861702127659575
+    ],
+    [
+      11.303191489361703,
+      16.8218085106383
+    ],
+    [
+      1.1303191489361704,
+      16.8218085106383
+    ]
+  ],
+  "outerGraphicAreaM2": 163.39185929719332,
+  "frontWidthM": 7.9787234042553195,
+  "overallDepthM": 16.8218085106383,
+  "rearStepApproxM": 3.3244680851063837,
+  "rearStepBeginsApproxM": 5.1861702127659575,
+  "uncertainty": "Thick black outline hand read, ±1m or more. Uncorrected source graphic skew, not an individual surveyed footprint. No proof rear step belonged to 1909 or 1917. Do not apply geo."
+}

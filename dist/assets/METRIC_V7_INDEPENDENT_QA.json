@@ -1,0 +1,73 @@
+{
+  "status": "PASS V7 northern connected current reference corridors, historical names/topology only",
+  "baseVersion": "0.7.96",
+  "sourceQuery": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9690,57.0030,40.9940,57.0180",
+  "old43SourceRecordsExact": true,
+  "unrelatedComponents1_2_3_4_6_8_9Exact": true,
+  "fullLengthM": 9213.525069451296,
+  "sourceSections": 49,
+  "components": 9,
+  "cycles": 10,
+  "mainGraph": {
+    "edges": 19,
+    "nodes": 15,
+    "cycles": 5,
+    "lengthM": 3117.269178522134
+  },
+  "centralGraph": {
+    "edges": 11,
+    "nodes": 9,
+    "cycles": 3,
+    "lengthM": 1980.790210645049
+  },
+  "museumGraph": {
+    "edges": 9,
+    "nodes": 8,
+    "cycles": 2,
+    "lengthM": 1892.3461306439654
+  },
+  "leftBankGraph": {
+    "edges": 2,
+    "nodes": 3,
+    "cycles": 0,
+    "lengthM": 1137.7462759337045
+  },
+  "museumPriorMeshMissingM2": 1.3675691897927813e-09,
+  "museumNewSurfaceM2": 2256.359038456041,
+  "museumTriangleSumMinusUnionM2": -8.666620487929322e-08,
+  "leftBankPriorMeshMissingM2": 9.73816875197691e-14,
+  "leftBankNewSurfaceM2": 1304.4677443332555,
+  "leftBankTriangleSumMinusUnionM2": 1.082048584066797e-07,
+  "priorNewUnintendedIntersections": [],
+  "museumNewSharedNodeID": "506236207",
+  "leftBankNewSharedNodeID": "506236194",
+  "actualTriangles": 2832,
+  "actualTerrainProbes": 25488,
+  "terrainGapM": [
+    0.07999607067521097,
+    0.08000386421451466
+  ],
+  "actualExistingPlacementMinNewCenterClearanceM": {
+    "CT291": 122.90797994040666,
+    "CT214": 1553.9247060982655,
+    "CT206": 820.0161715204628
+  },
+  "CT200IndependentCandidateAllV7RoadMeshMinClearanceM": 194.32448768767244,
+  "collisionObstacleCounts": {
+    "currentOSMBuilding": 58,
+    "water": 2,
+    "rail": 4,
+    "kokuy": 4,
+    "old1915GraphicDiagnostic": 27
+  },
+  "tightestCurrentOSMBuildingCenterClearanceM": 2.574,
+  "heldCandidateIDs": [
+    "M29",
+    "M38"
+  ],
+  "scopeEvidence": {
+    "northMuseum": "Direct 1915 crop [5350,4200,7550,6200] from https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg confirms continuous Pogranichny between Kuvaevsky, Babikovsky and Derbenevsky, plus parallel Alexandrovskaya. Direct naming east Komsomolskaya = Babikovsky only between Lenina and Pogranichny (https://www.ivanovonews.ru/news/1287761/ L112). Gromoboya Lenina→Pogranichny = Derbenevsky in direct map, Shuyская beyond Pogr; 1950 merger https://www.ivanovonews.ru/news/1287760/ L90–91, boundary https://culture37.ru/object/ul-kalinina-i-ul-gromoboya-fragment-za/ L106–108. Current exact nodes not historical geometry.",
+    "leftBank": "Direct 1915 crop [5350,6100,7650,7000] shows Bolshaya Sheremetevskaya from Sokov bridge to Ivanovo station, approaching 1st Troitskaya, modern Furmanova per https://www.ivanovonews.ru/news/1287981/ L88–89, L154. M47 selected current bounded Gromoboya→Furmanova exact, no historical station square/rail crossing/bridge transfer, endpoints modern clipping limits."
+  },
+  "limits": "Fresh current OSM WGS84→UTM37N; historical maps semantic/topology only. Visual 2m strip does not establish historic or modern width, pavement, levels. Current DSM proxy, headless Three no WebGL. Earlier CT41/Kokuy and missing Prorokova guards unchanged."
+}

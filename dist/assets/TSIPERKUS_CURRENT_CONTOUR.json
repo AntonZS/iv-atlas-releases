@@ -1,0 +1,182 @@
+{
+  "baseVersion": "0.9.20",
+  "records": [
+    {
+      "id": "TSIPERKUS-VARENTSOVOI-33",
+      "sourceQueueId": "OKN-DEC-494",
+      "name": "Дом Т. В. Циперкуса (первоначально М. К. Виноградова)",
+      "address": "Варенцовой, 33",
+      "phase": "1900",
+      "phaseCaveat": "Сохранившийся двухэтажный кирпичный корпус 1900 г. Современный контур OSM, не исторический обмер. Крыша, высота, цвет и число окон оценочные; северо-западный брандмауэр по ГИКЭ 2022. Техническое основание по современному DSM, не историческая отметка.",
+      "asset": "TSIPERKUS-local.glb",
+      "sourceAsset": "TSIPERKUS-local.glb",
+      "sourceSHA256": "7ca86fdac25057ea820776b29d3ec8591f255d10916321ce28ccb1833270b02f",
+      "wrapper": "TSIPERKUS-legacy-rigid.glb",
+      "wrapperSHA256": "c105b04c70a2ac7cb315500c173d1ff0eefcd6cff9fef968e15101c20dda2fc3",
+      "sourceBINSHA256": "c0f685cd560e1e2888e4507babad54d62c565785d7a424ad92977824200c25bd",
+      "originalBINByteExact": true,
+      "activeMeshes": 521,
+      "activeTriangles": 6248,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -482.12325962413547,
+        -800.8800760140032
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.30151596980556195,
+          0.9099038321175565
+        ],
+        [
+          -0.9099038321175565,
+          -0.301515969805562
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.30151596980556195,
+        0.0,
+        -0.9099038321175565,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.9099038321175565,
+        0.0,
+        -0.301515969805562,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 261.41644931278734,
+      "groundM2": 263.53962393261827,
+      "fullM2": 266.5513261149381,
+      "groundTIN": {
+        "minM": 26.365598762851096,
+        "maxM": 27.05066619025995,
+        "samples": 23
+      },
+      "terrainGround": {
+        "minM": 26.365598762851096,
+        "maxM": 27.05066619025995
+      },
+      "technicalFoundation": {
+        "level": 27.15066619025995,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    10.6531123604689,
+                    3.5771973367614236
+                  ],
+                  [
+                    10.593968125440188,
+                    3.5967960358256854
+                  ],
+                  [
+                    10.593968124997762,
+                    3.596796035972292
+                  ],
+                  [
+                    10.613445919440217,
+                    3.6559793722795426
+                  ],
+                  [
+                    -6.343865302366355,
+                    9.23681734988564
+                  ],
+                  [
+                    -6.363428377377742,
+                    9.177376356787121
+                  ],
+                  [
+                    -6.363428377377787,
+                    9.177376356786992
+                  ],
+                  [
+                    -10.591202844720396,
+                    -3.5958561164060714
+                  ],
+                  [
+                    6.360577815646591,
+                    -9.1785739328514
+                  ],
+                  [
+                    6.419722050675304,
+                    -9.19817263191566
+                  ]
+                ],
+                "holes": [
+                  [
+                    [
+                      2.115343052650174,
+                      6.387204974199155
+                    ],
+                    [
+                      2.115343052650125,
+                      6.387204974199172
+                    ],
+                    [
+                      10.613445919440217,
+                      3.6559793722795426
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "built1900 by Vinogradov; by1915 Sokolov firm then Tsiperkus; trade ground floor",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=7"
+        },
+        {
+          "title": "official rectangle2F hip metal, red brick front/SE, NW firewall; corner blades/fill, belt, triple sawtooth cornice, central keeled attic arched opening; lower shallow arches/upper straight windows, two former trade entrances and original paneled doors",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=13"
+        },
+        {
+          "title": "actual viewed fig16 July20 2022, four unobscured upper front windows, fifth schematic",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=64"
+        },
+        {
+          "title": "official protected ensemble individual X, original body",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/230/Распоряжение%20от%2013.12.2022%20№%20155-о%20nОб%20утверждении%20ПОz.pdf"
+        },
+        {
+          "title": "front NE road, SE side to left",
+          "url": "https://www.openstreetmap.org/way/484415099"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/309338567"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all81ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 173.88888165676926,
+        "nearestScene": "CT256",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 79.14527437215935,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 203.7228091692042,
+        "currentBuilding17NoOverlap": true,
+        "minCurrentBuildingClearanceM": 18.80513451216405,
+        "nearestCurrentBuilding": "546842384",
+        "currentPaths29NoCross": true,
+        "minCurrentPathClearanceM": 2.2012012871158673,
+        "bodyIoUCurrentOSM": 0.9999999496341575,
+        "noSupportClip": true
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. No guessed CT number."
+    }
+  ]
+}

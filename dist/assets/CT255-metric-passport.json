@@ -1,0 +1,357 @@
+{
+  "id": "CT-255",
+  "name": "Усадьба Латышевых — палатка",
+  "address": "Степанова, 28А (Широкая), right of dwelling CT254",
+  "existingQueueIdentity": true,
+  "scope": "Local approximate historic end-facade morphology, source 1988 photo; no claim total physical demolition, no absolute location or historical survey.",
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f5/Passport_3700001487.pdf#page=5",
+      "page": 5,
+      "observed": "Mid-XIX pantry right of dwelling; one storey, gable roof, end facade redesigned in 1910s, figured gable with central stucco ring, corner blades cement stucco rings crossed by parallel strips."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f5/Passport_3700001487.pdf#page=6",
+      "page": 6,
+      "observed": "Block plan #4 shaded rectangle on Stepanova redline, adjacent unshaded volumes excluded. Ruler50m. No individual measured plan."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf#page=13",
+      "page": 13,
+      "observed": "Oblique actual photo of frontage, shaped tall gable with central ring, corner strips/rings, wide rectangular double leaves and weathered stucco. Unseen rear/side unknown."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf#page=14",
+      "page": 14,
+      "observed": "Handwritten photo reverse explicitly identifies Stepanova house28 pantry, photographer Александров, May1988. Exact letter suffix uncertain; matched by distinctive ornament and p5–6 identity."
+    }
+  ],
+  "sourcePDFSHA256": {
+    "estate.pdf": "127a7b3a507a2d1b61a8ab27c5ab791ef2b07b2c926befca78032e19b6364a92",
+    "street.pdf": "8212932aca7124cc419ef9a57431eb7355e9d881aa9950c5c5aaa9e4824ec05b"
+  },
+  "phase": "Mid-XIX building; facade redesigned in 1910s (exact completion before 1915 not proved). 1988 photo later, exact door, cladding/colors, roof pitch, original rear/side unknown. Local model represents documented late survival of historic ornamental facade interpreted, not exact 1915 snapshot. No irreversible loss claim.",
+  "graphicMetric": {
+    "sourceRasterPx": [
+      1753,
+      1242
+    ],
+    "rulerPx": [
+      652,
+      948
+    ],
+    "rulerM": 50,
+    "rectPx": [
+      988,
+      786,
+      1024,
+      860
+    ],
+    "rawWidthM": 6.081081081081081,
+    "rawDepthM": 12.5,
+    "uncertainty": "Fuzzy block scale, ±0.5 m each, not survey. Earlier reading6.14×12.46m consistent."
+  },
+  "facadePerspective": {
+    "rasterPx": [
+      1078,
+      1517
+    ],
+    "XlineSamples": [
+      [
+        [
+          430.0,
+          717.0
+        ],
+        [
+          827.0,
+          583.0
+        ]
+      ],
+      [
+        [
+          490.0,
+          745.0
+        ],
+        [
+          726.0,
+          683.0
+        ]
+      ],
+      [
+        [
+          505.0,
+          1233.0
+        ],
+        [
+          735.0,
+          1319.0
+        ]
+      ]
+    ],
+    "ZlineSamples": [
+      [
+        [
+          418.0,
+          720.0
+        ],
+        [
+          435.0,
+          985.0
+        ]
+      ],
+      [
+        [
+          817.0,
+          611.0
+        ],
+        [
+          853.0,
+          1024.0
+        ]
+      ],
+      [
+        [
+          489.0,
+          748.0
+        ],
+        [
+          505.0,
+          1235.0
+        ]
+      ],
+      [
+        [
+          717.0,
+          688.0
+        ],
+        [
+          737.0,
+          1325.0
+        ]
+      ]
+    ],
+    "cornerAlternatives": [
+      [
+        [
+          430.0,
+          704.0
+        ],
+        [
+          870.0,
+          545.0
+        ],
+        [
+          445.0,
+          1220.0
+        ],
+        [
+          905.0,
+          1390.0
+        ],
+        [
+          606.0,
+          103.0
+        ]
+      ],
+      [
+        [
+          428.0,
+          706.0
+        ],
+        [
+          894.0,
+          540.0
+        ],
+        [
+          440.0,
+          1220.0
+        ],
+        [
+          930.0,
+          1400.0
+        ],
+        [
+          605.0,
+          90.0
+        ]
+      ],
+      [
+        [
+          436.0,
+          680.0
+        ],
+        [
+          862.0,
+          540.0
+        ],
+        [
+          450.0,
+          1215.0
+        ],
+        [
+          897.0,
+          1392.0
+        ],
+        [
+          610.0,
+          105.0
+        ]
+      ]
+    ],
+    "doorSamples": [
+      [
+        490.0,
+        745.0
+      ],
+      [
+        726.0,
+        683.0
+      ],
+      [
+        505.0,
+        1233.0
+      ]
+    ],
+    "ringSamples": [
+      [
+        577.0,
+        360.0
+      ],
+      [
+        584.0,
+        585.0
+      ],
+      [
+        811.0,
+        470.0
+      ],
+      [
+        829.0,
+        619.0
+      ]
+    ],
+    "principalPointAssumed": [
+      539,
+      710
+    ],
+    "method": "Manually pick façade horizontal and vertical line VPs, approximate principal point, f² from orthogonality, ray-plane intersections at façade, scale plane width by graphic6.08m. Perspective calibration and hidden right corner uncertain; only size proxy, not metric survey.",
+    "pointEstimates": [
+      {
+        "vpHorizontal": [
+          -260.62213747647087,
+          946.2925832000283
+        ],
+        "vpVertical": [
+          -912.8829802352668,
+          -27607.49815871792
+        ],
+        "fPx": 2351.6498501401243,
+        "wallHeightLeft": 3.2108792717117582,
+        "wallHeightRight": 3.196421907374684,
+        "gableRise": 2.6223440508238554,
+        "doorWidth": 3.443202412379662,
+        "doorHeight": 2.7976297566790205,
+        "centerRingDiameter": 1.1521386364489328,
+        "cornerRingDiameter": 0.6151891068539015,
+        "horizontalOrthogonalityResidualM": 0.01751395678244958,
+        "baseLevelResidualM": 0.03197132111952416
+      },
+      {
+        "vpHorizontal": [
+          -260.62213747647087,
+          946.2925832000283
+        ],
+        "vpVertical": [
+          -912.8829802352668,
+          -27607.49815871792
+        ],
+        "fPx": 2351.6498501401243,
+        "wallHeightLeft": 3.0914033294609204,
+        "wallHeightRight": 3.062688052642265,
+        "gableRise": 2.5937124042461575,
+        "doorWidth": 3.3107721473043252,
+        "doorHeight": 2.690029097209338,
+        "centerRingDiameter": 1.1078258117134796,
+        "cornerRingDiameter": 0.5915280940132952,
+        "horizontalOrthogonalityResidualM": 0.012068016339033925,
+        "baseLevelResidualM": 0.040783293157689623
+      },
+      {
+        "vpHorizontal": [
+          -260.62213747647087,
+          946.2925832000283
+        ],
+        "vpVertical": [
+          -912.8829802352668,
+          -27607.49815871792
+        ],
+        "fPx": 2351.6498501401243,
+        "wallHeightLeft": 3.42621507004091,
+        "wallHeightRight": 3.36765839013985,
+        "gableRise": 2.5525637501171703,
+        "doorWidth": 3.572783132882515,
+        "doorHeight": 2.9029151381794778,
+        "centerRingDiameter": 1.1954979678938265,
+        "cornerRingDiameter": 0.6383409980773226,
+        "horizontalOrthogonalityResidualM": 0.09015078875539664,
+        "baseLevelResidualM": 0.03159410885433609
+      }
+    ],
+    "sensitivity": {
+      "samples": 700,
+      "accepted": 616,
+      "variables": [
+        "wallHeightLeft",
+        "wallHeightRight",
+        "gableRise",
+        "doorWidth",
+        "doorHeight",
+        "centralRingDiameter",
+        "cornerRingDiameter"
+      ],
+      "p05_p50_p95": [
+        [
+          1.4391236948720119,
+          1.420932270526087,
+          1.099982902913002,
+          3.090581849290244,
+          1.2409955289099048,
+          0.4958221550034046,
+          0.26973352853858873
+        ],
+        [
+          3.3337178128399545,
+          3.294412048680379,
+          2.6742064181642964,
+          3.43976111336569,
+          2.866736924510405,
+          1.1896993262444289,
+          0.6318166486123677
+        ],
+        [
+          4.536258140953683,
+          4.493015101515309,
+          3.7780576236455796,
+          3.7895069342530867,
+          3.8687758113371733,
+          1.68385362994933,
+          0.8859546897754692
+        ]
+      ],
+      "method": "Heuristic 2px line jitter, principal point ±40×35px, corners/door/rings3px, plan W±0.5m; not statistical confidence."
+    }
+  },
+  "model": {
+    "widthM": 6.08,
+    "depthM": 12.5,
+    "bodyAreaM2": 76.0,
+    "wallEavesM": 3.2,
+    "gableTopM": 5.8,
+    "roofRidgeM": 5.25,
+    "doorWidthM": 3.42,
+    "doorHeightM": 2.8,
+    "centralRingDiameterM": 1.15,
+    "cornerRingDiameterM": 0.62,
+    "uncertainty": "All vertical measurements inferred from photo with uncertain camera/plane corners and source width. Ridge, symmetry of foliage-obscured right profile, individual strips and original door leaves interpreted; no interior or hidden facade details. Adjacent buildings, fence and gate excluded."
+  }
+}

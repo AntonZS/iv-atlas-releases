@@ -1,0 +1,295 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9751,56.9916,40.9793,56.9936",
+  "sourceSHA256": "c15f7165d01c1b298c6d89884fc0224076b2a1471737a3222bf378af147bb39e",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M115",
+      "historicalRef": "TOP0015",
+      "historicalSemantics": {
+        "names": [
+          "Новиковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Actual 1915 map crop x3350..4300 y4050..5000 confirms Novikovsky lane reaching Sheremetevskaya (Palekhskaya) and Panskaya (Stanko). City historical roster and TOP0015 explicitly bounds Palekhskaya–Stanko; not another Novikovsky in Podgorny (TOP0188), not Pyatnitskaya north section. Modern current source vertices only; exact 1915 intersection coordinates, historical width and grade unknown."
+      },
+      "currentName": "улица Варенцовой",
+      "startHistoricalNode": "577287616",
+      "endHistoricalNode": "976960343",
+      "sourceWayIds": [
+        "99994898"
+      ],
+      "nodes": [
+        {
+          "id": "577287616",
+          "wgsLonLat": [
+            40.97594,
+            56.9930667
+          ],
+          "utmEN": [
+            620046.8161516308,
+            6318350.330783389
+          ],
+          "viewerPhysicalXN": [
+            -342.6601755761629,
+            -1253.558025783781
+          ],
+          "legacyXN": [
+            -328.4602646449414,
+            -1201.6103132043509
+          ]
+        },
+        {
+          "id": "1375499320",
+          "wgsLonLat": [
+            40.9760157,
+            56.9930274
+          ],
+          "utmEN": [
+            620051.5410533831,
+            6318346.090195573
+          ],
+          "viewerPhysicalXN": [
+            -339.73992360658906,
+            -1259.195348732255
+          ],
+          "legacyXN": [
+            -325.66102854129053,
+            -1207.0140242846694
+          ]
+        },
+        {
+          "id": "2766467859",
+          "wgsLonLat": [
+            40.9765154,
+            56.9927724
+          ],
+          "utmEN": [
+            620082.7163973849,
+            6318318.590031916
+          ],
+          "viewerPhysicalXN": [
+            -320.30223529422085,
+            -1295.9422853098906
+          ],
+          "legacyXN": [
+            -307.0288421880583,
+            -1242.2381599546118
+          ]
+        },
+        {
+          "id": "1276455702",
+          "wgsLonLat": [
+            40.9765159,
+            56.9927676
+          ],
+          "utmEN": [
+            620082.7622294193,
+            6318318.056727081
+          ],
+          "viewerPhysicalXN": [
+            -320.44793470257434,
+            -1296.4573448263877
+          ],
+          "legacyXN": [
+            -307.1685037817814,
+            -1242.7318752946337
+          ]
+        },
+        {
+          "id": "4834751697",
+          "wgsLonLat": [
+            40.9772972,
+            56.9925306
+          ],
+          "utmEN": [
+            620130.9858900985,
+            6318293.055195265
+          ],
+          "viewerPhysicalXN": [
+            -284.17974719199816,
+            -1336.8951565513453
+          ],
+          "legacyXN": [
+            -272.4032777152104,
+            -1281.493935456742
+          ]
+        },
+        {
+          "id": "11359580643",
+          "wgsLonLat": [
+            40.9775153,
+            56.9924632
+          ],
+          "utmEN": [
+            620144.4516375334,
+            6318285.937957952
+          ],
+          "viewerPhysicalXN": [
+            -274.10045215617697,
+            -1348.313967020901
+          ],
+          "legacyXN": [
+            -262.7416708204681,
+            -1292.4395479792777
+          ]
+        },
+        {
+          "id": "4834751699",
+          "wgsLonLat": [
+            40.9775932,
+            56.9924395
+          ],
+          "utmEN": [
+            620149.2600814212,
+            6318283.437446156
+          ],
+          "viewerPhysicalXN": [
+            -270.486783026814,
+            -1352.3531609119107
+          ],
+          "legacyXN": [
+            -259.2777529123714,
+            -1296.311356811928
+          ]
+        },
+        {
+          "id": "11359708598",
+          "wgsLonLat": [
+            40.9778571,
+            56.9923591
+          ],
+          "utmEN": [
+            620165.5499389088,
+            6318274.954090312
+          ],
+          "viewerPhysicalXN": [
+            -258.248857474333,
+            -1366.0484141590473
+          ],
+          "legacyXN": [
+            -247.54696961106086,
+            -1309.439075836674
+          ]
+        },
+        {
+          "id": "4834723020",
+          "wgsLonLat": [
+            40.9779767,
+            56.9923227
+          ],
+          "utmEN": [
+            620172.9324361098,
+            6318271.113604003
+          ],
+          "viewerPhysicalXN": [
+            -252.7012168852839,
+            -1372.2511783743412
+          ],
+          "legacyXN": [
+            -242.22922443402007,
+            -1315.3847961768329
+          ]
+        },
+        {
+          "id": "4834724421",
+          "wgsLonLat": [
+            40.9781604,
+            56.9922667
+          ],
+          "utmEN": [
+            620184.2719275827,
+            6318265.204661043
+          ],
+          "viewerPhysicalXN": [
+            -244.1835839311734,
+            -1381.7879284821922
+          ],
+          "legacyXN": [
+            -234.06456401046358,
+            -1324.5263413214077
+          ]
+        },
+        {
+          "id": "11184199196",
+          "wgsLonLat": [
+            40.9785345,
+            56.9921528
+          ],
+          "utmEN": [
+            620207.364132723,
+            6318253.187210043
+          ],
+          "viewerPhysicalXN": [
+            -226.83235364033033,
+            -1401.1942128813669
+          ],
+          "legacyXN": [
+            -217.43237241229264,
+            -1343.1284251463228
+          ]
+        },
+        {
+          "id": "976960343",
+          "wgsLonLat": [
+            40.9786153,
+            56.9921282
+          ],
+          "utmEN": [
+            620212.3517190237,
+            6318250.59171455
+          ],
+          "viewerPhysicalXN": [
+            -223.08469973263223,
+            -1405.385597396065
+          ],
+          "legacyXN": [
+            -213.8400220837189,
+            -1347.1461177906797
+          ]
+        }
+      ],
+      "lengthUTMM": 194.5547620114137,
+      "lengthViewerPhysicalM": 194.55476201141383,
+      "tagsByWay": {
+        "99994898": {
+          "highway": "residential",
+          "lanes": "1",
+          "maxspeed": "RU:urban",
+          "name": "улица Варенцовой",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      }
+    }
+  ],
+  "note": "Current exact geometry only, historical identity from 1915 actual graphic and city roster TOP0015."
+}

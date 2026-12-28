@@ -1,0 +1,35 @@
+{
+  "scope": "Independent actual GLB QA findings received from parent; summary transcribed, not original byte-identical QA report. Exact GLB SHA verified locally against independent accepted artifacts.",
+  "model": {
+    "id": "CT-294",
+    "sha256": "66b602d42215d61b251ef2042cf82cbdacab623f6620e693f06bd8f73bac208a",
+    "decision": "PASS local; HOLD world",
+    "nodes": 243,
+    "connectedNodes": 243,
+    "triangles": 3700,
+    "groundMinM": 0,
+    "bodyAreaM2": 340.187423,
+    "degenerateTriangles": 0,
+    "roofCoverageSamples": 135740,
+    "roofCoveredPercent": 100,
+    "differenceVs2026GraphicPercent": -0.615,
+    "bounds": {
+      "min": [
+        -15.61,
+        0.0,
+        -5.685
+      ],
+      "max": [
+        15.61,
+        5.715,
+        5.77
+      ],
+      "size": [
+        31.22,
+        5.715,
+        11.455
+      ]
+    },
+    "sourceChecks": "Actual finite vertices/normals, valid indices/accessors; no external URI or root transform. Independent AABB grounded connection, not watertight claim. Roof projection 5cm sampling. Previews viewed. CT291 lower side windows omitted; service side patterns blank; heights/color/detail inferred."
+  }
+}

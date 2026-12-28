@@ -1,0 +1,66 @@
+{
+  "key": "APTECHNYI-3",
+  "name": "Двухэтажный кирпичный дом, Аптечный переулок 3",
+  "date": "1890-е гг.",
+  "status": "Local retained original shell based on modern mapped footprint; absolute HOLD until independent shared boundary/current phase QA",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/bf8/Иваново.%20Застройка%20Аптечного%202019.pdf",
+      "date": "26.12.2019",
+      "pages": "4,17",
+      "facts": "p4 house built 1890s, brick two floors, four window axes, hip roof, simple belt and corner pilasters turning to frieze. p17 actual photo2 shows #1 and #3 separate appearance, #3 four upper window axes, two lower windows and central double entrance under late canopy. Original lower arrangement not separately evidenced, simplified later-state openings only."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/266274477",
+      "facts": "Current exact four-corner mapped body; adjacent #1 and #5 share mapped edges although street photo suggests separations/setbacks, independently unresolved. No forced pose or rescale."
+    }
+  ],
+  "OSM": {
+    "way": 266274477,
+    "rawWGS84LonLat": [
+      [
+        40.979935,
+        56.9940997
+      ],
+      [
+        40.9797618,
+        56.9940336
+      ],
+      [
+        40.9796605,
+        56.9941131
+      ],
+      [
+        40.9798451,
+        56.9941733
+      ]
+    ],
+    "UTM37N": [
+      [
+        620286.15748328,
+        6318472.319703775
+      ],
+      [
+        620280.4592601628,
+        6318480.352207485
+      ],
+      [
+        620269.440369761,
+        6318473.327606238
+      ],
+      [
+        620275.8500820261,
+        6318464.658560614
+      ]
+    ],
+    "area": 133.4990391298656,
+    "frontLength": 9.84839390624137,
+    "depthEdges": [
+      13.06755403110054,
+      12.842726935853555
+    ],
+    "roadWay": 497932379,
+    "frontEdgeMidpointToRoad": 14.375
+  },
+  "uncertainty": "Current 4-corner proxy not historical survey. Actual 2019 photo date not 1917; model lower frontage openings later-state interpretation, no modern canopy or signage, historic lower arrangement unknown. Approx eave6.7m, ridge8.4m, no historical heights or colours claimed. Brick relief and hip inferred from current morphology and historical description. Roof eaves only modest, side/rear fenestration unverified and omitted. Mapped shared walls need independent local site review; no claimed historic boundary/absolute placement."
+}

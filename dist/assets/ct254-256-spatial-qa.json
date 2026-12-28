@@ -1,0 +1,592 @@
+{
+  "baseVersion": "0.7.82",
+  "scope": "Current exact OSM and retained graphics only; source-native 1915 S005 is existing published graphical axis marked discrepancy, no new raster reread. 1920 S005 independent trace absent in retained AXIS_1920_INPUT; do not fabricate. Q110 and Q112 are schematic graphic blocks, not houses, measured footprints or legal parcels. No D changes.",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "OSMsource": "https://api.openstreetmap.org/api/0.6/map?bbox=40.971,56.993,40.981,56.999",
+  "sourceLocal": "city-stream-preserved/next_latyshev/manifest.json; independent actual QA CT254_256_INDEPENDENT_ACTUAL_QA.json",
+  "method": "Fixed physical scale rigid front midpoint and direction, no target stretching or map edits; rear corners held out from fit but are modern geometry diagnostic, not independent historical geodetic controls. F=1.043231746605853 only once.",
+  "historicalToponym": {
+    "id": "TOP0248",
+    "source": "https://www.ivanovonews.ru/news/1287980/",
+    "historic": "Напалковская",
+    "aliases": [
+      "Воздвиженская",
+      "Широкая"
+    ],
+    "modern": "улица Степанова",
+    "axis": "S005",
+    "publishedAxisCategory": "discrepancy",
+    "trace1920": "none in AXIS_1920_INPUT, cannot infer 1920 alignment from today."
+  },
+  "CT254": {
+    "decision": "HOLD absolute pose, local geometry PASS",
+    "way": 107607446,
+    "source": "https://www.openstreetmap.org/way/107607446",
+    "OSMUTM": [
+      [
+        619905.0778671534,
+        6318845.076136083
+      ],
+      [
+        619890.1510012238,
+        6318858.656513053
+      ],
+      [
+        619901.2404401805,
+        6318870.794574601
+      ],
+      [
+        619907.5143325502,
+        6318865.094969868
+      ],
+      [
+        619911.2853715308,
+        6318869.224838017
+      ],
+      [
+        619919.9383415807,
+        6318861.344113396
+      ],
+      [
+        619911.5713498392,
+        6318852.180608053
+      ]
+    ],
+    "modernGrossM2": 397.316015,
+    "modelCoreM2": 306.881134,
+    "modernCenterLegacy": [
+      -283.3657195102787,
+      -697.591602790108
+    ],
+    "modelSource": "https://upload.wikimedia.org/wikivoyage/ru/f/f5/Passport_3700001487.pdf#page=7",
+    "frontFit": {
+      "modernFrontIndexes": [
+        1,
+        0
+      ],
+      "sourceFrontLengthM": 18.706293,
+      "modernFrontLengthM": 20.180105,
+      "deltaM": 1.4738115,
+      "anchorLegacy": [
+        -292.25158676662176,
+        -701.3447902329048
+      ],
+      "modernCornersInModelFrameApprox": [
+        [
+          10.09,
+          -0.019
+        ],
+        [
+          -10.09,
+          0.019
+        ],
+        [
+          -10.025,
+          16.46
+        ],
+        [
+          -1.549,
+          16.45
+        ],
+        [
+          -1.528,
+          22.043
+        ],
+        [
+          10.176,
+          22.015
+        ],
+        [
+          10.13,
+          9.606
+        ]
+      ],
+      "holdoutPairsSourceModernIndexes": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "holdoutRearErrorsMApprox": [
+        2.68157,
+        2.7388,
+        3.64594,
+        3.60136
+      ],
+      "holdoutRMSApproxM": 3.19978,
+      "heldoutMaxApproxM": 3.64594,
+      "bodyIoU": 0.772385512,
+      "bodyOverlapM2": 306.881134,
+      "bodyOutsideM2": 0,
+      "fullOutsideM2": 6.314761,
+      "currentRoadBodyClearM": 16.454,
+      "currentRoadFullClearM": 15.487,
+      "publishedS005BodyClearM": 25.473,
+      "publishedS005FullCrossM": 0,
+      "graphicQ112BodyOverlapM2": 306.881134,
+      "bodyLegacyOutline": [
+        [
+          -280.704400118,
+          -694.738145444
+        ],
+        [
+          -276.721036803,
+          -692.73702428
+        ],
+        [
+          -272.337742567,
+          -701.374690386
+        ],
+        [
+          -288.18168693,
+          -709.333362435
+        ],
+        [
+          -296.321486604,
+          -693.356218031
+        ],
+        [
+          -284.506716189,
+          -687.309161088
+        ]
+      ]
+    },
+    "limit": "Current outline significantly larger and rear geometry different; current administrative use and protected building not proof of exact 1915 footprint. No independent old street trace or plot corners. Q112 is graphic block, not footprint."
+  },
+  "CT256": {
+    "decision": "HOLD absolute pose, local geometry PASS",
+    "way": 107607434,
+    "source": "https://www.openstreetmap.org/way/107607434",
+    "OSMUTM": [
+      [
+        619968.26376348,
+        6318641.905289281
+      ],
+      [
+        619956.9995032342,
+        6318654.29934549
+      ],
+      [
+        619981.584171578,
+        6318676.551423167
+      ],
+      [
+        619969.5349677693,
+        6318689.813795216
+      ],
+      [
+        619943.8303298281,
+        6318666.560390355
+      ],
+      [
+        619932.9364741798,
+        6318678.553104016
+      ],
+      [
+        619940.957610924,
+        6318685.813154362
+      ],
+      [
+        619942.376655403,
+        6318684.250286644
+      ],
+      [
+        619974.8403206698,
+        6318713.624635815
+      ],
+      [
+        619982.0986474811,
+        6318705.636865137
+      ],
+      [
+        619983.4493869294,
+        6318706.856572486
+      ],
+      [
+        619999.8939177204,
+        6318688.753755472
+      ],
+      [
+        619998.5431766212,
+        6318687.534042808
+      ],
+      [
+        620005.7011901757,
+        6318679.654790045
+      ],
+      [
+        619973.237450905,
+        6318650.280201256
+      ],
+      [
+        619975.1716446775,
+        6318648.141918945
+      ]
+    ],
+    "modernGrossM2": 1957.881072,
+    "modelCoreM2": 1748.004903,
+    "modernCenterLegacy": [
+      -283.0338329331783,
+      -880.119123836544
+    ],
+    "excludedModernWays": [
+      107607435,
+      688051532
+    ],
+    "modelSource": "https://upload.wikimedia.org/wikivoyage/ru/8/8e/Passport_3700001485.pdf#page=6",
+    "frontFit": {
+      "modernFrontIndexes": [
+        11,
+        10
+      ],
+      "sourceFrontLengthM": 22.67942584,
+      "modernFrontLengthM": 24.456789997,
+      "deltaM": 1.77736416,
+      "anchorLegacy": [
+        -260.0827206297427,
+        -871.4892060828031
+      ],
+      "modernCornersInModelFrameApprox": [
+        [
+          -25.494,
+          54.913
+        ],
+        [
+          -8.746,
+          54.917
+        ],
+        [
+          -8.806,
+          21.758
+        ],
+        [
+          9.113,
+          21.759
+        ],
+        [
+          9.184,
+          56.421
+        ],
+        [
+          25.386,
+          56.42
+        ],
+        [
+          25.367,
+          45.602
+        ],
+        [
+          23.256,
+          45.602
+        ],
+        [
+          23.17,
+          1.822
+        ],
+        [
+          12.377,
+          1.82
+        ],
+        [
+          12.372,
+          0
+        ],
+        [
+          -12.085,
+          0
+        ],
+        [
+          -12.079,
+          1.82
+        ],
+        [
+          -22.725,
+          1.82
+        ],
+        [
+          -22.639,
+          45.6
+        ],
+        [
+          -25.523,
+          45.606
+        ]
+      ],
+      "holdoutPairsSourceModernIndexes": [
+        [
+          19,
+          0
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "holdoutTerminalErrorsMApprox": [
+        0.88161,
+        1.52914,
+        2.46265,
+        2.32051
+      ],
+      "holdoutRMSApproxM": 1.9082,
+      "holdoutMaxApproxM": 2.46265,
+      "bodyIoU": 0.882232862,
+      "bodyOverlapM2": 1737.008452,
+      "bodyOutsideM2": 10.996451,
+      "fullOutsideM2": 47.793845,
+      "currentStepanovaBodyClearM": 24.861,
+      "currentStepanovaFullClearM": 19.84,
+      "currentTheatralnayaFullClearM": 20.925,
+      "publishedS005BodyClearM": 10.619,
+      "publishedS005FullCrossM": 0,
+      "graphicQ110BodyOverlapM2": 1748.004903
+    },
+    "legal2018IndependentDiagnostic": {
+      "source": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2018/03/Prikaz-ot-28.02.2018-17-o-1.pdf#page=3",
+      "sourceStatus": "p3 chart actually reopened; modern legal territory, not historical plot; source p4/5 control correspondence inferred from retained transcription and present fences. Local CRS unnamed, test only.",
+      "localXY": [
+        [
+          236.31,
+          -400.22
+        ],
+        [
+          281.75,
+          -344.99
+        ],
+        [
+          221.68,
+          -295.3
+        ],
+        [
+          212.75,
+          -288.03
+        ],
+        [
+          208.16,
+          -284.11
+        ],
+        [
+          188.92,
+          -269.81
+        ],
+        [
+          168.06,
+          -294.11
+        ],
+        [
+          162.0,
+          -289.09
+        ],
+        [
+          156.97,
+          -294.63
+        ],
+        [
+          143.14,
+          -282.63
+        ],
+        [
+          138.42,
+          -278.73
+        ],
+        [
+          131.12,
+          -287.77
+        ],
+        [
+          120.5,
+          -278.56
+        ],
+        [
+          114.67,
+          -273.62
+        ],
+        [
+          100.19,
+          -291.73
+        ]
+      ],
+      "chartRawP1to15": [
+        [
+          510,
+          630
+        ],
+        [
+          734,
+          452
+        ],
+        [
+          869,
+          621
+        ],
+        [
+          905,
+          668
+        ],
+        [
+          925,
+          692
+        ],
+        [
+          949,
+          723
+        ],
+        [
+          867,
+          784
+        ],
+        [
+          910,
+          839
+        ],
+        [
+          870,
+          867
+        ],
+        [
+          924,
+          936
+        ],
+        [
+          943,
+          960
+        ],
+        [
+          906,
+          990
+        ],
+        [
+          955,
+          1052
+        ],
+        [
+          980,
+          1083
+        ],
+        [
+          912,
+          1135
+        ]
+      ],
+      "candidateOSMFenceControls": {
+        "p1": {
+          "way": 688051540,
+          "utm": [
+            619899.5597901875,
+            6318706.413886787
+          ]
+        },
+        "p2": {
+          "way": 688051537,
+          "utm": [
+            619956.9309207646,
+            6318753.593919867
+          ]
+        },
+        "p4": {
+          "way": 688051532,
+          "utm": [
+            620016.3667355512,
+            6318687.960502336
+          ]
+        },
+        "p5": {
+          "way": 688051532,
+          "utm": [
+            620020.9410921339,
+            6318683.236598778
+          ]
+        },
+        "p6Holdout": {
+          "way": 688051533,
+          "utm": [
+            620038.3314887725,
+            6318665.22811614
+          ]
+        }
+      },
+      "legalENtoUTMRigidTrainP1P2P4P5": {
+        "rotation": [
+          [
+            0.99905842,
+            0.04338508
+          ],
+          [
+            -0.04338508,
+            0.99905842
+          ]
+        ],
+        "translation": [
+          620312.66136081,
+          6318487.56808898
+        ],
+        "trainErrorsM": [
+          3.00854933,
+          1.25840849,
+          0.77265735,
+          1.15366573
+        ],
+        "trainRMSM": 1.77220943,
+        "independentP6HoldoutM": 3.47874752,
+        "leaveGroupOutFenceTrainP1P2HeldP4P5P6ErrorsM": [
+          5.54619639,
+          5.89384641,
+          9.06036918
+        ],
+        "leaveGroupOutGateTrainP4P5HeldP1P2P6ErrorsM": [
+          4.1466524,
+          1.61948193,
+          2.1072559
+        ]
+      },
+      "chartToLegalRawAffine": {
+        "trainRMSM": 7.63882255,
+        "leavePointOutRMSM": 10.15342048,
+        "maxLOOM": 22.35760628,
+        "singularScalesMPerPx": [
+          0.29902265,
+          0.23562413
+        ]
+      },
+      "chartToOSMRawSimilarity": {
+        "trainRMSM": 4.54238082,
+        "scaleMPerPx": 0.29599858,
+        "holdoutP6M": 14.69714469,
+        "leaveGroupOutFenceTrainP1P2HeldP4P5P6ErrorsM": [
+          17.47255706,
+          16.06883141,
+          30.90684477
+        ],
+        "leaveGroupOutGateTrainP4P5HeldP1P2P6ErrorsM": [
+          37.24138413,
+          30.56469896,
+          16.79003207
+        ]
+      },
+      "conclusion": "Reject transform: insufficient independent modern control consistency; p6 inferred only, group holdout worsens. Nominal map scale not sufficient; geometry is legal protection diagram, not cadastral survey or 1915. Target gym entirely excluded from control training."
+    },
+    "limit": "No accepted historic line, original 1915/1920 not freshly available. Q110 graphic block only. Legal 2018 gives modern fence names and broad relationship, not historical redline."
+  },
+  "mutualRelationship": "CT254 and CT256 lie on opposed sides of modern Stepanova, current gross centroids legacy about 182.53 units apart (190.4m), neither test model is a source control for the other. Historical Shirokaya name continuity documented; historic local alignment, width and construction phase unresolved."
+}

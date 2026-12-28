@@ -1,0 +1,277 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9965,56.9959,41.0007,56.9987",
+  "sourceSHA256": "42f563f24336590ca0313242eb01e2d5a9824d393305be7af451c5e6aae18b01",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M120",
+      "historicalRef": "S043",
+      "historicalSemantics": {
+        "names": [
+          "2-я Борисовская"
+        ],
+        "aliases": [
+          "Преображенская (отрезок до 1899)",
+          "Задняя Борисовская",
+          "Елизаветинская (официальное название 1899)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "toponymSource": "https://www.ivanovonews.ru/news/1287980/",
+        "scope": "TOP0219/S043 historic 2-я Борисовская; bounded Bubnova to Kolotilova earlier Преображенская, merged 1899; formal Елизаветинская, popular 2-я Борисовская persisted. Exact modern Sakko nodes only, isolated component, no old alignment, width, length, grade or historical junction geometry."
+      },
+      "currentName": "улица Сакко",
+      "startHistoricalNode": "506589967",
+      "endHistoricalNode": "5414019595",
+      "sourceWayIds": [
+        "82582324"
+      ],
+      "nodes": [
+        {
+          "id": "506589967",
+          "wgsLonLat": [
+            40.9971158,
+            56.9981406
+          ],
+          "utmEN": [
+            621316.6134903647,
+            6318952.409151163
+          ],
+          "viewerPhysicalXN": [
+            1057.9976714715476,
+            -1139.3597862997085
+          ],
+          "legacyXN": [
+            1014.1540217825383,
+            -1092.1444731782822
+          ]
+        },
+        {
+          "id": "1271240495",
+          "wgsLonLat": [
+            40.997218,
+            56.99808
+          ],
+          "utmEN": [
+            621323.0179340243,
+            6318945.846638826
+          ],
+          "viewerPhysicalXN": [
+            1061.667961404775,
+            -1147.7629070635182
+          ],
+          "legacyXN": [
+            1017.6722141162826,
+            -1100.1993668211849
+          ]
+        },
+        {
+          "id": "4798396124",
+          "wgsLonLat": [
+            40.997586,
+            56.9979143
+          ],
+          "utmEN": [
+            621345.9081831073,
+            6318928.059974859
+          ],
+          "viewerPhysicalXN": [
+            1076.7903514685443,
+            -1172.4943089024673
+          ],
+          "legacyXN": [
+            1032.1679291028806,
+            -1123.905894080744
+          ]
+        },
+        {
+          "id": "4010560405",
+          "wgsLonLat": [
+            40.9978546,
+            56.9978225
+          ],
+          "utmEN": [
+            621362.5208193092,
+            6318918.320980892
+          ],
+          "viewerPhysicalXN": [
+            1088.8862246620452,
+            -1187.478218163795
+          ],
+          "legacyXN": [
+            1043.7625467253356,
+            -1138.2688669389586
+          ]
+        },
+        {
+          "id": "506589952",
+          "wgsLonLat": [
+            40.9980292,
+            56.9977548
+          ],
+          "utmEN": [
+            621373.3458281895,
+            6318911.09704687
+          ],
+          "viewerPhysicalXN": [
+            1096.4576437466942,
+            -1198.0630966730273
+          ],
+          "legacyXN": [
+            1051.020204584467,
+            -1148.4151058198881
+          ]
+        },
+        {
+          "id": "5626641627",
+          "wgsLonLat": [
+            40.998533,
+            56.9974257
+          ],
+          "utmEN": [
+            621405.0167026706,
+            6318875.367603817
+          ],
+          "viewerPhysicalXN": [
+            1113.4490688764988,
+            -1242.682922572702
+          ],
+          "legacyXN": [
+            1067.3075014243934,
+            -1191.1858765952647
+          ]
+        },
+        {
+          "id": "4798374627",
+          "wgsLonLat": [
+            40.998574,
+            56.9973989
+          ],
+          "utmEN": [
+            621407.5942059008,
+            6318872.457967902
+          ],
+          "viewerPhysicalXN": [
+            1114.831252356286,
+            -1246.3159754060846
+          ],
+          "legacyXN": [
+            1068.6324069252892,
+            -1194.6683749425424
+          ]
+        },
+        {
+          "id": "5626641508",
+          "wgsLonLat": [
+            40.9989732,
+            56.9971228
+          ],
+          "utmEN": [
+            621432.7398528935,
+            6318842.44106333
+          ],
+          "viewerPhysicalXN": [
+            1127.7388648310807,
+            -1283.2850389994346
+          ],
+          "legacyXN": [
+            1081.0051251796842,
+            -1230.105432637181
+          ]
+        },
+        {
+          "id": "4798366859",
+          "wgsLonLat": [
+            40.9995602,
+            56.996717
+          ],
+          "utmEN": [
+            621469.715068413,
+            6318798.324253479
+          ],
+          "viewerPhysicalXN": [
+            1146.72629443596,
+            -1337.6259719238733
+          ],
+          "legacyXN": [
+            1099.2057116425242,
+            -1282.1944656839958
+          ]
+        },
+        {
+          "id": "10081709745",
+          "wgsLonLat": [
+            40.9999643,
+            56.9964668
+          ],
+          "utmEN": [
+            621495.0747987044,
+            6318771.198784786
+          ],
+          "viewerPhysicalXN": [
+            1160.8565405927552,
+            -1371.9660813558846
+          ],
+          "legacyXN": [
+            1112.7503973777577,
+            -1315.1115136397705
+          ]
+        },
+        {
+          "id": "5414019595",
+          "wgsLonLat": [
+            41.0000674,
+            56.9964049
+          ],
+          "utmEN": [
+            621501.5386963009,
+            6318764.493469448
+          ],
+          "viewerPhysicalXN": [
+            1164.531950217831,
+            -1380.5238024319062
+          ],
+          "legacyXN": [
+            1116.2734972422259,
+            -1323.3146009248958
+          ]
+        }
+      ],
+      "lengthUTMM": 265.2292356922696,
+      "lengthViewerPhysicalM": 265.2292356922697,
+      "tagsByWay": {
+        "82582324": {
+          "highway": "residential",
+          "name": "улица Сакко"
+        }
+      }
+    }
+  ],
+  "note": "Current exact bounded geometry; historical identity TOP0219/S043, explicit bounded street-name directory."
+}

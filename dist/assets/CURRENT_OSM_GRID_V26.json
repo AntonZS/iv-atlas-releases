@@ -1,0 +1,148 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9922,56.9983,40.9949,57.0002",
+  "sourceSHA256": "65df9d10b610b7a56492c2c380504a56961f48de22eecdd6347f57e3d2c06aa4",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M122",
+      "historicalRef": null,
+      "historicalSemantics": {
+        "names": [],
+        "aliases": [],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf#page=5",
+        "scope": "Official GIKЭ2026 p5 refers to 1858 settlement plan and 1873 historical estate extension with timber service body on unnamed lane corresponding to current Marii Ryabinina, garden towards 2nd Borisovskaya. Only bounded north exact current clip M119 node506589963 to Sakko11901870220; historical name unknown, no glyph and no exact historical alignment, grade, length, width or junction coordinate. Southern M.Ryabinina remains HOLD."
+      },
+      "currentName": "улица Марии Рябининой",
+      "startHistoricalNode": "506589963",
+      "endHistoricalNode": "11901870220",
+      "sourceWayIds": [
+        "1217296447",
+        "41422257"
+      ],
+      "nodes": [
+        {
+          "id": "506589963",
+          "wgsLonLat": [
+            40.9929311,
+            56.9988546
+          ],
+          "utmEN": [
+            621060.132935711,
+            6319024.443788893
+          ],
+          "viewerPhysicalXN": [
+            843.5561919269484,
+            -981.2898150873277
+          ],
+          "legacyXN": [
+            808.599042994476,
+            -940.6249553658113
+          ]
+        },
+        {
+          "id": "5414019589",
+          "wgsLonLat": [
+            40.9930952,
+            56.9989597
+          ],
+          "utmEN": [
+            621069.7581534156,
+            6319036.431018919
+          ],
+          "viewerPhysicalXN": [
+            856.7981819402639,
+            -973.4803208623491
+          ],
+          "legacyXN": [
+            821.292282110711,
+            -933.1390882510625
+          ]
+        },
+        {
+          "id": "11279203005",
+          "wgsLonLat": [
+            40.9935408,
+            56.9992451
+          ],
+          "utmEN": [
+            621095.8943182791,
+            6319068.982540707
+          ],
+          "viewerPhysicalXN": [
+            892.7558342004808,
+            -952.2730596426228
+          ],
+          "legacyXN": [
+            855.759841574085,
+            -912.8106604700599
+          ]
+        },
+        {
+          "id": "11901870220",
+          "wgsLonLat": [
+            40.9941947,
+            56.9996537
+          ],
+          "utmEN": [
+            621134.2805131483,
+            6319115.614313122
+          ],
+          "viewerPhysicalXN": [
+            945.1507973100954,
+            -922.2265956939233
+          ],
+          "legacyXN": [
+            905.9835462112198,
+            -884.009328410855
+          ]
+        }
+      ],
+      "lengthUTMM": 117.5178303147028,
+      "lengthViewerPhysicalM": 117.51783031470272,
+      "tagsByWay": {
+        "1217296447": {
+          "highway": "tertiary",
+          "lanes": "2",
+          "maxspeed": "40",
+          "name": "улица Марии Рябининой",
+          "surface": "asphalt"
+        },
+        "41422257": {
+          "highway": "tertiary",
+          "lanes": "2",
+          "maxspeed": "60",
+          "name": "улица Марии Рябининой",
+          "surface": "asphalt"
+        }
+      }
+    }
+  ],
+  "note": "Historical existence from official GIKЭ2026 p5, exact current vertices, no old name or measured geometry."
+}

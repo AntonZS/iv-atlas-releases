@@ -1,0 +1,176 @@
+{
+  "baseVersion": "0.9.22",
+  "records": [
+    {
+      "id": "VOLKOV-VI-STANKO-23",
+      "sourceHeritageId": "OKN-DEC-485",
+      "sourceHeritageComponent": "3730547000",
+      "name": "Дом В.И. Волкова",
+      "address": "Станко,23 (Панская)",
+      "phase": "середина XIX века, В.И. Волков с 1890-х",
+      "phaseCaveat": "Сохранившийся двухэтажный корпус середины XIX века; ГИКЭ 2026 подтверждает дореволюционный внешний облик. Современный контур OSM, не исторический обмер; высота, цвет и невидимые фасады оценочные. Отдельные ворота между №23 и №25 и соседний дом №25 исключены. Техническое основание по современному DSM, не историческая отметка.",
+      "asset": "VOLKOV-local.glb",
+      "sourceAsset": "VOLKOV-local.glb",
+      "sourceSHA256": "aecf9d7054ddc323fd6ff9bd0d3fc7a6e0cc6a2619c0196117fa3a96f639c7b4",
+      "wrapper": "VOLKOV-legacy-rigid.glb",
+      "wrapperSHA256": "f41410f440f97860f1d7bab65120f28928d40c862bc77ad0d4b37bbbc276ad27",
+      "sourceBINSHA256": "5d307d7beb3adc882c98e668300f4ecc24e2f4cea821e33aa4e32d0c61c5e8dd",
+      "originalBINByteExact": true,
+      "activeMeshes": 541,
+      "activeTriangles": 6488,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -352.95138480025963,
+        -1548.1489906323093
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.5233229398144484,
+          -0.8031002206536656
+        ],
+        [
+          0.8031002206536656,
+          -0.5233229398144483
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.5233229398144484,
+        0.0,
+        0.8031002206536656,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8031002206536656,
+        0.0,
+        -0.5233229398144483,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 222.87425122962577,
+      "groundM2": 226.54772597937938,
+      "fullM2": 231.54069893627798,
+      "groundTIN": {
+        "minM": 24.34833224822006,
+        "maxM": 25.417542258870764,
+        "samples": 24
+      },
+      "terrainGround": {
+        "minM": 24.34833224822006,
+        "maxM": 25.417542258870764
+      },
+      "technicalFoundation": {
+        "level": 25.517542258870765,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -4.435138300957132,
+                    -9.700552744033088
+                  ],
+                  [
+                    -4.386951950723649,
+                    -9.669153148049176
+                  ],
+                  [
+                    -4.35561464185993,
+                    -9.71737954078603
+                  ],
+                  [
+                    10.660082056513978,
+                    0.039751587993893445
+                  ],
+                  [
+                    10.62874474765026,
+                    0.0879779807307477
+                  ],
+                  [
+                    10.628744747592862,
+                    0.0879779808190797
+                  ],
+                  [
+                    10.676938334538622,
+                    0.11936647122187782
+                  ],
+                  [
+                    4.433423422141644,
+                    9.70559896369259
+                  ],
+                  [
+                    4.385229835195832,
+                    9.674210473289762
+                  ],
+                  [
+                    4.35386495413162,
+                    9.722418899071029
+                  ],
+                  [
+                    -10.658388279197606,
+                    -0.04482737909311485
+                  ],
+                  [
+                    -10.627023015127918,
+                    -0.09303555542285746
+                  ],
+                  [
+                    -10.675208982413373,
+                    -0.12443490186694639
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "p5 midXIX, Volkov since1890s; p46 May1988 photo of six-axis two-storey house hip; p47 signed reverse #23",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf"
+        },
+        {
+          "title": "fully retains pre-revolution appearance, plastered two storeys, six identical rectangular windows each street floor, hip roof; lower framing modest, upper profiled framing/composition, pilasters, frieze, broad cornice. Actual current photos viewed; separate authentic arch gate #23–25 excluded, no dimensions.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33"
+        },
+        {
+          "title": "heritage block context, official 2018 order96-o",
+          "url": "https://culture37.ru/object/panskaya-ulicza/"
+        },
+        {
+          "title": "current body with 2 building levels, exact rectangle, present orientation via street way88106435",
+          "url": "https://www.openstreetmap.org/way/120776119"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120776119"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all83ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 131.03193477541038,
+        "nearestScene": "CT34",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 301.34869083498614,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 304.3365204384673,
+        "currentBuilding24NoOverlap": true,
+        "minCurrentBuildingClearanceM": 5.2509850091303765,
+        "nearestCurrentBuilding": "120776139",
+        "currentPaths30NoCross": true,
+        "minCurrentPathClearanceM": 1.182329806935778,
+        "bodyIoUCurrentOSM": 0.9999999585175359,
+        "noSupportClip": true
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. No guessed CT number."
+    }
+  ]
+}

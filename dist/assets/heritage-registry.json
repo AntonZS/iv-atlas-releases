@@ -235,7 +235,21 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "ранняя датировка в названии; проверка паспорта",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=45"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=45",
+      "partialModelKeys": [
+        "APTECHNYI-3",
+        "KUMOSHENSKY-APTECHNYI-17"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Двухэтажный кирпичный дом, Аптечный переулок 3",
+          "url": "APTECHNYI-3-review.html"
+        },
+        {
+          "title": "Жилой дом Д.И. Кумошенского",
+          "url": "KUMOSHENSKY-APTECHNYI-17-review.html"
+        }
+      ]
     },
     {
       "number": 295,
@@ -280,7 +294,21 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "смешанные даты; проверить строительную фазу",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=46"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=46",
+      "partialModelKeys": [
+        "KUVAEV-ARSENIA-37",
+        "SHCHAPOV-PUSHKINA-43"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Жилой дом усадьбы Товарищества Куваевской мануфактуры",
+          "url": "KUVAEV-ARSENIA-37-review.html"
+        },
+        {
+          "title": "Жилой дом усадьбы Н.Т. Щапова",
+          "url": "SHCHAPOV-PUSHKINA-43-review.html"
+        }
+      ]
     },
     {
       "number": 299,
@@ -936,7 +964,41 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "смешанные даты; проверить строительную фазу",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55",
+      "partialModelKeys": [
+        "MURASHKIN-DZERZHINSKOGO-3",
+        "MURASHKIN-DZERZHINSKOGO-5",
+        "DURDIN-DZERZHINSKOGO-7",
+        "DOMNICHEV-DZERZHINSKOGO-15-4",
+        "YUDINA-DZERZHINSKOGO-11",
+        "UDIN-DZERZHINSKOGO-12A"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Магазин Ф.А. Мурашкина — отдельный корпус",
+          "url": "MURASHKIN-DZERZHINSKOGO-3-review.html"
+        },
+        {
+          "title": "Дом И.А. Мурашкина — отдельный корпус",
+          "url": "MURASHKIN-DZERZHINSKOGO-5-review.html"
+        },
+        {
+          "title": "Дом И.И. Дурдина — отдельный корпус",
+          "url": "DURDIN-DZERZHINSKOGO-7-review.html"
+        },
+        {
+          "title": "Дом И.П. Домничева — отдельный корпус",
+          "url": "DOMNICHEV-DZERZHINSKOGO-15-4-review.html"
+        },
+        {
+          "title": "Дом Юдиной — частичная модель главного объёма",
+          "url": "YUDINA-DZERZHINSKOGO-11-review.html"
+        },
+        {
+          "title": "Магазин М.С. Удина — условная двухэтажная фаза 1909–1917",
+          "url": "UDIN-DZERZHINSKOGO-12A-review.html"
+        }
+      ]
     },
     {
       "number": 354,
@@ -1281,7 +1343,21 @@
       "kind": "Достопримечательное место",
       "page_end": 60,
       "triage": "смешанные даты; проверить строительную фазу",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=59"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=59",
+      "partialModelKeys": [
+        "GARELIN-NEW-VOLODINA4",
+        "ILYIN-BOGADELNYA17"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Новый дом Гарелина — локальная часть HOLD",
+          "url": "GARELIN-NEW-VOLODINA4-review.html"
+        },
+        {
+          "title": "Богадельня комплекса храма Ильи Пророка, ул. Кольцова 17/1 — локальная часть HOLD",
+          "url": "ILYIN-BOGADELNYA17-review.html"
+        }
+      ]
     },
     {
       "number": 382,
@@ -1714,7 +1790,16 @@
       "category": "Региональная",
       "kind": "Памятник",
       "triage": "ранняя датировка в названии; проверка паспорта",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=65"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=65",
+      "partialModelKeys": [
+        "OKN-DEC-419"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Александровский приют и городские училища — условная ранняя двухэтажная фаза",
+          "url": "OKN-DEC-419-school-review.html"
+        }
+      ]
     },
     {
       "number": 420,
@@ -2304,7 +2389,31 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "ранняя датировка в названии; проверка паспорта",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=72"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=72",
+      "partialModelKeys": [
+        "MARTYANOV-VI-SMIRNOVA-12",
+        "PROROKOV-OLD-17-6",
+        "ZHOKHOV-PROROKOVA-5",
+        "ZHOKHOV-SMIRNOVA-8"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Мартьянова, Смирнова12 — сохранившийся нижний корпус",
+          "url": "MARTYANOV-VI-SMIRNOVA-12-review.html"
+        },
+        {
+          "title": "Старый дом Пророкова17/6 — локальная часть HOLD",
+          "url": "PROROKOV-OLD-17-6-review.html"
+        },
+        {
+          "title": "Жилой дом Е.И. Жохова — главный уличный объём — локальная часть HOLD",
+          "url": "ZHOKHOV-PROROKOVA-5-review.html"
+        },
+        {
+          "title": "Бывший дом (контора) Е.И. Жохова — локальная часть HOLD",
+          "url": "ZHOKHOV-SMIRNOVA-8-review.html"
+        }
+      ]
     },
     {
       "number": 469,
@@ -2492,7 +2601,46 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "ранняя датировка в названии; проверка паспорта",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74",
+      "partialModelKeys": [
+        "VOLKOV-VI-STANKO-23",
+        "KOKURINA-STANKO-9",
+        "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9",
+        "VOLKOV-STANKO-25",
+        "PAVLOV-STANKO-30",
+        "ILYINSKY-LATYSHEV-STANKO-27",
+        "SHIFNER-STANKO-34"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Волкова, Станко23 — отдельная изученная часть",
+          "url": "VOLKOV-VI-STANKO-23-review.html"
+        },
+        {
+          "title": "Дом Кокуриной, Станко9 — локальная двухэтажная фаза",
+          "url": "KOKURINA-STANKO-9-review.html"
+        },
+        {
+          "title": "Гимназия Диомидовской, Маяковского9 — основной корпус",
+          "url": "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9-review.html"
+        },
+        {
+          "title": "Дом Волкова, Станко25 — локальная двухэтажная фаза, отдельная от №23",
+          "url": "VOLKOV-STANKO-25-review.html"
+        },
+        {
+          "title": "Дом Павлова, Станко30 — условная двухэтажная масса, не исторический фасад",
+          "url": "PAVLOV-STANKO-30-review.html"
+        },
+        {
+          "title": "Дом Ф.И. Ильинского, позднее А.И. Латышева",
+          "url": "ILYINSKY-LATYSHEV-STANKO-27-review.html"
+        },
+        {
+          "title": "Дом М.М. Шифнера — условная двухэтажная масса",
+          "url": "SHIFNER-STANKO-34-review.html"
+        }
+      ]
     },
     {
       "number": 486,
@@ -2503,7 +2651,21 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "ранняя датировка в названии; проверка паспорта",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74",
+      "partialModelKeys": [
+        "GUDKOV-STEPANOVA-24",
+        "ERASSI-STEPANOVA-3"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Н.М. Гудкова",
+          "url": "GUDKOV-STEPANOVA-24-review.html"
+        },
+        {
+          "title": "Бывший дом И.С. Ерасси — условная масса сохранившегося корпуса",
+          "url": "ERASSI-STEPANOVA-3-review.html"
+        }
+      ]
     },
     {
       "number": 487,
@@ -2592,7 +2754,36 @@
       "category": "Местная (муниципальная)",
       "kind": "Достопримечательное место",
       "triage": "смешанные даты; проверить строительную фазу",
-      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=76"
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=76",
+      "partialModelKeys": [
+        "TSIPERKUS-VARENTSOVOI-33",
+        "PAVLYCHEV-TEATRALNAYA31",
+        "SAMOKATOV-VARENTSOVA10A",
+        "KOTOMIN-VRACHEBNYI-3A",
+        "KERBITSKAYA-VRACHEBNYI-4A"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Циперкуса, Варенцовой33 — отдельная изученная часть",
+          "url": "TSIPERKUS-VARENTSOVOI-33-review.html"
+        },
+        {
+          "title": "Дом Павлычева, Театральная31 — отдельная локальная часть HOLD",
+          "url": "PAVLYCHEV-TEATRALNAYA31-review.html"
+        },
+        {
+          "title": "Набойный корпус мануфактуры И.В. Самокатова (усадьба Ф.С. Лебедева), ул. Варенцовой 10А — локальная часть HOLD",
+          "url": "SAMOKATOV-VARENTSOVA10A-review.html"
+        },
+        {
+          "title": "Механическая мастерская И.И. Котомина — локальная часть HOLD",
+          "url": "KOTOMIN-VRACHEBNYI-3A-review.html"
+        },
+        {
+          "title": "Дом Кербицкой4А — локальная часть HOLD",
+          "url": "KERBITSKAYA-VRACHEBNYI-4A-review.html"
+        }
+      ]
     },
     {
       "number": 495,

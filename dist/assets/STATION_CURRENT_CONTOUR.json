@@ -1,0 +1,1614 @@
+{
+  "baseVersion": "0.9.12",
+  "records": [
+    {
+      "id": 12,
+      "registryID": "PR-009",
+      "name": "Старый железнодорожный вокзал",
+      "address": "пл. Генкиной, 3",
+      "phaseCaveat": "Documented composition as brick central portion, symmetrical timber side wings and two-story ends. Photos verify the retained facade and roofline. A later passport photo shows old facade. Detailed decoration, dormers, paint and original floor plan remain approximate; no 1933 terminal. Current extant outline; historical heights and details estimated; modern gross annexes excluded; no historical geodetic survey. 2020 protection describes one-storey composition with attic windows (11) and roof turret; older official description two-storey timber ends. Exterior original old source approximation retained, exact roof heights and dormer count not asserted. Direct eastern shared-wall fit no scale; technical support clipped only beyond actual shared wall. Modern adjacent low roof overlap is projected decorative eave, not historic solid clash.",
+      "sourceLinks": [
+        {
+          "title": "Открытие Шуйско-Ивановской железной дороги (1868), ГАИО",
+          "url": "https://ivarh.ru/virtualnye-vystavki/-novoe-imya-na-karte-rossiyskoy-imperii-k-150-letnemu-yubileyu-g-ivanovo-voznesenska-1028"
+        },
+        {
+          "title": "Кинешемская ветка (1871), ГАИО",
+          "url": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/lyudi-sobytiya-idei-dokumenty-fevralya-otkrytie-ivanovo-kineshemskoy-vetki-severnoy-jeleznoy-dorogi-916"
+        },
+        {
+          "title": "Паспорт старого вокзала (историческое фото и описание)",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/9/9c/Passport_3700012000.pdf#page=17"
+        },
+        {
+          "title": "Официальное описание вокзалов",
+          "url": "https://culture37.ru/object/vokzal-zheleznodorozhnyj-1933-g-arhitekto/"
+        },
+        {
+          "title": "Источник ансамбля",
+          "url": "https://ivarh.ru/kalendar-pamyatnyh-dat/2024-god/v-2024-godu-1477"
+        },
+        {
+          "title": "Official 2020 boundary order No34-o, p2 distinct protected hatch; p3 local coordinate system",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/143/Приказ%20от%2015.05.2020%20№%2034-о.PDF#page=2"
+        },
+        {
+          "title": "Official 2020 protection No57-o, p2 preserved 1894 stone/wood building, 11 attic windows and roof turret",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ac2/Распоряжение%20Комитета%20от%2014.04.2020%20№%2057-о%20xОб%20утверждении%20ПОy.pdf#page=2"
+        },
+        {
+          "title": "Thierry.ptz 2021 rail-side photo; visual review only, separate blue low modern annex on east, date unknown",
+          "url": "https://commons.wikimedia.org/wiki/File:Старый_вокзал_в_Иванове.jpg"
+        }
+      ],
+      "sourceAsset": "station07.glb",
+      "sourceSHA256": "51756b2be6c17cdb85f6cb9cf00a96ddf8295b33396137a68bdd7221d6e5ab3e",
+      "asset": "station07.glb",
+      "wrapper": "CT12-legacy-rigid-batch-station.glb",
+      "wrapperSHA256": "7b76f36a7e48f32faa48e61b34d51e556727877fdaef803260be3f4af20369d7",
+      "originalBINByteExact": true,
+      "decodedVertexMaxDeviationM": 7.105427357601002e-15,
+      "activeMeshes": 11,
+      "activeTriangles": 6122,
+      "rootIDs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "anchorLegacyXN": [
+        948.4309823984486,
+        1048.9073948807666
+      ],
+      "oldGroupAnchorLegacyXN": [
+        927.5210999999998,
+        1048.8821750000002
+      ],
+      "rotationLegacyRows": [
+        [
+          0.999999977210428,
+          -0.00021349272469585185
+        ],
+        [
+          0.00021349272469585185,
+          0.999999977210428
+        ]
+      ],
+      "bodyM2": 854.3921954663135,
+      "groundM2": 855.0133977775059,
+      "fullM2": 877.7621606122672,
+      "bodyCoverageFraction": 0.9998113231133322,
+      "bodyIoU": 0.9761956317500113,
+      "bodyOutsideCurrentM2": 0.1612040594325756,
+      "currentGrossM2": 874.9000681115082,
+      "currentOSM": {
+        "tags": {
+          "addr:city": "Иваново",
+          "addr:housenumber": "3",
+          "addr:street": "площадь Генкиной",
+          "building": "yes",
+          "contact:website": "http://kenguru.ru",
+          "name": "Кенгуру",
+          "shop": "doityourself"
+        },
+        "ids": [
+          "1260068272",
+          "1260068209",
+          "1260068439",
+          "1260068183",
+          "1260068272"
+        ],
+        "lonlat": [
+          [
+            40.9835589,
+            57.0169212
+          ],
+          [
+            40.9844756,
+            57.0167595
+          ],
+          [
+            40.9845516,
+            57.0168873
+          ],
+          [
+            40.9836349,
+            57.0170489
+          ],
+          [
+            40.9835589,
+            57.0169212
+          ]
+        ],
+        "legacyXN": [
+          [
+            921.6958449298867,
+            1060.0217925016734
+          ],
+          [
+            966.5103643542302,
+            1026.2977652597106
+          ],
+          [
+            975.1424828310719,
+            1037.7469670582614
+          ],
+          [
+            930.324614977033,
+            1071.4607954345063
+          ],
+          [
+            921.6958449298867,
+            1060.0217925016734
+          ]
+        ],
+        "version": "7",
+        "timestamp": "2019-04-04T22:45:22Z"
+      },
+      "currentWay": 110310091,
+      "placementControls": {
+        "matchedCurrentFourCorners": [
+          "1260068272",
+          "1260068209",
+          "1260068439",
+          "1260068183"
+        ],
+        "basis": "Same actual rectangle, long wall direction and midpoint of both long walls, entire preserved 58.52x14.60 source plinth; no scaling."
+      },
+      "bodyWorldRings": [
+        {
+          "outer": [
+            [
+              930.2481432963,
+              1071.3798042181304
+            ],
+            [
+              975.0390256847052,
+              1037.6097467745692
+            ],
+            [
+              966.6138215005972,
+              1026.4349855434027
+            ],
+            [
+              921.822939112192,
+              1060.205042986964
+            ],
+            [
+              930.2481432963,
+              1071.3798042181304
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "groundWorldRings": [
+        {
+          "outer": [
+            [
+              966.6137678984486,
+              1026.4349700107666
+            ],
+            [
+              921.8226478284486,
+              1060.2052706407665
+            ],
+            [
+              923.2074615384486,
+              1062.0419068907665
+            ],
+            [
+              923.1237820684486,
+              1062.1058112707665
+            ],
+            [
+              924.7391888784485,
+              1064.2489992807666
+            ],
+            [
+              924.8235769184486,
+              1064.1853114907665
+            ],
+            [
+              927.2476293784486,
+              1067.4002584407665
+            ],
+            [
+              927.1627985284485,
+              1067.4632807307667
+            ],
+            [
+              928.7792053384486,
+              1069.6064676207666
+            ],
+            [
+              928.8629042984486,
+              1069.5425483607667
+            ],
+            [
+              930.2481968984486,
+              1071.3798197507665
+            ],
+            [
+              975.0390218184485,
+              1037.6097416507666
+            ],
+            [
+              967.3130028384486,
+              1027.3623440207666
+            ],
+            [
+              966.6137678984486,
+              1026.4349700107666
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "supportWorldRings": [
+        {
+          "outer": [
+            [
+              966.6137678984486,
+              1026.4349700107666
+            ],
+            [
+              921.8226478284486,
+              1060.2052706407665
+            ],
+            [
+              923.2074615384486,
+              1062.0419068907665
+            ],
+            [
+              923.1237820684486,
+              1062.1058112707665
+            ],
+            [
+              924.7391888784485,
+              1064.2489992807666
+            ],
+            [
+              924.8235769184486,
+              1064.1853114907665
+            ],
+            [
+              927.2476293784486,
+              1067.4002584407665
+            ],
+            [
+              927.1627985284485,
+              1067.4632807307667
+            ],
+            [
+              928.7792053384486,
+              1069.6064676207666
+            ],
+            [
+              928.8629042984486,
+              1069.5425483607667
+            ],
+            [
+              930.2481968984486,
+              1071.3798197507665
+            ],
+            [
+              975.0390218184485,
+              1037.6097416507666
+            ],
+            [
+              967.3130028384486,
+              1027.3623440207666
+            ],
+            [
+              966.6137678984486,
+              1026.4349700107666
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "fullWorldRings": [
+        {
+          "outer": [
+            [
+              921.6689715002938,
+              1060.2250869990544
+            ],
+            [
+              930.1865054406802,
+              1071.522311466253
+            ],
+            [
+              930.0697215706033,
+              1071.610360863472
+            ],
+            [
+              930.1793628802295,
+              1071.755785746311
+            ],
+            [
+              930.2961480352301,
+              1071.6677358356148
+            ],
+            [
+              930.3711673906519,
+              1071.7672376988905
+            ],
+            [
+              933.1380344496306,
+              1069.681158921794
+            ],
+            [
+              935.904899605544,
+              1067.595083961533
+            ],
+            [
+              935.8298807826125,
+              1067.4955828045252
+            ],
+            [
+              935.9466631703632,
+              1067.407535055188
+            ],
+            [
+              935.8370199533896,
+              1067.26211017449
+            ],
+            [
+              935.7202377166822,
+              1067.3501578099485
+            ],
+            [
+              935.6740737313038,
+              1067.2889282441176
+            ],
+            [
+              942.1257072965553,
+              1062.4247223534778
+            ],
+            [
+              949.4724686198641,
+              1056.8856363010784
+            ],
+            [
+              949.7321488073954,
+              1057.2300629092317
+            ],
+            [
+              952.9032643626182,
+              1054.8392021944635
+            ],
+            [
+              956.0743796796901,
+              1052.4483417183812
+            ],
+            [
+              955.814699605874,
+              1052.1039152610542
+            ],
+            [
+              969.6130948214243,
+              1041.700623916682
+            ],
+            [
+              969.6592600113804,
+              1041.7618550802035
+            ],
+            [
+              969.5424772956915,
+              1041.8499030004673
+            ],
+            [
+              969.6521224200126,
+              1041.9953278790242
+            ],
+            [
+              969.7689035486958,
+              1041.9072807000014
+            ],
+            [
+              969.8439212089279,
+              1042.0067803148638
+            ],
+            [
+              972.6107863637708,
+              1039.9207044009295
+            ],
+            [
+              975.37765342382,
+              1037.8346265775065
+            ],
+            [
+              975.3026358911535,
+              1037.7351271318405
+            ],
+            [
+              975.4194198496604,
+              1037.6470776679498
+            ],
+            [
+              975.3097785400341,
+              1037.5016527851108
+            ],
+            [
+              975.1929932966034,
+              1037.5897027624787
+            ],
+            [
+              966.675459356217,
+              1026.29247829528
+            ],
+            [
+              966.7922432262939,
+              1026.2044288980612
+            ],
+            [
+              966.6826019166676,
+              1026.0590040152222
+            ],
+            [
+              966.5658167616671,
+              1026.1470539259183
+            ],
+            [
+              966.4907974062453,
+              1026.0475520626426
+            ],
+            [
+              963.7239303472666,
+              1028.1336308397392
+            ],
+            [
+              960.9570651913532,
+              1030.2197058000002
+            ],
+            [
+              961.0320840142847,
+              1030.319206957008
+            ],
+            [
+              960.915301626534,
+              1030.4072547063452
+            ],
+            [
+              961.0249448435076,
+              1030.552679587043
+            ],
+            [
+              961.141727080215,
+              1030.4646319515846
+            ],
+            [
+              961.1878910655934,
+              1030.5258615174155
+            ],
+            [
+              954.7362575003418,
+              1035.3900674080553
+            ],
+            [
+              947.389496177033,
+              1040.9291534604547
+            ],
+            [
+              947.1298159895017,
+              1040.5847268523014
+            ],
+            [
+              943.958700434279,
+              1042.9755875670696
+            ],
+            [
+              940.7875851172071,
+              1045.3664480431519
+            ],
+            [
+              941.0472651910231,
+              1045.710874500479
+            ],
+            [
+              927.2488699754729,
+              1056.1141658448512
+            ],
+            [
+              927.2027047855167,
+              1056.0529346813296
+            ],
+            [
+              927.3194875012057,
+              1055.9648867610658
+            ],
+            [
+              927.2098423768846,
+              1055.819461882509
+            ],
+            [
+              927.0930612482014,
+              1055.9075090615318
+            ],
+            [
+              927.0180435879693,
+              1055.8080094466693
+            ],
+            [
+              924.2511784331264,
+              1057.8940853606036
+            ],
+            [
+              921.4843113730772,
+              1059.9801631840267
+            ],
+            [
+              921.5593289057437,
+              1060.0796626296926
+            ],
+            [
+              921.4425449472368,
+              1060.1677120935833
+            ],
+            [
+              921.552186256863,
+              1060.3131369764224
+            ],
+            [
+              921.6689715002938,
+              1060.2250869990544
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "technicalFoundation": {
+        "prefix": "CT-12",
+        "level": 24.683186075011164,
+        "gradeMin": 24.337790766084172,
+        "gradeMax": 24.583186075011163,
+        "gradeSpan": 0.2453953089269909,
+        "floorArea": 855.0133977775059,
+        "maxSupport": 0.3453953089269909,
+        "minClearance": 0.1,
+        "layers": [
+          {
+            "localTop": 0.0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    18.88202044,
+                    21.54505086
+                  ],
+                  [
+                    18.1827855,
+                    22.47242487
+                  ],
+                  [
+                    -26.60833457,
+                    -11.29787576
+                  ],
+                  [
+                    -18.1827855,
+                    -22.47242487
+                  ],
+                  [
+                    26.60803942,
+                    11.29765323
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          },
+          {
+            "localTop": 1.26,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -25.22352086,
+                    -13.13451201
+                  ],
+                  [
+                    -25.30720033,
+                    -13.19841639
+                  ],
+                  [
+                    -23.69179352,
+                    -15.3416044
+                  ],
+                  [
+                    -23.60740548,
+                    -15.27791661
+                  ]
+                ],
+                "holes": []
+              },
+              {
+                "outer": [
+                  [
+                    -21.18335302,
+                    -18.49286356
+                  ],
+                  [
+                    -21.26818387,
+                    -18.55588585
+                  ],
+                  [
+                    -19.65177706,
+                    -20.69907274
+                  ],
+                  [
+                    -19.5680781,
+                    -20.63515348
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ]
+      },
+      "derivedSupportRepairs": [],
+      "decision": "PASS candidate after direct shared-end fit and exact conservative technical cap clip; old graphic rail display conditional suppression required, no historic rail metric claim. CT13 HOLD. Existing visible station reclassified, zero newly visible.",
+      "terrainGround": {
+        "minM": 24.337790766084172,
+        "maxM": 24.583186075011163,
+        "spanM": 0.2453953089269909,
+        "samples": 52
+      },
+      "currentRailDistanceM": 8.245015141792967,
+      "oldMidpointAnchorLegacyXN": [
+        948.4183267730555,
+        1048.881830063538
+      ],
+      "secondRigidRotationRows": [
+        [
+          0.99999958682588,
+          -0.0009090368910230559
+        ],
+        [
+          0.0009090368910230559,
+          0.99999958682588
+        ]
+      ],
+      "secondTranslationLegacyXN": [
+        -0.9404247905508782,
+        0.8881454352147102
+      ],
+      "directSharedWallNodes": [
+        "1260068209",
+        "1260068439"
+      ],
+      "directSharedWallLegacyXN": [
+        [
+          975.1424828310719,
+          1037.7469670582614
+        ],
+        [
+          966.5103643542302,
+          1026.2977652597106
+        ]
+      ],
+      "sourceEndWallLengthM": 14.600003288871195,
+      "currentEndWallLengthM": 14.958564255277741,
+      "sourceBodyM2": 854.3921954663135,
+      "terrainFull": {
+        "minM": 24.332946496225027,
+        "maxM": 24.583185942061135,
+        "spanM": 0.25023944583610813,
+        "samples": 99
+      },
+      "normalizationSymDiffM2": 2.8497279049162777e-07,
+      "technicalClipRemovedM2": 0.6189094873308452,
+      "structuralBodyUnsupportedM2": 9.154515912812538e-05,
+      "currentNeighborSharedWall": {
+        "way": "110310060",
+        "grossM2": 989.4675401700973,
+        "currentSharedWallM": 14.95856425527786,
+        "bodyOverlapM2": 0.0,
+        "supportOverlapM2": 0.0,
+        "fullProjectedOverlapM2": 2.137130012740613,
+        "note": "2021 view shows separate low blue metal-clad annex to east, date unverified; 2020 legal hatching excludes it. Original roof/eaves unchanged, projected cross not a claim historical solid collision."
+      },
+      "priorMidpointDiagnostic": {
+        "blockers": [
+          "rail",
+          "currentNeighborGround"
+        ],
+        "mountPolicy": "Keep original station07 whole old group and support/tower unchanged. Diagnostic candidate wrapper stored only in early archive; not in release package.",
+        "diagnosticOnlyGuard": {
+          "oldAsset": "station07.glb",
+          "oldAnchorLegacyXN": [
+            927.5210999999998,
+            1048.8821750000002
+          ],
+          "newIDs": [
+            12
+          ],
+          "remainderAsset": "station07-without-ct12.glb",
+          "remainderSHA256": "ac760b7ebad25664e2edad084525a8e88beb177fb559e657b17b82ddb0c4d101",
+          "remainderRootIDs": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "remainderFoundationPrefixes": [
+            "CT-13"
+          ],
+          "oldSourceSHA256": "51756b2be6c17cdb85f6cb9cf00a96ddf8295b33396137a68bdd7221d6e5ab3e",
+          "sourceGalleryUnchanged": true,
+          "policy": "If CT12 estimate ON, replace old group by exact old tower remainder at same old pose/supports when previous old optional/visible layer is applicable. If OFF, restore full original group and caps, no duplicate. PR010/CT13 remains HOLD disputed chronology; no modern tower relocation."
+        },
+        "diagnostics": {
+          "roadSurfaces": {
+            "nearest": [
+              {
+                "id": "7",
+                "clearanceM": 124.3352180965882,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "11",
+                "clearanceM": 831.4244699396178,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "5",
+                "clearanceM": 900.4771678685739,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [],
+            "tested": 14
+          },
+          "roadRibbons": {
+            "nearest": [
+              {
+                "id": "M75",
+                "clearanceM": 124.33521809684366,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "M47",
+                "clearanceM": 124.33802047055985,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "M74",
+                "clearanceM": 642.1301044794972,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [],
+            "tested": 111
+          },
+          "labels": {
+            "nearest": [
+              {
+                "id": "label-36",
+                "clearanceM": 318.06076118080045,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "label-35",
+                "clearanceM": 834.4244699399038,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "label-05",
+                "clearanceM": 964.0820229649521,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [],
+            "tested": 52
+          },
+          "water": {
+            "nearest": [
+              {
+                "id": "1",
+                "clearanceM": 1116.6000696930394,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "0",
+                "clearanceM": 1315.697463140347,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [],
+            "tested": 2
+          },
+          "rail": {
+            "nearest": [
+              {
+                "id": "0",
+                "clearanceM": 0.0,
+                "overlapM2": 12.010455000846548,
+                "lineCrossM": null
+              },
+              {
+                "id": "1",
+                "clearanceM": 46.339953765816354,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "2",
+                "clearanceM": 1152.2233439826016,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [
+              {
+                "id": "0",
+                "clearanceM": 0.0,
+                "overlapM2": 12.010455000846548,
+                "lineCrossM": null
+              }
+            ],
+            "tested": 4
+          },
+          "optionalOldOther": {
+            "nearest": [
+              {
+                "id": "station07-tower-PR010-remainder",
+                "clearanceM": 83.72613624255816,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "station07-tower-PR010-support",
+                "clearanceM": 84.04984325380507,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "gandurin07.glb",
+                "clearanceM": 2190.555807096856,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [],
+            "tested": 7
+          },
+          "currentNeighborGround": {
+            "nearest": [
+              {
+                "id": "110310060",
+                "clearanceM": 0.0,
+                "overlapM2": 0.6995295157698319,
+                "lineCrossM": null
+              },
+              {
+                "id": "556726801",
+                "clearanceM": 10.316762349949592,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "556726802",
+                "clearanceM": 10.613227574303764,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [
+              {
+                "id": "110310060",
+                "clearanceM": 0.0,
+                "overlapM2": 0.6995295157698319,
+                "lineCrossM": null
+              }
+            ],
+            "tested": 8
+          },
+          "currentNeighborFull": {
+            "nearest": [
+              {
+                "id": "110310060",
+                "clearanceM": 0.0,
+                "overlapM2": 2.2193862164069436,
+                "lineCrossM": null
+              },
+              {
+                "id": "556726801",
+                "clearanceM": 10.071483117522732,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              },
+              {
+                "id": "556726802",
+                "clearanceM": 10.213226767058364,
+                "overlapM2": 0.0,
+                "lineCrossM": null
+              }
+            ],
+            "overlaps": [
+              {
+                "id": "110310060",
+                "clearanceM": 0.0,
+                "overlapM2": 2.2193862164069436,
+                "lineCrossM": null
+              }
+            ],
+            "tested": 8
+          },
+          "currentRoad": {
+            "nearest": [
+              {
+                "id": "1064867033",
+                "clearanceM": 2.4207867337762576,
+                "overlapM2": 0.0,
+                "lineCrossM": 0.0
+              },
+              {
+                "id": "115013133",
+                "clearanceM": 4.81146377638149,
+                "overlapM2": 0.0,
+                "lineCrossM": 0.0
+              },
+              {
+                "id": "1220296703",
+                "clearanceM": 5.3644828867457415,
+                "overlapM2": 0.0,
+                "lineCrossM": 0.0
+              }
+            ],
+            "overlaps": [],
+            "tested": 27
+          },
+          "currentRail": {
+            "nearest": [
+              {
+                "id": "51970804",
+                "clearanceM": 8.278025428850004,
+                "overlapM2": 0.0,
+                "lineCrossM": 0.0
+              },
+              {
+                "id": "395298001",
+                "clearanceM": 35.53027924329746,
+                "overlapM2": 0.0,
+                "lineCrossM": 0.0
+              },
+              {
+                "id": "395297986",
+                "clearanceM": 41.41885848425728,
+                "overlapM2": 0.0,
+                "lineCrossM": 0.0
+              }
+            ],
+            "overlaps": [],
+            "tested": 14
+          }
+        },
+        "crossPairs": [
+          {
+            "id": "CT204",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2198.783393372833,
+            "supportClearanceM": 2199.418164503613
+          },
+          {
+            "id": "CT205",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2174.521551136727,
+            "supportClearanceM": 2175.1710199599197
+          },
+          {
+            "id": "CT309",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1518.4475089382354,
+            "supportClearanceM": 1518.9505674223717
+          },
+          {
+            "id": "CT125",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2706.0914557948327,
+            "supportClearanceM": 2706.6886836358503
+          },
+          {
+            "id": "CT132",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2710.872990717584,
+            "supportClearanceM": 2711.44146629737
+          },
+          {
+            "id": "CT134",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 4050.524468073279,
+            "supportClearanceM": 4051.1046158669496
+          },
+          {
+            "id": "CT135",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3937.974718688086,
+            "supportClearanceM": 3938.587695397238
+          },
+          {
+            "id": "CT160",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2819.165801258763,
+            "supportClearanceM": 2819.69213294564
+          },
+          {
+            "id": "CT168",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2620.2086612539088,
+            "supportClearanceM": 2620.6720193228775
+          },
+          {
+            "id": "CT196",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1415.8025045244713,
+            "supportClearanceM": 1416.4353246899898
+          },
+          {
+            "id": "CT242",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2394.2563536118946,
+            "supportClearanceM": 2394.691667066436
+          },
+          {
+            "id": "CT254",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2212.9081534679995,
+            "supportClearanceM": 2213.310704619043
+          },
+          {
+            "id": "CT256",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2346.2091504105156,
+            "supportClearanceM": 2346.6171981964385
+          },
+          {
+            "id": "CT235",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2627.6229454897557,
+            "supportClearanceM": 2628.193378051466
+          },
+          {
+            "id": "CT236",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2647.376802296076,
+            "supportClearanceM": 2647.951992099903
+          },
+          {
+            "id": "CT175",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2633.6940300872725,
+            "supportClearanceM": 2634.231652208607
+          },
+          {
+            "id": "CT191",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 685.0305087990178,
+            "supportClearanceM": 685.7398873918766
+          },
+          {
+            "id": "CT197",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1055.1568563873104,
+            "supportClearanceM": 1055.65264773714
+          },
+          {
+            "id": "CT222",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2422.6504459697126,
+            "supportClearanceM": 2423.348790465159
+          },
+          {
+            "id": "CT79",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2142.6745028712157,
+            "supportClearanceM": 2143.198264567363
+          },
+          {
+            "id": "CT80",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2117.9767335014876,
+            "supportClearanceM": 2118.4713949494217
+          },
+          {
+            "id": "CT150",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1631.0208958711164,
+            "supportClearanceM": 1631.3967666788703
+          },
+          {
+            "id": "CT158",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2871.969191915499,
+            "supportClearanceM": 2872.5010469461668
+          },
+          {
+            "id": "CT209",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2520.373908810783,
+            "supportClearanceM": 2520.993940933703
+          },
+          {
+            "id": "CT312",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1103.4218900238955,
+            "supportClearanceM": 1104.1724450397078
+          },
+          {
+            "id": "CT138",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 4142.635051882175,
+            "supportClearanceM": 4143.058918964364
+          },
+          {
+            "id": "CT165",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2585.773355133745,
+            "supportClearanceM": 2586.197393013646
+          },
+          {
+            "id": "CT116",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1831.3364535349674,
+            "supportClearanceM": 1831.757194444188
+          },
+          {
+            "id": "CT117",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1820.7599749006797,
+            "supportClearanceM": 1821.2721602065546
+          },
+          {
+            "id": "CT66",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1543.08146646409,
+            "supportClearanceM": 1543.525308112351
+          },
+          {
+            "id": "CT68",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1592.7351899465093,
+            "supportClearanceM": 1593.328684978985
+          },
+          {
+            "id": "CT67",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1515.998344036258,
+            "supportClearanceM": 1516.6420070665386
+          },
+          {
+            "id": "CT63",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1557.818528560539,
+            "supportClearanceM": 1558.4610767241293
+          },
+          {
+            "id": "CT184",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1399.424016734383,
+            "supportClearanceM": 1399.903054749602
+          },
+          {
+            "id": "CT22",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1565.8616064684697,
+            "supportClearanceM": 1566.581765295972
+          },
+          {
+            "id": "CT25",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2004.8311657558543,
+            "supportClearanceM": 2005.5322542244348
+          },
+          {
+            "id": "CT27",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1571.2958628957565,
+            "supportClearanceM": 1571.964772937393
+          },
+          {
+            "id": "CT23",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1600.303626219674,
+            "supportClearanceM": 1601.0222594749284
+          },
+          {
+            "id": "CT34",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3110.0639603274117,
+            "supportClearanceM": 3110.7217080493447
+          },
+          {
+            "id": "CT35",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3127.535815834042,
+            "supportClearanceM": 3128.1354750851433
+          },
+          {
+            "id": "CT74",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 699.8112150492773,
+            "supportClearanceM": 700.3246119857403
+          },
+          {
+            "id": "CT75",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1542.9039930533004,
+            "supportClearanceM": 1543.325314802048
+          },
+          {
+            "id": "CT76",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2470.8769791602244,
+            "supportClearanceM": 2471.3736012271556
+          },
+          {
+            "id": "CT130",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3989.3852978000536,
+            "supportClearanceM": 3990.0974370813683
+          },
+          {
+            "id": "CT151",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3399.9108637528107,
+            "supportClearanceM": 3400.4655160940156
+          },
+          {
+            "id": "CT159",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2736.994407621038,
+            "supportClearanceM": 2737.513082330487
+          },
+          {
+            "id": "CT109",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1056.2832838355173,
+            "supportClearanceM": 1056.747458775494
+          },
+          {
+            "id": "CT124",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1920.1977034504073,
+            "supportClearanceM": 1920.7739510044432
+          },
+          {
+            "id": "CT147",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3978.5563336927685,
+            "supportClearanceM": 3979.1228406465234
+          },
+          {
+            "id": "CT148",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 3918.8264599549657,
+            "supportClearanceM": 3919.3776743411754
+          },
+          {
+            "id": "CT291",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1276.9555215671855,
+            "supportClearanceM": 1277.4293582008836
+          },
+          {
+            "id": "CT214",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2498.7852119277613,
+            "supportClearanceM": 2499.466074005716
+          },
+          {
+            "id": "CT206",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2022.9205286946362,
+            "supportClearanceM": 2023.335332070406
+          },
+          {
+            "id": "CT200",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2504.942449711777,
+            "supportClearanceM": 2505.5950224669796
+          },
+          {
+            "id": "CT243",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 631.2730550267073,
+            "supportClearanceM": 631.6499376491674
+          },
+          {
+            "id": "CT194",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 2343.0108329497652,
+            "supportClearanceM": 2343.515571159784
+          },
+          {
+            "id": "CT108",
+            "fullOverlapM2": 0.0,
+            "supportOverlapM2": 0.0,
+            "crossOverlapM2": 0.0,
+            "fullClearanceM": 1030.7897705450516,
+            "supportClearanceM": 1031.3251609833899
+          }
+        ]
+      },
+      "blockers": [],
+      "mountPolicy": "Atomic CT12 loaded barrier: estimates ON and CT12 ready AND original detailed source remainder ready => show CT12 estimate, retain tower old position in detailed group only; suppress original CT12 support and RW01 indices26/27 if rail graphic enabled. On estimates OFF or loading/failure, restore full original station group+support according to prior detailed toggle, original rail source display intact. No duplicate source/estimate pins; tower CT13 source-only/HOLD.",
+      "currentDiagnostics": {
+        "existingAndIncoming69": {
+          "count": 69,
+          "overlapM2": 0,
+          "nearestID": 243,
+          "nearestM": 631.2843065273734
+        },
+        "incoming4": {
+          "count": 4,
+          "overlapM2": 0,
+          "nearestID": 58,
+          "nearestM": 2187.8917219105288
+        },
+        "roads": {
+          "count": 14,
+          "nearestM": 124.34009758589994,
+          "overlapM2": 0
+        },
+        "labels": {
+          "count": 52,
+          "nearestM": 318.0945160079166,
+          "overlapM2": 0
+        },
+        "water": {
+          "nearestM": 1116.5977418854366,
+          "overlapM2": 0
+        },
+        "retainedTower": {
+          "nearestM": 83.72343197335869,
+          "overlapM2": 0
+        },
+        "currentRail": {
+          "nearestM": 8.245015141792967,
+          "id": "51970804",
+          "overlapM2": 0
+        },
+        "currentRoad": {
+          "nearestM": 2.4767515884975264,
+          "overlapM2": 0
+        },
+        "otherCurrentBuilding": {
+          "nearestM": 10.104233615066574,
+          "overlapM2": 0
+        }
+      }
+    }
+  ],
+  "guard": {
+    "oldAsset": "station07.glb",
+    "oldGroupAnchorLegacyXN": [
+      927.5210999999998,
+      1048.8821750000002
+    ],
+    "sourceSHA256": "51756b2be6c17cdb85f6cb9cf00a96ddf8295b33396137a68bdd7221d6e5ab3e",
+    "remainderAsset": "station07-without-ct12.glb",
+    "remainderSHA256": "ac760b7ebad25664e2edad084525a8e88beb177fb559e657b17b82ddb0c4d101",
+    "selectedRoots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "retainedRoots": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "foundationGuardPrefixes": [
+      "CT-12"
+    ],
+    "retainFoundationPrefixes": [
+      "CT-13"
+    ],
+    "originalBINByteExact": true,
+    "policy": "Atomic CT12 loaded barrier: estimates ON and CT12 ready AND original detailed source remainder ready => show CT12 estimate, retain tower old position in detailed group only; suppress original CT12 support and RW01 indices26/27 if rail graphic enabled. On estimates OFF or loading/failure, restore full original station group+support according to prior detailed toggle, original rail source display intact. No duplicate source/estimate pins; tower CT13 source-only/HOLD."
+  },
+  "railDisplayGuard": {
+    "routeID": "RW-01",
+    "segmentIndicesZeroBased": [
+      26,
+      27
+    ],
+    "rawPoints": [
+      [
+        1635,
+        1160
+      ],
+      [
+        1647,
+        1140
+      ],
+      [
+        1664,
+        1120
+      ]
+    ],
+    "legacyPoints": [
+      [
+        976.03,
+        1045.0
+      ],
+      [
+        934.2299999999999,
+        1070.08
+      ],
+      [
+        892.43,
+        1105.61
+      ]
+    ],
+    "suppressedSourceOnlyDisplayLengthM": 108.0858713031031,
+    "originalRawSourceRetained": true,
+    "oldGraphicFullUnionOverlapM2": 12.722098414066432,
+    "oldGraphicCenterlineGapM": 1.0180366991805585,
+    "remainingDisplayOverlapM2": 0.0,
+    "remainingDisplayGapM": 3.879500408796952,
+    "policy": "Suppress precisely RW-01 segments 26 and 27 in source-only rail display only while estimated CT12 successfully visible. Source raw route and audit unchanged. No historical rail removal/reroute/gap claim. Restore both on estimate off or load failure. Other three source routes untouched."
+  },
+  "held": [
+    {
+      "id": 13,
+      "reason": "Pre1917 tower date disputed; retain old source only, no new positioning."
+    }
+  ],
+  "sourceOSM": {
+    "nearStationSHA256": "0d0282b4b34eb6d270979574074c02cab536994860b61343a4f19923a3625538",
+    "scope": "Recovered authorized N1 OSM source, exact shared nodes"
+  }
+}

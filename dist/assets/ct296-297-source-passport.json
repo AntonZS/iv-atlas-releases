@@ -1,0 +1,382 @@
+{
+  "title": "Усадьба И.Н. Полушина, CT296–297",
+  "scope": "Independent local models; no absolute position or canonical changes; open sources only.",
+  "sourceContext": {
+    "title": "Polushin I.N., Lenina 84 former Alexandrovskaya, 1903–04, Napalkov",
+    "sourcePlan": "https://culture37.ru/wp-content/uploads/2022/08/План.pdf",
+    "mainPassport": "https://upload.wikimedia.org/wikivoyage/ru/7/74/Passport_3710013001.pdf",
+    "ensemblePassport": "https://upload.wikimedia.org/wikivoyage/ru/d/d0/Passport_3710013000.pdf",
+    "mainOfficial": "https://culture37.ru/object/dom-v-kotorom-v-oktyabre-1917-g-nahodilsya-so/",
+    "wingOfficial": "https://culture37.ru/object/usadba-polushina-i-n-fligel/",
+    "checked": "8a941374cc72595eb36038d02072258d96288402",
+    "CT296": {
+      "registry": "OKN-DEC-423",
+      "p1ImagePixels": [
+        1800,
+        1289
+      ],
+      "p1Trace": [
+        [
+          551,
+          989
+        ],
+        [
+          1156,
+          989
+        ],
+        [
+          1206,
+          1041
+        ],
+        [
+          1310,
+          935
+        ],
+        [
+          1257,
+          869
+        ],
+        [
+          1257,
+          413
+        ],
+        [
+          863,
+          413
+        ],
+        [
+          863,
+          550
+        ],
+        [
+          551,
+          550
+        ]
+      ],
+      "scale_m_per_px": "10/309",
+      "originPx": [
+        930.5,
+        727
+      ],
+      "area_m2": 387.2173521433583,
+      "independentArchiveAgent_p1_area_m2": 390.83,
+      "p3Ensemble_area_m2": 401.56,
+      "phase": "1903–04 main possibly incorporating previous Napalkov house, two floors. Unscaled p2 ground independently confirms overall form. No artificial setback/resize between floors. No late trompe-l'oeil on north blank firewall, no flags or memorial symbols. No gates, lost CT285/286."
+    },
+    "CT297": {
+      "registry": "OKN-DEC-424",
+      "p3NativeSize": [
+        1204,
+        1724
+      ],
+      "p3Trace": [
+        [
+          366,
+          953
+        ],
+        [
+          405,
+          953
+        ],
+        [
+          405,
+          861
+        ],
+        [
+          440,
+          861
+        ],
+        [
+          440,
+          733
+        ],
+        [
+          473,
+          733
+        ],
+        [
+          473,
+          654
+        ],
+        [
+          366,
+          654
+        ]
+      ],
+      "scale_m_per_px": "25/292",
+      "originPx": [
+        419.5,
+        803.5
+      ],
+      "area_m2": 157.69,
+      "phaseSplit": "two-storey main far-end rectangular core at p3 y654..733, one-storey middle y733..861 and narrow connector y861..953; p2 1F detailed plan shows same seams but lacks its own scale; approximate registration to p1 might imply ~175m², unconfirmed. p3 overall used as conservative metric proxy. Passport 3710013000 p6 shows height separation and facade. Later eastern wing and south service block heavily altered, HOLD/source-only. Modern #4 excluded."
+    },
+    "notes": [
+      "Local axes: positive X approximately south, positive Y approximately east. Not world coordinates. Main p1 and early wing p3 independent origins, source sheets not reconciled, don't auto-link or place.",
+      "All heights, roof pitches, dome profile, parapet, balcony and ornament approximated from photos and official descriptions. Historic color not established. No archival order or contact."
+    ]
+  },
+  "items": [
+    {
+      "id": "CT296",
+      "name": "Главный дом И.Н. Полушина",
+      "address": "Иваново, проспект Ленина 84",
+      "historicalStreet": "Александровская",
+      "date": "1903–1904",
+      "historicPhase": "1903–04 main possibly includes old two-storey Napalkov house",
+      "status": "local-model-review",
+      "sourceFacts": {
+        "registry": "OKN-DEC-423",
+        "p1ImagePixels": [
+          1800,
+          1289
+        ],
+        "p1Trace": [
+          [
+            551,
+            989
+          ],
+          [
+            1156,
+            989
+          ],
+          [
+            1206,
+            1041
+          ],
+          [
+            1310,
+            935
+          ],
+          [
+            1257,
+            869
+          ],
+          [
+            1257,
+            413
+          ],
+          [
+            863,
+            413
+          ],
+          [
+            863,
+            550
+          ],
+          [
+            551,
+            550
+          ]
+        ],
+        "scale_m_per_px": "10/309",
+        "originPx": [
+          930.5,
+          727
+        ],
+        "area_m2": 387.2173521433583,
+        "independentArchiveAgent_p1_area_m2": 390.83,
+        "p3Ensemble_area_m2": 401.56,
+        "phase": "1903–04 main possibly incorporating previous Napalkov house, two floors. Unscaled p2 ground independently confirms overall form. No artificial setback/resize between floors. No late trompe-l'oeil on north blank firewall, no flags or memorial symbols. No gates, lost CT285/286."
+      },
+      "glb": "models/CT296-local.glb",
+      "preview": "models/CT296-preview.png",
+      "sha256": "058996ba8ef8f4a2308de7e9b973ca612529e0faa9c29abd9fde3231c8cc8246",
+      "bodyOutlineLocal_m": [
+        [
+          -12.281553398058252,
+          -8.478964401294498
+        ],
+        [
+          7.297734627831715,
+          -8.478964401294498
+        ],
+        [
+          8.915857605177992,
+          -10.161812297734627
+        ],
+        [
+          12.281553398058252,
+          -6.731391585760517
+        ],
+        [
+          10.566343042071196,
+          -4.5954692556634305
+        ],
+        [
+          10.566343042071196,
+          10.161812297734627
+        ],
+        [
+          -2.1844660194174756,
+          10.161812297734627
+        ],
+        [
+          -2.1844660194174756,
+          5.7281553398058245
+        ],
+        [
+          -12.281553398058252,
+          5.7281553398058245
+        ]
+      ],
+      "bodyArea_m2": 387.2173521433583,
+      "actualQA": {
+        "id": 296,
+        "sha256": "058996ba8ef8f4a2308de7e9b973ca612529e0faa9c29abd9fde3231c8cc8246",
+        "bodyArea_m2": 387.21736907958984,
+        "meshCount": 906,
+        "connected": 906,
+        "detached": [],
+        "roofMinz_m": [
+          7.90500020980835,
+          7.90500020980835,
+          7.90500020980835,
+          8.279999732971191
+        ],
+        "bodyTop_m": 7.949999809265137,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "heightWarning": "All elevations, roof pitch, ornament and window proportions are illustrative hypotheses from known photos, not historic metrical survey. No world coordinates, current DSM, historical placement or auto-removal.",
+      "heightHypothesis_m": {
+        "wall": 7.95,
+        "roofRises": [
+          1.66,
+          1.38
+        ],
+        "cupolaRise": 2.97
+      },
+      "sourceEvidence": "1988 p1 scaled detailed second-floor outline adopted common body; p2 unscaled first floor verifies overall shape. p3 ensemble approximate 401.56 compared with p1 387.22. Main 3710013001 passport p5–8 actual photo: west six axes including porch, SW diagonal bay with high faceted dome+pedimented dormer, rusticated pilasters, lower block keystones, upper straight sandriks, iron roof parapet and porch balcony with slender columns. North blank wall: later trompe l’oeil not transferred; no modern flag, plaque or gates. Main historic raised side entrance not separately reconstructed.",
+      "uncertainty": "Main common shell intentionally does not fake precise difference between p1 and p3. Bay technical base is separate roof coverage mesh, cupola drum supports roof; profile visually simplified. Balcony and parapet elements simplified; decorative relief, not open holes. Roof no exact survey. Later north painting omitted. Rear and side patterns restricted to measured-window clues."
+    },
+    {
+      "id": "CT297",
+      "name": "Ранний флигель и одноэтажный соединительный корпус усадьбы И.Н. Полушина",
+      "address": "Иваново, проспект Ленина 84",
+      "historicalStreet": "Александровская",
+      "date": "1903–1904",
+      "historicPhase": "1903–04 early wing, no later eastern wing",
+      "status": "local-model-review",
+      "sourceFacts": {
+        "registry": "OKN-DEC-424",
+        "p3NativeSize": [
+          1204,
+          1724
+        ],
+        "p3Trace": [
+          [
+            366,
+            953
+          ],
+          [
+            405,
+            953
+          ],
+          [
+            405,
+            861
+          ],
+          [
+            440,
+            861
+          ],
+          [
+            440,
+            733
+          ],
+          [
+            473,
+            733
+          ],
+          [
+            473,
+            654
+          ],
+          [
+            366,
+            654
+          ]
+        ],
+        "scale_m_per_px": "25/292",
+        "originPx": [
+          419.5,
+          803.5
+        ],
+        "area_m2": 157.69,
+        "phaseSplit": "two-storey main far-end rectangular core at p3 y654..733, one-storey middle y733..861 and narrow connector y861..953; p2 1F detailed plan shows same seams but lacks its own scale; approximate registration to p1 might imply ~175m², unconfirmed. p3 overall used as conservative metric proxy. Passport 3710013000 p6 shows height separation and facade. Later eastern wing and south service block heavily altered, HOLD/source-only. Modern #4 excluded."
+      },
+      "glb": "models/CT297-local.glb",
+      "preview": "models/CT297-preview.png",
+      "sha256": "9e12d363f8e89677feb798f37709cc88b7a33096e07d8935f38f71a3bdb104a0",
+      "bodyOutlineLocal_m": [
+        [
+          -4.580479452054794,
+          -12.799657534246574
+        ],
+        [
+          -1.2414383561643836,
+          -12.799657534246574
+        ],
+        [
+          -1.2414383561643836,
+          -4.922945205479452
+        ],
+        [
+          1.7551369863013697,
+          -4.922945205479452
+        ],
+        [
+          1.7551369863013697,
+          6.035958904109589
+        ],
+        [
+          4.580479452054794,
+          6.035958904109589
+        ],
+        [
+          4.580479452054794,
+          12.799657534246574
+        ],
+        [
+          -4.580479452054794,
+          12.799657534246574
+        ]
+      ],
+      "bodyArea_m2": 157.69404437980856,
+      "actualQA": {
+        "id": 297,
+        "sha256": "9e12d363f8e89677feb798f37709cc88b7a33096e07d8935f38f71a3bdb104a0",
+        "bodyArea_m2": 157.69405364990234,
+        "meshCount": 359,
+        "connected": 359,
+        "detached": [],
+        "roofMinz_m": [
+          3.555000066757202,
+          3.555000066757202,
+          6.804999828338623
+        ],
+        "bodyTop_m": 3.5999999046325684,
+        "groundMin_m": 0.0,
+        "finite": true
+      },
+      "heightWarning": "All elevations, roof pitch, ornament and window proportions are illustrative hypotheses from known photos, not historic metrical survey. No world coordinates, current DSM, historical placement or auto-removal.",
+      "heightHypothesis_m": {
+        "linkWall": 3.6,
+        "coreWall": 6.85,
+        "roofRises": [
+          0.76,
+          1.05,
+          1.45
+        ]
+      },
+      "sourceEvidence": "1988 p3 scaled schematic outline separate from later east wing/service; p2 unscaled detailed first-floor seam, p6 ensemble passport photo confirms one-storey connection and two-storey core with rustication and lower relief trim. No modern additions. Core roof rests on upper layer at6.85m, two lower roofs on base at3.60m.",
+      "uncertainty": "P3 graphic proxy chosen, p2 no scale. Rough p2 registration would imply ~175m², not confirmed. No exact seam to main and no positioning; rear blind wall by p2/uncertain. All heights and roof shapes photo-based hypotheses."
+    }
+  ],
+  "excluded": [
+    "CT285/286 gates/gatekeeper handled separately by lost stream",
+    "Second 1910s east wing and adjacent services heavily reconstructed, HOLD no CT geometry",
+    "Later plan #4 modern hatched addition omitted"
+  ]
+}

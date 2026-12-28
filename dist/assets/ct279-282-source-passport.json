@@ -1,0 +1,165 @@
+{
+  "scope": "No placement, no canonical changes, no proxy removal; all legal traces current graphic proxies, no absolute registration. Open sources only.",
+  "siteChecked": "8a941374cc72595eb36038d02072258d96288402",
+  "items": [
+    {
+      "id": "CT279",
+      "name": "Особняк А.И. Соколова",
+      "address": "3 Интернационала 37/28",
+      "date": "1911",
+      "status": "HOLD",
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a7/Passport_3700001393.pdf",
+          "pages": "2–10",
+          "evidence": "Architect Bondarenko; minor changes mainly interiors, passport p3 describes one ceremonial storey plus semibasement, p5–10 photos show terraces, columned portico, elevated windows and partial attic. No measured floor plan."
+        },
+        {
+          "url": "https://culture37.ru/object/gorodskaya-usadba-nachalo-xx-veka/",
+          "evidence": "1911, I.E. Bondarenko, L plan diagonal entrance in antis and open internal loggia, small mezzanine above southern facade; says two storeys + semibasement, inconsistent with older passport nomenclature."
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/870/Приказ%20от%2030.01.2023%20№%2008-о%20bОб%20утверждении%20границ%20территорииl.pdf",
+          "pages": "4–5",
+          "evidence": "Legal graph hatched #1 current protective envelope, not exact enclosed walls; 21 points graph fit 0.175m RMS. OSM current way471115324 independent gross area."
+        }
+      ],
+      "geometry": {
+        "traceRef": "trace.json:Sokolov2023/parts/bodyEnvelope",
+        "graphicArea_m2": 1116.7475621567237,
+        "osmWay": 471115324,
+        "osmGrossApprox_m2": 1123.4180547160288
+      },
+      "blocker": "Envelope includes terraces/columns, roof silhouette and enclosed wall divisions not known. No model; heights and level terminology unresolved."
+    },
+    {
+      "id": "CT280",
+      "name": "Парадные ворота усадьбы А.И. Соколова — каменные опоры",
+      "address": "3 Интернационала 37/28",
+      "date": "1911 ensemble",
+      "status": "local-model-review-partial",
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a7/Passport_3700001393.pdf",
+          "pages": "7,9",
+          "evidence": "Paired Doric entrance supports, common bases and raised caps, metal leaves/fence visible; exact widths/heights not labelled."
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/870/Приказ%20от%2030.01.2023%20№%2008-о%20bОб%20утверждении%20границ%20территорииl.pdf",
+          "pages": "4–5",
+          "evidence": "Hatched #2 separate gate footprint, trace sides 7.05/7.13 and1.42/1.49m; 21 legal control RMS0.175m. Graphical metre scale only."
+        }
+      ],
+      "metrics": {
+        "outerEnvelope_m": [
+          7.09,
+          1.46
+        ],
+        "heightHypothesis_m": 3.43,
+        "pierCenters_m": [
+          -2.825,
+          2.825
+        ],
+        "clearEntrance_m": 4.21,
+        "meshCount": 66,
+        "sha256": "f916658cc04bd90f86b9095bd8b20bd76fa7a4bf4a6a1e3533452e76012fa725"
+      },
+      "sourceTraceRef": "trace.json:Sokolov2023/parts/gateEnvelope",
+      "glb": "models/CT280-local.glb",
+      "preview": "models/CT280-preview.png",
+      "sha256": "f916658cc04bd90f86b9095bd8b20bd76fa7a4bf4a6a1e3533452e76012fa725",
+      "qa": {
+        "sha256": "f916658cc04bd90f86b9095bd8b20bd76fa7a4bf4a6a1e3533452e76012fa725",
+        "meshCount": 66,
+        "groundedGroups": [
+          {
+            "count": 33,
+            "min": [
+              -3.5450000762939453,
+              -0.7300000190734863,
+              0.0
+            ],
+            "max": [
+              -2.1050000190734863,
+              0.7300000190734863,
+              3.430000066757202
+            ],
+            "grounded": true
+          },
+          {
+            "count": 33,
+            "min": [
+              2.1050000190734863,
+              -0.7300000190734863,
+              0.0
+            ],
+            "max": [
+              3.5450000762939453,
+              0.7300000190734863,
+              3.430000066757202
+            ],
+            "grounded": true
+          }
+        ],
+        "finite": true,
+        "clearOpening_m": 4.210000038146973
+      },
+      "uncertainty": [
+        "Only permanent paired supports; no movable leaves or full perimeter fence. Two physically independent ground contact groups intentional.",
+        "Width/depth normalized rectangular approximation of 2023 hatch, not original survey. Clear span, pilon widths, height and architectural ornament estimated from photo. Plain modeled color not historical.",
+        "No terrain/elevation/absolute placement."
+      ]
+    },
+    {
+      "id": "CT281",
+      "name": "Дом с мезонином семьи Бубновых",
+      "address": "3 Интернационала 45/43",
+      "date": "1860 (museum dating), 1874 documented house with mezzanine",
+      "status": "HOLD",
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/2/24/Passport_3700019000.pdf",
+          "pages": "2,9,15–16",
+          "evidence": "1961 inventory total area237.2m², first storey133.2m², mezzanine37.6m², basement present; 1988 description L plan from side one-storey timber annex, cruciform mezzanine, main gable half-round light, triangular surrounds. 1874 documented mezzanine house. 1973–75 restoration replaced lower logs, cladding, window and door units. Date of side addition unknown."
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/834/i0bvn9xfqtnm556ensi1g6mlt6uzoo5p/4.%20Приказ%20от%2024.05.2024%20№%20138-о%20eОб%20утверждении%20границ%20территорииn.pdf",
+          "pages": "2–3",
+          "evidence": "Legal schematic L hatch; four parcel points graph affine residual0.34m but stated surveyed boundary lengths 24/39/23/39 contradict coordinates 24.02/42.56/22.77/43.73m; table headings E/N reversed from typical."
+        },
+        {
+          "url": "https://ivgoradm.ru/files/putevoditel.pdf#page=44",
+          "evidence": "1860 house is part of ensemble."
+        }
+      ],
+      "geometry": {
+        "traceRef": "trace.json:Bubnov2024/parts/hatchedBody",
+        "graphicArea_m2": 252.61816487475505,
+        "osmWay": 120635263,
+        "osmGrossApprox_m2": 319.7147407536191
+      },
+      "blocker": "OSM rectangular footprint gross~319.7m² vs L graphic252.6m², inventory area is internal not external; no reliable phase-specific actual outline, no model."
+    },
+    {
+      "id": "CT282",
+      "name": "Дом Е.Н. Борисовой — бывшая женская гимназия",
+      "address": "3 Интернационала 39",
+      "date": "existing by autumn 1881; precise construction date unknown",
+      "status": "HOLD",
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a5/Passport_3700000516.pdf",
+          "pages": "3,5",
+          "evidence": "Passport p3 records gymnasium here autumn1881–1886, brick two-storey iron roof, total area214.4m² (not footprint), date/architect unknown; p5 exterior photo, later memorial plaque excluded."
+        }
+      ],
+      "blocker": "No measured plan, no verified exact contemporary address polygon. OSM unlabeled nearby way588715191 is candidate only, excluded from assignment."
+    }
+  ],
+  "additionalExistingRecordEvidence": {
+    "existingId": "PR-005",
+    "name": "Покровские номера",
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e47/Акт%20ГИКЭ%20Иваново%20ул.%2010%20Августа.pdf#page=11",
+    "evidence": "2019 GIKЭ modern 20.48x17.2m core and 5.45x6.1m brick annex separately, original entrances altered, 2019 hipped roof vs official card gable roof discrepancy. No new CT, potential existing model metric review."
+  }
+}

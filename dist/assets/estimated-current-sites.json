@@ -1,0 +1,3082 @@
+{
+  "version": "0.9.57",
+  "strictCount": 7,
+  "estimatedCount": 89,
+  "newlyVisible": 1,
+  "records": [
+    {
+      "id": "CT74",
+      "name": "Введенская церковь (Красная)",
+      "address": "ул. Базисная, 23",
+      "phase": "1901–1907, П.Г. Беген",
+      "caveat": "Сохранившийся дореволюционный храм. Фото 1907–08; поздняя звонница 1927 и монастырские корпуса исключены. Кровля и высоты оценочные.",
+      "review": "vvedensky07.html",
+      "sourceLinks": [
+        {
+          "title": "ИГИКМ, фотография 1907–1908, каталог Соборы.ру",
+          "url": "https://sobory.ru/photo/530380"
+        },
+        {
+          "title": "Северный фасад, фото 2014 (для проверки сохранившихся деталей)",
+          "url": "https://sobory.ru/photo/217205"
+        },
+        {
+          "title": "Южный фасад, фото 2014 (для проверки сохранившихся деталей)",
+          "url": "https://sobory.ru/photo/217206"
+        },
+        {
+          "title": "Официальный перечень ОКН, №303",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/fe2/1bmg4de5xmangeuh69mmyupy9tpt4dxs/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2025.02.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=46"
+        },
+        {
+          "title": "Свод памятников, описание архитектурного ансамбля",
+          "url": "https://www.culture.ru/objects/1496/cerkov-vvedeniya-presvyatoi-bogorodicy-vo-khram-v-ivanovskom-vvedenskom-monastyre"
+        },
+        {
+          "title": "История Введенского храма (монастырь)",
+          "url": "https://vvedenskiymon.ru/hram/"
+        },
+        {
+          "title": "Православная энциклопедия: даты и состав комплекса",
+          "url": "https://pravenc.ru/text/200511.html"
+        },
+        {
+          "title": "План 1915, условный знак",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Современный контур, OSM way 110310054",
+          "url": "https://www.openstreetmap.org/way/110310054"
+        }
+      ],
+      "asset": "vvedensky07.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT75",
+      "name": "Казанская старообрядческая церковь",
+      "address": "Шереметевский проспект, 41",
+      "phase": "фабрика конца XVIII, храмовая переделка 1801/1810, композиция 1907",
+      "caveat": "Исторический корпус сохранился, главы/часть декора восстановлены; фото 1910–17 подтверждает храмовое пятиглавие. Ворота 1910 не включены. 2013 охранная графика даёт ~567.882м², современный OSM 744.997м²; не переносить этот графический разрыв на масштаб. Современный OSM — только опора, а не исторический обмер.",
+      "review": "kazan07.html",
+      "sourceLinks": [
+        [
+          "Официальный региональный реестр ОКН",
+          "https://culture37.ru/object/kazanskaya-czerkov-1801-god-1907-god/"
+        ],
+        [
+          "Соборы.ру — история и описание",
+          "https://sobory.ru/article/?object=04524"
+        ],
+        [
+          "Архивная фотография, 1910–1917",
+          "https://sobory.ru/photo/533915"
+        ],
+        [
+          "Современный измерительный контур (OSM)",
+          "https://www.openstreetmap.org/way/145225725"
+        ]
+      ],
+      "asset": "kazan07.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT76",
+      "name": "Преображенский собор",
+      "address": "ул. Колотилова, 44",
+      "phase": "1889–1893, А.С. Каминский",
+      "caveat": "Сохранившееся ядро; цветовые классы белая стена/светло-голубая крыша подтверждены описанием 1893. Исторический пригород Рылиха, включён в город после Февраля 1917. Вариант колокольни R2 остаётся review-only; не заменять текущий GLB.",
+      "review": "preob07.html",
+      "sourceLinks": [
+        [
+          "Официальный региональный реестр ОКН",
+          "https://culture37.ru/object/preobrazhenskij-sobor-1893-g/"
+        ],
+        [
+          "История прихода и граница города",
+          "https://sobor-ivanovo.prihod.ru/o-xrame/"
+        ],
+        [
+          "Соборы.ру — история",
+          "https://sobory.ru/article/?object=04595"
+        ],
+        [
+          "Архивная фотография, 1901",
+          "https://sobory.ru/photo/263441"
+        ],
+        [
+          "Современная фотография 2021",
+          "https://sobory.ru/photo/439050"
+        ],
+        [
+          "Современный измерительный контур (OSM)",
+          "https://www.openstreetmap.org/way/123304196"
+        ],
+        [
+          "Владимирские епархиальные ведомости 1893, историческое описание",
+          "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/558/"
+        ],
+        [
+          "1893, внутренние размеры",
+          "https://fulltext.lib33.ru/biblioteka/b/bp/03uzy/03_01ecc/bp000002042/FB/559/"
+        ]
+      ],
+      "asset": "preob07.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT130",
+      "name": "Ильинская церковь",
+      "address": "Кольцова, 19А",
+      "phase": "1838–1842, связь частей/интерьер 1893",
+      "caveat": "Сохранился основной исторический объём; верх колокольни утрачён в 1971, восстановлен после открытия 1989. Исторический силуэт по фото 1910-х, не точный исходный обмер. Не добавлять ограду/богадельню/сторожку как часть модели. Current OSM грубый, тело покрыто 94.07%, 40.591м² тела вне современного схематического контура; не масштабировать.",
+      "review": "ilyin130-review.html",
+      "sourceLinks": [
+        {
+          "title": "Распоряжение комитета 18.05.2020 №69-о, с.2–3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-18.05.2020-%E2%84%96-69-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=2"
+        },
+        {
+          "title": "Ильинская слобода, официальный каталог",
+          "url": "https://culture37.ru/object/czerkov-byvshaya-ilinskaya/"
+        },
+        {
+          "title": "Березин, Добронравов. Описание приходов, 1898, вып. V",
+          "url": "https://azbyka.ru/otechnik/bibliog/istoriko-statisticheskoe-opisanie-tserkvej-i-prihodov-vladimirskij-eparhii/6"
+        },
+        {
+          "title": "Исторический снимок 1910-х в публикации о храме",
+          "url": "https://molitva-ivanovo.narod.ru/churchs/prophet.htm"
+        },
+        {
+          "title": "Историческое фото 1910-х — оригинальная страница изображения",
+          "url": "https://molitva-ivanovo.narod.ru/hrampics/prophet.jpg"
+        },
+        {
+          "title": "Соборы.ру, карточка 08239",
+          "url": "https://sobory.ru/article/?object=08239"
+        },
+        {
+          "title": "Фото 2013, Евгений Зуйков, CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F.JPG"
+        },
+        {
+          "title": "Контур OpenStreetMap v5, 2023, очертание современных кровель и выступов",
+          "url": "https://www.openstreetmap.org/way/100128460/history"
+        },
+        {
+          "title": "План 1899 г.",
+          "url": "https://etomesto.com/karta3605/"
+        },
+        {
+          "title": "План 1915 г.",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1920 г.",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        }
+      ],
+      "asset": "ilyin130-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT204",
+      "name": "Женская профессиональная школа — место первой выставки коллекции Д.Г. Бурылина",
+      "address": "10 Августа 18/17",
+      "phase": "начало XIX в.; реконструкция 1902–1903",
+      "caveat": "Охраняемое историческое ядро 28,3 × 16,4 м. Современный неправильный общий контур перекрывает 86,2% тела исторической модели, часть опоры 67,6 м² вне общего контура. Проверенные соседние здания, исторические модели и дороги не пересечены. Шатёр/высота оценочны.",
+      "review": "ct204-review.html",
+      "sourceLinks": [
+        {
+          "url": "https://culture37.ru/wp-content/uploads/2019/05/predmet-ohrany.pdf",
+          "type": "2014 предмет охраны",
+          "pages": "2–3"
+        },
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dbe/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C10%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0%2C18-17-%D0%BC%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF.zip",
+          "type": "ГИКЭ 2020 (CMS контейнер; PDF восстановлен из встроенного BER content)",
+          "pages": "16–19"
+        },
+        {
+          "url": "https://culture37.ru/object/zhenskaya-professionalnaya-shkola-mes/",
+          "type": "official heritage card/photo"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT204-current-contour-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT204",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "05fa5c44091066dd422084010a016822f4ed7a67ff7cb2b8bac5d62f3d40bb59"
+    },
+    {
+      "id": "CT205",
+      "name": "Дом В.А. Гандурина",
+      "address": "10 Августа 16",
+      "phase": "1913",
+      "caveat": "Прямой современный контур использован для локальной модели, не независимый исторический обмер. Кокуй изменён; техническая опора повышенного крыльца полупрозрачная (.42), над нынешним DSM до 2,545 м, не исторический цоколь/рельеф.",
+      "review": "ct205-review.html",
+      "sourceLinks": [
+        {
+          "url": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/",
+          "type": "official heritage QR description"
+        },
+        {
+          "url": "https://www.qrcode.37.ru/heritage/qr_code/dom-gandurina/pasport.pdf",
+          "type": "official passport"
+        },
+        {
+          "url": "https://visitivanovo.ru/ivanovo/usadbagandurinyh",
+          "type": "regional tourist portal heritage photo 2023"
+        },
+        {
+          "url": "https://prawdom.ru/dom.php?hm=10-avgusta-60008473_16",
+          "type": "secondary reproduction of protection subject"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT205-current-contour-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT205",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "2ca74eb8624d6931b6ca8fee6dd374dbbb1b2556cfd7d87dddaf31785d471b87"
+    },
+    {
+      "id": "CT309",
+      "name": "Привратницкая усадьбы С.Н. Полушина",
+      "address": "Дзержинского ул., 36/8",
+      "phase": "1905 (ансамбль)",
+      "caveat": "Привратницкая, историческая ширина 14,436 м, глубина по нынешнему контуру 10,891 м; кровля и интерьер изменены, высота с неопределённым датумом. Не главный дом CT308.",
+      "review": "CT308-309-review.html#CT309",
+      "sourceLinks": [
+        "https://culture37.ru/wp-content/uploads/2018/09/Приказ-Департамента-от-20.02.2013-№-42-Об-утверждении-границ.pdf",
+        "https://culture37.ru/object/dom-v-kotorom-v-koncze-1917-g-i-v-nachale-1918-g-na/",
+        "https://upload.wikimedia.org/wikivoyage/ru/1/19/Passport_3710005005.pdf"
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT309-current-contour-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT309",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "e2922f78f3df4588ade057d7c8d14a46cbd15638bc0c1036434defe5d32173bc"
+    },
+    {
+      "id": "CT125",
+      "name": "Флигель торгового дома И.А. Соколова",
+      "address": "ул. Станко, 12",
+      "phase": "1910",
+      "caveat": "Флигель Соколова 1910; сохранённая модель на нынешнем участке без изменения масштаба. Не главный дом CT132.",
+      "review": "sokolov125-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное описание Панской и здания 1910",
+          "url": "https://culture37.ru/object/panskaya-ulicza/"
+        },
+        {
+          "title": "Паспорт 1988, план застройки",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7"
+        },
+        {
+          "title": "Паспорт 1988, фотография с.28/29",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=28"
+        },
+        {
+          "title": "ГИКЭ 23.05.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf"
+        },
+        {
+          "title": "OSM way491352115",
+          "url": "https://www.openstreetmap.org/way/491352115"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT125-current-contour-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT125",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "c16faa86982b08cccd4f5020d6ea5fe5a97b3a1e405573457643a3a4f4fd5a48"
+    },
+    {
+      "id": "CT132",
+      "name": "Главный дом усадьбы И.А. Соколова",
+      "address": "Станко, 14А",
+      "phase": "Перестройка 1903; два этажа добавлены в 1930-е, исключены",
+      "caveat": "Главный дом Соколова 1903, только дореволюционный нижний объём; советские два верхних этажа исключены. Старый S008 — графическая диагностика, не метрическая ось.",
+      "review": "sokolov132-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное описание Панской",
+          "url": "https://culture37.ru/object/panskaya-ulicza/"
+        },
+        {
+          "title": "Паспорт 1988, план и фазы",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7"
+        },
+        {
+          "title": "Паспорт 1988, фото нижней фазы, с.26",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=26"
+        },
+        {
+          "title": "OSM современный контур",
+          "url": "https://www.openstreetmap.org/way/120776117"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT132-current-contour-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT132",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "56a4c82725f8b4ad5ed0433c0b2850be4b1a5dfa82d47f05d6fbf9ad17920abc"
+    },
+    {
+      "id": "CT134",
+      "name": "Дом В. И. Ерофеева с каменной палаткой",
+      "address": "ул. Володиной, 6",
+      "phase": "1820-е; две исторические части",
+      "caveat": "Дом В.И. Ерофеева и каменная палатка; граница частей, высоты, кровля и другие фасады оценочны. Прежняя графическая улица 1915 не метрическая преграда.",
+      "review": "erofeev-ct134-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, Володиной 4, историческая справка с.28–29",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=29"
+        },
+        {
+          "title": "Официальный приказ №30-о 26.01.2024, фото с.27",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/3b9/72i6jk5oqc76pku0h8j9kio4r24nqwmc/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%BE%D1%82%2026.01.2024%20%E2%84%96%2030-%D0%BE%20z%D0%9E%D0%B1%20%D1%83%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B7%D0%BE%D0%BD%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8Bk.pdf#page=27"
+        },
+        {
+          "title": "OSM, современный контур 211102790",
+          "url": "https://www.openstreetmap.org/way/211102790"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT134-legacy-rigid-batch-c.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT134",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "100bb86506c6a333d983f3f6604bc170a8b68e464783c46dd564780852a27ab8"
+    },
+    {
+      "id": "CT135",
+      "name": "Дом Н. И. Гарелина",
+      "address": "ул. Кольцова, 31/1",
+      "phase": "1-я половина XIX в.; перестройка 1890 г.",
+      "caveat": "Два исторических этажа сохранены; нынешний тег OSM о трёх этажах не перенесён в модель.",
+      "review": "garelinn-ct135-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное распоряжение №69-о от 18.05.2020, предмет охраны с.4",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-18.05.2020-%E2%84%96-69-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=4"
+        },
+        {
+          "title": "Приказ №30-о 26.01.2024, фасадные фото с.26–27",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/3b9/72i6jk5oqc76pku0h8j9kio4r24nqwmc/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%BE%D1%82%2026.01.2024%20%E2%84%96%2030-%D0%BE%20z%D0%9E%D0%B1%20%D1%83%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B7%D0%BE%D0%BD%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8Bk.pdf#page=27"
+        },
+        {
+          "title": "ГИКЭ 2023, историческая датировка с.28–29",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=29"
+        },
+        {
+          "title": "OSM, современный контур 211102776",
+          "url": "https://www.openstreetmap.org/way/211102776"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT135-legacy-rigid-batch-c.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT135",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "7e90f14e4ddec4bde7813257e1150278cf0a9440301c5fa606f80d11a9e3f4d9"
+    },
+    {
+      "id": "CT160",
+      "name": "Дом Малахова",
+      "address": "Смирнова, 40",
+      "phase": "1908",
+      "caveat": "Историческая форма и размеры прежней модели неизменны. Производная нормализация двух самокасающихся колец только технической опоры, площадь объединения неизменна.",
+      "review": "malakhov-ct160-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, исторические и современные фазы",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e6d/3.%20%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.%29.pdf#page=12"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/491596061"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT160-legacy-rigid-batch-c.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT160",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "39b797b006374d475de190b54a671a2c3e163c938b729ffb7eecc289cb09ef31"
+    },
+    {
+      "id": "CT168",
+      "name": "Дом М. Е. Мякотина",
+      "address": "Красногвардейская, 20",
+      "phase": "1906",
+      "caveat": "Историческая одноэтажная модель, нынешние два этажа OSM не копируются. Нормализовано одно самокасающееся техническое кольцо, без изменения объединённой площади.",
+      "review": "myakotin-ct168-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2026, проект и фактический фасад",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/b04/x9ex2th53l1oci31owl7ex2lori9zusa/%D0%94%D0%9E%D0%9C%20%D0%9C%D0%AF%D0%9A%D0%9E%D0%A2%D0%98%D0%9D%D0%90_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%AC.pdf#page=13"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT168-legacy-rigid-batch-c.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT168",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "5323131dbaeb8dd6a88753a8c901ddabe749df034452cc1d9b6e2cfa6d9e2c5b"
+    },
+    {
+      "id": "CT196",
+      "name": "Дом Е.А. Полушкина",
+      "address": "Батурина 14/12",
+      "phase": "1902",
+      "caveat": "Уличный фронт, фиксированный физический масштаб. Историческая модель 220,374 м² против современного общего контура 203,326 м²; 19,119 м² тела вне нынешнего контура, точная историческая глубина не геодезически установлена.",
+      "review": "alexandrovskaya-next-review.html#CT196",
+      "sourceLinks": [
+        {
+          "title": "GIKЭ · 4–6,9–10,39–46",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/26a/hrkh1xtwbe3hq1tfy5g78wig4w5e5l2f/%D0%90%D0%9A%D0%A2%20%D0%91%D0%90%D0%A2%D0%A3%D0%A0%D0%98%D0%9D%D0%90%20%D0%92%D0%95%D0%A1%D0%AC_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%AC.pdf"
+        },
+        {
+          "title": "Официальный перечень, стр. 51",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        },
+        {
+          "title": "Кандидат современного OSM, не исторический обмер",
+          "url": "https://www.openstreetmap.org/way/118409782"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT196-legacy-rigid-batch-c.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT196",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "9d763b97064a31ee5f7478d41dec5e08edf542e477e0182c4c7af4dd6a4b709e"
+    },
+    {
+      "id": "CT242",
+      "name": "Дом крепостных мануфактуристов Грачёвых (главный дом)",
+      "address": "Колотилова 43",
+      "phase": "около 1774; до 1774 по карточке 1974; в 1774 уже обозначен на плане села Иванова. Двухэтажный П-образный особняк. Амплитуда поздней пристройки антресолей неизвестна.",
+      "caveat": "Фронт, фиксированный физический масштаб. Историческое тело 592,398 м² полностью внутри нынешнего общего контура711,312 м² с поздними крыльями; IoU 0,833. Нормализовано одно самокасающееся кольцо технической опоры, историческая геометрия не менялась.",
+      "review": "ct242-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень, стр. 59",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=59"
+        },
+        {
+          "title": "Приказ Департамента от 28.06.2012 №68, приложения 1–3 — p3 1:500 dimensioned official protection sketch, p4 description of boundary, p5 actual local coordinate table",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/Приказ-Департамента-от-28.06.2012-№-68-Об-утверждении-границ-территории-объекта.pdf#page=3"
+        },
+        {
+          "title": "Паспорт 1973 и учётная карточка 1974, 3710006001 — pp2–3 phases and type (P-shaped, mezzanines some added, 1961 repair facades and gate), pp5–7 photos front/side/courtyard, p12 dating before 1774, archival measures reported but not included.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f1/Passport_3710006001.pdf"
+        },
+        {
+          "title": "Культурное наследие: официальная карточка — two floors with higher upper; front three-axis central risalit with triangular pediment and arch upper openings, hipped roof, pilasters, historic courtyard balcony iron casting XIX c. Adjacent wing built late XIX but identity/position not proven.",
+          "url": "https://culture37.ru/object/dom-krepostnyh-manufakturistov-grach/"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT242-legacy-rigid-batch-c.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT242",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "998df3db9562eb9a6c345bd14b88b5f8ebc554eb7f04336fb4dcca57259379b8"
+    },
+    {
+      "id": "CT254",
+      "name": "Усадьба А.И. и Г.И. Латышевых — жилой дом",
+      "address": "Степанова 28А (Широкая)",
+      "phase": "дом приобретен И.С. Латышевым в 1872 году, уже существовал; вероятно вторая половина XIX в. Фасадная реконструкция 1910-х по паспорту; точный год завершения не найден. Модель исследовательская фаза после реконструкции, не доказано что именно к 1915 завершены все элементы.",
+      "caveat": "Сохранившееся ядро до 1872; отделка фасада 1910-х не установлена. План 1988, современная задняя часть крупнее.",
+      "review": "ct254-review.html",
+      "sourceLinks": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f5/Passport_3700001487.pdf",
+          "title": "Паспорт Тихомирова А.М. 07.12.1988",
+          "pages": "2–3 phase history/detail, 5 separate tent/iron gates, 6 block diagram, 7–8 measured plans at 10m ruler, 9/11/13/15/17/19 facade, canopy and fence photos; primary archive lead GAIO F2 Op1 assessment lists 1890s–1908."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf",
+          "title": "Застройка улице Степанова 1988 passport",
+          "pages": "7–8 Latyshev group and explanation; pp13/15 tent and residence photos"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/107607446"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT254-current-contour-D-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT254",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "1ce2ed8e7c1478615f8bd5c3ddd944ea3270b415ddad2c6c93fda72af32df00b"
+    },
+    {
+      "id": "CT256",
+      "name": "Женская гимназия (арх. С.В. Напалков)",
+      "address": "Степанова 9 (Широкая), Театральная",
+      "phase": "1900 project proposal, 1902 submissions, 1903 commission selected С.В. Напалков, 5 Sept 1904 consecrated, lessons 6 Sept. Passport p2 explicitly 1970s repair lost balcony railings and metal ridge ornament; interiors entirely rebuilt. Plan title 1905 denotes object, not a conclusive document date; earlier completion date retained. Two floors, red brick not plastered.",
+      "caveat": "Гимназия 1904, П-образное ядро по обмеру 1988; поздние пристройки исключены. Рельеф современный, высокая техническая опора полупрозрачна, не исторический цоколь.",
+      "review": "ct256-review.html",
+      "sourceLinks": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/8/8e/Passport_3700001485.pdf",
+          "title": "Паспорт гимназии",
+          "pages": "p2 historical record and phases, p3 formal facade and bibliography; p5 first-floor plan and p6 second-floor plan; p9 pre-alteration historic facade photograph, IGOIRM photo8175 listed p3; pp7,11,13,15–21 other photos. Archival source GAIO F2 Op1 D3615 case construction (not yet retrieved)."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf#page=5",
+          "title": "Паспорт улицы Степанова, p5",
+          "pages": "independent narrative identifies symmetry, two one-storey fligels, front courtyard."
+        },
+        {
+          "title": "ГИКЭ 20.09.2019: независимая архивная проверка агентом",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/39d/Акт_ГИКЭ_Иваново_Гимназия_женская_20_09_2019.pdf#page=46",
+          "observed": "p46 roof separate hipped, epancha ridge with lost metal crest, porch on rusticated piers and two curved ramps; p79 1979 measured reconstruction plans. This source independently read by archival agent, not re-read by modeler."
+        },
+        {
+          "title": "ГАИО предметно-тематический указатель Ф2 Оп1",
+          "url": "https://ivarh.ru/files/catalog/docs/predmetno-tematicheskiy-ukazatel-k-f-2-op-1_c79c9f294767ce9fc3eb2d2d.doc",
+          "observed": "archive agent actually downloaded and decoded; construction Д3615, additions Д3223. Original drawing not obtained."
+        },
+        {
+          "title": "ГАИО указатель Оп2–4",
+          "url": "https://ivarh.ru/files/catalog/docs/predmetno-tematicheskiy-ukazatel-k-f-2-op-2-4_db08f52bd6601a7f62567fc2.doc",
+          "observed": "addition Op2 D450 undated, not adopted."
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/107607434"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT256-current-contour-D-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT256",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "39a7038a3d122e4b08051d7e8f843c3968dea9b00d0acfb82f74df3c5e80f34f"
+    },
+    {
+      "id": "CT235",
+      "name": "Флигель/лавка Самохвалова, Смирнова 10Б",
+      "address": "ул. Смирнова, 10Б",
+      "phase": "первая половина XIX в.; второй этаж 1891",
+      "caveat": "Сохранившийся флигель/лавка с этажом 1891; габариты по современной и паспортной графике 1988, позднее крыльцо исключено.",
+      "review": "ct235-review.html",
+      "sourceLinks": [
+        {
+          "id": "P1988",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf",
+          "pages": "5,7,22–23,28–31",
+          "role": "1988 passport, graphical plan and documented facades; later state not direct 1917 survey"
+        },
+        {
+          "id": "G2019",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/afd/%D0%90%D0%9A%D0%A2_%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E_%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0.pdf",
+          "pages": "9–10,44–45,48",
+          "role": "signed 26.12.2019 historical-cultural expert act; phases and architectural photographs"
+        },
+        {
+          "id": "LEGAL2020",
+          "url": "https://base.garant.ru/408909951/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+          "role": "2020 protected ensemble 40-o"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120777708"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT235-current-contour-D-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT235",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "88cc9c91663430ff19106903a3588ad97d5772ac37cd5aa0e67eba6386fc20d3"
+    },
+    {
+      "id": "CT236",
+      "name": "Старый дом Селивановской, Смирнова 16",
+      "address": "ул. Смирнова, 16",
+      "phase": "1896 G2019; 1897 P1988; disagreement retained",
+      "caveat": "1896–97: каменный нижний, деревянный верхний этаж. Контур подтверждается графикой 1988, высота крыши оценочна.",
+      "review": "ct236-review.html",
+      "sourceLinks": [
+        {
+          "id": "P1988",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf",
+          "pages": "5,7,22–23,28–31",
+          "role": "1988 passport, graphical plan and documented facades; later state not direct 1917 survey"
+        },
+        {
+          "id": "G2019",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/afd/%D0%90%D0%9A%D0%A2_%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E_%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0.pdf",
+          "pages": "9–10,44–45,48",
+          "role": "signed 26.12.2019 historical-cultural expert act; phases and architectural photographs"
+        },
+        {
+          "id": "LEGAL2020",
+          "url": "https://base.garant.ru/408909951/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+          "role": "2020 protected ensemble 40-o"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120777717"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT236-current-contour-D-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT236",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "a32fc4ed7eb38e5039637bfe92ce515b1a0b22279c2278a6699ac19b252fba0e"
+    },
+    {
+      "id": "CT175",
+      "name": "Дом Константиновых",
+      "address": "Бубнова, 52 (промышленная усадьба Константиновых)",
+      "phase": "1874; 1895",
+      "caveat": "Каменное ядро 1874/1895 по описи 1913/15, поздняя лестница и кухня исключены; неизвестен высотный datum, крыша оценочна.",
+      "review": "konstantinov-house-ct175-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2025, страховые описи и планы",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/705/agiw8el7xyf3329tz3b1o6jz66ju5kut/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20(%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE,%20%D0%91%D1%83%D0%B1%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.,%2052)_compressed.pdf#page=124"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/564377012"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT175-current-contour-D-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT175",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "d22313d80cbd9bd1ab42c60834e6359e8f710bc524cffbb0ffe9e25985365cba"
+    },
+    {
+      "id": "CT191",
+      "name": "Фряньковское земское училище",
+      "address": "7-я Завокзальная ул., 29",
+      "phase": "1912; официальная приёмка 1914",
+      "caveat": "Открыто 1912, принято 1914; план сохранившегося П-образного корпуса 2004. Пристройка 1977 и сарай 1960 исключены. Фряньково вне старой городской черты.",
+      "review": "fryankovo191.html",
+      "sourceLinks": [
+        {
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/43d/8tyvfum6xwu71wrxucihjcdlidfsjp3w/%D0%A4%D0%A0%D0%AF%D0%9D%D0%AC%D0%9A%D0%9E%D0%92%D0%A1%D0%9A%D0%90%D0%AF%20%D0%A8%D0%9A%D0%9E%D0%9B%D0%90_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf",
+          "date": 2026,
+          "expert": "А.М. Тихомиров",
+          "pages": {
+            "history": "4–5",
+            "architectureAndProtection": "5–9",
+            "firstFloorPlan": "42; measured 30.07.2004, from technical passport 2007",
+            "secondFloorPlan": "43; same survey",
+            "photos": "82–84; 12.07.2026"
+          }
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120522190"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT191-current-contour-D-legacy.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT191",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "b2870885136751581dbbb6b1baf699930583389191a228e3b730ed079736b678"
+    },
+    {
+      "id": "CT197",
+      "name": "Дом С.Г. Ямановского",
+      "address": "проспект Ленина 37, литера Б",
+      "phase": "1913",
+      "caveat": "Дом 1913: два этажа над полуподвалом; надстройка 1932 и поздняя западная пристройка исключены. Плоская крыша — нейтральная заглушка. Крохотное наложение декоративной проекции на современный сосед 0,015816 м², наземное пересечение 0.",
+      "review": "alexandrovskaya-next-review.html#CT197",
+      "sourceLinks": [
+        {
+          "title": "order · 3–4",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/2ba/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2027.06.2022%20%E2%84%96%2045-%D0%BE.PDF"
+        },
+        {
+          "title": "official heritage card and photos",
+          "url": "https://culture37.ru/object/zdanie-byvshego-gubprodkoma-gde-rabot/"
+        },
+        {
+          "title": "Официальный перечень, стр. 64",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=64"
+        },
+        {
+          "title": "Кандидат современного OSM, не исторический обмер",
+          "url": "https://www.openstreetmap.org/way/110307370"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/110307370"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT197-legacy-rigid-batch-e.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT197",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "673a2f300642140348dee151a512578bacd5b5e5d6343d91b3e33cf9eba2b439"
+    },
+    {
+      "id": "CT222",
+      "name": "Дом Е.Н. Зубаревой",
+      "address": "Советская, 44",
+      "phase": "1912 (разрешение 13.08.1911)",
+      "caveat": "1912, подписанный проект 1911; проектная графика не исполнительный обмер. Базовый вариант без позднего аттика и неподтверждённого крыльца.",
+      "review": "ct222-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ, научные исследования 2019, p13–16: прошение 11.08.1911, разрешение 13.08.1911, ГАИО Ф2 оп1 Д4730 л10–11об; подписанный проект л12 (p14–15) с двумя графическими шкалами и обозначением А каменный одноэтажный дом, а каменное крыльцо, Б и В деревянные службы/баня. Проект не исполнительный замер.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/849/%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%94%D0%BE%D0%BC%20%D0%97%D1%83%D0%B1%D0%B0%D1%80%D0%B5%D0%B2%D0%BE%D0%B9.pdf#page=13"
+        },
+        {
+          "title": "Фотография в советском паспорте улицы 1988: 4 окна, богатые кирпичные наличники, фигурный аттик с аркой и фланговые тумбы. Аттик не показан на проекте 1911; дата его устройства и исчезновения неизвестна.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/849/%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%94%D0%BE%D0%BC%20%D0%97%D1%83%D0%B1%D0%B0%D1%80%D0%B5%D0%B2%D0%BE%D0%B9.pdf#page=26"
+        },
+        {
+          "title": "Фото 2019: четыре окна и сохранившиеся детали, угол на арочных филенках, мощные ключи, вальмовая кровля без аттика. p18–23: боковой вход и окно, задние открытые/заложенные проемы, позднее состояние слухового окна. Западная стена осмотрена частично.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5b3/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%94%D0%9E%D0%9C%20%D0%97%D0%A3%D0%91%D0%90%D0%A0%D0%95%D0%92%D0%9E%D0%99.pdf#page=5"
+        },
+        {
+          "title": "Свод 1998: 1912; одноэтажный кирпичный дом, торцом к улице, 4 окна, вальмовая кровля, фигурный аттик с аркой и тумбами, ставни.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/849/%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%94%D0%BE%D0%BC%20%D0%97%D1%83%D0%B1%D0%B0%D1%80%D0%B5%D0%B2%D0%BE%D0%B9.pdf#page=6"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/588709946"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT222-legacy-rigid-batch-e.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT222",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "841cef193e0b31a4426082c42e6a18eb9e12c9d0d50bc6ecd052e48c24bdf4e5"
+    },
+    {
+      "id": "CT151",
+      "name": "Главный корпус земской больницы",
+      "address": "Ансамбль Земской больницы, ул. Плетневая",
+      "phase": "1910",
+      "caveat": "Главный корпус Земской больницы 1910: план верхнего этажа 1988/2019 как ориентир, два первоначальных этажа; поздние низкие пристройки исключены. Существующие GLB и техническая опора сохранены.",
+      "review": "zemstvo-main-ct151-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ, исторические сведения с.4",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/f44/01_%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B.pdf#page=4"
+        },
+        {
+          "title": "Архивный обмер, с.19",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/f44/01_%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B.pdf#page=19"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/197687367"
+        },
+        {
+          "title": "Предмет охраны 2021",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/98b/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2024.02.2021%20%E2%84%96%2006-%D0%BE%20%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9E.PDF#page=2"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/197687367"
+        }
+      ],
+      "asset": "zemstvo151-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT159",
+      "name": "Главный дом усадьбы Селиванова",
+      "address": "Смирнова, 39",
+      "phase": "1896, 1906",
+      "caveat": "1896/1906: существующий фронт, историческое расширение до шести осей, кирпичный низ и деревянный верх. Высоты и детали оценочные, исходная пробная посадка не изменена.",
+      "review": "selivanov-ct159-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, исторические и современные фазы",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e6d/3.%20%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.%29.pdf#page=12"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/491599748"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/491599748"
+        }
+      ],
+      "asset": "selivanov159-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT79",
+      "name": "Главный дом К. Д. Буркова",
+      "address": "Пушкина, 29/12",
+      "phase": "Фаза 1899–1917; уточнить отдельные даты элементов",
+      "caveat": "Исторический нижний объём, поздняя деревянная надстройка исключена. Граница кухни и кровельный шов интерпретированы; высоты и детали оценочные. Графика 1915 лишь источниковая.",
+      "review": "burkov-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 20.10.2026 — история усадьбы",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=5"
+        },
+        {
+          "title": "ГАИО ф.2 оп.1 д.4365: архивный план, вероятно 1908; дата на листе не прочитана",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=19"
+        },
+        {
+          "title": "Обмерный план главного дома",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=34"
+        },
+        {
+          "title": "Обмерный план флигеля",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=44"
+        },
+        {
+          "title": "Фотографии фасадов",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=71"
+        },
+        {
+          "title": "План охранных границ и ограды",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=80"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/590246011"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT79-legacy-rigid-batch-f.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT79",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "307ce646fac339ca3eb636f166370ee7de223f087f832fa42bdae68fc416c4e9"
+    },
+    {
+      "id": "CT80",
+      "name": "Бывший набойный корпус усадьбы Буркова",
+      "address": "Пушкина, 29/12",
+      "phase": "Фаза 1899–1917; уточнить отдельные даты элементов",
+      "caveat": "Бывший набойный корпус, историческая фаза 1899; современная опора контура, без утверждения точного исторического профиля.",
+      "review": "burkov-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 20.10.2026 — история усадьбы",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=5"
+        },
+        {
+          "title": "ГАИО ф.2 оп.1 д.4365: архивный план, вероятно 1908; дата на листе не прочитана",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=19"
+        },
+        {
+          "title": "Обмерный план главного дома",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=34"
+        },
+        {
+          "title": "Обмерный план флигеля",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=44"
+        },
+        {
+          "title": "Фотографии фасадов",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=71"
+        },
+        {
+          "title": "План охранных границ и ограды",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/340/bbwtnioncn9pl0qwd8fysqerugvdnoe0/%D0%91%D0%A3%D0%A0%D0%9A%D0%9E%D0%92%20%D0%A4%D0%98%D0%9D%D0%98%D0%A8_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D0%A1%D0%AC.pdf#page=80"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/590246012"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT80-legacy-rigid-batch-f.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT80",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "70036f1c2e3b34ad3abf90e533c6d9ee01d3b77d45b4b2e4194ee1415908a2eb"
+    },
+    {
+      "id": "CT150",
+      "name": "Морг и часовня Куваевской больницы (лит. Е)",
+      "address": "Ермака 52/2, корпус лит. Е",
+      "phase": "1909–1910",
+      "caveat": "Историческое кирпичное ядро морга и часовни; поздний гараж исключён, детали оценочны.",
+      "review": "kuvaev150-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2024, с.11–12. Лит. Е и отдельная караульня",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/173/y4t8rc482ios24v4jgnfwvtvnpmzm0qt/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C%20%D0%9A%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B.pdf#page=11"
+        },
+        {
+          "title": "Приказ 09.06.2020 №38-о, графика с.3, координаты с.4",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-09.06.2020-%E2%84%96-38-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf#page=3"
+        },
+        {
+          "title": "Паспорт от 19.04.1988, с.2–3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F-%D0%BE%D1%82-19.04.1988-%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C.pdf#page=3"
+        },
+        {
+          "title": "Региональная карточка ансамбля, описание и галерея",
+          "url": "https://culture37.ru/object/ansambl-bolniczy-kuvaevyh-glavnyj-k/"
+        },
+        {
+          "title": "Фото из галереи, вероятно лит. Е (без подписи)",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/DSC_0382-scaled.jpg"
+        },
+        {
+          "title": "Второй ракурс, вероятно лит. Е (без подписи)",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/DSC_0383-scaled.jpg"
+        },
+        {
+          "title": "Более ранний ракурс из галереи, вероятно лит. Е (без даты и подписи)",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA-19-scaled.jpg"
+        },
+        {
+          "title": "OSM way681750651",
+          "url": "https://www.openstreetmap.org/way/681750651/history"
+        },
+        {
+          "title": "Соборы.ру: караульня, перестроенная в часовню 2003; иной объект",
+          "url": "https://sobory.ru/article/?object=11458"
+        },
+        {
+          "title": "План 1915 — подписанный больничный участок",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "План 1920",
+          "url": "https://etomesto.com/map-ivanovo_1920/"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/681750651"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT150-legacy-rigid-batch-f.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT150",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "815cac1086a6e37b08a7c5b9d4ba0ae082e98c986e66481391c227f37f6e2b20"
+    },
+    {
+      "id": "CT158",
+      "name": "Сухаревское 1-е женское приходское училище",
+      "address": "Смирнова, 42/2 (южная часть у Пророкова)",
+      "phase": "1914",
+      "caveat": "Южное Г-образное ядро приходского училища; современный контур — опора размещения, не исторический обмер.",
+      "review": "suharev-school-ct158-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, исторические и современные фазы",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e6d/3.%20%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.%29.pdf#page=22"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/194085213"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/194085213"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT158-legacy-rigid-batch-f.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT158",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "0cb20f2155772b5d0c9e7add53ce30bd9cc368c568dd2f6bfae41acf8778c8d0"
+    },
+    {
+      "id": "CT209",
+      "name": "Соединённый банк",
+      "address": "Красной Армии, 11",
+      "phase": "1883, 1904, 1914",
+      "caveat": "Исторический двухэтажный банк, не современный трёхэтажный объём; размеры по источникам и существующему контуру, без утверждения точной исторической кровли.",
+      "review": "ct209-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023: одноэтажный дом 1883, надстройка 1914, 1904 лестничный ризалит; третий этаж 1955 не реализован; главный фасад шестипилястровый, фронтон в центре, трёхскатная вальмовая кровля с восточным щипцом. Перечень обмеров 1957/1976, сами чертежи не приложены. 1527 м² площадь здания по сведениям 2003, не пятно. · с. 4, 7–10",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e11/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%91%D0%B0%D0%BD%D0%BA%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9.pdf"
+        },
+        {
+          "title": "Паспорт 1988, фотографии фасада и ризалита. Историческая открытка p6 изображает предыдущий облик; для 1914 взято описание и сохранившийся фасад. · с. 2–3, 6–11",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/4/44/Passport_3700001406.pdf"
+        },
+        {
+          "title": "Фаза 1914; фасад 11 оконных осей и асимметричный вход. · с. 2, 5, 8",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/1/16/Passport_3700001403.pdf"
+        },
+        {
+          "title": "Официальное архитектурное описание.",
+          "url": "https://culture37.ru/object/bank-soedinitelnyj/"
+        },
+        {
+          "title": "Паспорт 1988 с.3: ГАИО Ф.2 оп.1 д.5009 первоначальный проект и поэтажные планы; д.5231 дело о переоценке. Оригинальные листы не получены.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/4/44/Passport_3700001406.pdf#page=3"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/119148190"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT209-legacy-rigid-batch-f.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT209",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "ca1fc8e37aba1b1a146f79dce7a93a32d6c1e689df1520be2017e4191acc7b08"
+    },
+    {
+      "id": "CT109",
+      "name": "Жилой дом В.С. Лаханина",
+      "address": "Дзержинского, 8, 8А",
+      "phase": "XIX век, перестройка 1913",
+      "caveat": "Историческое ядро без поздней боковой пристройки; IoU 0,761, покрытие исторического тела современным контуром 89,31%. Высоты и кровля оценочные, исходная посадка не менялась.",
+      "review": "lahanin-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 03.12.2026 — фото, описание фасадов",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=8"
+        },
+        {
+          "title": "Исторический план 1856",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=15"
+        },
+        {
+          "title": "Векторный план исходных объемов, с.22, координаты с.23",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=22"
+        },
+        {
+          "title": "Обмерные планы магазина",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=40"
+        },
+        {
+          "title": "Обмеры жилого дома",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=46"
+        },
+        {
+          "title": "Схема и размеры жилого дома",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0e5/tuc4dyqccmvsoslktadmur7r8ulvbe1o/%D0%98%D1%82%D0%BE%D0%B3%20%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%92%D0%90%D0%9D%D0%9E%D0%92%D0%9E%20%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%9B%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0.pdf#page=49"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/118638674"
+        }
+      ],
+      "asset": "lahanin109-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT124",
+      "name": "Жилой дом специалистов фабрики наследников Н.Ф. Зубкова",
+      "address": "Фабричный проезд, 2",
+      "phase": "Рубеж XIX и XX веков",
+      "caveat": "Жилой дом специалистов фабрики Зубкова, рубеж XIX–XX вв.; не заводоуправление. Тыльные проёмы и высоты условны. Современный Фабричный проезд возник в 1927, не историческая улица.",
+      "review": "zubkov124-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2017, история корпуса, с.6",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=6"
+        },
+        {
+          "title": "Фасадные фотографии 2016, с.62",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=62"
+        },
+        {
+          "title": "Фотографии лестницы и детали, с.63–64",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=63"
+        },
+        {
+          "title": "План охраняемых корпусов, с.19",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=19"
+        },
+        {
+          "title": "OSM way116798718, современный контур",
+          "url": "https://www.openstreetmap.org/way/116798718"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/116798718"
+        }
+      ],
+      "asset": "zubkov124-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT147",
+      "name": "Каретник с кучерскими усадьбы А. И. Гарелина",
+      "address": "Володиной, 4 стр.5",
+      "phase": "вторая половина XIX, существование и назначение подтверждены статистическим описанием 1906",
+      "caveat": "Каретник с кучерскими, документирован 1906; позднее флигель. Исторические ворота/тыльные окна не установлены; высоты и рельеф условны. Графическая линия 1915 не доказанная дорога.",
+      "review": "garelina-carriage-ct147-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, с.37–38 и 53: статистическое описание 1906, тип и конфигурация",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=37"
+        },
+        {
+          "title": "ГИКЭ 2026, с.108: архивный чертёж ГАИО Ф.1157 Оп.2 Д.7384 Л.1",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=108"
+        },
+        {
+          "title": "ГИКЭ 2026, фото современного корпуса",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=124"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/211102825"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/211102825"
+        }
+      ],
+      "asset": "estate147-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT148",
+      "name": "Коровник усадьбы А. И. Гарелина",
+      "address": "Володиной, 4 стр.7",
+      "phase": "вторая половина XIX — нач. XX; документирован к 1906, позднее назван конюшней, отличать от утраченной конюшни",
+      "caveat": "Коровник, документирован 1906, позже назван конюшней. Самостоятельная историческая конюшня утрачена. Дата строительства и высоты оценочные.",
+      "review": "garelina-cowbarn-ct148-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, с.37–38 и 53: статистическое описание 1906, тип и конфигурация",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6f9/8.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB.%2C%204%29.pdf#page=37"
+        },
+        {
+          "title": "ГИКЭ 2026, с.108: архивный чертёж ГАИО Ф.1157 Оп.2 Д.7384 Л.1",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=108"
+        },
+        {
+          "title": "ГИКЭ 2026, фото современного корпуса",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e38/q0j3aayvmxroi108gr59volckkqfy250/%D0%93%D0%98%D0%9A%D0%AD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A3%D1%81%D0%93%D0%B0%D1%80%D0%B5%D0%BB_%D1%82%D0%B5%D1%80%D0%9E%D0%9A%D0%9D_05_%D1%83%D1%82%D0%BE%D1%87_%D0%B8_%D1%82%D0%B5%D1%80_%D1%88%D1%82%D0%B0%D0%BC%D0%BF%D0%B8%D0%BA_compressed.pdf#page=128"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/480646487"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/480646487"
+        }
+      ],
+      "asset": "estate148-scene.glb",
+      "kind": "existing"
+    },
+    {
+      "id": "CT312",
+      "name": "Главный жилой дом усадьбы С.В. Лаханина",
+      "address": "Ермака ул., 14",
+      "phase": "1879, 1886",
+      "caveat": "Модель по утверждённому проекту 1886, не исполнительный обмер. Историческое тело полностью внутри современного общего контура, поздние части не добавлены. Габариты и масштаб не изменены.",
+      "review": "CT312-314-review.html#CT312",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень, стр. 56",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=56"
+        },
+        {
+          "title": "ГИКЭ 16.12.2025",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf"
+        },
+        {
+          "title": "Масштабный проект, с.64",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf#page=64"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/718929647"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT312-legacy-rigid-batch-i.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT312",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "759563a5ff9a12e97d3ab333c9ef03601a7b2964f61d741fcf749ffbe5b89dd0"
+    },
+    {
+      "id": "CT138",
+      "name": "Жилой дом и рогожная мастерская С. О. Сергеева",
+      "address": "Дальний тупик, 6",
+      "phase": "1905–1907 мастерская; второй этаж вероятно 1910-е",
+      "caveat": "Каменная мастерская Сергеева, верхний жилой этаж предположительно 1910-х, точная дата не установлена. Современный контур не исторический обмер; одна техническая опора нормализована без изменения площади. Важное уточнение размеров (не переносим текущий контур на исторический): план БТИ 1990, лит.А, 10,58×24,90=263,442 м², H6,70 м с неопределённым высотным отсчётом, объём порядка1770 м³, средняя внутренняя высота3,10 м. План1966 с изменениями согласуется с размерами. Описание ГИКЭ2023 приблизительно11,5×26,5=304,75 м², отдельно примыкающий разрушенный одноэтажный объём. Современный OSM211102787 12,80027×25,02433, 320,31724 м² (+21,59% к БТИ); существующая модель 320,317959 м² — прокси современного контура, не обмер1917. Документально подтверждённого увеличения корпуса, объясняющего разницу, нет. Исторический контур HOLD. Никакого масштабирования, смещения, изменения BIN или техоснования; существующая оценочная посадка сохраняется.",
+      "review": "sergeev-ct138-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2023, Дальний тупик 6, с.9,11–16 — облик, фазы и архив",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d78/7.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%A2%D1%83%D0%BF%D0%B8%D0%BA%20%D1%83%D0%BB.%2C%206%29.pdf#page=13"
+        },
+        {
+          "title": "ГИКЭ 28.05.2024, с.16 — сведения налоговой ведомости 1909",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/837/vlcfn2e0mpkq7842juyla6t6woluzmw6/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8%20%D0%AD%D0%A6%D0%9F%20%D0%9F%D0%97%D0%9E%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%96%D0%98%D0%9B%D0%9E%D0%99%20%D0%94%D0%9E%D0%9C_%D0%BE%D1%82%2028.05.24.pdf#page=16"
+        },
+        {
+          "title": "Современный контур OSM 211102787",
+          "url": "https://www.openstreetmap.org/way/211102787"
+        },
+        {
+          "title": "Противоречащий ему современный служебный проезд OSM 1223747890",
+          "url": "https://www.openstreetmap.org/way/1223747890"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/211102787"
+        },
+        {
+          "title": "ГИКЭ: план БТИ 1990, с.28",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ad8/fw408wncq4aul3jbebzdn51oc0t65mpo/2.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%A2%D1%83%D0%BF%D0%B8%D0%BA%20%D1%83%D0%BB.%2C%206%29.pdf#page=28"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT138-legacy-rigid-batch-i.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT138",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "f38837255bd761698151042dbbb8f8d7d9129c1fd135d70cea89f044433cdce1"
+    },
+    {
+      "id": "CT165",
+      "name": "Набойный корпус мануфактуры О. И. Щудрова",
+      "address": "Красногвардейская, 12а",
+      "phase": "1820-е",
+      "caveat": "Набойный корпус Щудрова, историческое ядро А1/А, поздняя часть А3 исключена. Современный контур и охранная графика, не историческая геодезия.",
+      "review": "shchudrov-print-ct165-review.html",
+      "sourceLinks": [
+        {
+          "title": "Исторический источник 1",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/9d5/Akt_GIKE_Krasnogvardeyskaya.pdf"
+        },
+        {
+          "title": "Исторический источник 2",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/b00/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2001.02.2023%20%E2%84%96%2016-%D0%BE.pdf#page=3"
+        },
+        {
+          "title": "Исторический источник 3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-19.12.2016-%E2%84%96-113-%D0%BE.pdf#page=3"
+        },
+        {
+          "title": "Исторический источник 4",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/0/01/Passport_3700000569.pdf#page=5"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120777699"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT165-legacy-rigid-batch-i.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT165",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "aa9508d239985691c1cffca091b9ac7a874810cf93f01d1164c17b6817867863"
+    },
+    {
+      "id": "CT116",
+      "name": "Товарищество Иваново-Вознесенской мануфактуры — В2 и В3 — В2, приготовительный корпус",
+      "address": "ул. Наговицыной-Икрянистовой, 6В2",
+      "phase": "Старый ткацкий ансамбль 1867/1883, до 1917; отдельные точные годы В2/В3 не установлены",
+      "caveat": "Приготовительный корпус В2, четыре этажа, пять южных осей; западный ритм оценочный. Техническая опора по нынешнему DSM до 2,965 м, не историческая отметка. Соседняя котельная имеет отдельную опору; только локальный декоративный шов, полная проекция 0,02073 м², историческая высотная связь неизвестна.",
+      "review": "dmitriev-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2017, описание старого ткацкого корпуса",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=7"
+        },
+        {
+          "title": "ГИКЭ 2017, предмет охраны, различение литер",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=14"
+        },
+        {
+          "title": "ГИКЭ 2017, фотографии В2",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=65"
+        },
+        {
+          "title": "ГИКЭ 2017, фотографии В3",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=66"
+        },
+        {
+          "title": "ГИКЭ 2022, уточнение поздних пристроек",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/170/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE,%20%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80.%29.pdf#page=6"
+        },
+        {
+          "title": "OSM, В2",
+          "url": "https://www.openstreetmap.org/way/691819537"
+        },
+        {
+          "title": "OSM, В3",
+          "url": "https://www.openstreetmap.org/way/691819538"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/691819537"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT116-legacy-rigid-batch-j.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT116",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "f44c9a27523c463d51cba1696c094c8cc17842c464b3f434364327f513c6f922"
+    },
+    {
+      "id": "CT117",
+      "name": "Товарищество Иваново-Вознесенской мануфактуры — В2 и В3 — В3, паровая котельная",
+      "address": "ул. Наговицыной-Икрянистовой, 6В3",
+      "phase": "Старый ткацкий ансамбль 1867/1883, до 1917; отдельные точные годы В2/В3 не установлены",
+      "caveat": "Паровая котельная В3, двухсветная композиция; трубы и башни без подтверждения не добавлены. Текущая техническая опора до 1,814 м, отдельно от В2; декоративный шов 0,02073 м² в общей проекции, не историческая стыковка.",
+      "review": "dmitriev-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2017, описание старого ткацкого корпуса",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=7"
+        },
+        {
+          "title": "ГИКЭ 2017, предмет охраны, различение литер",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=14"
+        },
+        {
+          "title": "ГИКЭ 2017, фотографии В2",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=65"
+        },
+        {
+          "title": "ГИКЭ 2017, фотографии В3",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=66"
+        },
+        {
+          "title": "ГИКЭ 2022, уточнение поздних пристроек",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/170/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE,%20%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80.%29.pdf#page=6"
+        },
+        {
+          "title": "OSM, В2",
+          "url": "https://www.openstreetmap.org/way/691819537"
+        },
+        {
+          "title": "OSM, В3",
+          "url": "https://www.openstreetmap.org/way/691819538"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/691819538"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT117-legacy-rigid-batch-j.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT117",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "2174161622ac00a0d89b22efb00a43f8b4f5b3bb5304ff176759c5025d32309e"
+    },
+    {
+      "id": "CT66",
+      "name": "Южный корпус Удиных",
+      "address": "ул. Крутицкая, 31, южный корпус",
+      "phase": "первая треть XIX, реконструкция 1900",
+      "caveat": "Южный корпус Удиных, первая треть XIX века предположительно, перестройка 1900. Прежний силуэт и масштаб сохранены; техническая опора по нынешнему крутому DSM до 4,905 м, не исторический цоколь.",
+      "review": "krutitskaya07.html#CT-66",
+      "sourceLinks": [
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/459390317"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT66-legacy-rigid-batch-k.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT66",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "856ed3c0b4ce14a4687114d4d8c9e46086214417a513486bfa3993aee4dd4e3e"
+    },
+    {
+      "id": "CT68",
+      "name": "Дом А.Х. Бабенкова — Ф.Я. Фокина",
+      "address": "ул. Крутицкая, 27, лит. А6",
+      "phase": "первая половина XIX, Фокины с 1899",
+      "caveat": "Дом Бабенкова—Фокина, первая половина XIX века, у Фокиных с 1899. Нынешняя облицовка отличается, исторический цвет неизвестен. Техническая опора до 2,156 м по современному DSM.",
+      "review": "krutitskaya07.html#CT-68",
+      "sourceLinks": [
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/118064732"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT68-legacy-rigid-batch-k.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT68",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "10b34b37f1a337f796166878eaf0abbc6325a48a4309fb3d31f88fadc993159b"
+    },
+    {
+      "id": "CT67",
+      "name": "Северный набойный корпус Удиных",
+      "address": "ул. Крутицкая, 31, северный корпус",
+      "phase": "первая треть XIX, двухэтажная фаза 1900; 3-й этаж не датирован до 1917",
+      "caveat": "Северный производственный корпус Удиных, два подтверждённых этажа по описанию 1900; поздний или недатированный третий исключён. Современный уклон, техническая опора до 3,763 м. Со смежным CT66 декоративный/численный нахлёст 0,003867 м², не пересечение тел; отметки раздельные.",
+      "review": "krutitskaya07.html#CT-67",
+      "sourceLinks": [
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-03.12.2019-%E2%84%96-32-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-12.12.2019-%E2%84%96-207-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/118064750"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT67-legacy-rigid-batch-k-expansion.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT67",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "c94a24c74dc41a607288d3a0022ffe0d19a8a9df8002b9c9aa5ebd32181ea4e7"
+    },
+    {
+      "id": "CT63",
+      "name": "Главный дом управляющего вотчиной Шереметевых",
+      "address": "ул. Крутицкая, 33, лит. А",
+      "phase": "перв. треть XIX; 1860-е переход к Шереметевым",
+      "caveat": "Дом управляющего вотчиной Шереметевых, первая треть XIX века. Историческая П-образная форма, задняя выемка приблизительна, позднее заполнение исключено. Современная окраска ориентир, исходная неизвестна. Опора до 2,479 м по нынешнему DSM.",
+      "review": "krutitskaya07.html#CT-63",
+      "sourceLinks": [
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/object/votchinnaya-kontora-grafov-sheremetev/"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/object/ulicza-kruticzkaya-fragment-zastrojki/"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://culture37.ru/wp-content/uploads/2018/04/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-30.12.2014-%E2%84%96-124-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+        },
+        {
+          "title": "Архитектурные источники, Крутицкая",
+          "url": "https://bibl.nngasu.ru/electronicresources/uch-metod/education/872315.pdf#page=44"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/118064726"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT63-legacy-rigid-batch-k-expansion.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT63",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "9df699c1224e91bd933176673d68f7a1aa5264d53a822746a9958c995fe407cc"
+    },
+    {
+      "id": "CT184",
+      "name": "Усадьба И. Д. Бурылина — Дом-особняк И. Д. Бурылина",
+      "address": "ул. Батурина, 13",
+      "phase": "1910–1913, А. А. Галецкий",
+      "caveat": "Усадьба И.Д. Бурылина (нынешний ЗАГС), фаза 1913. Охранный графический контур около 892,47 м², не исторический обмер; нынешний OSM 1062,68 м². Сохранены размеры модели и историческое ядро, поздние объёмы исключены. Высота, кровля и выступы оценочные; техническая опора до 1,813 м.",
+      "review": "burylin-ensemble-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 20.10.2026, источник",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c8f/9re4va5u34nrc4tg0mt8xgtarr817hmr/%D0%98%D0%92%D0%90%D0%9D%20%D0%91%D0%A3%D0%A0%D0%AB%D0%9B%D0%98%D0%9D%20_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "Приказ 17.12.2026 №84-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c76/98z27chqyaek8kbbid0pwe0dr8bph8dk/4.%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%2084-%D0%BE%20v%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80f.pdf"
+        },
+        {
+          "title": "Перечень 23.12.2026, №326",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=50"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/110263412"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "CT184-legacy-rigid-batch-l184.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT184",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "b2f1e7c06df218e5ad787ce830a0c9a5a48ebd1a2e5b17574518e615995d0951"
+    },
+    {
+      "id": "CT22",
+      "name": "Куваевская мануфактура — заводоуправление (лит. А)",
+      "address": "пр. Ленина, 21 (ансамбль)",
+      "phase": "1893 (программа строительства)",
+      "caveat": "Заводоуправление 1893, охраняемое ядро 22×22 м; современный уличный фронт23,86 м, совмещение середины без масштабирования. Техническая полупрозрачная опора по нынешнему DSM до1,915 м, не исторический цоколь.",
+      "review": "kuvaev07.html",
+      "sourceLinks": [
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-13.09.2016-%E2%84%96-217-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=2"
+        },
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-29.07.2016-%E2%84%96-42-%D0%BE.pdf#page=12"
+        },
+        {
+          "title": "Current exact OSM building outlines, not historical survey",
+          "url": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9630,56.9980,40.9770,57.0100"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/115089571"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-22"
+      ],
+      "downloadFilename": "CT22-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT22",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT25",
+      "name": "Мануфактура Ямановских — дом служащих",
+      "address": "ул. Зверева, 9",
+      "phase": "1910",
+      "caveat": "Дом служащих 1910, восемь осей длинного фасада, габариты по современному контуру. Техническая опора до1,539 м, не исторический обмер.",
+      "review": "yamanovsky07.html",
+      "sourceLinks": [
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/733/s8qffmo8t4t1j6i2fwjqskzgd6u6n43l/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%94%D0%9C%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%202.0%20(2).pdf"
+        },
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://culture37.ru/object/manufaktura-yamanovskogo-odno-iz-sta/"
+        },
+        {
+          "title": "Current exact OSM building outlines, not historical survey",
+          "url": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9630,56.9980,40.9770,57.0100"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/592173007"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-25"
+      ],
+      "downloadFilename": "CT25-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT25",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT27",
+      "name": "Фабрика Кокушкиных и Маракушевых — Отделочный корпус",
+      "address": "ул. Жиделёва, 1",
+      "phase": "1890-е",
+      "caveat": "Отделочный корпус 1890-х, исторический контур около22×56 м, поздний объём исключён. Техническая полупрозрачная опора до5,283 м по нынешнему DSM, не исторический цоколь.",
+      "review": "kokushkin07.html",
+      "sourceLinks": [
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf"
+        },
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://culture37.ru/object/fabrika-torgovogo-doma-z-l-kokushkina/"
+        },
+        {
+          "title": "Current exact OSM building outlines, not historical survey",
+          "url": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9630,56.9980,40.9770,57.0100"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/123324700"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-27"
+      ],
+      "downloadFilename": "CT27-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT27",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT23",
+      "name": "Куваевская мануфактура — служебные корпуса лит. В/В1/В2",
+      "address": "пр. Ленина, 21 (ансамбль)",
+      "phase": "1893 (программа строительства)",
+      "caveat": "Единая прежняя модель служебных корпусов В/В1/В2 1893, поздняя надстройка исключена. Современный общий контур двух частей; модель не разбита на новые объекты. Техническая полупрозрачная опора до4,760 м, не исторический цоколь.",
+      "review": "kuvaev07.html",
+      "sourceLinks": [
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-13.09.2016-%E2%84%96-217-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=2"
+        },
+        {
+          "title": "Original legal/source and architectural documentation",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-29.07.2016-%E2%84%96-42-%D0%BE.pdf#page=12"
+        },
+        {
+          "title": "Current exact OSM building outlines, not historical survey",
+          "url": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9630,56.9980,40.9770,57.0100"
+        },
+        {
+          "title": "Existing factory passport — separate auxiliary corps",
+          "url": "kuvaev07.html"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/118409760"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/88587358"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-23-В",
+        "CT-23-В1",
+        "CT-23-В2"
+      ],
+      "downloadFilename": "CT23-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT23",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT34",
+      "name": "Иваново-Вознесенское низшее механико-техническое училище",
+      "address": "ул. Московская, 48/2",
+      "phase": "1893–1899",
+      "caveat": "Строительство 1893–1894, сдано 1899; два этажа исторической фазы, надстройка 1930-х исключена. Точная прежняя модель и положение неизменны, современный контур не исторический обмер. Общая техническая отметка 25,98 по нынешнему DSM.",
+      "review": "moscow-school07.html",
+      "sourceLinks": [
+        {
+          "title": "Архитектурное описание",
+          "url": "https://culture37.ru/object/uchilishhe-nizshee-mehaniko-tehnicheskoe/"
+        },
+        {
+          "title": "Архив: строительство училища",
+          "url": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/lyudi-sobytiya-idei-dokumenty-sentyabrya-sozdanie-ivanovo-voznesenskogo-nizshego-mehaniko-tehnicheskogo-uchilischa-1026"
+        },
+        {
+          "title": "Предмет охраны Московской улицы 2021, стр.8–9",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/028/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2030.09.2021%20%E2%84%96%20156-%D0%BE%20w%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eu.PDF"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120776134"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-34"
+      ],
+      "downloadFilename": "CT34-legacy-subset-batch-m.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT34",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "feed563fcbca182998dcf1a84fc118d356cfe3a1e6065230fcdaa537d751e509"
+    },
+    {
+      "id": "CT35",
+      "name": "Старый корпус при механико-техническом училище",
+      "address": "ул. Московская, 48/2",
+      "phase": "середина XIX в.",
+      "caveat": "Старый корпус середины XIX века присоединён к училищу в фазу 1893–1894. Прежняя модель, положение и масштаб сохранены. Общая техническая отметка 25,98 по современному DSM, не исторический уровень.",
+      "review": "moscow-school07.html",
+      "sourceLinks": [
+        {
+          "title": "Архитектурное описание",
+          "url": "https://culture37.ru/object/uchilishhe-nizshee-mehaniko-tehnicheskoe/"
+        },
+        {
+          "title": "Архив: строительство училища",
+          "url": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/lyudi-sobytiya-idei-dokumenty-sentyabrya-sozdanie-ivanovo-voznesenskogo-nizshego-mehaniko-tehnicheskogo-uchilischa-1026"
+        },
+        {
+          "title": "Предмет охраны Московской улицы 2021, стр.8–9",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/028/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2030.09.2021%20%E2%84%96%20156-%D0%BE%20w%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eu.PDF"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/120776134"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-35"
+      ],
+      "downloadFilename": "CT35-legacy-subset-batch-m.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT35",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "c73cba96c247f82ecd9a3dbdd1b97170130ce6ef20422d64fd02ce44f04de37c"
+    },
+    {
+      "id": "CT16",
+      "name": "Дом фабриканта Фокина",
+      "address": "ул. Советская, 30",
+      "phase": "конец XIX — начало XX в. (облик)",
+      "caveat": "Дом фабриканта Фокина, облик конца XIX — начала XX века. Прямое жёсткое совмещение с сохранившимся современным контуром без масштабирования; историческая высота и фаза фасада оценочны. Исходный старый ансамбль сохранён.",
+      "review": "fokin07.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное описание жилого дома",
+          "url": "https://culture37.ru/object/promyshlenno-zhilaya-usadba-zhiloj-dom/"
+        },
+        {
+          "title": "Официальное описание набойного корпуса",
+          "url": "https://culture37.ru/object/nabojnyj-korpus-manufaktury-fokinyh/"
+        },
+        {
+          "title": "Охранный план дома, приказ № 129",
+          "url": "https://culture37.ru/wp-content/uploads/2017/06/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-30.12.2014-%E2%84%96-129-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+        },
+        {
+          "title": "Охранный план набойного корпуса, приказ № 132",
+          "url": "https://culture37.ru/wp-content/uploads/2018/04/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-30.12.2014-%E2%84%96-132-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-16"
+      ],
+      "downloadFilename": "CT16-legacy-rigid-batch-n.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT16",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "2c746ba52e218d8990ba70e46b65a13709637d397b1fb760f46047995a91e6ce"
+    },
+    {
+      "id": "CT17",
+      "name": "Набойный корпус мануфактуры Фокиных",
+      "address": "ул. Советская, 32",
+      "phase": "начало XIX в., с перестройками",
+      "caveat": "Набойный корпус начала XIX века с перестройками; длинный корпус по Конюшенному, поздняя двухэтажная часть по Негорелой. Фаза, границы и высоты приблизительны. Прямое совмещение с современным контуром без масштабирования.",
+      "review": "fokin07.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное описание жилого дома",
+          "url": "https://culture37.ru/object/promyshlenno-zhilaya-usadba-zhiloj-dom/"
+        },
+        {
+          "title": "Официальное описание набойного корпуса",
+          "url": "https://culture37.ru/object/nabojnyj-korpus-manufaktury-fokinyh/"
+        },
+        {
+          "title": "Охранный план дома, приказ № 129",
+          "url": "https://culture37.ru/wp-content/uploads/2017/06/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-30.12.2014-%E2%84%96-129-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+        },
+        {
+          "title": "Охранный план набойного корпуса, приказ № 132",
+          "url": "https://culture37.ru/wp-content/uploads/2018/04/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-30.12.2014-%E2%84%96-132-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-17"
+      ],
+      "downloadFilename": "CT17-legacy-rigid-batch-n.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT17",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "124bfd04f916aa05f4e50df42afc9e8c4d79cb8d26160773c9c05e9552eb642b"
+    },
+    {
+      "id": "CT31",
+      "name": "Усадьба Рябчиковых — жилой дом и въездные ворота",
+      "address": "ул. Багаева, 22/22",
+      "phase": "XIX в., ворота 1886",
+      "caveat": "Дом и ворота усадьбы Рябчиковых, ворота 1886; прямое совмещение по нынешнему фасаду Багаева, 91,745% исходного тела внутри современного контура. Въездные ворота — прежняя модель, не точный исторический обмер; CT32/33 остаются прежним источниковым остатком.",
+      "review": "ryabchikov07.html",
+      "sourceLinks": [
+        {
+          "title": "GIKЭ and protected estate source",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/08e/go73bo2h102pmcrmbvlabhonujvxhrr3/%D0%A0%D0%AF%D0%91%D0%A7%D0%98%D0%9A%D0%9E%D0%92%20_merged_2_merged_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf"
+        },
+        {
+          "title": "GIKЭ and protected estate source",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf"
+        },
+        {
+          "title": "GIKЭ and protected estate source",
+          "url": "https://ivgazeta.ru/document/2026/12/07/prikaz_komiteta_ivanovskoy_oblasti_po_gosudarstvennoy_ohrane_obektov_kulturnogo_naslediya_ot_02_12_2026_74_o"
+        },
+        {
+          "title": "GIKЭ and protected estate source",
+          "url": "https://www.naukaru11.ru/ru/nauka/publications/article/6a9c14ac32807fdbab86114a/istoriko-arhitekturnyy-analiz-kompleksa-dorevolyucionnoy-promyshlennoy-usad-by-ryabchikovyh-v-g-ivanovo/view"
+        },
+        {
+          "title": "GIKЭ and protected estate source",
+          "url": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "title": "Current OSM preserved house, no historical survey",
+          "url": "https://www.openstreetmap.org/way/322219621"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-31"
+      ],
+      "downloadFilename": "CT31-legacy-rigid-batch-n2.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT31",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "b45b1b43b41ed2e04fd52ed4cce8fe8f8dc6bf5ead136dc5248457c4946309a9"
+    },
+    {
+      "id": "CT47",
+      "name": "Усадьба И. Е. Сакина — главный каменный дом",
+      "address": "ул. Ермака, 20, 20В, 20Г (ансамбль)",
+      "phase": "1900–1902",
+      "caveat": "Главный каменный дом 1900–1902, С.В. Напалков; сохраняемое ядро охранной графики, без недоказанных проектных аттика и люкарн. Исходная позиция и масштаб неизменны.",
+      "review": "sakin07.html",
+      "sourceLinks": [
+        {
+          "title": "Исследование Савельевой, 2022",
+          "url": "https://pnj.nngasu.ru/word/articles/1-2022/25.pdf"
+        },
+        {
+          "title": "ГИКЭ 2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/cc7/i7rwffavlrg63h5blx2av2rhmf54bpkc/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%A1%D0%B0%D0%BA%D0%B8%D0%BD%D0%B0%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-47"
+      ],
+      "downloadFilename": "CT47-legacy-subset-batch-sakin.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT47",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "d8e6bb282fc772d4a07483e66a7cd0fa76c66b509c31c2f21958d6813db22da4"
+    },
+    {
+      "id": "CT49",
+      "name": "Усадьба И. Е. Сакина — торговая лавка",
+      "address": "ул. Ермака, 20, 20В, 20Г (ансамбль)",
+      "phase": "1902–1903",
+      "caveat": "Торговая лавка 1902–1903, сохраняемое ядро по охранной графике (не отдельный современный OSM). Прежняя позиция и масштаб.",
+      "review": "sakin07.html",
+      "sourceLinks": [
+        {
+          "title": "Исследование Савельевой, 2022",
+          "url": "https://pnj.nngasu.ru/word/articles/1-2022/25.pdf"
+        },
+        {
+          "title": "ГИКЭ 2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/cc7/i7rwffavlrg63h5blx2av2rhmf54bpkc/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%A1%D0%B0%D0%BA%D0%B8%D0%BD%D0%B0%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-49"
+      ],
+      "downloadFilename": "CT49-legacy-subset-batch-sakin.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT49",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "7b054cc4ecaf2dcef29ddfa8cd94a2d0ecd3953b763802bd71fa914a5be36bf9"
+    },
+    {
+      "id": "CT55",
+      "name": "Усадьба И. Е. Сакина — каменная встройка",
+      "address": "ул. Ермака, 20, 20В, 20Г (ансамбль)",
+      "phase": "1908",
+      "caveat": "Каменная встройка 1908, охранная графика, отдельная существующая часть; исходные высоты/масштаб и положение неизменны.",
+      "review": "sakin07.html",
+      "sourceLinks": [
+        {
+          "title": "Исследование Савельевой, 2022",
+          "url": "https://pnj.nngasu.ru/word/articles/1-2022/25.pdf"
+        },
+        {
+          "title": "ГИКЭ 2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/cc7/i7rwffavlrg63h5blx2av2rhmf54bpkc/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%A1%D0%B0%D0%BA%D0%B8%D0%BD%D0%B0%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-55"
+      ],
+      "downloadFilename": "CT55-legacy-subset-batch-sakin.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT55",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "aedf6ef279ae4fa6b7c1a553d9c65b165f900e392aecc03dfe3d89c1ef53f851"
+    },
+    {
+      "id": "CT56",
+      "name": "Усадьба И. Е. Сакина — конюшня",
+      "address": "ул. Ермака, 20, 20В, 20Г (ансамбль)",
+      "phase": "конец XIX — начало XX в. (ансамбль)",
+      "caveat": "Конюшня конца XIX — начала XX века, охранная графика, не исторический обмер. Прежние размеры, положение и уровень.",
+      "review": "sakin07.html",
+      "sourceLinks": [
+        {
+          "title": "Исследование Савельевой, 2022",
+          "url": "https://pnj.nngasu.ru/word/articles/1-2022/25.pdf"
+        },
+        {
+          "title": "ГИКЭ 2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/cc7/i7rwffavlrg63h5blx2av2rhmf54bpkc/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%A1%D0%B0%D0%BA%D0%B8%D0%BD%D0%B0%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-56"
+      ],
+      "downloadFilename": "CT56-legacy-subset-batch-sakin.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT56",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "c82e42052bb328bbc4ecebbe6333be4701ece4b3615d9c0eac92fd61a8a5b506"
+    },
+    {
+      "id": "CT57",
+      "name": "Усадьба И. Е. Сакина — каретный сарай",
+      "address": "ул. Ермака, 20, 20В, 20Г (ансамбль)",
+      "phase": "конец XIX — начало XX в. (ансамбль)",
+      "caveat": "Каретный сарай конца XIX — начала XX века; 93,8% площади исходного тела входит в современный OSM, 6,2% вне. Восточный выступ исключён как недоказанный; без подгонки масштаба.",
+      "review": "sakin07.html",
+      "sourceLinks": [
+        {
+          "title": "Исследование Савельевой, 2022",
+          "url": "https://pnj.nngasu.ru/word/articles/1-2022/25.pdf"
+        },
+        {
+          "title": "ГИКЭ 2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/cc7/i7rwffavlrg63h5blx2av2rhmf54bpkc/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%A1%D0%B0%D0%BA%D0%B8%D0%BD%D0%B0%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-57"
+      ],
+      "downloadFilename": "CT57-legacy-subset-batch-sakin.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT57",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "d57561c3d21198cf3a1e8728047f03f5d1a9a0ff61b5eefbad88c36f0d28649c"
+    },
+    {
+      "id": "CT14",
+      "name": "Мануфактура Гандуриных — западный корпус",
+      "address": "ул. Советская, 22, лит. В",
+      "phase": "конец XIX в.",
+      "caveat": "Середина XIX в. и пристройка конца XIX в. поздняя надстройка 1928–1929 гг. исключена. Табличные длины уличных фасадов — размеры 2018, регистрация плана на вырезку и контуры дворовых стен приблизительны, не обмер 1915. Границы фаз, высоты, кровли, детали дворов и цвет оценочные. Модель не выдаётся за архивный обмер. Принятый масштаб города не менялся. Покрытие исторического тела современным контуром 99.70%. Точное исходное тело и масштаб; жёсткая посадка по современному контуру, не историческая съёмка.",
+      "review": "gandurin07.html",
+      "sourceLinks": [
+        {
+          "title": "Охранный план, приказ 2018 г. № 14-о",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2018/02/Prikaz-ot-13.02.2018-14-o.pdf"
+        },
+        {
+          "title": "Предмет охраны, распоряжение 2018 г. № 10-о",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2018/02/Rasporyazhenie-ot-13.02.2018-10-o.pdf"
+        },
+        {
+          "title": "Описание и современные фотографии",
+          "url": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-14"
+      ],
+      "downloadFilename": "CT14-legacy-rigid-batch-n3.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT14",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "ef45598b83e5daa2683b09cd5c57c33c27430e07638253ef9df4fd013eecea0a"
+    },
+    {
+      "id": "CT15",
+      "name": "Мануфактура Гандуриных — восточный корпус",
+      "address": "ул. Советская, 22А, лит. Б",
+      "phase": "конец XIX в.",
+      "caveat": "Конец XIX в., два этапа; трёхэтажный корпус. Даты отдельных пристроек и детали фазы требуют уточнения. Табличные длины уличных фасадов — размеры 2018, регистрация плана на вырезку и контуры дворовых стен приблизительны, не обмер 1915. Границы фаз, высоты, кровли, детали дворов и цвет оценочные. Модель не выдаётся за архивный обмер. Принятый масштаб города не менялся. Покрытие исторического тела современным контуром 94.20%. Точное исходное тело и масштаб; жёсткая посадка по современному контуру, не историческая съёмка.",
+      "review": "gandurin07.html",
+      "sourceLinks": [
+        {
+          "title": "Охранный план, приказ 2018 г. № 14-о",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2018/02/Prikaz-ot-13.02.2018-14-o.pdf"
+        },
+        {
+          "title": "Предмет охраны, распоряжение 2018 г. № 10-о",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2018/02/Rasporyazhenie-ot-13.02.2018-10-o.pdf"
+        },
+        {
+          "title": "Описание и современные фотографии",
+          "url": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-15"
+      ],
+      "downloadFilename": "CT15-legacy-rigid-batch-n3.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT15",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "0ed842d0a55f5aaf0bd6928c6cb840f06532fb7f3beab3d0571648bcc934b02a"
+    },
+    {
+      "id": "CT19",
+      "name": "Мещанская управа",
+      "address": "ул. Советская, 27",
+      "phase": "1904",
+      "caveat": "Мещанская управа, 1904; Регистрация схемы 2013 к её координатам; общий небольшой перенос к современному OSM фронту. Современное здание сохранилось как музей. Высота и детали приблизительны. Покрытие исторического тела современным контуром 93.54%. Точное исходное тело и масштаб; жёсткая посадка по современному контуру, не историческая съёмка.",
+      "review": "civic07.html",
+      "sourceLinks": [
+        {
+          "title": "Музей первого Совета: история здания",
+          "url": "https://www.igikm.ru/o-muzee/muzey-pervogo-soveta/"
+        },
+        {
+          "title": "Пожарная часть: ВДПО",
+          "url": "https://xn--b1ae4ad.xn--p1ai/place/699"
+        },
+        {
+          "title": "Негорелая улица: описание памятников",
+          "url": "https://culture37.ru/object/negorelaya-ulicza/"
+        },
+        {
+          "title": "Источник ансамбля",
+          "url": "https://culture37.ru/object/dom-v-kotorom-prohodili-zasedaniya-odn-2/"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-19"
+      ],
+      "downloadFilename": "CT19-legacy-rigid-batch-n3.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT19",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "bcc1ec07bafca165c080d21202bd76c6ba4149cecfb87971bb346e6633839c74"
+    },
+    {
+      "id": "CT58",
+      "name": "Главный корпус больницы хроников М. А. Гарелиной, лит. А и А1",
+      "address": "ул. Детская, 2/7",
+      "phase": "1907, А.Ф. Снурилов",
+      "caveat": "A и A1 больницы 1907 г. подтверждены приказом 67-о 2026. Сохранившийся корпус по современному объединенному OSM, кухня по обмеру 1988 21.47×7м; 99,896% площади исторического тела внутри современной карты, не исторический обмер. Техническая общая опора 30.709 современный DSM, историческая отметка неизвестна. Кровли, высоты и декор приблизительны; не включать поздние расширения, баню/часовню/сторожку/ограду. Покрытие исторического тела современным контуром 99.90%. Сохранены исходная посадка и общий технический уровень 30,709 м, существующий шов А/А1; CT61 остаётся исследованием.",
+      "review": "garelina-recovered-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2026, обмерный план 1988 p41",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/%D0%91%D0%9E%D0%9B%D0%AC%D0%9D%D0%98%D0%A6%D0%90%20%D0%A5%D0%A0%D0%9E%D0%9D%D0%98%D0%9A%D0%9E%D0%92_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=41"
+        },
+        {
+          "title": "ГИКЭ, фото главного корпуса p73–75",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/%D0%91%D0%9E%D0%9B%D0%AC%D0%9D%D0%98%D0%A6%D0%90%20%D0%A5%D0%A0%D0%9E%D0%9D%D0%98%D0%9A%D0%9E%D0%92_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=73"
+        },
+        {
+          "title": "ГИКЭ, баня p80 и хозпостройка p81",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/5c9/81oh3cgl9powjw12z2wsg0ep586p2aoe/%D0%91%D0%9E%D0%9B%D0%AC%D0%9D%D0%98%D0%A6%D0%90%20%D0%A5%D0%A0%D0%9E%D0%9D%D0%98%D0%9A%D0%9E%D0%92_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf#page=80"
+        },
+        {
+          "title": "Утверждённая охранная территория 12.11.2026 №67-о",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/da8/y2bwp2ln3xj38di0k86y6908v3p92c9l/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2012.11.2026%20%E2%84%96%2067-%D0%BE%20f%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80u.pdf"
+        },
+        {
+          "title": "Проект 1904, ранняя концепция бани и хозяйственной части",
+          "url": "https://ivarh.ru/files/file/759-648b9906a614a4bb30c20591243c65ec.jpg"
+        },
+        {
+          "title": "Перечень ОКН 23.12.2026, № 348, стр. 54",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=54"
+        }
+      ],
+      "asset": "garelina-ct58.glb",
+      "kind": "existing",
+      "sourceRecordIDs": [
+        "CT-58"
+      ]
+    },
+    {
+      "id": "CT12",
+      "name": "Старый железнодорожный вокзал",
+      "address": "пл. Генкиной, 3",
+      "phase": "1894",
+      "caveat": "Старый вокзал 1894 г., кирпичная центральная часть и деревянные крылья. Охранное описание 2020 г. указывает одноэтажную композицию с 11 слуховыми окнами и башенкой; прежнее описание — двухэтажные деревянные окончания. Сохранена исходная реконструкция, детали и высоты оценочные. Прямая посадка по общему восточному торцу, без изменения масштаба; покрытие исторического тела текущим контуром 99,981%. Тело и опора не пересекают современного соседа; проекция карнизов 2,137 м² пересекается, техническая опора обрезана только у общей стены (0,619 м²). Технический уровень 24,683 м по современному DSM, не историческая отметка. Башня CT13 остаётся источниковым остатком. При успешной загрузке и включённой оценочной модели скрываются лишь два конфликтующих отрезка графической оси RW-01 в отображении (26–27 и 27–28, 108,086 м); исходный план, графика и аудит сохранены. Это не доказательство исторического разрыва или переноса пути.",
+      "review": "station07.html",
+      "sourceLinks": [
+        {
+          "title": "Открытие Шуйско-Ивановской железной дороги (1868), ГАИО",
+          "url": "https://ivarh.ru/virtualnye-vystavki/-novoe-imya-na-karte-rossiyskoy-imperii-k-150-letnemu-yubileyu-g-ivanovo-voznesenska-1028"
+        },
+        {
+          "title": "Кинешемская ветка (1871), ГАИО",
+          "url": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/lyudi-sobytiya-idei-dokumenty-fevralya-otkrytie-ivanovo-kineshemskoy-vetki-severnoy-jeleznoy-dorogi-916"
+        },
+        {
+          "title": "Паспорт старого вокзала (историческое фото и описание)",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/9/9c/Passport_3700012000.pdf#page=17"
+        },
+        {
+          "title": "Официальное описание вокзалов",
+          "url": "https://culture37.ru/object/vokzal-zheleznodorozhnyj-1933-g-arhitekto/"
+        },
+        {
+          "title": "Источник ансамбля",
+          "url": "https://ivarh.ru/kalendar-pamyatnyh-dat/2024-god/v-2024-godu-1477"
+        },
+        {
+          "title": "Official 2020 boundary order No34-o, p2 distinct protected hatch; p3 local coordinate system",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/143/Приказ%20от%2015.05.2020%20№%2034-о.PDF#page=2"
+        },
+        {
+          "title": "Official 2020 protection No57-o, p2 preserved 1894 stone/wood building, 11 attic windows and roof turret",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ac2/Распоряжение%20Комитета%20от%2014.04.2020%20№%2057-о%20xОб%20утверждении%20ПОy.pdf#page=2"
+        },
+        {
+          "title": "Thierry.ptz 2021 rail-side photo; visual review only, separate blue low modern annex on east, date unknown",
+          "url": "https://commons.wikimedia.org/wiki/File:Старый_вокзал_в_Иванове.jpg"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "PR-009"
+      ],
+      "downloadFilename": "CT12-legacy-rigid-batch-station.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT12",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "7b76f36a7e48f32faa48e61b34d51e556727877fdaef803260be3f4af20369d7"
+    },
+    {
+      "id": "CT45",
+      "name": "Больница для мастеровых и рабочих — хирургический корпус",
+      "address": "пр. Ленина, 112",
+      "phase": "1906",
+      "caveat": "Хирургический корпус 1906 г., С.В. Напалков. Поздняя ротонда исключена; современные контуры — опоры, не исторический обмер. Сохранены исходные положение и масштаб модели. Покрытие исторического тела современным контуром 98.88%. Высоты, крыши и технические основания оценочные; текущий DSM не историческая отметка.",
+      "review": "hutoro-hospital07.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное описание",
+          "url": "https://culture37.ru/object/kompleks-bolniczy-dlya-masterovyh-i-ra/"
+        },
+        {
+          "title": "Предмет охраны, 2014",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-27.06.2014-%E2%84%96-257-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E-%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81.pdf"
+        },
+        {
+          "title": "Границы территории, 2017",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/631/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2007.03.2017%20%E2%84%96%2028-%D0%BE%20(%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%9E%D0%9A%D0%9D).pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-45"
+      ],
+      "downloadFilename": "CT45-legacy-subset-batch-hk.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT45",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "fd070ad26c1e4f2ab0d24082bffb5660548bc5b63a3ce69137dc8336511f22bc"
+    },
+    {
+      "id": "CT46",
+      "name": "Больница для мастеровых и рабочих — инфекционный корпус",
+      "address": "пр. Ленина, 112",
+      "phase": "1894",
+      "caveat": "Инфекционный корпус 1894 г., П.Г. Беген. Кирпичный центральный объём и деревянные крылья; поздние дополнения не восстановлены без источника. Сохранены исходные положение и масштаб модели. Покрытие исторического тела современным контуром 99.26%. Высоты, крыши и технические основания оценочные; текущий DSM не историческая отметка.",
+      "review": "hutoro-hospital07.html",
+      "sourceLinks": [
+        {
+          "title": "Официальное описание",
+          "url": "https://culture37.ru/object/kompleks-bolniczy-dlya-masterovyh-i-ra/"
+        },
+        {
+          "title": "Предмет охраны, 2014",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-27.06.2014-%E2%84%96-257-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E-%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81.pdf"
+        },
+        {
+          "title": "Границы территории, 2017",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/631/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2007.03.2017%20%E2%84%96%2028-%D0%BE%20(%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%9E%D0%9A%D0%9D).pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-46"
+      ],
+      "downloadFilename": "CT46-legacy-subset-batch-hk.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT46",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "1cd3e4a7668c80bb643b058a6cf9fac1307d0d41fefdf544857d21bfa5ac5c78"
+    },
+    {
+      "id": "CT36",
+      "name": "Усадьба Витовых — Кошелева: старый дом Витовых",
+      "address": "ул. Московская, 32, 32А, 32Б (ансамбль)",
+      "phase": "середина XIX в.",
+      "caveat": "Старый дом Витовых середины XIX в. Глубина консервативного ядра 13,55 м, выемка крыльца 1,55×1,28 м оценочные. Задняя пристройка не доказана. У общей стены с Московской 34 пересечения тела нет; декоративная проекция карниза 3,074 м² сохранена. Обрезана только техническая опора за стеной (0,4201 м²); фактическое покрытие 216,28557 м², ничтожный численный зазор у тела 0,00799 м²; исходный BIN неизменён. Сохранены исходные положение и масштаб модели. Покрытие исторического тела современным контуром 100.00%. Высоты, крыши и технические основания оценочные; текущий DSM не историческая отметка.",
+      "review": "koshelev07.html",
+      "sourceLinks": [
+        {
+          "title": "Архитектурное описание",
+          "url": "https://culture37.ru/object/usadba-kosheleva-e-m/"
+        },
+        {
+          "title": "Предмет охраны, 2021",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/028/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2030.09.2021%20%E2%84%96%20156-%D0%BE%20w%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eu.PDF"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-36"
+      ],
+      "downloadFilename": "CT36-legacy-subset-batch-hk.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT36",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "5e1f36dff26a34e5c264cff9aa8b393f1113dd9dd8cba861595471f02ac0ee52"
+    },
+    {
+      "id": "CT37",
+      "name": "Дом Е. М. Кошелева",
+      "address": "ул. Московская, 32, 32А, 32Б (ансамбль)",
+      "phase": "1913",
+      "caveat": "Особняк Е.М. Кошелева 1913 г., А.Ф. Снурилов. Задний объём неопределённой фазы исключён консервативно; часть деревянных деталей и лестница оценочные. Сохранены исходные положение и масштаб модели. Покрытие исторического тела современным контуром 97.85%. Высоты, крыши и технические основания оценочные; текущий DSM не историческая отметка.",
+      "review": "koshelev07.html",
+      "sourceLinks": [
+        {
+          "title": "Архитектурное описание",
+          "url": "https://culture37.ru/object/usadba-kosheleva-e-m/"
+        },
+        {
+          "title": "Предмет охраны, 2021",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/028/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2030.09.2021%20%E2%84%96%20156-%D0%BE%20w%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eu.PDF"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-37"
+      ],
+      "downloadFilename": "CT37-legacy-subset-batch-hk.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT37",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "96a334af386c0a94808056ebb2d6317ceffa8dd0fcde9dc8761f4e2f05e850e0"
+    },
+    {
+      "id": "CT38",
+      "name": "Усадьба Витовых — Кошелева: жилой корпус",
+      "address": "ул. Московская, 32, 32А, 32Б (ансамбль)",
+      "phase": "первая пол./сер. XIX в.; надстройка 1913",
+      "caveat": "Жилой корпус первой половины / середины XIX в., второй этаж 1913 г. Основной прямоугольный объём; лестница и деревянные выступы оценочные. Прежняя техническая опора округлена до миллиметра, фактический минимум над нынешним DSM 0,099525 м (разница <0,5 мм от номинальных 0,10 м). Сохранены исходные положение и масштаб модели. Покрытие исторического тела современным контуром 97.06%. Высоты, крыши и технические основания оценочные; текущий DSM не историческая отметка.",
+      "review": "koshelev07.html",
+      "sourceLinks": [
+        {
+          "title": "Архитектурное описание",
+          "url": "https://culture37.ru/object/usadba-kosheleva-e-m/"
+        },
+        {
+          "title": "Предмет охраны, 2021",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/028/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2030.09.2021%20%E2%84%96%20156-%D0%BE%20w%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eu.PDF"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "CT-38"
+      ],
+      "downloadFilename": "CT38-legacy-subset-batch-hk.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT38",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "7b5619b8040e9c1c6be4a6f2c11316797c8c0e021553a6cc669c3d086b371967"
+    },
+    {
+      "id": "CT3",
+      "name": "Дом братьев Куражёвых",
+      "address": "пр. Ленина, 6",
+      "phase": "1901",
+      "caveat": "Дом братьев Куражёвых, 1901. Прямой жёсткий перенос прежней модели на современный контур; масштаб, модель и декор неизменны. CT05 / PR-C4 — прежний условный объём без доказанной исторической фазы, пересекает новое положение; отделён как контекст, не отображается при готовой оценке CT03. Не утверждаем утрату. CT02 — прежний остаток. Покрытие тела современным контуром 99.31%. Высоты и крыши оценочные, нынешний DSM не исторический обмер.",
+      "review": "center07.html",
+      "sourceLinks": [
+        {
+          "title": "Описание улицы в региональном реестре",
+          "url": "https://culture37.ru/object/lenina-prospekt/"
+        },
+        {
+          "title": "План 1915 года",
+          "url": "https://etomesto.com/map-ivanovo_voznesensk-1915/"
+        },
+        {
+          "title": "Источник ансамбля",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "PR-004"
+      ],
+      "downloadFilename": "CT03-legacy-rigid-central.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#download-CT03-legacy-rigid-central",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "73c68b34b0bc2822d6fd4f322cb9e37f2260a21c79b6d031cde5ecbd9ef051e2"
+    },
+    {
+      "id": "CT9",
+      "name": "Усадьба Гандуриных — главный дом",
+      "address": "ул. 10 Августа, 31",
+      "phase": "1-я пол. XIX в. (усадьба)",
+      "caveat": "Главный дом усадьбы Гандуриных, первая половина XIX века. Точное прежнее положение и масштаб, поздние фазы и детали оценочные. Покрытие тела современным контуром 99.83%. Высоты и крыши оценочные, нынешний DSM не исторический обмер.",
+      "review": "pokrov-street.html",
+      "sourceLinks": [
+        {
+          "title": "Покровские номера, карточка ОКН",
+          "url": "https://culture37.ru/object/gostinicza-pokrovskie-nomera-n-v-dunyu/"
+        },
+        {
+          "title": "Дом с мезонином",
+          "url": "https://culture37.ru/object/dom-s-mezoninom/"
+        },
+        {
+          "title": "Ситцепечатная фабрика Гандуриных",
+          "url": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/"
+        },
+        {
+          "title": "Источник ансамбля",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "PR-006"
+      ],
+      "downloadFilename": "CT09-legacy-rigid-central.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#download-CT09-legacy-rigid-central",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "d26873ffa56d58a280d423f67998e89dad88b2c531a701701711e5210741e363"
+    },
+    {
+      "id": "CT11",
+      "name": "Дом с мезонином",
+      "address": "ул. 10 Августа, 33",
+      "phase": "XIX в.",
+      "caveat": "Дом XIX века с мезонином, полицейское управление в начале XX века. Предмет охраны и полевое исследование 14 марта 2023 г., с.17–18 подтверждают индивидуально защищённый сохранившийся дом; фото приложения 2013 г., не 2023. Точное прежнее положение и масштаб. Покрытие тела современным контуром 97.21%. Высоты и крыши оценочные, нынешний DSM не исторический обмер.",
+      "review": "pokrov-street.html",
+      "sourceLinks": [
+        {
+          "title": "Покровские номера, карточка ОКН",
+          "url": "https://culture37.ru/object/gostinicza-pokrovskie-nomera-n-v-dunyu/"
+        },
+        {
+          "title": "Дом с мезонином",
+          "url": "https://culture37.ru/object/dom-s-mezoninom/"
+        },
+        {
+          "title": "Ситцепечатная фабрика Гандуриных",
+          "url": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/"
+        },
+        {
+          "title": "Источник ансамбля",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "ГИКЭ 14.03.2023, натурное обследование, p17–18; дом с мезонином указан памятником, не новое строение. Фото в приложении 2013, не 2023.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=18"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "PR-008"
+      ],
+      "downloadFilename": "CT11-legacy-rigid-central.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#download-CT11-legacy-rigid-central",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "481cf27da4f4c7ae242105d1004d0e55a4b9013dca92a2e9d58bfc87d90da25e"
+    },
+    {
+      "id": "DARINSKAYA-10AVG-5",
+      "name": "Дом Х. Д. Дарьинской",
+      "address": "10 Августа, 5",
+      "phase": "начало XX века (1901 — вторичная публикация)",
+      "caveat": "Сохранившийся одноэтажный корпус, современный контур OSM, не исторический обмер; высота, кровля, цвет и невидимые фасады оценочные. Современная надстройка крыши исключена. Техническое основание по нынешнему DSM, не историческая отметка. Дом Дарьинской теперь показан в оценочном слое по точному современному контуру OSM678845935, без изменения масштаба или исходной геометрии. Оценочная техническая опора по текущему DSM, верх21,142975 м; фактическая площадь108,639939 м², минимум над рельефом0,099999 м, 126 проб. Основание полупрозрачное, это не исторический цоколь. Проверены все 78 прежних объектов, 59 современных зданий и 82 пути — пересечений нет. Ближайшая прежняя модель CT206 на 1,070314 м, современный сосед 0,473376 м, ближайшая опорная дорога8,043423 м, подпись11,242039 м. Высота/крыша исторически не обмерены; точная дата1901 вторична. Не геодезически строгая посадка.",
+      "review": "DARINSKAYA-10AVG-5-review.html",
+      "sourceLinks": [
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/678845935"
+        },
+        {
+          "title": "2021 registration of protected Kokuy and Pokrovskaya street ensemble includes individual house5",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=39"
+        },
+        {
+          "title": "actual viewed 2023 image, one storey brick, 3 street axes, patterned brick cornice, pilasters, low roof, flank terminal parapet piers, adjacent Gogolev",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_5_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "actual viewed closer photo, brick segment arches, eyebrow course, window aprons, recessed panels, upper broad modern vent-bearing box not modeled",
+          "url": "https://commons.wikimedia.org/wiki/File:Иваново,_дом_Дарьинской,_10_Августа,_5.jpg"
+        },
+        {
+          "title": "actual side photo; single storey and segmental openings",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_5_-_2023-01-04_-_f3.jpg"
+        },
+        {
+          "title": "secondary 1901 date and hip roof; no exact historic roof survey",
+          "url": "https://www.tripadvisor.ru/Attraction_Review-g790136-d23012782-Reviews-House_of_Kh_D_Darinskaya-Ivanovo_Ivanovsky_District_Ivanovo_Oblast_Central_Russi.html"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "OKN-DEC-275"
+      ],
+      "heritageId": "3730481000",
+      "downloadFilename": "DARINSKAYA-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "DARINSKAYA-10AVG-5-review.html#download-DARINSKAYA-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "eeec7bc881a66a08cca0e2e5a90b02d3745346473ebdb8488393cb0e2b368e69"
+    },
+    {
+      "id": "GLEBOV-FLIGEL-10AVG-13",
+      "name": "Флигель усадьбы Ф. Е. Глебова",
+      "address": "10 Августа, 13",
+      "phase": "конец XIX века (1899 — вторичное сообщение)",
+      "caveat": "Сохранившийся одноэтажный корпус, современный контур OSM, не исторический обмер; высота, кровля, цвет и невидимые фасады оценочные. Соседний дом 13А, современные ворота и кабели исключены. Техническое основание по нынешнему DSM, не историческая отметка. Добавлен один новый видимый оценочный объект по точному современному контуру без масштабирования; исходный BIN неизменён. Технический верх21,035417 м по текущему DSM, площадь фактической опоры89,395205 м², минимум0,100000356 м над рельефом,90 проб. Не исторический цоколь. Все79 прежних объектов,59 современных зданий и82 пути — без пересечений; ближайшая старая модель30,842524 м, Дарьинская49,456789 м, опорная дорога8,391807 м, подпись11,406446 м. Точная историческая высота, кровля и цвет неизвестны.",
+      "review": "GLEBOV-FLIGEL-10AVG-13-review.html",
+      "sourceLinks": [
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/678845934"
+        },
+        {
+          "title": "actual official protection registration includes #13 and #13а as distinct addresses, XIX–earlyXX ensemble",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=39"
+        },
+        {
+          "title": "secondary architectural description referencing Svod: one-storey brick basement three street windows, sill lines, frieze, corner pilasters; #13A separate main with lost mezzanine",
+          "url": "https://ru.wikipedia.org/wiki/Улица_10_Августа"
+        },
+        {
+          "title": "secondary local historical account reports trading stall 1899 adjacent reconstructed residential #13A; precise commercial function not taken as proven",
+          "url": "https://ok.ru/group/52789770453227/topic/153672240724971"
+        },
+        {
+          "title": "actual viewed Jan2023, 3-axis front, one-storey brick shell, shallow hip roof, visible plain cornice and corner blades",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_13_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "actual viewed opposite side, no attached adjacent body, side former openings obscured or altered, distinct neighboring main 13A",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_13_-_2023-01-04_-_f2.jpg"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "OKN-DEC-275"
+      ],
+      "heritageId": "3730483002",
+      "downloadFilename": "GLEBOV-FLIGEL-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "GLEBOV-FLIGEL-10AVG-13-review.html#download-GLEBOV-FLIGEL-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "a91705e588f6a2562e6bf06898127316537bf9a8cca848e0aefd678e2c1d9625"
+    },
+    {
+      "id": "KRYUKOV-MAIN-10AVG-21",
+      "name": "Главный дом усадьбы П. П. Крюкова",
+      "address": "10 Августа, 21",
+      "phase": "вторая половина XIX века; декор конца XIX века",
+      "caveat": "Сохранившийся и реставрированный двухэтажный главный дом, современный контур OSM, не исторический обмер; высота, кровля, цвет и невидимые фасады оценочные. Новый гостиничный корпус и соединительная часть исключены; историческая фаза боковой пристройки не установлена, она не включена. Техническое основание по нынешнему DSM, не историческая отметка. Один новый видимый оценочный объект по современному контуру без масштабирования, исходный BIN неизменён. Технический верх 20,287181 м по нынешнему DSM, опора 259,590566 м², минимальный зазор 0,100000748 м (90 проб), не исторический цоколь. Все 80 прежних объектов, 59 современных зданий и 82 пути проверены, пересечений нет. Ближайший прежний объект 23,905 м, опорная дорога 37,620 м, подпись 101,803 м; это оценка, не геодезическая съёмка.",
+      "review": "KRYUKOV-MAIN-10AVG-21-review.html",
+      "sourceLinks": [
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/107709594"
+        },
+        {
+          "title": "official register of protected ensemble includes house21 as valuable historical street fabric",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "actual viewed prehotel street image, two masonry floors, seven street axes, central decorative attic, rustication, right side annex not included in mapped rectangular main",
+          "url": "https://commons.wikimedia.org/wiki/File:Усадьба_П.П._Крюкова,_улица_10_Августа,_21,_Иваново.jpg"
+        },
+        {
+          "title": "secondary historical architectural description citing Svod: rectangular two-storey main, second half XIX, rustication, pilasters, profiled interstorey belt, decorative frieze/modillions, central figural attic; new hotel wing replaces lost service",
+          "url": "https://ru.wikipedia.org/wiki/Улица_10_Августа"
+        },
+        {
+          "title": "2025 news with regional tourism department confirms historic mansion restored and hotel second new building distinct",
+          "url": "https://www.ivanovonews.ru/news/1359044/"
+        },
+        {
+          "title": "today hotel in operation, no historical interior modeled",
+          "url": "https://media.visitivanovo.ru/alchemist"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "OKN-DEC-275"
+      ],
+      "downloadFilename": "KRYUKOV-MAIN-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "KRYUKOV-MAIN-10AVG-21-review.html#download-KRYUKOV-MAIN-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "dc5b72ffb767640d1a8ad49fee56bd23717bdab9d6ac6023b0c31fa571584683"
+    },
+    {
+      "id": "TSIPERKUS-VARENTSOVOI-33",
+      "name": "Дом Т. В. Циперкуса (первоначально М. К. Виноградова)",
+      "address": "Варенцовой, 33",
+      "phase": "1900",
+      "caveat": "Сохранившийся двухэтажный кирпичный корпус 1900 г. Современный контур OSM, не исторический обмер. Крыша, высота, цвет и число окон оценочные; северо-западный брандмауэр по ГИКЭ 2022. Техническое основание по современному DSM, не историческая отметка. Один новый видимый оценочный объект без изменения масштаба и исходного BIN. Технический верх27,150666 м по современному DSM (не исторический цоколь), площадь опоры263,539625 м², минимум над рельефом0,099999092 м,72 пробы. Все81 прежний объект,14 дорожных компонентов,52 подписи,17 современных зданий и29 путей проверены: пересечений нет. Это не геодезическая съёмка.",
+      "review": "TSIPERKUS-VARENTSOVOI-33-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальная запись №494 — родительский фрагмент исторической среды, с.76",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=76"
+        },
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/309338567"
+        },
+        {
+          "title": "built1900 by Vinogradov; by1915 Sokolov firm then Tsiperkus; trade ground floor",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=7"
+        },
+        {
+          "title": "official rectangle2F hip metal, red brick front/SE, NW firewall; corner blades/fill, belt, triple sawtooth cornice, central keeled attic arched opening; lower shallow arches/upper straight windows, two former trade entrances and original paneled doors",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=13"
+        },
+        {
+          "title": "actual viewed fig16 July20 2022, four unobscured upper front windows, fifth schematic",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=64"
+        },
+        {
+          "title": "official protected ensemble individual X, original body",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/230/Распоряжение%20от%2013.12.2022%20№%20155-о%20nОб%20утверждении%20ПОz.pdf"
+        },
+        {
+          "title": "front NE road, SE side to left",
+          "url": "https://www.openstreetmap.org/way/484415099"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-494",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "TSIPERKUS-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "TSIPERKUS-VARENTSOVOI-33-review.html#download-TSIPERKUS-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "c105b04c70a2ac7cb315500c173d1ff0eefcd6cff9fef968e15101c20dda2fc3"
+    },
+    {
+      "id": "MARTYANOV-VI-SMIRNOVA-12",
+      "name": "Дом В.И. Мартьянова",
+      "address": "Смирнова,12 (Часовенная)",
+      "phase": "первая половина XIX века, сохранившийся одноэтажный корпус",
+      "caveat": "Сохранившийся одноэтажный кирпичный корпус первой половины XIX века. Оригинальный мезонин, дата его утраты и форма кровли на 1917 год неизвестны; модель условно перекрыта вальмовой крышей по состоянию 1988/2023, не полный исторический объём. Современный контур OSM, не исторический обмер, высота, цвет и невидимые фасады оценочные. Техническое основание по современному DSM, не историческая отметка. Один новый видимый оценочный корпус без изменения масштаба и исходного BIN. Технический верх19,969890 м по текущему DSM, фактическая площадь опоры145,185605 м², минимум над рельефом0,100000141 м,90 проб; не исторический цоколь. Все82 прежних объекта,37 современных зданий,14 путей,14 дорожных компонентов V17 и52 подписи проверены, пересечений нет. Мезонин и кровля именно 1917 г. HOLD.",
+      "review": "MARTYANOV-VI-SMIRNOVA-12-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальная запись №468, родительская историческая среда",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=72"
+        },
+        {
+          "title": "p5 first half XIX, originally with mezzanine; p26 May1988 photograph: four rectangular street windows, dentils, frieze, hipped roof, left side brick, no mezzanine; p27 attribution #12",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/d/d8/Passport_3700001464.pdf"
+        },
+        {
+          "title": "2023 act states valuable buildings retain volumetric and decorative characteristics since 2019; viewed #12 current same four windows, cornice and hip",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e6d/3.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0%20%D1%83%D0%BB.%29.pdf"
+        },
+        {
+          "title": "2020 order40-o VIII",
+          "url": "https://base.garant.ru/408909951/53f89421bbdaf741eb2d1ecc4ddb4c33/"
+        },
+        {
+          "title": "one-storey brick, hip, plastered/whitewashed classicism first half XIX, frieze and dentil cornice",
+          "url": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/"
+        },
+        {
+          "title": "current exact rectangle, no scale, not historical surveyed dimensions; nearest street way479800116",
+          "url": "https://www.openstreetmap.org/way/120777707"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-468",
+      "sourceHeritageComponent": "3730527000",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "MARTYANOV-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "MARTYANOV-VI-SMIRNOVA-12-review.html#download-MARTYANOV-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "359973d5955e9361a42e180a028d40edfbcbe49e98aadb46809e7ee63c8feb22"
+    },
+    {
+      "id": "VOLKOV-VI-STANKO-23",
+      "name": "Дом В.И. Волкова",
+      "address": "Станко,23 (Панская)",
+      "phase": "середина XIX века, В.И. Волков с 1890-х",
+      "caveat": "Сохранившийся двухэтажный корпус середины XIX века; ГИКЭ 2026 подтверждает дореволюционный внешний облик. Современный контур OSM, не исторический обмер; высота, цвет и невидимые фасады оценочные. Отдельные ворота между №23 и №25 и соседний дом №25 исключены. Техническое основание по современному DSM, не историческая отметка. Один новый видимый оценочный корпус, исходный масштаб и BIN сохранены. Технический верх25,517542 м по современному DSM (не исторический цоколь), площадь опоры226,547722 м², минимальный зазор0,099999625 м,90 проб. Все83 прежних объекта,24 современных здания,30 путей,14 дорожных компонентов V17 и52 подписи проверены, пересечений нет. Не геодезическая съёмка.",
+      "review": "VOLKOV-VI-STANKO-23-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень №485 — Панская улица, с.74",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74"
+        },
+        {
+          "title": "p5 midXIX, Volkov since1890s; p46 May1988 photo of six-axis two-storey house hip; p47 signed reverse #23",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf"
+        },
+        {
+          "title": "fully retains pre-revolution appearance, plastered two storeys, six identical rectangular windows each street floor, hip roof; lower framing modest, upper profiled framing/composition, pilasters, frieze, broad cornice. Actual current photos viewed; separate authentic arch gate #23–25 excluded, no dimensions.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33"
+        },
+        {
+          "title": "heritage block context, official 2018 order96-o",
+          "url": "https://culture37.ru/object/panskaya-ulicza/"
+        },
+        {
+          "title": "current body with 2 building levels, exact rectangle, present orientation via street way88106435",
+          "url": "https://www.openstreetmap.org/way/120776119"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-485",
+      "sourceHeritageComponent": "3730547000",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "VOLKOV-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "VOLKOV-VI-STANKO-23-review.html#download-VOLKOV-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "f41410f440f97860f1d7bab65120f28928d40c862bc77ad0d4b37bbbc276ad27"
+    },
+    {
+      "id": "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9",
+      "name": "Дом О.А. Селивановской — частная женская гимназия П.А. Диомидовской (главный корпус)",
+      "address": "Маяковского,9 (историческая окраина Панской)",
+      "phase": "1901, главный двухэтажный корпус",
+      "caveat": "Сохранившийся главный двухэтажный корпус 1901 г.; примыкающий объём неизвестной фазы исключён. Современный контур OSM, три стены непосредственно по карте, четвёртая линия примыкания оценочная, не исторический обмер. Высота, кровля, цвет и невидимые фасады оценочные. Техническое основание по современному DSM частично обрезано только за пределами несущего тела у условного шва (около 0,645 м²); модель не изменена. Проекция карниза и декора перекрывает условный контур несмоделированной пристройки примерно на 1,481 м². Не утверждается полный облик 1901 г. Один новый видимый оценочный основной корпус, оригинальный BIN и масштаб неизменны. Техническая опора по текущему DSM: верх25,746896 м, фактическая площадь456,698993 м², минимум зазора0,101585300 м,108 проб. Только техническая опора обрезана на0,645447351 м² за пределами несущего тела у условной линии примыкания, без изменения исторической модели; численный недокрытый фрагмент тела около3,39×10⁻⁷ м², численный остаток над пристройкой около1,76×10⁻⁸ м². Декоративная проекция карниза пересекает условную область исключённой пристройки на1,480714 м² — раскрытая неопределённость, не доказанное физическое столкновение. Все84 прежних объекта,19 современных зданий,28 путей,14 дорожных компонентов V17 и52 подписи проверены — пересечений нет. Не исторический цоколь или точная геодезическая съёмка; не весь комплекс 1901.",
+      "review": "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень №485 — Панская улица, с.74",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74"
+        },
+        {
+          "title": "p5 1901 and historic owner/use. P7 Shlychkov/Tikhomirov 1988 graph with 100m=400px bar; shows separate short projection attached to main rectangle; rough main street frontage approximately17m, depth23m, not precise survey. p8 May1988 front photo seven axes, central three, brick cornice and round attic opening hip; p9 attribution.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf"
+        },
+        {
+          "title": "2026 document says #9 unchanged since2013; two storeys hip, 7 front axes; slightly projecting central three-axis risalit with high attic and round opening; segmental lower windows with plastered surround/keystones, rectangular upper with curved pediments, brick neoclassical pilasters, developed cornice consoles. Current facade and western side photos viewed. Fence and piers separate excluded.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33"
+        },
+        {
+          "title": "official ensemble and order96-o 11.12.2018",
+          "url": "https://culture37.ru/object/panskaya-ulicza/"
+        },
+        {
+          "title": "current complete gross has distinct attached side projection; main 3 directly mapped wall lines and fourth seam inferred geometrically, unchanged units. Front adjacent way1219943095.",
+          "url": "https://www.openstreetmap.org/way/88699335"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-485",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "DIOMID-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9-review.html#download-DIOMID-legacy-rigid",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "d24e1cbf3b1116ac9f304edbeed9bb2f71f8c46fe3a5ade8af14ca51360e9994"
+    },
+    {
+      "id": "MURASHKIN-DZERZHINSKOGO-3",
+      "name": "Магазин Ф.А. Мурашкина",
+      "address": "Дзержинского,3 (Сретенская)",
+      "phase": "1907, кирпичная одноэтажная лавка",
+      "caveat": "Сохранившийся самостоятельный корпус усадьбы Мурашкиных, отделённый от другого исторического здания. Современный контур OSM, не исторический обмер. Высота, цвет, невидимые фасады и точные профили оценочные; по ГИКЭ 2013 и 2024 известны тип здания, фаза и общий вид. Техническое основание по современному DSM, не историческая отметка. Новый видимый оценочный корпус без масштабирования, исходный BIN не изменён. Технический верх 23,144750291 м по нынешнему DSM, площадь опоры 158,712543043 м², минимум над рельефом 0,100000319 м, 90 проб; не исторический цоколь. Оба корпуса независимы, минимальный зазор между ними2,406391 м, пересечений0. Все85 прежних объектов,19 современных зданий,34 пути,14 дорожных компонентов V17 и52 подписи проверены, пересечений нет. Не геодезическая съёмка. Уточнение датировки источника: акт ГИКЭ, с.1–2, подписан по результатам экспертизы 19.10–15.12.2023; фото с.11 рис.2 относится к обследованию 2023, не к 2024. Приказ №42-о от 07.02.2024 — последующее уточнение, не дата фото.",
+      "review": "MURASHKIN-DZERZHINSKOGO-3-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень №353 — Сретенская улица, с.55",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55"
+        },
+        {
+          "title": "2013 assessment 10.09.2013 inner p5 names, construction phase, material and separate cadastral plot for each estate component",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41"
+        },
+        {
+          "title": "2023–2024 assessment p10–11, fig2 actual photo viewed: both original bodies remain separate; 11.176×13.929m current mapped rectangle; five large street windows, brick rusticated blades and dentil cornice, sheet hip; one visible side window only",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11"
+        },
+        {
+          "title": "current unscaled rectangle and 1 or 2 levels respectively; not historical measured plans; front faces northeast, street way88106583",
+          "url": "https://www.openstreetmap.org/way/474791031"
+        },
+        {
+          "title": "Приказ 2024 — уточнение, не дата фото",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e9d/27bt8izy0fjilvq1hvjl373yb1airiwz/Приказ%20от%2007.02.2024%20№%2042-о%20cО%20внесении%20изменений%20в%20приказ%20№%20134-оl.pdf"
+        }
+      ],
+      "asset": "MURASHKIN3-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "sourceLegalParcel2013": "37:24:020129:22"
+    },
+    {
+      "id": "MURASHKIN-DZERZHINSKOGO-5",
+      "name": "Дом И.А. Мурашкина",
+      "address": "Дзержинского,5 (Сретенская)",
+      "phase": "середина XIX века, каменно-деревянный жилой дом",
+      "caveat": "Сохранившийся самостоятельный корпус усадьбы Мурашкиных, отделённый от другого исторического здания. Современный контур OSM, не исторический обмер. Высота, цвет, невидимые фасады и точные профили оценочные; по ГИКЭ 2013 и 2024 известны тип здания, фаза и общий вид. Техническое основание по современному DSM, не историческая отметка. Новый видимый оценочный корпус без масштабирования, исходный BIN не изменён. Технический верх 22,746089352 м по нынешнему DSM, площадь опоры 182,922685312 м², минимум над рельефом 0,100000604 м, 117 проб; не исторический цоколь. Оба корпуса независимы, минимальный зазор между ними2,406391 м, пересечений0. Все85 прежних объектов,19 современных зданий,34 пути,14 дорожных компонентов V17 и52 подписи проверены, пересечений нет. Не геодезическая съёмка. Уточнение датировки источника: акт ГИКЭ, с.1–2, подписан по результатам экспертизы 19.10–15.12.2023; фото с.11 рис.2 относится к обследованию 2023, не к 2024. Приказ №42-о от 07.02.2024 — последующее уточнение, не дата фото.",
+      "review": "MURASHKIN-DZERZHINSKOGO-5-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень №353 — Сретенская улица, с.55",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55"
+        },
+        {
+          "title": "2013 assessment 10.09.2013 inner p5 names, construction phase, material and separate cadastral plot for each estate component",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41"
+        },
+        {
+          "title": "2023–2024 assessment p10–11, fig2 actual photo viewed: both original bodies remain separate; 10.367×17.377m current mapped rectangle; five upper and five lower front axes, lower whitewashed masonry floor, upper horizontal timber boarding and timber trim, hipped roof",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11"
+        },
+        {
+          "title": "current unscaled rectangle and 1 or 2 levels respectively; not historical measured plans; front faces northeast, street way88106583",
+          "url": "https://www.openstreetmap.org/way/119551391"
+        },
+        {
+          "title": "Приказ 2024 — уточнение, не дата фото",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e9d/27bt8izy0fjilvq1hvjl373yb1airiwz/Приказ%20от%2007.02.2024%20№%2042-о%20cО%20внесении%20изменений%20в%20приказ%20№%20134-оl.pdf"
+        }
+      ],
+      "asset": "MURASHKIN5-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "sourceLegalParcel2013": "37:24:020129:29"
+    },
+    {
+      "id": "DURDIN-DZERZHINSKOGO-7",
+      "name": "Дом И.И. Дурдина",
+      "address": "Дзержинского,7 (Сретенская)",
+      "phase": "конец XIX века — одноэтажный кирпичный дом; деревянный второй этаж надстроен в начале XX века, до 1917 по официальному описанию",
+      "caveat": "Сохранившийся самостоятельный исторический каменно-деревянный дом. Второй этаж Дурдина надстроен в начале XX века, небольшое слуховое окно дома Домничева не реконструировано из-за неизвестной даты. Современный контур OSM, не исторический обмер. Высота, цвет, невидимые фасады и точные профили оценочные; по ГИКЭ 2013 и 2024 известны тип здания, фаза и общий вид. Техническое основание по современному DSM, не историческая отметка. Новый видимый оценочный корпус без масштабирования, исходный BIN не изменён. Технический верх 22,013730365 м по нынешнему DSM, площадь опоры 214,554879609 м², минимум над рельефом 0,100000613 м, 90 проб; не исторический цоколь. Два корпуса самостоятельны, минимальный зазор113,681252 м. Все87 прежних объектов,32 современных здания,41 путь,14 дорожных компонентов V17 и52 подписи проверены, пересечений нет. Не геодезическая съёмка.",
+      "review": "DURDIN-DZERZHINSKOGO-7-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень №353 — Сретенская улица, с.55",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55"
+        },
+        {
+          "title": "2013 official assessment attached to 15.12.2023 report, explicit identity and original phase",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41"
+        },
+        {
+          "title": "15.12.2023 act current photo actually inspected; fig3: brick lower with brick belts, higher timber-clad upper floor and corner boards, approximate five street axes partially tree-obscured, two visible side upper windows and lower opening, hip roof; modern canopy excluded",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11"
+        },
+        {
+          "title": "12.37×17.11m, 2 storeys, all original phase retained as supported by 2013 and 2023 exam; historical width/depth not measured; street way88106583",
+          "url": "https://www.openstreetmap.org/way/119551392"
+        }
+      ],
+      "asset": "DURDIN7-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "sourceLegalParcel2013": "37:24:020129:21"
+    },
+    {
+      "id": "DOMNICHEV-DZERZHINSKOGO-15-4",
+      "name": "Дом И.П. Домничева",
+      "address": "Дзержинского,15/4 (Сретенская)",
+      "phase": "середина XIX века, каменно-деревянный жилой дом; в 1894–97 снимал жильё городской судья С.П. Шестернин. Не смешивать с бывшим домом Домничева/Гладцыновых Советская46.",
+      "caveat": "Сохранившийся самостоятельный исторический каменно-деревянный дом. Второй этаж Дурдина надстроен в начале XX века, небольшое слуховое окно дома Домничева не реконструировано из-за неизвестной даты. Современный контур OSM, не исторический обмер. Высота, цвет, невидимые фасады и точные профили оценочные; по ГИКЭ 2013 и 2024 известны тип здания, фаза и общий вид. Техническое основание по современному DSM, не историческая отметка. Новый видимый оценочный корпус без масштабирования, исходный BIN не изменён. Технический верх 21,777126145 м по нынешнему DSM, площадь опоры 259,559056776 м², минимум над рельефом 0,100000161 м, 90 проб; не исторический цоколь. Два корпуса самостоятельны, минимальный зазор113,681252 м. Все87 прежних объектов,32 современных здания,41 путь,14 дорожных компонентов V17 и52 подписи проверены, пересечений нет. Не геодезическая съёмка.",
+      "review": "DOMNICHEV-DZERZHINSKOGO-15-4-review.html",
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень №353 — Сретенская улица, с.55",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55"
+        },
+        {
+          "title": "2013 official assessment attached to 15.12.2023 report, explicit identity and original phase",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=42"
+        },
+        {
+          "title": "15.12.2023 act current photo actually inspected; fig13: low masonry lower floor, timber-clad upper 5 front axes, two side windows visible partly obscured; hip with small dormer observed 2023, historic dormer date unknown, omitted because dating/dimensions not known",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=15"
+        },
+        {
+          "title": "15.45×16.59m, 2 levels, existing exact rectangle; historical projection measurements not available; street way88106583",
+          "url": "https://www.openstreetmap.org/way/682250915"
+        }
+      ],
+      "asset": "DOMNICHEV15-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "sourceLegalParcel2013": "37:24:020129:16"
+    },
+    {
+      "id": "YUDINA-DZERZHINSKOGO-11",
+      "name": "Дом Юдиной — частичная модель главного объёма",
+      "address": "Дзержинского,11",
+      "phase": "середина XIX века; сохранённое ядро",
+      "caveat": "Середина XIX века по ГИКЭ 2023 с.12 и приложенной оценке 2013 с.41: деревянный обшитый одноэтажный дом с полуподвалом, поздний классицизм. Современный контур OSM474791035, три наружные границы, четвёртая дворовая условная. Ядро 190,831905 м², габариты-прокси 16,43×11,62 м; прилегающий задний объём около70,745 м² не включён, дата неизвестна, не утверждаем отсутствия в 1917. Карниз4,02, конёк5,72 м, цвет и проёмы оценочные. Фактический GLB229 мешей/2744 треугольника, исходный BIN без изменений. Оценочная посадка по современному контуру без масштабирования, техническая полупрозрачная опора современного DSM, не исторический цоколь: верх21,389081 м, площадь190,831902 м², минимум0,100000883 м,18 проб. Все89 предыдущих объектов,15 дорожных компонентов,53 подписи,32 соседних современных здания и41 путь без пересечений; остаточные микрометровые численные проекции по условной дворовой границе, без технической обрезки. Не исторический обмер.",
+      "review": "YUDINA-DZERZHINSKOGO-11-review.html",
+      "sourceLinks": [
+        {
+          "title": "p12 actual front/rear photos fig5–6 and original late-classical mid-XIX timber boarded house with semi-basement and three bays; p41 prior 2013 assessment. Rear projection visible separately, no verified date.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf"
+        },
+        {
+          "title": "Mapped modern gross including rear, original three main walls used without global scaling.",
+          "url": "https://www.openstreetmap.org/way/474791035"
+        }
+      ],
+      "asset": "YUDINA11-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceHeritagePage": "okn-street-crosswalk.html"
+    },
+    {
+      "id": "GUDKOV-STEPANOVA-24",
+      "name": "Дом Н.М. Гудкова",
+      "address": "Степанова,24",
+      "phase": "1893; сохранённый объём",
+      "caveat": "1893, ГИКЭ 2020 с.12,27: двухэтажный прямоугольный дом, оштукатуренный кирпичный низ и деревянный обшитый верх, 2+3+2 фасадных оси, сложные наличники. Современный четырёхугольный OSM591569888, не исторический обмер; точные высота, цвет, боковые/задние фасады не измерены, слуховое окно неизвестной фазы исключено. Фактический GLB534 меша/6404 треугольника, тело260,035904 м², крыша без разрыва, высота9,55 м оценочная. Новый видимый корпус без масштабирования, исходный BIN не изменён. Техническая опора современного DSM, не историческая отметка: верх26,127363 м, площадь263,261224 м², минимум0,100000111 м,108 проб; нет обрезки. Все90 предыдущих объектов,14 дорожных компонентов V19,54 подписи,56 современных зданий и49 путей без пересечений.",
+      "review": "GUDKOV-STEPANOVA-24-review.html",
+      "sourceLinks": [
+        {
+          "title": "2020 GIKЭ actual text p12 confirms 1893 rectangular two-floor house under hip: lower brick plastered, upper log boarded, front three bays 2+3+2, lower segmental arches, upper carved casing with complex columns and arched caps, frieze. Actual p27 photo6 shows retained frontage and upper dormer, exact historic dormer date and geometry unverified.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1b5/Иваново.%20Застройка%20Степанова%202019.pdf"
+        },
+        {
+          "title": "Modern 4-corner two-storey building mapped at exact address. Current proxy, not historical survey, no rescale. No modern attached volume.",
+          "url": "https://www.openstreetmap.org/way/591569888"
+        }
+      ],
+      "asset": "GUDKOV24-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-486",
+      "sourceHeritagePage": "okn-street-crosswalk.html"
+    },
+    {
+      "id": "KUMOSHENSKY-APTECHNYI-17",
+      "name": "Жилой дом Д.И. Кумошенского",
+      "address": "Аптечный переулок,17",
+      "phase": "XIX век, середина XIX по вторичному источнику",
+      "caveat": "ГИКЭ 26.12.2019 с.6,20 и паспорт ансамбля1987 с.3,16: сохранившийся до1917 прямоугольный двухэтажный дом с деревянным верхом, пять верхних фронтальных и четыре видимых боковых оси. Местный источник относит постройку к середине XIX, семья с1876. Историческая торговля внизу известна, но две витрины и центральный вход передают вид2019, не доказанную историческую композицию. Современный OSM266274463 без масштабирования, не исторический обмер. Карниз6,7 и конёк8,5 м оценочные. GLB188/2252, тело211,842223 м². Техническая опора современного DSM, не историческая отметка: верх22,664735957 м, площадь215,123350652 м², минимум0,101340069 м,153 пробы. Все91 прежних размещений,14 дорожных компонентов,55 подписей,247 современных зданий и243 пути без пересечений. Без обрезки.",
+      "review": "KUMOSHENSKY-APTECHNYI-17-review.html",
+      "sourceLinks": [
+        {
+          "title": "p6 confirms #17 among buildings constructed before 1917; p20 fig7 actual photo shows timber upper tier, hip, lower largely refaced retail. Five street upper window axes inferred from photo, four visible side. No historical original lower opening sizes available.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/bf8/Иваново.%20Застройка%20Аптечного%202019.pdf"
+        },
+        {
+          "title": "1987 Soviet ensemble passport p3 explicitly #17 wooden upper, predominant rectangular two-floor buildings, historic lower trade and upstairs residential as ensemble context; p16 historic street view partial.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/a/a2/Passport_3700001352.pdf"
+        },
+        {
+          "title": "Secondary local history: house erected mid-XIX by priest D.I. Kumoshensky, ground floor rented to shoe shop and family upstairs from 1876.",
+          "url": "https://1000inf.ru/news/53826/"
+        },
+        {
+          "title": "Mapped detached rectangular building, exact current metric proxy not historic survey. Historic owner name and mid-XIX start_date consistent with historical source.",
+          "url": "https://www.openstreetmap.org/way/266274463"
+        }
+      ],
+      "asset": "KUMOSHENSKY17-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-294",
+      "sourceHeritagePage": "okn-street-crosswalk.html"
+    },
+    {
+      "id": "KUVAEV-ARSENIA-37",
+      "name": "Жилой дом усадьбы Товарищества Куваевской мануфактуры",
+      "address": "Арсения,37",
+      "phase": "первая половина XIX века",
+      "caveat": "Паспорт1988 в составе ГИКЭ18.12.2021 с.22–23 прямо датирует дом37 первой половиной XIX; с.8/15,37–38 фото/описание двухэтажного оштукатуренного кирпичного корпуса, пять уличных осей, вальмовая крыша и простой карниз. Исторический боковой козырёк не включён из-за неизвестных размеров, современный вход исключён. Соседние35А и39/27 самостоятельны. Современный OSM504051193 без масштабирования, не исторический обмер. Карниз6,55/конёк8,05 и оттенки оценочные. GLB140/1676, тело176,039273 м². Техническая опора современного DSM, не историческая отметка: верх25,972112067 м, площадь178,974975464 м², минимум0,100000585 м,108 проб. Все92 предыдущих размещения,14 дорожных компонентов,55 подписей,56 современных зданий и80 путей без пересечений. Без обрезки.",
+      "review": "KUVAEV-ARSENIA-37-review.html",
+      "sourceLinks": [
+        {
+          "title": "Actual p22 1988 passport explicitly house37 first half XIX, ensemble unchanged substantially; lost third floors only industrial. p23 brick two floors. p8/p15 current historic body rectangular, plastered brick, hip, smooth frieze profiled cornice, rectangular unframed windows. Actual individual 2013 insert p37–38 confirms and street photo five windows each level. p69 fig4 15.09.2021 side photo: retained body but modern altered entrance hood. Historical hood wood/iron photograph p38, dimensions not measured, omitted.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6ae/34.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%83%D0%BB.%29_compressed.pdf"
+        },
+        {
+          "title": "Municipal ensemble, current legal recognition 15.03.2022 №23-o and protection order30.03.2022 №38-o. Distinct from adjacent Bury lina35A and corner39/27.",
+          "url": "https://culture37.ru/object/zastrojka-uliczy-arseniya-kompleks/"
+        },
+        {
+          "title": "Four-corner current mapped building #37, no attached modern gross. Exact current proxy; not a historical survey.",
+          "url": "https://www.openstreetmap.org/way/504051193"
+        }
+      ],
+      "asset": "KUVAEV37-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-298",
+      "sourceHeritagePage": "okn-street-crosswalk.html"
+    },
+    {
+      "id": "CT4",
+      "name": "Дом Зубкова — Ильинского, Ленина2, литера Б",
+      "address": "пр. Ленина,2, литера Б",
+      "phase": "XIX век: первая половина по советскому паспорту 1988, вторая половина по другой описи в ГИКЭ 2023; точная датировка спорна, обе до1917. Усадьба Ф.И.Ильинского с1901.",
+      "caveat": "XIX век, первая/вторая половина по различным описаниям; усадьба Ф.И. Ильинского с1901. R2: семь осей пр. Ленина, десять по площади, шесть левых оформлены аналогично главному фасаду; ГИКЭ с.16/112, паспорт1988. Старые размеры19,97×20,43 м сохранены, текущий контур — прокси, не исторический обмер. Верхние округлённые углы условны, высота10 м и скат крыши оценочные; поздние пристройки, навесы и задние неизвестные проёмы не моделированы. Фактический GLB454/5508, тело407,987092 м², крыша без разрыва. Оценочная жёсткая посадка по современному контуру без масштабирования, исходный BIN R2 неизменён. Опора современного DSM (не историческая отметка): верх19,933768680 м, площадь411,865479635 м², минимум0,100000541 м,90 проб. Все93 прежних объекта,116 дорожных участков,56 подписей и18 соседних современных зданий без пересечений. Старая условная группа сохранена: только при готовом CT03, новом R2 и новом остатке CT01/02 прежний CT04 с его опорой скрывается; при сбое или задержке R2 остаётся прежний CT04 в остатке, CT03 не изменяется; при выключении оценок или сбое CT03 возвращается исходная группа. CT05 контекст неизменён.",
+      "review": "lenina2-ct04-r2-review.html",
+      "sourceLinks": [
+        {
+          "title": "Actual p16 fig14 current and fig15 archival (not dated; likely later than 1917), brick plaster 2F hipped, upper slightly rounded corners, classical upper pilasters, cornice and console frieze; street 7 axes. p112 expressly main 7 windows each floor, square-facing 10 axes of which six left have same frames/pilasters/entablature; protection general cutoff1962, not measured 1917. #2A/#2В separate excluded.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=16"
+        },
+        {
+          "title": "Modern rectangular footprint current v4 407.088021m²; independent old CT04 rigid fit IoU.997696. For this local revision retain original 19.97×20.43m dimensions exactly, no scale/translation. Current anchor only orientation hint, not approved world placement.",
+          "url": "https://www.openstreetmap.org/way/105191199"
+        },
+        {
+          "title": "Original 1988 passport visually independently reviewed by archive agent; #2,2а,2б ensemble; main #2 residential/commercial first half XIX; F.I. Ilyinsky estate since 1901. Distinguish original old address nomenclature from current lit.Б. Another embedded inventory GIKЭ dates second half XIX, not harmonized.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/4/49/Passport_3700001410.pdf#page=2"
+        }
+      ],
+      "asset": "CT04-R2-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceRecordIDs": [
+        "PR-C2"
+      ]
+    },
+    {
+      "id": "DURINGER-OLD35",
+      "name": "«Старый» дом усадьбы А.Я. Дюрингера",
+      "address": "3 Интернационала,35/31",
+      "phase": "сер. XIX в., 1910 г.",
+      "caveat": "Середина XIX, сохранившийся корпус расширен к северо-востоку в1910 на две оси; ГИКЭ2026 с.6–8,184 подтверждает фазу и современные фотографии обеих улиц. Кирпичный оштукатуренный низ, деревянный верх с поздней обшивкой, восьми- и девятиосевой фасады; поздняя восточная односкатная пристройка исключена. Нынешний контур OSM471115318 15,251×22,211 м, 338,747692 м²; приблизительные графические планы1988 с.55–56 14,05×20,72 и14,59×20,88 м, современная площадь больше на16,4% и11,2% соответственно. Исторический размер не доказан, сохраняем текущий контур без масштабирования; высота9,10 м, обшивка, цвет и скаты оценочные. Фактический GLB414/4964, тело338,747692 м². Оценочная посадка по современному контуру, исходный BIN точен; техническая опора современного DSM, не историческая отметка: верх23,114063504 м, площадь342,920786058 м², минимум0,099999755 м,126 проб. Все94 существующих объекта,117 дорожных участков,56 подписей и 10 соседних современных зданий без пересечений. Без обрезки и масштаба. Только отдельный старый дом, не весь ансамбль.",
+      "review": "DURINGER-OLD35-review.html",
+      "sourceLinks": [
+        {
+          "title": "1910 original pre-revolutionary extension +2 axes northeast; rectangular hip, lower plaster brick upper timber, re-cladding not original measured pattern. 8 axes on 3 Интернационала and 9 on Марии Рябининой, central paired lower windows and three bays. Later east single-sloped annex excluded. Original roof metal finish lost; 2026 photos verify survival.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf"
+        },
+        {
+          "title": "ensemble and original old house distinction, lower retained decor, upper reclad",
+          "url": "https://culture37.ru/object/usadba-dyuringera-ansambl/"
+        },
+        {
+          "title": "2019 both street faces actual; source images not redistributed",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/DSC_1054-scaled.jpg"
+        },
+        {
+          "title": "2019 façade actual",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/DSC_1058-scaled.jpg"
+        },
+        {
+          "title": "current detached outline, modern non-survey proxy at real size, original east stairs excluded",
+          "url": "https://api.openstreetmap.org/api/0.6/way/471115318/full"
+        }
+      ],
+      "asset": "DURINGER-OLD35-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceQueueId": "OKN-DEC-ensemble-168"
+    },
+    {
+      "id": "ILYIN-BOGADELNYA17",
+      "name": "Богадельня комплекса храма Ильи Пророка, ул. Кольцова 17/1",
+      "address": "Кольцова, 17/1",
+      "phase": "конец XIX века по ГИКЭ; присутствует в церковном владении 1906",
+      "caveat": "Сохранившаяся богадельня конца XIX в. в церковном владении 1906 г. Одноэтажный Г-образный объём с круглой башней. Модель в современном метрическом контуре с оценочным радиусом2.2м; скругление меняет площадь около1м². Нынешний OSM не историческая съёмка, высота и крыша оценочные. Не сдвигать здание для современного осевого графика дороги112243132: центр линии приблизительно 0.7м от корпуса, реальная ширина и край неизвестны, этот отрезок дороги HOLD. Техническое основание по современному DSM. Оценочная посадка сохранившегося корпуса по современному контуру, исходный BIN неизменён, обёртка жёсткая без масштабирования. 316 узлов glTF, 317 фактических мешей (один многоматериальный узел), 5034 треугольника. Независимая проверка всех95 прежних объектов, подтверждённых дорожных осей, рельсов, воды и соседей, без пересечений; техническая опора по нынешнему DSM, не исторический цоколь: верх26,231381360 м, площадь276,345583 м², минимум0,099999097 м,468 проб. Соседняя непроверенная жилaя линия OSM112243132: ось около0,7 м от корпуса, реальный край и ширина неизвестны; дорожный отрезок HOLD для последующего уточнения. Не сдвигаем здание ради слабого источника.",
+      "review": "ILYIN-BOGADELNYA17-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ: описание и фаза",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/309/71z4xbiye8bap1p9vjpvifcu9vs3w7u4/ГИКЭ_Иван_УсГарел_терОКН_04.pdf#page=18"
+        },
+        {
+          "title": "Современный контур",
+          "url": "https://www.openstreetmap.org/way/481231212"
+        },
+        {
+          "title": "Не подтверждённая ширина улицы, HOLD",
+          "url": "https://www.openstreetmap.org/way/112243132"
+        }
+      ],
+      "asset": "ILYIN-BOGADELNYA17-legacy-rigid.glb",
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-381",
+      "sourceQueueId": "OKN-DEC-381"
+    }
+  ],
+  "totalVisible": 96,
+  "newlyClassified": 1
+}

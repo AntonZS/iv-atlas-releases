@@ -1,0 +1,141 @@
+{
+  "id": "OKN-DEC-419",
+  "name": "Александровский приют и городские училища — двухэтажная фаза",
+  "address": "Александровская улица × Дербеневский переулок, ныне пр. Ленина, 41/7 × Громобоя",
+  "status": "prior-phase reconstruction local conditional L only; world HOLD",
+  "date": "1890 (Ф.И. Штольба, официальная историческая справка); паспорт 1949 даёт 1860-е, архитектор неизвестен; не переносить дату учреждения на корпус",
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/b/b6/Passport_3700000537.pdf#page=3",
+      "sha256": "d4c1567df7752453634c81e35c62828c90d6450e387b6e565ef1036c36f00457",
+      "pages": "1–3,5–6,8,15",
+      "evidence": "Actual primary passport dated 5 Jul1949: old two-storey brick building with basement, iron roof, area handwritten ~1239.28 m² (area type unspecified), 28 rooms and 2 storerooms. Photo p3 actually inspected, before 1964. Later passport p5 states 1964 two floors added and four-floor annex built. No measured plan in 22 pages. Later photos p8,15 after altered state."
+    },
+    {
+      "url": "https://culture37.ru/object/zdanie-byvshego-gorodskogo-uchilishha-gd/",
+      "evidence": "Committee official historical description: 1890 new brick 2F корпус by Shtolba, boys school facing Derbenevsky lane, girls facing square, orphanage center; 1897 conversion to six-class and 1912 higher primary. 1964 Panov/Jakobson complete facade reconstruction, two additional floors, Lenina facade extended by ten axes. Original exposed red brick, rusticated first floor, three projecting groups plus chamfered corner crowned with figured attics, lower arched and upper segmental windows. Current plaster and classical 4F phase excluded. Original footprint not measured by this source."
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/09/ivsad94-1.jpg",
+      "sha256": "ec3f38c7752faa800ee5f3a2e54b1f46fc28544b9e2e0cb6d1d5191518cec79b",
+      "evidence": "Actual additional older 2F photo, tram wire and street view; exact shot date not specified. Figured attic with round oculus on chamfer, parapet accents, brick rustication, two risalits along longer facade. p3 1949 passport shows both wings from corner. Source photographs not redistributed."
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/09/3-1-scaled.jpg",
+      "sha256": "26bc9eb034d08d66e22e9533ad9356fd731470c2c787be2c23e41bb3e961434e",
+      "evidence": "Actual later picture after 1964 along Lenina facade, 24 upper-floor axes; visible major vertical seam after 14, consistent with extension by 10 stated by official history. Cropped inspection at 1280×1012 used for projective seam estimate. Exact line of old fabric remains unproven."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/109799404",
+      "sha256MapXML": "75446cc8aeb6ea7fb5687e8ca352ca407e5eec8c5c90e155cd2612f2a82a28cd",
+      "evidence": "Public source current OSM map bbox=40.9697,57.0101,40.9724,57.0118 actual four-storey footprint includes later extension. Approx local tangent-plane calculations, full gross ~1983m²; Gromoboya long edge61.235, chamfer5.243, Lenina edge61.907, side depths proxy16.035/17.951. Current gross footprint not early."
+    },
+    {
+      "type": "Предоставленная открытка 1901, атрибуция пользователя; видимая морфология",
+      "credits": "М.А. Мищенко / фототипия П.П. Павлова; дата не прочитана на лицевой стороне",
+      "evidence": "Подтверждает два этажа, ступенчатый аттик с круглым окном, нижнее угловое окно с подоконником (не вход), нижние арочные и верхние пологие сегментные проёмы; вход правого крыла приблизительно девятая видимая ось. Видны минимум пять труб, точные позиции и размеры неизвестны, трубы не моделированы. Частная открытка не публикуется."
+    }
+  ],
+  "conditionalScale": {
+    "sourceCurrentWGSLatLon": [
+      [
+        57.0106269,
+        40.970489
+      ],
+      [
+        57.0106584,
+        40.9714976
+      ],
+      [
+        57.0106899,
+        40.9715619
+      ],
+      [
+        57.0112391,
+        40.9714013
+      ],
+      [
+        57.0112041,
+        40.9711122
+      ],
+      [
+        57.0107983,
+        40.9712535
+      ],
+      [
+        57.0107838,
+        40.9708552
+      ],
+      [
+        57.0108573,
+        40.97085
+      ],
+      [
+        57.0108488,
+        40.9705973
+      ],
+      [
+        57.010775,
+        40.9706056
+      ],
+      [
+        57.0107709,
+        40.9704825
+      ]
+    ],
+    "projectiveProxy": "post-extension image 1280×1012; facade ends x170,1215, seam x665–695. Approx horizontal vanishing point x−3210 inferred from roof line (170,260)-(1215,269) and lower line (177,523)-(1195,613). Relative projected fraction t=((seam−a)/(seam−v))*((b−v)/(b−a)), multiplied by current Lenina length61.907 yields ~33.5–35.2 m. Varying VP x−2600 to−5000 gives ~32.2–36.0m. Rounded working proxy 34.5m, not statistical confidence. No historical measurement.",
+    "area1949Note": "~1239.28 area type unspecified; no fit to this number; chosen outline ~1437.4m² approximate gross, unresolved discrepancy, no assertion of original footprint area. Unknown rear and side depth may affect envelope substantially."
+  },
+  "model": {
+    "polygonXYm": [
+      [
+        0,
+        0
+      ],
+      [
+        61.2,
+        0
+      ],
+      [
+        65,
+        4
+      ],
+      [
+        65,
+        38.5
+      ],
+      [
+        47,
+        38.5
+      ],
+      [
+        47,
+        16
+      ],
+      [
+        0,
+        16
+      ]
+    ],
+    "referenceOriginXYm": [
+      32.5,
+      19.25
+    ],
+    "bodyAreaM2": 1437.4,
+    "gromoboyaFrontM": 61.2,
+    "leninaFrontM": 34.5,
+    "chamferM": 5.517,
+    "depthM": [
+      16,
+      18
+    ],
+    "eavesM": 9.1,
+    "beltM": 4.45,
+    "ridgeM": 11.05,
+    "heightNote": "R1 unchanged eaves and roof ridge proxy; attic crest heights approximate, no new metric calibration from perspective. Actual 1901 morphology strong (date from supplied provenance), footprint conditional and unchanged.",
+    "facadeProxy": "R2 existing 21/14 axis group rhythm and body preserved as approximate. Chamfer lower opening corrected from entrance to arched window with sill, upper windows shallower segmental lintel, added rustication to chamfer and stepped oculus attic crown; right wing entry represented at approximate ninth axis, actual awning omitted. Photo-visible plaque fields blank, no invented inscription. Chimney metrics unproven, omitted. All minor architectural dimensions illustrative and not photo-calibrated."
+  },
+  "excluded": "1964 two upper floors, ten-axis addition on Lenina and later rear gross, modern stucco/classical facade, speculative interior, five photo-visible chimneys (exact plan locations/heights unresolved), unmeasured basement excavations. Source outline not used for actual geographic placement. 1902 etoretro caption exists but image not actually observed; not used for model.",
+  "revision": "R2 — source-specific facade refinement, same conditional body, no world",
+  "previousModelSHA256": "8122c4a708a4a632d5b1a96e38e27188cf9b89af1800dcb3fbf0bb8575a0864c"
+}

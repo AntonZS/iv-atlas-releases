@@ -1,0 +1,71 @@
+{
+  "status": "PASS bounded current Rozhdestvenskaya reference, exact existing shared junctions, one new cycle; no historical metrology",
+  "sourceSHA256": "9c1f9a7b1d8afbb55fbb3d28234f757a569d40796a26ce5d5333b60fc4d1eade",
+  "sourceBBox": [
+    40.9744,
+    56.9932,
+    40.9783,
+    56.9957
+  ],
+  "currentSourceWays": [
+    477935834,
+    1214339399
+  ],
+  "nodeCount": 12,
+  "startNode": "577287617",
+  "stopNode": "11309175503",
+  "sharedNodes": [
+    "577287617",
+    "11309175503"
+  ],
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M123",
+  "historicalRef": "S010",
+  "toponymID": "TOP0119",
+  "newLengthM": 219.26053147210834,
+  "combinedLengthM": 25989.54868631154,
+  "sourceRecords": 122,
+  "components": 17,
+  "cycleRank": 23,
+  "effectiveComponent": {
+    "id": 1,
+    "edges": 26,
+    "nodes": 21,
+    "cycles": 6
+  },
+  "old121RecordsExact": true,
+  "old16UnrelatedMeshesExact": true,
+  "oldComponentSurfaceLossM2": 1.548194422362116e-09,
+  "addedAreaM2": 434.6514534483213,
+  "minNewComponentClearanceM": 260.7842155175946,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 36.42143997042996,
+  "current53BuildingsOverlapM2": 0,
+  "closestCurrentBuildingM": 7.928117858386651,
+  "currentRailWaterWays": 0,
+  "oldGraphicRailGapM": 1795.7222912842426,
+  "oldGraphicWaterGapM": 698.6888529987231,
+  "KokuyMinGapM": 112.9366262036267,
+  "all95SceneOverlapM2": 0,
+  "closestSceneM": 10.120418966277962,
+  "closestScene": "209",
+  "old59LabelOverlapM2": 0,
+  "old59LabelMinGapM": 5.038767896996285,
+  "actualRoadMesh": {
+    "triangles": 7407,
+    "samples": 66663,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "component1AreaM2": 9767.278733073399
+  },
+  "actualLabelMesh": {
+    "labels": 59,
+    "triangles": 1156,
+    "samples": 10404,
+    "old59Exact": true,
+    "newGlyph": null,
+    "association": "M123 → label-23 (existing M13)"
+  },
+  "limits": "Exact current bounded 12 vertices and present junctions only, historical semantic TOP0119/S010. Technical 2m ribbon not historic width, grade, surveyed length or junction geometry. No historical metrology; no continuation beyond exact current two endpoints."
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Actual decoded active indexed GLB, chamfered L, triangle clipping to roof bottom triangles, micron-welded component AABB connectivity necessary not sufficient; no historic scale or GIS certification",
+  "sha256": "ed4b9fa0a4adc4fa4debd38a7bc815ae1f5995940a14d0673aff320ce9b1b214",
+  "bytes": 647004,
+  "activeMeshNodes": 9,
+  "triangles": 13340,
+  "finite": true,
+  "zeroAreaTriangles": 0,
+  "bodyAreaM2": 1437.400001525879,
+  "upperAreaM2": 1437.400001525879,
+  "bodyAreaProxyM2": 1437.4,
+  "roofAreaM2": 1488.8037491703035,
+  "fullProjectionM2": 1488.8037491703035,
+  "bodyVsRoofGapM2": 1.7053025658242404e-13,
+  "roofPairOverlapMaxM2": 0.0,
+  "maxTriangleOutsideRoofM2": 3.410605131648481e-13,
+  "sumNumericOutsideM2": 1.3086420835861645e-11,
+  "groundMinM": 0.0,
+  "boundsMinM": [
+    -32.75,
+    0.0,
+    -19.5
+  ],
+  "boundsMaxM": [
+    32.75,
+    11.180000305175781,
+    19.5
+  ],
+  "weldedComponents": 548,
+  "connectedToMainAABB": 548,
+  "unreached": [],
+  "decision": "PASS conditional early phase local L envelope; HOLD world/roof/precise 1917 geometry"
+}

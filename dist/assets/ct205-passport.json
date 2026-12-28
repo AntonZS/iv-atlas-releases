@@ -164,5 +164,10 @@
     "footprintNotRepositioned": true
   },
   "status": "research only, no scene",
-  "hold": "HOLD absolute placement and original measured heights/roof detail; no automatic proxy removal."
+  "hold": "HOLD absolute placement and original measured heights/roof detail; no automatic proxy removal.",
+  "independentGISReview089": {
+    "result": "HOLD",
+    "report": "CT205_INDEPENDENT_GIS_HOLD.json",
+    "note": "Повторная независимая GIS-проверка HOLD: текущий OSM 105191334 имеет тот же контур, что использован для построения локальной модели, поэтому совпадение не является независимым контролем исторической формы. Независимых опор нет; весь объём попадает в условную маску нижнего Кокуя, историческая отметка не обследована. Локальная GLB не изменена, wrapper и абсолютная посадка не добавлены."
+  }
 }

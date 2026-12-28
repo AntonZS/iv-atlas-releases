@@ -1,0 +1,24 @@
+{
+  "status": "PASS new one ground glyph only",
+  "old53Exact": true,
+  "label": "label-54",
+  "edge": "M115",
+  "checkedActualScene": 90,
+  "checkedCurrentBuildings": 36,
+  "closestScene": [
+    21.07705958574642,
+    "132"
+  ],
+  "closestCurrentBuildingM": 5.752902113274703,
+  "oldLabelMinGapM": 90.83100258054581,
+  "roadGapM": 0.9302670868584417,
+  "triangles": 10,
+  "heightM": 8.0,
+  "widthM": 62.90196078431372,
+  "sourceAlongM": 116.09411162722216,
+  "textureSize": [
+    802,
+    102
+  ],
+  "terrainOffsetM": 0.045
+}

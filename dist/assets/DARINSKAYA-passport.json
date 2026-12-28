@@ -1,0 +1,14 @@
+{
+ "identity":"DARINSKAYA-10AVG-5", "queue":"OKN-DEC-275", "heritageId":"3730481000", "date":"начало XX века (1901 вторичная публикация)",
+ "name":"Дом Х. Д. Дарьинской", "address":"10 Августа, 5",
+ "status":"surviving documented original one-storey shell, local model current footprint proxy; placement awaits QA",
+ "OSM":{"way":678845935,"timestamp":"2026-12-26T09:46:02Z","license":"ODbL OpenStreetMap contributors","WGSLatLon":[[56.9988682,40.9781391],[56.9988194,40.9782109],[56.9989048,40.978407],[56.9989537,40.9783353]],"UTM37N":[[620161.6981802764,6318999.836884139],[620166.2162716083,6318994.532330508],[620177.8510878625,6319004.38137734],[620173.3387420746,6319009.697223198]],"frontEdge":[0,1],"source":"https://www.openstreetmap.org/way/678845935"},
+ "sources":[
+ {"url":"https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=39","evidence":"2021 registration of protected Kokuy and Pokrovskaya street ensemble includes individual house5"},
+ {"url":"https://commons.wikimedia.org/wiki/File:10_August_street_-_house_5_-_2023-01-04_-_f1.jpg","evidence":"actual viewed 2023 image, one storey brick, 3 street axes, patterned brick cornice, pilasters, low roof, flank terminal parapet piers, adjacent Gogolev"},
+ {"url":"https://commons.wikimedia.org/wiki/File:Иваново,_дом_Дарьинской,_10_Августа,_5.jpg","evidence":"actual viewed closer photo, brick segment arches, eyebrow course, window aprons, recessed panels, upper broad modern vent-bearing box not modeled"},
+ {"url":"https://commons.wikimedia.org/wiki/File:10_August_street_-_house_5_-_2023-01-04_-_f3.jpg","evidence":"actual side photo; single storey and segmental openings"},
+ {"url":"https://www.tripadvisor.ru/Attraction_Review-g790136-d23012782-Reviews-House_of_Kh_D_Darinskaya-Ivanovo_Ivanovsky_District_Ivanovo_Oblast_Central_Russi.html","evidence":"secondary 1901 date and hip roof; no exact historic roof survey"}
+ ],
+ "limitations":"Current OSM contour used unchanged as present proxy, no dimensioned pre1917 survey. Side wall and rear opening arrangement incomplete; only visible one side openings and schematic small entrance, party wall blank. Heights, roof form and details estimated; modern roof box and modern signs excluded, adjacent building not included. No historical colors/ground claim."
+}

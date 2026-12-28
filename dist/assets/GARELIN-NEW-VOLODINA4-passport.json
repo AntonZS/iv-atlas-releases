@@ -1,0 +1,59 @@
+{
+  "key": "GARELIN-NEW-VOLODINA4",
+  "name": "«Новый» дом усадьбы А.И. Гарелина, Володиной 4",
+  "historicalUse": "бывшая раздаточная контора, перестроена в жилой дом",
+  "phase": "1-я половина XIX в., реконструкция в 1910-х архитектором А.Ф. Снуриловым",
+  "status": "research partial local, world HOLD",
+  "identity": "Ильинская слобода №5 2026 / 2024 ценный градоформирующий объект1.1; distinct from old house OKN338, CT147/148 service, CT134/135 neighbors. Not new CT assigned.",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/309/71z4xbiye8bap1p9vjpvifcu9vs3w7u4/ГИКЭ_Иван_УсГарел_терОКН_04.pdf",
+      "sha256": "10ef444182bf3e163d7925deb196aa6435393774986ecce30c5266fd5d9522e2",
+      "pages": {
+        "25–26": "Roof glazed towers of old and new houses gone in late1970s; Soviet annexes old house, baths, boiler etc. New house 1910s former office reconstruction by Snurilov, two floors and hip roof; raised two-axis southern flank, symmetry altered, courtyard entry two columns.",
+        "111–113": "Actual photo: 7 upper street axes clearly visible, 2 raised left and 5 main, long SW courtyard facade. Lower openings partly altered.",
+        "175–176": "Orange #5 current graphic distinct from red old house, rough ~60m long and broad street face, rear narrower; minor graphic projections and rough street width ~19m not matching exact 2024 chart. Shape broadly corroborated but graphic widths differ."
+      }
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/3b9/72i6jk5oqc76pku0h8j9kio4r24nqwmc/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%BE%D1%82%2026.01.2024%20%E2%84%96%2030-%D0%BE%20z%D0%9E%D0%B1%20%D1%83%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B7%D0%BE%D0%BD%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8Bk.pdf",
+      "sha256": "47434e16bbd0490eb09d03eae67f89efdec56d0220715aed44e464cf431a7804",
+      "pages": {
+        "3": "Blue hatched historic valuable footprint, independently scaled with 100m ruler. Local traced six-point graphic, not survey.",
+        "23": "Photos specifically labeled SE street facade with seven upper axes (2 raised+5 lower), SW facade including two-column portico and half-storey risalit; modern state."
+      }
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/08/Распоряжение-от-18.05.2020-№-69-о-Об-утверждении-ПО.pdf#page=5",
+      "note": "Official protective description of New House shape, hip, ornament and raised volume."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/211102835",
+      "note": "Modern gross polygon 800.48m² and inconsistent front11.52m, no absolute pose; not used for local shell."
+    }
+  ],
+  "metric": {
+    "sourceArea": 875.1857073015602,
+    "frontLength": 16.438338012756105,
+    "longEdge": 58.52948,
+    "rearNarrowWidth": 9.63052,
+    "rearInset": 4.96808,
+    "mainEaveEstimate": 8.0,
+    "mainRidgeEstimate": 10.9,
+    "raisedWingEaveEstimate": 9.05,
+    "raisedWingRidgeEstimate": 10.15,
+    "footprintKind": "2024 blue hatch graphic approximately scaled; not historical survey or OSM exact"
+  },
+  "inferred": [
+    "Exact heights and roof pitches, roof seams, pilaster proportions and modern green/cream shades estimates only.",
+    "Seven street upper axes documented. Lower placements schematic, some openings altered; long SW facade rhythm approximated from actual photo, exact all axes not measured.",
+    "Raised left block half-storey documented; roof lost glazed tower excluded. Elevated detail approximate location/dimensions; not new footprint.",
+    "2024 hatch front≈16.44m vs OSM front11.52 and notches differ. 2026 orange diagram broad shape agrees but rough front dimension differs ~19m. No forced fit, no direct placement."
+  ],
+  "excluded": [
+    "lost glazed roof tower (not same as raised masonry block)",
+    "uncalibrated projecting porch/portico geometry, no guessed historic dimensions",
+    "late hospital service buildings, old house, CT147/148",
+    "global pose, technical foundation"
+  ]
+}

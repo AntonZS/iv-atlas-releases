@@ -1,0 +1,105 @@
+{
+  "baseline": "Site c99c5e1f33730d4d5785984f2e4ad160185540b1; 193 records / 115 queue checked by address and name; no CT242–244 model or registry duplicate. CT114, CT76, CT115 neighboring cathedral group separate.",
+  "classification": "Independent local research, meters; front along -Y, ground z=0. Never insert geographically or remove proxy without independent positional checks. Materials, decorative proportions and roof/eaves heights interpretive.",
+  "objects": [
+    {
+      "id": "CT242",
+      "officialQueue": "OKN-DEC-376",
+      "address": "Колотилова 43",
+      "name": "Дом крепостных мануфактуристов Грачёвых (главный дом)",
+      "phase": "около 1774; до 1774 по карточке 1974; в 1774 уже обозначен на плане села Иванова. Двухэтажный П-образный особняк. Амплитуда поздней пристройки антресолей неизвестна.",
+      "sources": [
+        {
+          "title": "Приказ Департамента от 28.06.2012 №68, приложения 1–3",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/Приказ-Департамента-от-28.06.2012-№-68-Об-утверждении-границ-территории-объекта.pdf#page=3",
+          "observed": "p3 1:500 dimensioned official protection sketch, p4 description of boundary, p5 actual local coordinate table"
+        },
+        {
+          "title": "Паспорт 1973 и учётная карточка 1974, 3710006001",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f1/Passport_3710006001.pdf",
+          "observed": "pp2–3 phases and type (P-shaped, mezzanines some added, 1961 repair facades and gate), pp5–7 photos front/side/courtyard, p12 dating before 1774, archival measures reported but not included."
+        },
+        {
+          "title": "Культурное наследие: официальная карточка",
+          "url": "https://culture37.ru/object/dom-krepostnyh-manufakturistov-grach/",
+          "observed": "two floors with higher upper; front three-axis central risalit with triangular pediment and arch upper openings, hipped roof, pilasters, historic courtyard balcony iron casting XIX c. Adjacent wing built late XIX but identity/position not proven."
+        }
+      ],
+      "metric": {
+        "method": "Use 2012 explicitly labelled lines, not scale pixels: 30.07m frontage (11.08+8.78+10.21), eastern side22.15, western22.22; conservative rectified22.15m; rear recess4.92, left return4.37 right10.73, remaining recess14.97. No A1/a/a2 or outbuilding Б. Plan uncertainty at implied joints ~0.2–0.5m; rectification of nonparallel sides 0.07m. H=8.65 printed inside A without height datum. Model eaves6.55m and total upper roof8.65m are interpretive, not proven surveyed heights.",
+        "legalLocalCoordinates_XY": [
+          [
+            242.79,
+            1239.7
+          ],
+          [
+            271.62,
+            1227.75
+          ],
+          [
+            274.9,
+            1236.02
+          ],
+          [
+            284.84,
+            1265.26
+          ],
+          [
+            256.44,
+            1276.83
+          ],
+          [
+            253.05,
+            1267.94
+          ]
+        ],
+        "CRS": "not named; not convert directly. 1→6 distance approx30.05m corroborates front width."
+      },
+      "facade": "Photo p6 confirms continuous lower storey, arch central upper three; flanking rectangular windows; count, spacing approximated 4+3+4 (photo trees obscure). Side seven window positions interpretive, left/rear plain. No unverified dormers/chimneys/balcony implemented, no exact plaster color asserted. Roof returns approximated as three overlapping hip envelopes; no original framing plan. Court-side profile and floor heights need survey.",
+      "asset": "models/CT242-local.glb",
+      "preview": "models/CT242-preview.png"
+    },
+    {
+      "id": "CT243",
+      "officialQueue": "OKN-DEC-374",
+      "address": "Карла Маркса 12/74, Пограничный пер.",
+      "name": "Трактир В.А. Коткова / Н.А. Кузнецова",
+      "phase": "1910-е; паспорт заглавие Трактир Кузнецова Н.А.; официальная датировка 1910 г. 2 этажа и подвал. Сохранился основной трапециевидный кирпичный объём.",
+      "sources": [
+        {
+          "title": "Паспорт 3700001431 с обмерами Шлычкова, 1988",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/7/7e/Passport_3700001431.pdf",
+          "observed": "p3 actual description of trapezoid plan, strong pilasters, open semicircular attic openings, metal rail, basement, present partitioning probably secondary. pp5–7 10m scaled drawings basement/1st/2nd floor; p8 1988 image of street corner; p10 courtyard photograph. Primary archival lead Ф.2 оп.1 ед.х.6787 раскладочная ведомость (not retrieved)."
+        }
+      ],
+      "metric": {
+        "method": "p6 PDF rendered 1600px long edge, scale 266px per10m, exterior wall corners px [435,944],[684,944],[718,562],[435,561], excluding pilaster projections, entrance steps, later lean-to/attached outline; exact sampled local polygon generated.json. Graphical reading approx±0.2m, depth independent p7 ~14.76m vs p6 14.40m, uncertainty about0.4m. p7 267px/10m implies widths9.29–10.56m; p5 264px/10m gives9.43–10.87m and14.47m depth. Height not measured, H7.4m assumed from two-story photo, roof rise1.0m hypothetical.",
+        "orientation": "p6 north arrow down; narrow facade at lower side, angled longer right edge. No absolute placement."
+      },
+      "facade": "p8 front 1+2+1 upper windows, lower left door and central window; long side rhythm of grouped tall narrow windows; visible broad pilasters and open arched attics. Model pier/arch geometry scaled interpretation. Metal railing omitted pending design survey. Other elevations kept plain. Do not transfer modern sign or cables; roof hidden behind parapet, pitch unknown.",
+      "asset": "models/CT243-local.glb",
+      "preview": "models/CT243-preview.png"
+    },
+    {
+      "id": "CT244",
+      "officialQueue": "OKN-DEC-291",
+      "address": "8 Марта 16",
+      "name": "Дом Л.А. Остроумова (женская гимназия М.И. Крамаревской)",
+      "phase": "1903; женская прогимназия 1906, затем частная гимназия; red brick two floors. State archive 2026 confirms present polyclinic.",
+      "sources": [
+        {
+          "title": "Паспорт 3700001430",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3700001430.pdf",
+          "observed": "actual PDF 10 pages; pp2–3 descriptions, pp5–8 facade photographs, no measured graphic floor plan."
+        },
+        {
+          "title": "GAIO: commemorative plaque and former schooling, 2026",
+          "url": "https://ivarh.ru/vse-novosti-i-publikacii/otkryta-memorialnaya-doska-suprugam-leonidu-aleksandrovichu-i-marii-nikolaevne-ostroumovym-2100"
+        }
+      ],
+      "status": "HOLD",
+      "reason": "No historical dimensioned footprint yet. Do not model from stylistic or OSM contour alone."
+    }
+  ],
+  "exclude": "No late extensions, separate Grachev fligel/gates/garages not modeled, no modern additions. No private PDFs/photos included in archive."
+}

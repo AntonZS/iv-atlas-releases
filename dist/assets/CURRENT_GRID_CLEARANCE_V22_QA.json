@@ -1,0 +1,18 @@
+{
+  "baseVersion": "0.9.39",
+  "segments": [
+    {
+      "id": "M118",
+      "lengthUTMM": 255.43437198205814,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 4.553799594323908,
+        "actualScene": 70.48420674835317,
+        "labels": 100.49656607289955,
+        "Kokuy": 464.46860148582357
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m technical current ribbon exact shared M117 endpoint, stop at current 506589937 before divided road; no M.Ryabinina join or historic width/length/grade."
+}

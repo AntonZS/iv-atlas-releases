@@ -1,0 +1,276 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9698,56.9954,40.9730,56.9971",
+  "sourceSHA256": "cb4035d9f4e86bcb7bdfd95fca28f1c3a4805c76f226fb401eb76c8538574849",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M113",
+      "historicalRef": "S007",
+      "historicalSemantics": {
+        "names": [
+          "Пятницкая"
+        ],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=4",
+        "scope": "Official 2022 GIKЭ pp4,12 attests historic Pyatnitskaya along Pochtovaya–Krasnaya Armiya and historic Napalkovsky (now Semenovskogo) crossing. Retained Tsiperkus house 1900 anchors surviving corridor. Current exact bounded OSM geometry only, no historical width, axis, grade or exact final junction claim; modern endpoint 11250444418 is a source clip limit, no continuation."
+      },
+      "currentName": "улица Варенцовой",
+      "startHistoricalNode": "1018941092",
+      "endHistoricalNode": "11250444418",
+      "sourceWayIds": [
+        "484415099"
+      ],
+      "nodes": [
+        {
+          "id": "1018941092",
+          "wgsLonLat": [
+            40.9729941,
+            56.9951975
+          ],
+          "utmEN": [
+            619861.0182484728,
+            6318582.290669672
+          ],
+          "viewerPhysicalXN": [
+            -434.4372289849075,
+            -970.8864458005321
+          ],
+          "legacyXN": [
+            -416.43405733994,
+            -930.6527039263369
+          ]
+        },
+        {
+          "id": "11309256780",
+          "wgsLonLat": [
+            40.9727205,
+            56.9953918
+          ],
+          "utmEN": [
+            619843.7748862861,
+            6318603.433936359
+          ],
+          "viewerPhysicalXN": [
+            -443.09065821574,
+            -945.011952022802
+          ],
+          "legacyXN": [
+            -424.72888661348,
+            -905.8504547023149
+          ]
+        },
+        {
+          "id": "5079644354",
+          "wgsLonLat": [
+            40.9726207,
+            56.9954595
+          ],
+          "utmEN": [
+            619837.4953380881,
+            6318610.793065292
+          ],
+          "viewerPhysicalXN": [
+            -446.3624459438833,
+            -935.9078370588157
+          ],
+          "legacyXN": [
+            -427.86509075871237,
+            -897.1236162087525
+          ]
+        },
+        {
+          "id": "5284124855",
+          "wgsLonLat": [
+            40.9724655,
+            56.9955724
+          ],
+          "utmEN": [
+            619827.7055022151,
+            6318623.085251343
+          ],
+          "viewerPhysicalXN": [
+            -451.1734850236077,
+            -920.9481369507874
+          ],
+          "legacyXN": [
+            -432.4767593504487,
+            -882.783849271349
+          ]
+        },
+        {
+          "id": "6557333639",
+          "wgsLonLat": [
+            40.9724058,
+            56.995618
+          ],
+          "utmEN": [
+            619823.9327315349,
+            6318628.0552741345
+          ],
+          "viewerPhysicalXN": [
+            -452.945192553342,
+            -914.9651629764417
+          ],
+          "legacyXN": [
+            -434.1750469413876,
+            -877.0488110175656
+          ]
+        },
+        {
+          "id": "1019057048",
+          "wgsLonLat": [
+            40.9720771,
+            56.9958514
+          ],
+          "utmEN": [
+            619803.2173070849,
+            6318653.453426174
+          ],
+          "viewerPhysicalXN": [
+            -463.34191114173245,
+            -883.8829626078517
+          ],
+          "legacyXN": [
+            -444.1409232888206,
+            -847.2546636771347
+          ]
+        },
+        {
+          "id": "5284124867",
+          "wgsLonLat": [
+            40.9717058,
+            56.9961182
+          ],
+          "utmEN": [
+            619779.8073055702,
+            6318682.494009616
+          ],
+          "viewerPhysicalXN": [
+            -474.9712157402677,
+            -848.4408558402924
+          ],
+          "legacyXN": [
+            -455.2883070186305,
+            -813.2812853909869
+          ]
+        },
+        {
+          "id": "11309197568",
+          "wgsLonLat": [
+            40.9715831,
+            56.9962044
+          ],
+          "utmEN": [
+            619772.0776129243,
+            6318691.871914677
+          ],
+          "viewerPhysicalXN": [
+            -478.885652789593,
+            -836.9356207566583
+          ],
+          "legacyXN": [
+            -459.0405289597868,
+            -802.2528297088566
+          ]
+        },
+        {
+          "id": "11309175541",
+          "wgsLonLat": [
+            40.9713817,
+            56.996346
+          ],
+          "utmEN": [
+            619759.3897981085,
+            6318707.277226831
+          ],
+          "viewerPhysicalXN": [
+            -485.3066967170971,
+            -818.039206223001
+          ],
+          "legacyXN": [
+            -465.19548345421714,
+            -784.1394866332296
+          ]
+        },
+        {
+          "id": "11309256771",
+          "wgsLonLat": [
+            40.9713235,
+            56.9963857
+          ],
+          "utmEN": [
+            619755.7272429434,
+            6318711.59333812
+          ],
+          "viewerPhysicalXN": [
+            -487.206524483684,
+            -812.7068726387618
+          ],
+          "legacyXN": [
+            -467.01658195200343,
+            -779.0281260926902
+          ]
+        },
+        {
+          "id": "11250444418",
+          "wgsLonLat": [
+            40.971209,
+            56.996464
+          ],
+          "utmEN": [
+            619748.5210924861,
+            6318720.106483856
+          ],
+          "viewerPhysicalXN": [
+            -490.9370091106037,
+            -802.1956529573674
+          ],
+          "legacyXN": [
+            -470.59247449846475,
+            -768.9524936020259
+          ]
+        }
+      ],
+      "lengthUTMM": 177.91228761460113,
+      "lengthViewerPhysicalM": 177.91228761460118,
+      "tagsByWay": {
+        "484415099": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "40",
+          "name": "улица Варенцовой",
+          "old_name": "Приборная улица",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      }
+    }
+  ],
+  "note": "Current exact geometry only, historic identity from 2022 GIKЭ and surviving site."
+}

@@ -1,0 +1,311 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9744,56.9932,40.9783,56.9957",
+  "sourceSHA256": "9c1f9a7b1d8afbb55fbb3d28234f757a569d40796a26ce5d5333b60fc4d1eade",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M123",
+      "historicalRef": "S010",
+      "historicalSemantics": {
+        "names": [
+          "Рождественская"
+        ],
+        "aliases": [
+          "Кабацкая",
+          "Варварская"
+        ],
+        "source": "https://culture37.ru/object/rozhdestvenskaya-ulicza/",
+        "toponymSource": "https://www.ivanovonews.ru/news/1287761/",
+        "scope": "TOP0119/S010 historically Рождественская from1878; official culture37 historical street Lenina to Bagaeva, GIKЭ2022 p4 old Nikolskaya crossing Rozhdestvenskaya between Vozdvizhenskaya and Pyatnitskaya. Bounded exact current Krasnoy Armii from Varen.tsovoi577287617 to Stepanova11309175503; modern source nodes only, no historic surveyed width, placement, length or junction geometry. No continuation beyond these exact endpoints."
+      },
+      "currentName": "улица Красной Армии",
+      "startHistoricalNode": "577287617",
+      "endHistoricalNode": "11309175503",
+      "sourceWayIds": [
+        "477935834",
+        "1214339399"
+      ],
+      "nodes": [
+        {
+          "id": "577287617",
+          "wgsLonLat": [
+            40.9750158,
+            56.993765
+          ],
+          "utmEN": [
+            619988.4287301503,
+            6318426.41956407
+          ],
+          "viewerPhysicalXN": [
+            -370.37166367010803,
+            -1161.7393623194653
+          ],
+          "legacyXN": [
+            -355.023382747994,
+            -1113.5966347833794
+          ]
+        },
+        {
+          "id": "4557102700",
+          "wgsLonLat": [
+            40.975177,
+            56.993852
+          ],
+          "utmEN": [
+            619997.9405436697,
+            6318436.38483067
+          ],
+          "viewerPhysicalXN": [
+            -357.95069609570106,
+            -1155.7811159870641
+          ],
+          "legacyXN": [
+            -343.1171427252776,
+            -1107.8852994527724
+          ]
+        },
+        {
+          "id": "4845614771",
+          "wgsLonLat": [
+            40.975608,
+            56.9940751
+          ],
+          "utmEN": [
+            620023.4026466754,
+            6318461.970509994
+          ],
+          "viewerPhysicalXN": [
+            -325.0866072940235,
+            -1140.8513690654147
+          ],
+          "legacyXN": [
+            -311.6149487893658,
+            -1093.5742444353007
+          ]
+        },
+        {
+          "id": "4845615138",
+          "wgsLonLat": [
+            40.9757052,
+            56.9941239
+          ],
+          "utmEN": [
+            620029.1497423478,
+            6318467.572179922
+          ],
+          "viewerPhysicalXN": [
+            -317.73007997197635,
+            -1137.6436720082145
+          ],
+          "legacyXN": [
+            -304.5632775322539,
+            -1090.4994750299059
+          ]
+        },
+        {
+          "id": "11309267144",
+          "wgsLonLat": [
+            40.9762723,
+            56.9944113
+          ],
+          "utmEN": [
+            620062.6714261457,
+            6318500.553114856
+          ],
+          "viewerPhysicalXN": [
+            -274.7121710310169,
+            -1118.6461757494658
+          ],
+          "legacyXN": [
+            -263.3280399343588,
+            -1072.289239077485
+          ]
+        },
+        {
+          "id": "828500333",
+          "wgsLonLat": [
+            40.9762855,
+            56.994418
+          ],
+          "utmEN": [
+            620063.4516476525,
+            6318501.321948768
+          ],
+          "viewerPhysicalXN": [
+            -273.7104999184877,
+            -1118.202885589117
+          ],
+          "legacyXN": [
+            -262.36787828687426,
+            -1071.8643189561496
+          ]
+        },
+        {
+          "id": "4845614776",
+          "wgsLonLat": [
+            40.9763215,
+            56.994438
+          ],
+          "utmEN": [
+            620065.5739603466,
+            6318503.610994588
+          ],
+          "viewerPhysicalXN": [
+            -270.91590529159197,
+            -1116.8121365790735
+          ],
+          "legacyXN": [
+            -259.6890922587574,
+            -1070.5312028824026
+          ]
+        },
+        {
+          "id": "4712242428",
+          "wgsLonLat": [
+            40.9766558,
+            56.9946109
+          ],
+          "utmEN": [
+            620085.3231789499,
+            6318523.440418288
+          ],
+          "viewerPhysicalXN": [
+            -245.43100236407807,
+            -1105.246783039023
+          ],
+          "legacyXN": [
+            -235.26028915683028,
+            -1059.4451200655421
+          ]
+        },
+        {
+          "id": "11309156447",
+          "wgsLonLat": [
+            40.9769248,
+            56.9947561
+          ],
+          "utmEN": [
+            620101.1950095007,
+            6318540.072433486
+          ],
+          "viewerPhysicalXN": [
+            -224.7035801674261,
+            -1095.3012863874042
+          ],
+          "legacyXN": [
+            -215.3918157672038,
+            -1049.9117669213567
+          ]
+        },
+        {
+          "id": "4845614723",
+          "wgsLonLat": [
+            40.9770121,
+            56.9948026
+          ],
+          "utmEN": [
+            620106.3479568278,
+            6318545.400843166
+          ],
+          "viewerPhysicalXN": [
+            -217.99944155318994,
+            -1092.1391128758962
+          ],
+          "legacyXN": [
+            -208.96549809038075,
+            -1046.8806345561886
+          ]
+        },
+        {
+          "id": "1019688520",
+          "wgsLonLat": [
+            40.9775148,
+            56.9950638
+          ],
+          "utmEN": [
+            620136.0410793993,
+            6318575.353396617
+          ],
+          "viewerPhysicalXN": [
+            -179.63357458890832,
+            -1074.6206301116579
+          ],
+          "legacyXN": [
+            -172.18952085511668,
+            -1030.0881214628757
+          ]
+        },
+        {
+          "id": "11309175503",
+          "wgsLonLat": [
+            40.9776295,
+            56.9951225
+          ],
+          "utmEN": [
+            620142.8189279372,
+            6318582.087762183
+          ],
+          "viewerPhysicalXN": [
+            -170.91237139044446,
+            -1070.7178714531874
+          ],
+          "legacyXN": [
+            -163.82972618165297,
+            -1026.3470939575607
+          ]
+        }
+      ],
+      "lengthUTMM": 219.26053147210834,
+      "lengthViewerPhysicalM": 219.26053147210828,
+      "tagsByWay": {
+        "477935834": {
+          "highway": "secondary",
+          "lanes": "3",
+          "maxspeed": "60",
+          "name": "улица Красной Армии",
+          "oneway": "yes",
+          "surface": "asphalt",
+          "trolley_wire": "yes"
+        },
+        "1214339399": {
+          "highway": "secondary",
+          "lanes": "4",
+          "maxspeed": "60",
+          "name": "улица Красной Армии",
+          "oneway": "yes",
+          "placement": "middle_of:2",
+          "surface": "asphalt",
+          "trolley_wire": "yes"
+        }
+      }
+    }
+  ],
+  "note": "Historical corridor TOP0119/S010 plus official heritage source; exact current vertices only."
+}

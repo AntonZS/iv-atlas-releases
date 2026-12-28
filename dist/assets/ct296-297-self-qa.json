@@ -1,0 +1,35 @@
+[
+  {
+    "id": 296,
+    "sha256": "058996ba8ef8f4a2308de7e9b973ca612529e0faa9c29abd9fde3231c8cc8246",
+    "bodyArea_m2": 387.21736907958984,
+    "meshCount": 906,
+    "connected": 906,
+    "detached": [],
+    "roofMinz_m": [
+      7.90500020980835,
+      7.90500020980835,
+      7.90500020980835,
+      8.279999732971191
+    ],
+    "bodyTop_m": 7.949999809265137,
+    "groundMin_m": 0.0,
+    "finite": true
+  },
+  {
+    "id": 297,
+    "sha256": "9e12d363f8e89677feb798f37709cc88b7a33096e07d8935f38f71a3bdb104a0",
+    "bodyArea_m2": 157.69405364990234,
+    "meshCount": 359,
+    "connected": 359,
+    "detached": [],
+    "roofMinz_m": [
+      3.555000066757202,
+      3.555000066757202,
+      6.804999828338623
+    ],
+    "bodyTop_m": 3.5999999046325684,
+    "groundMin_m": 0.0,
+    "finite": true
+  }
+]

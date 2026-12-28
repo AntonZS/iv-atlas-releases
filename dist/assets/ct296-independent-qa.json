@@ -1,0 +1,29 @@
+{
+  "scope": "Independent actual GLB QA received from parent, summary transcribed; not claimed byte-identical to original report.",
+  "model": {
+    "id": "CT-296",
+    "sha256": "058996ba8ef8f4a2308de7e9b973ca612529e0faa9c29abd9fde3231c8cc8246",
+    "decision": "PASS local; HOLD world",
+    "nodes": 906,
+    "connectedNodes": 906,
+    "triangles": 10880,
+    "groundMinM": 0,
+    "bodyAreaM2": 387.217353,
+    "degenerateTriangles": 0,
+    "roofCoverageSamples": 154905,
+    "roofCoveredPercent": 100,
+    "bounds": {
+      "min": [
+        -12.401553,
+        0,
+        -10.351812
+      ],
+      "max": [
+        12.414932,
+        10.92,
+        10.358964
+      ]
+    },
+    "sourceChecks": "p1 coarse390.83 m², difference -0.925%; p3 ensemble401.56 m², difference -3.572%. Height, dome and ornament are interpretation. Preview inspected."
+  }
+}

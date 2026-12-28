@@ -1,0 +1,102 @@
+{
+  "CT308": {
+    "id": "CT308",
+    "address": "Дзержинского36/8",
+    "name": "Главный дом усадьбы С.Н. Полушина",
+    "queue": "OKN-DEC-356",
+    "sourceID": "3710005001",
+    "historicalPhase": "1903–1905 (passport p36 1903, 1905 archive reference/ensemble official) Napalkov",
+    "sourceMain": "https://upload.wikimedia.org/wikivoyage/ru/5/5a/Passport_3710005001.pdf",
+    "ensemble": "https://upload.wikimedia.org/wikivoyage/ru/6/68/Passport_3710005000.pdf",
+    "sourceOrder": "https://culture37.ru/wp-content/uploads/2018/09/Приказ-Департамента-от-20.02.2013-№-42-Об-утверждении-границ.pdf",
+    "p36": "Useful floor1391.8m², building volume7520m³, 26 rooms. Not footprint. 46p contains no scaled plan, p10 description L + risalits and historical elevations, p14–17 photographs.",
+    "p3p7": "Chart legal registration RMS1.7155/LOO2.135m, area949.035 vs modern OSM116803296 1002.327. Two North corners fit1.872m, heldout3.050/3.156/3.654m, IoU.8123. No measured historical dimensions. HOLD for model and position.",
+    "sourceArchivalLead": "GAIO F2 Op1 D6712 (passport p10), no archival request."
+  },
+  "CT309": {
+    "id": "CT309",
+    "queue": "OKN-DEC-357 (order42 p4 defines separate gatehouse)",
+    "objectID": "3710005005",
+    "address": "Дзержинского36/8, привратницкая",
+    "name": "Привратницкая усадьбы С.Н. Полушина",
+    "phase": "1905 ensemble, definitely before 1917 (passport p10); 1988 reconstruction interior walls, ceilings and roof lost (p2). Current masonry exterior survives as library wing; no current interiors/roof copied.",
+    "source": "https://upload.wikimedia.org/wikivoyage/ru/1/19/Passport_3710005005.pdf",
+    "sourceOrder": "https://culture37.ru/wp-content/uploads/2018/09/Приказ-Департамента-от-20.02.2013-№-42-Об-утверждении-границ.pdf",
+    "sourceCard": "https://culture37.ru/object/dom-v-kotorom-v-koncze-1917-g-i-v-nachale-1918-g-na/",
+    "geometry": "2013 order42 p6 describes p13→p14 on SOUTH facade, table p7 (2643.86,-1223.32),(2649.86,-1236.45) geodetic distance14.4359585757m. OSM current side10.8901/10.8921m, front14.5485 vs measured width14.436m, rear14.5427. Chart labels 1:500; schematic depth roughly10.1–10.6m. Adopt depth10.891 from modern extant rectangle, not historical survey. No absolute placement.",
+    "modernOSM": "https://www.openstreetmap.org/way/678765756",
+    "dimensionsM": [
+      14.435958575723431,
+      10.891
+    ],
+    "sourceHeightM": 3.54,
+    "heightDatum": "p10 says height3.54m, no datum; model wall/cornice uses 3.54 as indicative, hipped crest4.62 estimated; not exact eave or total. Useful area97.8m², volume667 with erroneous printed square-m unit.",
+    "facade": "p14 older photo shows six front rectangular windows, raised corner quoins, front roofline parapet railing and posts; p3 describes plaster, iron four-sided roof, low rail, some blind openings, corner rustication, classical architraves. p5 four visible window axes on adjoining side, p6 two good side windows, other faces not fully known. Local six front/4 west/2 east indicated, nonphotographed side blank, decorative geometry/colors approximate. Simplified railing is interpretative but source supports its existence. No gate pillars, fence, sign, roof vents, reconstructed interiors or later chimney copied.",
+    "status": "Standalone historical exterior interpretation, no absolute pose; separate review.",
+    "actualLocalQA": {
+      "sha256": "eb42c393bba9da676e7a193f7bd7a1e51da4f918db304eef6df4323b8a3bf9ba",
+      "nodes": 265,
+      "triangles": 3176,
+      "allFinite": true,
+      "AABBConnected": 265,
+      "bodyM2": 157.22202499564446,
+      "roofM2": 164.3919665068479,
+      "roofGapM2": 0.0,
+      "fullM2": 165.9487949071372,
+      "groundM2": 160.3187903471513,
+      "boundsM": [
+        [
+          -7.387979507446289,
+          0.0,
+          -5.615499973297119
+        ],
+        [
+          7.387979507446289,
+          4.619999885559082,
+          5.615499973297119
+        ]
+      ],
+      "targetBodyM2": 157.2220248482039,
+      "degenerateTriangles": 0,
+      "sourceFootprintComparisonOnly": {
+        "currentWay": 678765756,
+        "OSMUTM": [
+          [
+            618896.9411897983,
+            6321050.142284587
+          ],
+          [
+            618910.8322418587,
+            6321045.818182207
+          ],
+          [
+            618914.0760340512,
+            6321056.213951271
+          ],
+          [
+            618900.1910826473,
+            6321060.538216579
+          ]
+        ],
+        "currentAreaM2": 158.4175341132301,
+        "trainFrontOnlyResidualM": [
+          0.056276494185120686,
+          0.056276494296275105
+        ],
+        "heldOtherCornersM": [
+          0.06365939788491723,
+          0.043136595406253773
+        ],
+        "bodyIoU": 0.992416023805059,
+        "warning": "Current depth of model taken from current mapped shape; rear corner correspondence validates consistency only, NOT independent historical measurement. No geographic pose produced. Front legal measured width independently agrees."
+      },
+      "scope": "Local exact geometry QA, no placement. AABB connected is broad-phase contact only, no watertight claim. Ground foot not historic terrain."
+    },
+    "asset": "CT309-local.glb",
+    "preview": "CT309-preview.png",
+    "rights": "Source official passports/maps referenced by URL and page only; no scan, photograph or archive image in package. Model and render original generated.",
+    "photoPhaseCaveat": "Подпись с.14 1920–21 касается проживания, не обязательно даты фото; с.10 подтверждает дореволюционную постройку.",
+    "independentActualQA": "CT309_INDEPENDENT_LOCAL_QA.json",
+    "absolutePlacement": "HOLD: non-target controls fail; CT309-gis-HOLD-review.html; no wrapper"
+  }
+}

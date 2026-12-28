@@ -1,0 +1,175 @@
+{
+  "basis": "Actual final world projection rings and derived support polygons, physical F scale; no placement changes",
+  "records": [
+    {
+      "ids": [
+        47,
+        16
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2795.3799386159594
+    },
+    {
+      "ids": [
+        47,
+        17
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2817.603992057772
+    },
+    {
+      "ids": [
+        47,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2821.62078104075
+    },
+    {
+      "ids": [
+        49,
+        16
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2815.8918653842184
+    },
+    {
+      "ids": [
+        49,
+        17
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2837.9062431696307
+    },
+    {
+      "ids": [
+        49,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2850.5710110224604
+    },
+    {
+      "ids": [
+        55,
+        16
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2828.371595656554
+    },
+    {
+      "ids": [
+        55,
+        17
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2850.2918289745517
+    },
+    {
+      "ids": [
+        55,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2866.7180581653993
+    },
+    {
+      "ids": [
+        56,
+        16
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2832.175639955499
+    },
+    {
+      "ids": [
+        56,
+        17
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2854.0673365971875
+    },
+    {
+      "ids": [
+        56,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2871.613344917234
+    },
+    {
+      "ids": [
+        57,
+        16
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2851.8442214977654
+    },
+    {
+      "ids": [
+        57,
+        17
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2873.7708474360916
+    },
+    {
+      "ids": [
+        57,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 2888.9796964641528
+    },
+    {
+      "ids": [
+        16,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 754.6707995831417
+    },
+    {
+      "ids": [
+        17,
+        31
+      ],
+      "fullOverlapM2": 0.0,
+      "supportOverlapM2": 0.0,
+      "fullSupportCrossM2": 0.0,
+      "fullGapM": 782.6746594725773
+    }
+  ]
+}

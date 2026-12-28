@@ -1,0 +1,28 @@
+{
+  "sha": "1887180f73e9541dab3626a4c45c51d3a263fae7505cb8b05f9e1a62da2fba64",
+  "nodes": 140,
+  "triangles": 1676,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 176.03927335084154,
+  "sourceArea": 176.03927097313087,
+  "IoU": 0.9999999854450673,
+  "roofGap": 0.0,
+  "full": 183.58107099560164,
+  "bounds": [
+    [
+      -6.135602951049805,
+      0.0,
+      -7.518528938293457
+    ],
+    [
+      6.108842372894287,
+      8.050000190734863,
+      7.548523902893066
+    ]
+  ],
+  "groundConnectedAABB": 140,
+  "detached": [],
+  "world": "current candidate, independent scene QA pending",
+  "preview": "Own final render visually inspected after glazing visibility correction: five plain street axes each level, five inferred upper side axes, hipped roof and plain frieze/cornice. Historical side hood omitted, undocumented openings not asserted."
+}

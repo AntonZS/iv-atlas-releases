@@ -1,0 +1,18 @@
+{
+  "baseVersion": "0.9.27",
+  "segments": [
+    {
+      "id": "M114",
+      "lengthUTMM": 406.5273544805651,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 5.670290676881898,
+        "actualScene": 16.35543772656518,
+        "labels": 199.3650990692779,
+        "Kokuy": 37.45169978218574
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m current reference ribbon and one small ground label only; historical names/topology from actual 1915 and official source, not historical surveyed alignment, width, grade or length. No connection to another current component. No actual WebGL; actual Three CPU geometry and SVG renderer."
+}

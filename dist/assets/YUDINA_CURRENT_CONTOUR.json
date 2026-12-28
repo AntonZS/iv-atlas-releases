@@ -1,0 +1,134 @@
+{
+  "baseVersion": "0.9.28",
+  "records": [
+    {
+      "id": "YUDINA-DZERZHINSKOGO-11",
+      "sourceHeritageId": "OKN-DEC-353",
+      "name": "Дом Юдиной, Дзержинского 11 (Сретенская); сохранившийся главный объём, частичная модель",
+      "address": "Дзержинского, 11",
+      "phase": "mid-XIX per GIKЭ; no exact year",
+      "phaseCaveat": "Частичная модель главного сохранившегося одноэтажного объёма с полуподвалом по современному контуру, не исторический обмер. Четвёртая граница условная; прилегающий задний объём 70,745 м² не моделируется ввиду неизвестной фазы, без утверждения об отсутствии в 1917. Историческая форма и высота кровли оценочные. Современный DSM, техническое основание.",
+      "asset": "YUDINA11-local.glb",
+      "sourceAsset": "YUDINA11-local.glb",
+      "sourceSHA256": "9e5a6bdda0a2028604ef6a045559da1ccc0e1dee11b8362dd6c5de784ce70138",
+      "wrapper": "YUDINA11-legacy-rigid.glb",
+      "wrapperSHA256": "3ba07a02d3689dd762247afccb6f886721d446529dd512bce103b9d578877114",
+      "sourceBINSHA256": "9c3817c5151dfc3c49aa62254a2b45478772470966425fcc9882689a2b70e241",
+      "originalBINByteExact": true,
+      "activeMeshes": 229,
+      "activeTriangles": 2744,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -86.07506648422516,
+        1235.7205709895009
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.7185182357026118,
+          0.6344827883503297
+        ],
+        [
+          -0.6344827883503297,
+          -0.7185182357026118
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.7185182357026118,
+        0.0,
+        -0.6344827883503297,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.6344827883503297,
+        0.0,
+        -0.7185182357026118,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 190.8319099240107,
+      "groundM2": 190.8319099240107,
+      "fullM2": 197.17779189057285,
+      "groundTIN": {
+        "minM": 20.63755396018291,
+        "maxM": 21.28908107789053,
+        "samples": 15
+      },
+      "terrainGround": {
+        "minM": 20.63755396018291,
+        "maxM": 21.28908107789053
+      },
+      "technicalFoundation": {
+        "level": 21.38908107789053,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    9.595589748586333,
+                    1.0454537830382842
+                  ],
+                  [
+                    2.2074860442904582,
+                    9.377174437178958
+                  ],
+                  [
+                    -9.59508267661976,
+                    -1.0450060164830903
+                  ],
+                  [
+                    -2.2079938014894176,
+                    -9.37762280882409
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "p12 actual front/rear photos fig5–6 and original late-classical mid-XIX timber boarded house with semi-basement and three bays; p41 prior 2013 assessment. Rear projection visible separately, no verified date.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf"
+        },
+        {
+          "title": "Mapped modern gross including rear, original three main walls used without global scaling.",
+          "url": "https://www.openstreetmap.org/way/474791035"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all89ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 40.7572407640976,
+        "nearestScene": "CT108",
+        "roadSurfaces15NoOverlap": true,
+        "minRoadClearanceM": 19.409978318369816,
+        "labels53NoOverlap": true,
+        "minLabelClearanceM": 6.411240032771551,
+        "currentBuilding32NoOverlap": true,
+        "minCurrentBuildingClearanceM": 2.5365311317399133,
+        "nearestCurrentBuilding": "682250916",
+        "currentPaths41NoCross": true,
+        "minCurrentPathClearanceM": 2.1835864204215976,
+        "bodyIoUCurrentDerivedCore": 0.9999999589547452,
+        "bodyOutsideGrossM2": 5.092962902491044e-06,
+        "bodyOverlapAnnexM2": 1.0922120991759381e-06,
+        "supportOverlapAnnexM2": 1.0922120991759381e-06,
+        "fullOverlapAnnexM2": 1.5142853320143758e-05,
+        "noSupportClip": true,
+        "grossOSMVersion": 3,
+        "grossAreaM2": 261.57688086351556,
+        "inferredCoreM2": 190.83190538640653
+      },
+      "decision": "PASS direct current-site estimated partial main core; current geometry and technical terrain only. No historical seam or whole original reconstruction; no guessed CT number."
+    }
+  ]
+}

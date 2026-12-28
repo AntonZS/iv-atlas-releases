@@ -1,0 +1,177 @@
+{
+  "baseVersion": "0.9.29",
+  "records": [
+    {
+      "id": "GUDKOV-STEPANOVA-24",
+      "sourceHeritageId": "OKN-DEC-486",
+      "name": "Дом Н.М. Гудкова, Степанова 24 (Широкая/Напалковская)",
+      "address": "Степанова, 24",
+      "phase": "1893",
+      "phaseCaveat": "Сохранившийся дом Н.М. Гудкова 1893, кирпичный первый и деревянный второй этаж, 2+3+2 оси (ГИКЭ2020 с12/27). Точный современный контур OSM, не исторический обмер. Высоты, кровля, цвет и детали оценочные; видимое позднее слуховое окно не включено (фаза неизвестна), не утверждаем отсутствия в 1917. Современный DSM, техническое основание.",
+      "asset": "GUDKOV24-local.glb",
+      "sourceAsset": "GUDKOV24-local.glb",
+      "sourceSHA256": "8b8e934c6a2fc39e880affd93d044a68d06b4875b3dd351dcd113974985145d4",
+      "wrapper": "GUDKOV24-legacy-rigid.glb",
+      "wrapperSHA256": "cc31fca58d2f1b11e8bcff7881411ac1edf923c3989fc8de3765fa36ad8b87f3",
+      "sourceBINSHA256": "59d4a25a293cdc1d67b947a86b9c413fdf82ff0d7f8271c63fb617b25971aeb2",
+      "originalBINByteExact": true,
+      "activeMeshes": 534,
+      "activeTriangles": 6404,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -267.4776299154555,
+        -739.1565607332199
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.39282411663384703,
+          -0.874371818587974
+        ],
+        [
+          0.874371818587974,
+          0.39282411663384703
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.39282411663384703,
+        0.0,
+        0.874371818587974,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.874371818587974,
+        0.0,
+        0.39282411663384703,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 260.03590437810317,
+      "groundM2": 263.26121815568166,
+      "fullM2": 269.86118146517424,
+      "groundTIN": {
+        "minM": 24.79244770652189,
+        "maxM": 26.027363074112575,
+        "samples": 40
+      },
+      "terrainGround": {
+        "minM": 24.79244770652189,
+        "maxM": 26.027363074112575
+      },
+      "technicalFoundation": {
+        "level": 26.127363074112576,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    3.7846940397033113,
+                    -10.24607045479351
+                  ],
+                  [
+                    3.8284219759440474,
+                    -10.265691305922047
+                  ],
+                  [
+                    10.225097823423035,
+                    3.9902043129333267
+                  ],
+                  [
+                    10.181370513875683,
+                    4.00982488262863
+                  ],
+                  [
+                    10.20090128514197,
+                    4.053593789277906
+                  ],
+                  [
+                    -3.7634284340445303,
+                    10.28480874783691
+                  ],
+                  [
+                    -3.7829590188612117,
+                    10.241040259025484
+                  ],
+                  [
+                    -3.782959227563582,
+                    10.241040352153428
+                  ],
+                  [
+                    -3.82667798526617,
+                    10.260681632910375
+                  ],
+                  [
+                    -10.226824291279586,
+                    -3.9851534058640103
+                  ],
+                  [
+                    -10.183105533576997,
+                    -4.004794686620957
+                  ],
+                  [
+                    -10.18310532511051,
+                    -4.004794780277525
+                  ],
+                  [
+                    -10.202658007610655,
+                    -4.048553342021396
+                  ],
+                  [
+                    3.765141336244328,
+                    -10.289828506035118
+                  ],
+                  [
+                    3.784693644775136,
+                    -10.246070778957558
+                  ],
+                  [
+                    3.784693852584687,
+                    -10.24607087181376
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "2020 GIKЭ actual text p12 confirms 1893 rectangular two-floor house under hip: lower brick plastered, upper log boarded, front three bays 2+3+2, lower segmental arches, upper carved casing with complex columns and arched caps, frieze. Actual p27 photo6 shows retained frontage and upper dormer, exact historic dormer date and geometry unverified.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1b5/Иваново.%20Застройка%20Степанова%202019.pdf"
+        },
+        {
+          "title": "Modern 4-corner two-storey building mapped at exact address. Current proxy, not historical survey, no rescale. No modern attached volume.",
+          "url": "https://www.openstreetmap.org/way/591569888"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all90ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 28.79125656120476,
+        "nearestScene": "CT254",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 71.96269648498833,
+        "labels54NoOverlap": true,
+        "minLabelClearanceM": 58.89970754895728,
+        "currentBuilding56NoOverlap": true,
+        "minCurrentBuildingClearanceM": 16.36656921259652,
+        "nearestCurrentBuilding": "107607428",
+        "currentPaths49NoCross": true,
+        "minCurrentPathClearanceM": 2.1765189739589013,
+        "bodyIoUCurrentOSM": 0.9999999670243752,
+        "noSupportClip": true,
+        "grossOSMVersion": 2,
+        "grossAreaM2": 260.03589755095504
+      },
+      "decision": "PASS direct current-site estimated retained building; current geometry and technical terrain only. Historic heights and roof details not measured; no guessed CT number."
+    }
+  ]
+}

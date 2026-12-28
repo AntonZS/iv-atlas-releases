@@ -1,0 +1,22 @@
+{
+  "id": "GARELIN-DACHA-PIGGERY",
+  "status": "PASS LOCAL GEOMETRY; source uncertainty and world HOLD",
+  "sha256": "3a1a9f88af055356a2e18e8a2ba20d5a0e19bb3524031275bc7084e6f249cde9",
+  "meshNodes": 84,
+  "triangles": 1024,
+  "aabbConnected": 84,
+  "boundsMin": [
+    -9.859999656677246,
+    0.0,
+    -3.4600000381469727
+  ],
+  "boundsMax": [
+    9.859999656677246,
+    4.599999904632568,
+    3.4600000381469727
+  ],
+  "mainBodyM2": 122.88000671386726,
+  "roofProjectedM2": 136.46239675292964,
+  "bodyRoofUncoveredM2": 0.0,
+  "worldPlacement": false
+}

@@ -1,0 +1,420 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9708,56.9939,40.9770,56.9981",
+  "sourceSHA256": "14505f1b01f6c0599f00741f8ab1f5e63afd2175edb22025e51ebf07fde864d4",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M127",
+      "historicalRef": "S006",
+      "historicalSemantics": {
+        "names": [
+          "Никольская"
+        ],
+        "aliases": [],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf#page=4",
+        "toponymSource": "https://www.ivanovonews.ru/news/1287980/",
+        "scope": "TOP0257/S006 historically Никольская, official GIKЭ2022 p4 attests XVIII street linking Павловская and Рождественская; also intermediate Napalkovsky and Kerbitsky/Zubkovsky lanes in official source. Only current exact OSM bounds Pochtovaya828500334 to Krasnoy Armii828500333. No old geometry, width, grade, length or exact historical intersection. Distinct from other homonymous streets."
+      },
+      "currentName": "Театральная улица",
+      "startHistoricalNode": "828500334",
+      "endHistoricalNode": "828500333",
+      "sourceWayIds": [
+        "123299978",
+        "1214266440"
+      ],
+      "nodes": [
+        {
+          "id": "828500334",
+          "wgsLonLat": [
+            40.9714842,
+            56.9975308
+          ],
+          "utmEN": [
+            619761.8091708886,
+            6318839.311563167
+          ],
+          "viewerPhysicalXN": [
+            -436.3577218296038,
+            -695.3896355193518
+          ],
+          "legacyXN": [
+            -418.27496455058093,
+            -666.572540360085
+          ]
+        },
+        {
+          "id": "1375491055",
+          "wgsLonLat": [
+            40.9716013,
+            56.9974637
+          ],
+          "utmEN": [
+            619769.1370927431,
+            6318832.049431748
+          ],
+          "viewerPhysicalXN": [
+            -432.0709872053885,
+            -704.773712336693
+          ],
+          "legacyXN": [
+            -414.16587312562945,
+            -675.5677390279478
+          ]
+        },
+        {
+          "id": "11309175550",
+          "wgsLonLat": [
+            40.9718919,
+            56.9972777
+          ],
+          "utmEN": [
+            619787.3850658463,
+            6318811.859373143
+          ],
+          "viewerPhysicalXN": [
+            -422.1408001288264,
+            -730.1117938241528
+          ],
+          "legacyXN": [
+            -404.6471951244376,
+            -699.8558050016846
+          ]
+        },
+        {
+          "id": "11309175531",
+          "wgsLonLat": [
+            40.9725064,
+            56.996891
+          ],
+          "utmEN": [
+            619825.951369207,
+            6318769.9019692745
+          ],
+          "viewerPhysicalXN": [
+            -400.90152331473126,
+            -782.9954076823802
+          ],
+          "legacyXN": [
+            -384.2880784821412,
+            -750.547910595944
+          ]
+        },
+        {
+          "id": "11309175534",
+          "wgsLonLat": [
+            40.9728271,
+            56.9966887
+          ],
+          "utmEN": [
+            619846.0805148255,
+            6318747.95096664
+          ],
+          "viewerPhysicalXN": [
+            -389.8343362844249,
+            -810.6458397081503
+          ],
+          "legacyXN": [
+            -373.67951804836093,
+            -777.0525028073396
+          ]
+        },
+        {
+          "id": "6557333593",
+          "wgsLonLat": [
+            40.9732842,
+            56.9964003
+          ],
+          "utmEN": [
+            619874.7715272061,
+            6318716.65750025
+          ],
+          "viewerPhysicalXN": [
+            -374.06176414818754,
+            -850.0626026185644
+          ],
+          "legacyXN": [
+            -358.5605646733766,
+            -814.8358266360634
+          ]
+        },
+        {
+          "id": "828500325",
+          "wgsLonLat": [
+            40.9733876,
+            56.9963336
+          ],
+          "utmEN": [
+            619881.266442329,
+            6318709.416034722
+          ],
+          "viewerPhysicalXN": [
+            -370.54691752137245,
+            -859.1328065107095
+          ],
+          "legacyXN": [
+            -355.19137404219555,
+            -823.5301593398514
+          ]
+        },
+        {
+          "id": "6557333605",
+          "wgsLonLat": [
+            40.9734796,
+            56.9962711
+          ],
+          "utmEN": [
+            619887.0554445451,
+            6318702.621981316
+          ],
+          "viewerPhysicalXN": [
+            -367.5341824349757,
+            -867.5348976572029
+          ],
+          "legacyXN": [
+            -352.30348734185435,
+            -831.5840660329994
+          ]
+        },
+        {
+          "id": "11309175528",
+          "wgsLonLat": [
+            40.9736457,
+            56.9961609
+          ],
+          "utmEN": [
+            619897.4986676108,
+            6318690.649546169
+          ],
+          "viewerPhysicalXN": [
+            -361.99890399200154,
+            -882.4265330247431
+          ],
+          "legacyXN": [
+            -346.99759202091235,
+            -845.8585888473118
+          ]
+        },
+        {
+          "id": "11309156440",
+          "wgsLonLat": [
+            40.9738476,
+            56.9960271
+          ],
+          "utmEN": [
+            619910.1923391079,
+            6318676.113577278
+          ],
+          "viewerPhysicalXN": [
+            -355.26499148810734,
+            -900.511833963572
+          ],
+          "legacyXN": [
+            -340.54273429078387,
+            -863.1944310488833
+          ]
+        },
+        {
+          "id": "11309175519",
+          "wgsLonLat": [
+            40.9743098,
+            56.9957186
+          ],
+          "utmEN": [
+            619939.2587518566,
+            6318642.592603518
+          ],
+          "viewerPhysicalXN": [
+            -339.92889166318275,
+            -942.1449466757258
+          ],
+          "legacyXN": [
+            -325.8421657212206,
+            -903.102258669742
+          ]
+        },
+        {
+          "id": "6450818360",
+          "wgsLonLat": [
+            40.9745255,
+            56.9955775
+          ],
+          "utmEN": [
+            619952.8144157548,
+            6318627.268589091
+          ],
+          "viewerPhysicalXN": [
+            -332.6673149573492,
+            -961.2721771502963
+          ],
+          "legacyXN": [
+            -318.8815103064875,
+            -921.436852624346
+          ]
+        },
+        {
+          "id": "1276455732",
+          "wgsLonLat": [
+            40.9747842,
+            56.9954061
+          ],
+          "utmEN": [
+            619969.0795312956,
+            6318608.648103278
+          ],
+          "viewerPhysicalXN": [
+            -324.0369108849048,
+            -984.4409622067776
+          ],
+          "legacyXN": [
+            -310.6087520238495,
+            -943.6455182749655
+          ]
+        },
+        {
+          "id": "11309175506",
+          "wgsLonLat": [
+            40.9752184,
+            56.9951182
+          ],
+          "utmEN": [
+            619996.3798104534,
+            6318577.370883814
+          ],
+          "viewerPhysicalXN": [
+            -309.5594870938974,
+            -1023.3507797323591
+          ],
+          "legacyXN": [
+            -296.7312757697865,
+            -980.9429046439811
+          ]
+        },
+        {
+          "id": "11309156453",
+          "wgsLonLat": [
+            40.9755468,
+            56.994897
+          ],
+          "utmEN": [
+            620017.0393040541,
+            6318553.330870465
+          ],
+          "viewerPhysicalXN": [
+            -298.73486334379743,
+            -1053.1427994408602
+          ],
+          "legacyXN": [
+            -286.3552267420247,
+            -1009.5003366866977
+          ]
+        },
+        {
+          "id": "11250431566",
+          "wgsLonLat": [
+            40.9756682,
+            56.99482
+          ],
+          "utmEN": [
+            620024.6612208097,
+            6318544.97498205
+          ],
+          "viewerPhysicalXN": [
+            -294.5598660937501,
+            -1063.6539308831445
+          ],
+          "legacyXN": [
+            -282.3532422705679,
+            -1019.5758845948994
+          ]
+        },
+        {
+          "id": "1375490999",
+          "wgsLonLat": [
+            40.9761691,
+            56.9944879
+          ],
+          "utmEN": [
+            620056.1561506378,
+            6318508.896408379
+          ],
+          "viewerPhysicalXN": [
+            -277.8564684999828,
+            -1108.5381217731162
+          ],
+          "legacyXN": [
+            -266.3420370440095,
+            -1062.600065018858
+          ]
+        },
+        {
+          "id": "828500333",
+          "wgsLonLat": [
+            40.9762855,
+            56.994418
+          ],
+          "utmEN": [
+            620063.4516476525,
+            6318501.321948768
+          ],
+          "viewerPhysicalXN": [
+            -273.7104999184877,
+            -1118.202885589117
+          ],
+          "legacyXN": [
+            -262.36787828687426,
+            -1071.8643189561496
+          ]
+        }
+      ],
+      "lengthUTMM": 453.08027270094766,
+      "lengthViewerPhysicalM": 453.0802727009478,
+      "tagsByWay": {
+        "123299978": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "40",
+          "name": "Театральная улица",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "1214266440": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "40",
+          "name": "Театральная улица",
+          "oneway": "yes",
+          "surface": "asphalt",
+          "turn:lanes": "left|left"
+        }
+      }
+    }
+  ],
+  "note": "Historical corridor TOP0257/S006 plus official heritage source; exact current vertices only."
+}

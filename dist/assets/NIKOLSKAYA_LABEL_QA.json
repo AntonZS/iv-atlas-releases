@@ -1,0 +1,26 @@
+[
+  {
+    "status": "PASS fixed ground glyph",
+    "label": "label-60",
+    "edge": "M127",
+    "checkedActualScene": 95,
+    "checkedCurrentBuildings": 107,
+    "closestScene": [
+      10.959761407032945,
+      "256"
+    ],
+    "closestCurrentBuildingM": 8.816395598865629,
+    "oldLabelMinGapM": 78.72521461038052,
+    "roadGapM": 0.9463679462740292,
+    "currentMappedPathMinM": 0.5517196112661632,
+    "triangles": 12,
+    "heightM": 8.0,
+    "widthM": 51.23809523809524,
+    "sourceAlongM": 250.17066699824508,
+    "textureSize": [
+      538,
+      84
+    ],
+    "terrainOffsetM": 0.045
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "status": "Recovered independently verified diagnostic summary after cloud reset; no new rerun claimed.",
+  "id": "CT267",
+  "decision": "HOLD both archive phases absolute location",
+  "sourceOfficial": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4c5/q2g32yqzisgwjocyfskwzy1elj9nc5kf/Акт%20ГИКЭ%20от%2018.12.2025%20Фолькман.pdf#page=35",
+  "sourceOld1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "sourceOld1920": "https://etomesto.com/map-ivanovo_1920/",
+  "modernWay": 118638657,
+  "modernGrossM2": 321.1794835,
+  "currentFrontLengthM": 15.69980585,
+  "legalP3P4LengthM": 17.174588787,
+  "legalTableXY": [
+    [
+      307823.38,
+      2214703.42
+    ],
+    [
+      307809.62,
+      2214697.19
+    ],
+    [
+      307804.59,
+      2214707.68
+    ],
+    [
+      307797.32,
+      2214723.24
+    ],
+    [
+      307790.95,
+      2214737.61
+    ],
+    [
+      307827.81,
+      2214731.34
+    ]
+  ],
+  "rawChartP1P6": [
+    [
+      421,
+      461
+    ],
+    [
+      344,
+      623
+    ],
+    [
+      469,
+      679
+    ],
+    [
+      689,
+      778
+    ],
+    [
+      845,
+      844
+    ],
+    [
+      767,
+      403
+    ]
+  ],
+  "rawBlueCoreApprox": [
+    [
+      469,
+      679
+    ],
+    [
+      548,
+      504
+    ],
+    [
+      771,
+      603
+    ],
+    [
+      689,
+      778
+    ]
+  ],
+  "chartRawToLegalRMSM": 0.72921144,
+  "chartRawToLegalLOORMSM": 1.33516722,
+  "chartDirectNeighborControlRMSM": 0.73249131,
+  "heldOutOtherBuildingErrorsM": [
+    4.62342596,
+    7.22171913
+  ],
+  "heldOutRMSM": 6.0633858,
+  "1881": {
+    "sourceDimensionsM": [
+      17.0688,
+      14.9352
+    ],
+    "anchorLegacy": [
+      188.141003180843,
+      1829.9730783766322
+    ],
+    "areaM2": 254.92593687,
+    "overlapM2": 232.2802257,
+    "outsideM2": 22.64571117,
+    "fullOutsideM2": 31.66306273,
+    "IoU": 0.6755765119,
+    "publishedS003CrossM": 18.26687379,
+    "direct1915S003CrossM": 18.26673808,
+    "direct1920S003ClearM": 37.70267393
+  },
+  "1861": {
+    "sourceDimensionsM": [
+      17.0688,
+      17.0688
+    ],
+    "anchorLegacy": [
+      188.8289301852467,
+      1830.7296826161094
+    ],
+    "areaM2": 291.34393344,
+    "overlapM2": 263.59806872,
+    "outsideM2": 27.74586472,
+    "IoU": 0.7554569196,
+    "publishedS003CrossM": 20.87642756,
+    "direct1915S003CrossM": 20.87627246,
+    "direct1920S003ClearM": 36.5653746
+  },
+  "limit": "Both fixed-scale front candidates conflict with retained 1915 S003 axes, whereas 1920 clears. Current OSM includes 2008–09 annex and third floor; larger overlap is not evidence of exact phase. Protection map not historic survey; neighboring heldout residual disqualifies fit. No historical height datum."
+}

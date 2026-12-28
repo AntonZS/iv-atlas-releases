@@ -1,0 +1,13 @@
+{
+ "identity":"KRYUKOV-MAIN-10AVG-21","queue":"OKN-DEC-275","name":"Главный дом усадьбы П. П. Крюкова","address":"10 Августа, 21","date":"вторая половина XIX в.; декор конца XIX в.",
+ "status":"surviving restored historic main house, current mapped core proxy; not newer hotel corpus",
+ "OSM":{"way":107709594,"retrieved":"2026-12-26","license":"ODbL OpenStreetMap contributors","WGSLatLon":[[56.9977266,40.9796908],[56.9976068,40.9798595],[56.9976892,40.9800567],[56.997809,40.9798879]],"UTM37N":[[620259.6236101846,6318875.521089526],[620270.2564349003,6318862.485792397],[620281.9678989592,6318872.003200123],[620271.3289848528,6318885.03829146]],"frontEdge":[0,1],"source":"https://www.openstreetmap.org/way/107709594"},
+ "sources":[
+ {"url":"https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/","evidence":"official register of protected ensemble includes house21 as valuable historical street fabric"},
+ {"url":"https://commons.wikimedia.org/wiki/File:Усадьба_П.П._Крюкова,_улица_10_Августа,_21,_Иваново.jpg","evidence":"actual viewed prehotel street image, two masonry floors, seven street axes, central decorative attic, rustication, right side annex not included in mapped rectangular main"},
+ {"url":"https://ru.wikipedia.org/wiki/Улица_10_Августа","evidence":"secondary historical architectural description citing Svod: rectangular two-storey main, second half XIX, rustication, pilasters, profiled interstorey belt, decorative frieze/modillions, central figural attic; new hotel wing replaces lost service"},
+ {"url":"https://www.ivanovonews.ru/news/1359044/","evidence":"2025 news with regional tourism department confirms historic mansion restored and hotel second new building distinct"},
+ {"url":"https://media.visitivanovo.ru/alchemist","evidence":"today hotel in operation, no historical interior modeled"}
+ ],
+ "limits":"Current OSM polygon exact 16.82×15.09m proxy, not historical dimensioned survey. New hotel and connecting rear volume excluded. Historic side annex uncertain in photo and not mapped as original rectangle, not reconstructed; lost earlier service structure not claimed. Seven street axes and documented decor adapted simplistically; height/roof pitch, finish, textures, attic proportions, side and rear aperture locations estimated. No historical grade claim."
+}

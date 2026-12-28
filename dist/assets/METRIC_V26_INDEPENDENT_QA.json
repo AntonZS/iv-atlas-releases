@@ -1,0 +1,70 @@
+{
+  "status": "PASS bounded current north Marii Ryabinina reference, historical unnamed lane attested, no historical metrology or glyph",
+  "sourceSHA256": "65df9d10b610b7a56492c2c380504a56961f48de22eecdd6347f57e3d2c06aa4",
+  "sourceBBox": [
+    40.9922,
+    56.9983,
+    40.9949,
+    57.0002
+  ],
+  "currentSourceWays": [
+    1217296447,
+    41422257
+  ],
+  "nodeCount": 4,
+  "startNode": "506589963",
+  "stopNode": "11901870220",
+  "sharedNodes": [
+    "506589963"
+  ],
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M122",
+  "historicalRef": null,
+  "historicalName": null,
+  "labelStatus": "HOLD_historical_name_unknown",
+  "newLengthM": 117.5178303147028,
+  "combinedLengthM": 25770.28815483943,
+  "sourceRecords": 121,
+  "components": 17,
+  "cycleRank": 22,
+  "effectiveComponent": {
+    "id": 17,
+    "edges": 2,
+    "nodes": 3,
+    "cycles": 0
+  },
+  "old120RecordsExact": true,
+  "old16UnrelatedMeshesExact": true,
+  "oldComponentSurfaceLossM2": 1.7411680336947455e-11,
+  "addedAreaM2": 234.82155916859134,
+  "minNewComponentClearanceM": 117.23932229288168,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 41.85585284658412,
+  "current21BuildingsOverlapM2": 0,
+  "closestCurrentBuildingM": 5.813020525524642,
+  "currentRailWaterWays": 0,
+  "oldGraphicRailGapM": 671.8812231829744,
+  "oldGraphicWaterGapM": 318.76421874778345,
+  "KokuyMinGapM": 726.6072661076182,
+  "all95SceneOverlapM2": 0,
+  "closestSceneM": 10.290971100569848,
+  "closestScene": "DURINGER-OLD35",
+  "old59LabelOverlapM2": 0,
+  "old59LabelMinGapM": 88.05450530961238,
+  "actualRoadMesh": {
+    "triangles": 7314,
+    "samples": 65826,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "component17AreaM2": 711.6223498218847
+  },
+  "actualLabelMesh": {
+    "labels": 59,
+    "triangles": 1156,
+    "samples": 10404,
+    "old59Exact": true,
+    "newGlyph": null
+  },
+  "limits": "Current exact axis only; historical lane attested in GIKЭ2026 p5 from 1873 estate project record, old name unknown. No historical measured alignment/width/grade/length. South Marii Ryabinina remains HOLD, no forced Sakko link beyond exact bounded endpoint."
+}

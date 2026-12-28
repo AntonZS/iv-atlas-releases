@@ -1,0 +1,151 @@
+{
+  "status": "PASS independently verified current source geometry only; no 1915 metric claims",
+  "baseVersion": "0.7.98",
+  "prior55SourceRecordsExact": true,
+  "prior10MeshesExact": true,
+  "new12Edges": 12,
+  "newExactNodes": 10,
+  "newCycleRank": 3,
+  "newComponentLengthM": 3668.5020606718467,
+  "combinedLengthM": 13856.716370989121,
+  "combinedSourceRecords": 67,
+  "combinedComponents": 11,
+  "combinedCycleRank": 13,
+  "newMeshTriangles": 987,
+  "actualThreeTriangles": 4093,
+  "actualThreeTerrainProbes": 36837,
+  "actualThreeTerrainMinGapM": 0.07999302341869097,
+  "actualThreeTerrainMaxGapM": 0.08000870321995279,
+  "newPhysicalRibbonAreaM2": 7327.589121678272,
+  "newActualFloatThreeAreaM2": 7327.572920378267,
+  "newTINMaxCentroidErrorM": 9.237055564881302e-14,
+  "newGraphExactNodeDegree": {
+    "506236240": 1,
+    "690502399": 3,
+    "688359080": 2,
+    "9067199224": 3,
+    "662762334": 4,
+    "1022723453": 2,
+    "1022724295": 3,
+    "1022724787": 2,
+    "1022722109": 2,
+    "1022725764": 2
+  },
+  "nearestByCategoryM": {
+    "actualGLB": [
+      19.441509796109436,
+      "M55",
+      "lahanin109-scene"
+    ],
+    "currentOSMBuilding": [
+      6.589242948973747,
+      "M61",
+      "444999792"
+    ],
+    "currentOSMRail": [
+      94.7169413138076,
+      "M60",
+      "29352198"
+    ],
+    "currentOSMWater": [
+      426.8024166721705,
+      "M56",
+      "87983155"
+    ],
+    "currentOSMWaterway": [
+      452.6401254120904,
+      "M56",
+      "29978469"
+    ],
+    "foundation": [
+      19.489741295146594,
+      "M55",
+      "lahanin109-scene"
+    ],
+    "kokuy": [
+      1481.7011196634892,
+      "M55",
+      "researchMask"
+    ],
+    "old1915GraphicDiagnostic": [
+      0.0,
+      "M55",
+      "Q115"
+    ],
+    "rail": [
+      22.814163076520355,
+      "M60",
+      "2"
+    ],
+    "sourceOnlyIllustrative": [
+      21.838780055092883,
+      "M55",
+      "voznesensk"
+    ],
+    "sourceOnlyIllustrativeFoundation": [
+      21.865888749720657,
+      "M55",
+      "voznesensk"
+    ],
+    "water": [
+      446.7876049468575,
+      "M55",
+      "0"
+    ]
+  },
+  "allAcceptedCurrentAndSiteObstacleConflicts": 0,
+  "unsharedCandidateIntersections": [],
+  "nearestOtherComponentRibbonM": 450.8962361148812,
+  "heldM66": {
+    "lengthM": 458.24386220721124,
+    "geometricClearancePass": true,
+    "semanticHold": "Former Voznesenskaya plaza crossing; historical name transition / marketplace and church-site locations not transferable into current exact carriageway, no connection."
+  },
+  "sources": {
+    "primary1915": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+    "crops": [
+      {
+        "rawPixelCrop": [
+          7342,
+          3480,
+          10284,
+          5585
+        ],
+        "finding": "Sretenskaya, Grachevskaya and Hutorovskaya named; Voikova/Bocharovsky ends at Hutorovskaya; Khudyakovsky crosses all four source streets."
+      },
+      {
+        "rawPixelCrop": [
+          8000,
+          4250,
+          9650,
+          5450
+        ],
+        "finding": "Khudyakovsky continuous Dzerzhinskogo through Ya.Garelina, former rear Grachevskaya and Hutorovskaya. Zubkovsky opposite side of Sretenskaya toward factory/river. Zharkovsky bounded at source fork before rail."
+      },
+      {
+        "rawPixelCrop": [
+          6800,
+          4500,
+          8300,
+          6000
+        ],
+        "finding": "Voznesenskaya plaza before Nikolaevskaya begins at Sretenskaya mouth. M66 HOLD; no old through-road metric."
+      }
+    ],
+    "corroboratingSources": [
+      "https://culture37.ru/object/sretenskaya-ulicza-fragment/",
+      "https://www.ivanovonews.ru/news/1287746/",
+      "https://www.ivanovonews.ru/news/1287980/",
+      "https://www.ivanovonews.ru/news/1287760/",
+      "https://www.ivanovonews.ru/news/1287981/"
+    ]
+  },
+  "sourceCaveats": [
+    "2m visualization ribbon, no historical width/paving or surveyed profile.",
+    "Veselova former rear Grachevskaya differs from northern homonym; not included.",
+    "Modern Hutorovskaya boulevard has two current nodes; M67 exact Timiryazeva source segment joins them without inferring old width.",
+    "No rail or river crossing. Modern DSM is terrain proxy only.",
+    "CT243 independent rigid verified candidate treated as actual obstacle; no model moves. Historical graphic block conflicts diagnostic only.",
+    "No actual WebGL claimed; actual Three/headless tested."
+  ]
+}

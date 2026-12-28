@@ -1,0 +1,50 @@
+{
+  "atlasVersion": "0.7.77",
+  "scope": "prototype, 42 public GLB assemblies; empirical import checked on three assemblies only; Unreal import untested",
+  "blenderVersion": "4.3.2",
+  "assemblies": [
+    {
+      "key": "georg",
+      "checkedRoots": 48,
+      "skippedDraped": [],
+      "maxAfterBoundsErrorM": 0.00011263807914474455,
+      "maxAnchorErrorM": 5.6026689662758145e-05,
+      "anchorGroundErrorM": 3.248413840140074e-06,
+      "GP04TowerHeightM": 63.9980583190918
+    },
+    {
+      "key": "pokrov",
+      "checkedRoots": 30,
+      "skippedDraped": [
+        {
+          "id": 26,
+          "name": "PK-04-F01_Известковая_штукатурка_(пред"
+        },
+        {
+          "id": 27,
+          "name": "PK-04-F01_Карнизы__белокаменный_декор"
+        }
+      ],
+      "maxAfterBoundsErrorM": 4.831724561427109e-05,
+      "maxAnchorErrorM": 2.3526745849267172e-05,
+      "anchorGroundErrorM": 2.5791102373773356e-06,
+      "GP04TowerHeightM": null
+    },
+    {
+      "key": "polushkin193-scene",
+      "checkedRoots": 1,
+      "skippedDraped": [],
+      "maxAfterBoundsErrorM": 1.2608347844889067e-05,
+      "maxAnchorErrorM": 1.8733271986093314e-05,
+      "anchorGroundErrorM": 1.3963808754624552e-05,
+      "GP04TowerHeightM": null
+    }
+  ],
+  "terrainVertices": 71004,
+  "terrainTriangles": 140940,
+  "glbAssemblyCount": 42,
+  "rootNodeCount": 4618,
+  "rigidRootNodeCount": 4612,
+  "drapeHoldCount": 6,
+  "technicalSupports": 42
+}

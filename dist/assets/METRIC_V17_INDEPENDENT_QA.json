@@ -1,0 +1,53 @@
+{
+  "status": "PASS bounded current Piatnitskaya reference candidate; historical name and corridor topology only, no old metrics",
+  "baseRoadVersion": "V16",
+  "newId": "M113",
+  "currentWay": "484415099",
+  "sharedSourceNode": "1018941092",
+  "sharedUTMResidualM": 0,
+  "sharedLegacyRepresentation": "same UTM, legacy numerical epsilon <1e-9 reused original exact point",
+  "modernClipEnd": "11250444418",
+  "historicalCrossingCurrentNode": "1019057048",
+  "newLengthM": 177.91228761460113,
+  "combinedLengthM": 23212.4594864747,
+  "combinedSourceRecords": 112,
+  "combinedComponents": 14,
+  "combinedCycleRank": 22,
+  "old111Exact": true,
+  "unrelated13MeshesExact": true,
+  "graphConnectedComponentEdges": 21,
+  "graphConnectedComponentNodes": 17,
+  "oldSurfaceLostM2": 0,
+  "expectedUnionSymmetricDifferenceM2": 6.897623464853897e-08,
+  "addedSurfaceM2": 355.5839236131353,
+  "component1NearestOtherComponentM": 2.7766231622292943,
+  "actualTerrain": {
+    "triangles": 6554,
+    "samples": 58986,
+    "minGapM": 0.07999302341869097,
+    "maxGapM": 0.08000870321995279,
+    "maxAreaErrorM2": 0.0187502241024049,
+    "componentActualAreaM2": 7211.791165400215
+  },
+  "collision": {
+    "all82ObjectsAndTechnicalSupportsOverlapM2": 0,
+    "minSceneClearanceM": 11.782075035359519,
+    "nearestScene": "TSIPERKUS-VARENTSOVOI-33",
+    "current18MappedBuildingsOverlapM2": 0,
+    "minCurrentBuildingClearanceM": 8.145516049755841,
+    "existing52LabelsOverlapM2": 0,
+    "minLabelClearanceM": 136.49472727720644,
+    "currentInfraInLocalExtract": 0,
+    "oldGraphicWaterMinM": 538.9901764578486,
+    "oldGraphicRailMinM": 2043.6428464918174,
+    "KokuyMaskMinM": 305.9632097497891
+  },
+  "sharedIntersections": [
+    "M09 at existing node1018941092",
+    "M14 at existing node1018941092"
+  ],
+  "duplicateSourcePairs": 0,
+  "unsharedIntersections": [],
+  "widthM": 2,
+  "limits": "Technical modern reference ribbon only; no historical width, grade, distance or precise historic centerline. Current final node is clipping boundary, not asserted historic intersection. No new cycle or new historical junction. 52 legacy labels unchanged, existing Piatnitskaya glyph may be associated with this extension; no duplicate label. Actual Three.js CPU geometry, no WebGL."
+}

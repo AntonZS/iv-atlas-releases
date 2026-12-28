@@ -1,0 +1,3643 @@
+{
+  "baseVersion": "0.7.83",
+  "status": "research navigation/support ribbon pilot, not measured road width/level/surface nor historical legal reconstruction",
+  "coordinateSystem": {
+    "legacyXN": true,
+    "scaleFactor": 1.043231746605853,
+    "viewer": "parent group horizontal scale F once, GLB local legacy x,Y,-n; vertical true metres"
+  },
+  "illustrativeWidthM": 2,
+  "clearanceCriterionM": 2,
+  "rules": [
+    "Retained manually transcribed 1915 named routes and separate toponym references, original unsnapped vertices.",
+    "Per-edge matching named OSM p90≤20m/max≤25m; diagnostic not proof.",
+    "2m centerline clearance from actual GLB and supports, displayed factory proxies/chimneys, water/rail and all Kokuy masks; ribbon half-width1m leaves >=1m. Schematic graphic block inset5m center clearance >=1m.",
+    "Generic houses not rendered: diagnostic only. Source-only HOLD GLBs have no absolute pose.",
+    "No bridges, discrepancy/review axes or invented links; exact shared source vertices only. Strict S004 clip separate.",
+    "Current DSM only, not historical road width/grade/paving."
+  ],
+  "sources": [
+    "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+    "https://etomesto.com/map-ivanovo_1920/",
+    "https://www.openstreetmap.org/copyright",
+    "src/STREET_AXIS_AUDIT.json",
+    "src/STREET_SOURCES.md",
+    "src/WALK_S004_ROUTE.json"
+  ],
+  "assetsCheckedNearROI": [
+    {
+      "asset": "assets/georg.glb",
+      "sha256": "e42917d6e024e0aa15f94923ecb5bcd0b4a8b99906270668567bba7bd0a1529f",
+      "optional": false
+    },
+    {
+      "asset": "assets/center07.glb",
+      "sha256": "9346658c217a11bc73a3daee0e63a32dedaa035107869e1875a2b5592add412f",
+      "optional": false
+    },
+    {
+      "asset": "assets/ilyin-preserved.glb",
+      "sha256": "4c72a662b48c26b783af3ffadaf331459f77ec9f15d3c625c90da73c793978dd",
+      "optional": false
+    },
+    {
+      "asset": "assets/ryabchikov07.glb",
+      "sha256": "ac4e0529bf819157b6c89a3cbd2b221676725c9e8c67404a167aa64e8c15c4ea",
+      "optional": false
+    },
+    {
+      "asset": "assets/nikolskaya-pair.glb",
+      "sha256": "904819671a1294baa9d1ec2adbd74b57c5d322676e8dc6b844ef165b87188f03",
+      "optional": false
+    },
+    {
+      "asset": "assets/ct-101.glb",
+      "sha256": "b41a066f11de0d0fc5af87e3b610825aae9383eb6b9280504031821f18021a41",
+      "optional": false
+    },
+    {
+      "asset": "assets/ct-103.glb",
+      "sha256": "7aadfa40642effe87d2931ef0740a6b2e08c51d8be584644d96498c0c4f6135d",
+      "optional": false
+    }
+  ],
+  "obstacleCountsNearROI": {
+    "actualGLB": 7,
+    "foundation": 125,
+    "archivalProxyDiagnostic": 310,
+    "kokuy": 3,
+    "graphicInterior": 41
+  },
+  "rejected": [
+    {
+      "id": "S010-1",
+      "routeId": "S010",
+      "name": "Рождественская",
+      "pointsLegacyXN": [
+        [
+          -502.847,
+          -1154.88
+        ],
+        [
+          -409.64,
+          -1143.23
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214274846",
+        "1214315674",
+        "1214315675",
+        "1214339399",
+        "460019350",
+        "477935834",
+        "477935835",
+        "99051529"
+      ],
+      "modernP90M": 13.329152,
+      "modernMaxM": 22.22901,
+      "lengthM": 97.993104,
+      "nearestM": {
+        "actualGLB": [
+          13.037026,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          13.120113,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          0.0,
+          "1103"
+        ],
+        "kokuy": [
+          397.826004,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          0.041284,
+          "Q086"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "graphicInterior",
+          "distanceM": 0.041284,
+          "id": "Q086",
+          "requiredM": 1.0
+        }
+      ],
+      "DSMrelativeRangeM": [
+        23.588526231477758,
+        24.768146086171484
+      ],
+      "maxSampledGradePercent": 2.158240450938795,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S010-2",
+      "routeId": "S010",
+      "name": "Рождественская",
+      "pointsLegacyXN": [
+        [
+          -409.64,
+          -1143.23
+        ],
+        [
+          -373.034,
+          -1104.957
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214274846",
+        "1214315674",
+        "1214315675",
+        "1214339399",
+        "460019350",
+        "477935834",
+        "477935835",
+        "99051529"
+      ],
+      "modernP90M": 13.226748,
+      "modernMaxM": 15.463078,
+      "lengthM": 55.250146,
+      "nearestM": {
+        "actualGLB": [
+          21.05714,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          21.21372,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          0.0,
+          "1103"
+        ],
+        "kokuy": [
+          346.949021,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          0.041284,
+          "Q086"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "graphicInterior",
+          "distanceM": 0.041284,
+          "id": "Q086",
+          "requiredM": 1.0
+        }
+      ],
+      "DSMrelativeRangeM": [
+        23.588526231477758,
+        24.495559532823133
+      ],
+      "maxSampledGradePercent": 2.7366810340209464,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S051-1",
+      "routeId": "S051",
+      "name": "1-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -365.533,
+          -1464.014
+        ],
+        [
+          -381.807,
+          -1426.389
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "120912154",
+        "1214265664",
+        "1214265665",
+        "248261230",
+        "309338512",
+        "486826588",
+        "501391402",
+        "518902577",
+        "556726809",
+        "556726810",
+        "83944465",
+        "88106472",
+        "978752524"
+      ],
+      "modernP90M": 35.53128,
+      "modernMaxM": 36.253024,
+      "lengthM": 42.765933,
+      "nearestM": {
+        "actualGLB": [
+          314.086912,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          314.176409,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          19.538662,
+          "1107"
+        ],
+        "kokuy": [
+          544.770646,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          13.660354,
+          "Q087"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 35.53128,
+          "maxM": 36.253024,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.538130794792423,
+        24.75693875494065
+      ],
+      "maxSampledGradePercent": 1.8679222704721938,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S051-2",
+      "routeId": "S051",
+      "name": "1-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -381.807,
+          -1426.389
+        ],
+        [
+          -460.127,
+          -1272.839
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "120912154",
+        "1214265664",
+        "1214265665",
+        "248261230",
+        "309338512",
+        "486826588",
+        "501391402",
+        "518902577",
+        "556726809",
+        "556726810",
+        "83944465",
+        "88106472",
+        "978752524"
+      ],
+      "modernP90M": 27.514489,
+      "modernMaxM": 29.035585,
+      "lengthM": 179.822486,
+      "nearestM": {
+        "actualGLB": [
+          140.97605,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          141.055975,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          13.853767,
+          "1174"
+        ],
+        "kokuy": [
+          511.999446,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          12.946038,
+          "Q096"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 27.514489,
+          "maxM": 29.035585,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.456104635625792,
+        26.62505388108119
+      ],
+      "maxSampledGradePercent": 3.2439999963688795,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S051-3",
+      "routeId": "S051",
+      "name": "1-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -460.127,
+          -1272.839
+        ],
+        [
+          -502.847,
+          -1154.88
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "120912154",
+        "1214265664",
+        "1214265665",
+        "248261230",
+        "309338512",
+        "486826588",
+        "501391402",
+        "518902577",
+        "556726809",
+        "556726810",
+        "83944465",
+        "88106472",
+        "978752524"
+      ],
+      "modernP90M": 26.18105,
+      "modernMaxM": 29.694125,
+      "lengthM": 130.880165,
+      "nearestM": {
+        "actualGLB": [
+          39.955707,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          40.049668,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          12.135724,
+          "860"
+        ],
+        "kokuy": [
+          491.997456,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          10.850015,
+          "Q064"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 26.18105,
+          "maxM": 29.694125,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.386557048252023,
+        24.768146086171484
+      ],
+      "maxSampledGradePercent": 2.2574283063464438,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S051-4",
+      "routeId": "S051",
+      "name": "1-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -502.847,
+          -1154.88
+        ],
+        [
+          -557.963,
+          -973.695
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "120912154",
+        "1214265664",
+        "1214265665",
+        "248261230",
+        "309338512",
+        "486826588",
+        "501391402",
+        "518902577",
+        "556726809",
+        "556726810",
+        "83944465",
+        "88106472",
+        "978752524"
+      ],
+      "modernP90M": 20.056287,
+      "modernMaxM": 21.713697,
+      "lengthM": 197.569964,
+      "nearestM": {
+        "actualGLB": [
+          21.519223,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          21.55641,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          7.618753,
+          "861"
+        ],
+        "kokuy": [
+          462.254823,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          7.855485,
+          "Q064"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 20.056287,
+          "maxM": 21.713697,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.768146086171484,
+        27.687122250627247
+      ],
+      "maxSampledGradePercent": 3.8057832836073606,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S052-2",
+      "routeId": "S052",
+      "name": "2-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -600.493,
+          -1296.227
+        ],
+        [
+          -677.214,
+          -1008.756
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287760/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1217999290",
+        "1217999291",
+        "493742235",
+        "521338696"
+      ],
+      "modernP90M": 11.20634,
+      "modernMaxM": 13.543621,
+      "lengthM": 310.395523,
+      "nearestM": {
+        "actualGLB": [
+          151.666075,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          151.701752,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          0.0,
+          "867"
+        ],
+        "kokuy": [
+          591.337827,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          0.0,
+          "Q064"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "graphicInterior",
+          "distanceM": 0.0,
+          "id": "Q064",
+          "requiredM": 1.0
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.039671683973225,
+        26.073326728369327
+      ],
+      "maxSampledGradePercent": 1.9742383622434447,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S053-1",
+      "routeId": "S053",
+      "name": "3-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -720.516,
+          -1398.933
+        ],
+        [
+          -732.722,
+          -1357.241
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287761/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254867"
+      ],
+      "modernP90M": 61.910518,
+      "modernMaxM": 66.383733,
+      "lengthM": 45.320097,
+      "nearestM": {
+        "actualGLB": [
+          358.433103,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          358.527838,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          3.837225,
+          "662"
+        ],
+        "kokuy": [
+          799.787827,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          4.612731,
+          "Q045"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 61.910518,
+          "maxM": 66.383733,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        25.891507854465228,
+        26.12799290202123
+      ],
+      "maxSampledGradePercent": 2.3934588213216306,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S054-1",
+      "routeId": "S054",
+      "name": "4-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -856.814,
+          -1372.494
+        ],
+        [
+          -935.759,
+          -1071.867
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254868",
+        "365190847"
+      ],
+      "modernP90M": 8.741982,
+      "modernMaxM": 26.067662,
+      "lengthM": 324.257012,
+      "nearestM": {
+        "actualGLB": [
+          429.309991,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          429.34549,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          5.21526,
+          "561"
+        ],
+        "kokuy": [
+          867.36426,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          6.179162,
+          "Q023"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 8.741982,
+          "maxM": 26.067662,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.38709348073406,
+        25.29646950648061
+      ],
+      "maxSampledGradePercent": 0.9415999306150622,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S057-1",
+      "routeId": "S057",
+      "name": "Фричевский",
+      "pointsLegacyXN": [
+        [
+          -554.722,
+          -1513.842
+        ],
+        [
+          -435.716,
+          -1451.812
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "486829215"
+      ],
+      "modernP90M": 24.031874,
+      "modernMaxM": 25.913075,
+      "lengthM": 140.003679,
+      "nearestM": {
+        "actualGLB": [
+          329.177274,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          329.259356,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          0.299199,
+          "312"
+        ],
+        "kokuy": [
+          605.937352,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          0.0,
+          "Q019"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "graphicInterior",
+          "distanceM": 0.0,
+          "id": "Q019",
+          "requiredM": 1.0
+        },
+        {
+          "type": "modernDiagnostic",
+          "p90M": 24.031874,
+          "maxM": 25.913075,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.12581480880732,
+        26.813045685174743
+      ],
+      "maxSampledGradePercent": 4.393567389489671,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S059-1",
+      "routeId": "S059",
+      "name": "Балаганная",
+      "pointsLegacyXN": [
+        [
+          -554.722,
+          -1513.842
+        ],
+        [
+          -672.71,
+          -1378.595
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287978/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1219943094",
+        "1219943095",
+        "1219943096",
+        "88106519"
+      ],
+      "modernP90M": 20.582635,
+      "modernMaxM": 23.419129,
+      "lengthM": 187.238794,
+      "nearestM": {
+        "actualGLB": [
+          329.453192,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          329.545677,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          10.684423,
+          "317"
+        ],
+        "kokuy": [
+          744.959191,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          0.0,
+          "Q019"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "graphicInterior",
+          "distanceM": 0.0,
+          "id": "Q019",
+          "requiredM": 1.0
+        },
+        {
+          "type": "modernDiagnostic",
+          "p90M": 20.582635,
+          "maxM": 23.419129,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        25.397724201901184,
+        27.33211747058663
+      ],
+      "maxSampledGradePercent": 2.6992494985712367,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S055-2",
+      "routeId": "S055",
+      "name": "5-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -1042.985,
+          -1087.895
+        ],
+        [
+          -1075.052,
+          -923.608
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287978/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1217999287",
+        "1217999288",
+        "1217999289",
+        "1224964216",
+        "68347657"
+      ],
+      "modernP90M": 25.825281,
+      "modernMaxM": 29.885983,
+      "lengthM": 174.623754,
+      "nearestM": {
+        "actualGLB": [
+          542.417177,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          542.449753,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          2.07889,
+          "343"
+        ],
+        "kokuy": [
+          972.376921,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          2.454267,
+          "Q021"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 25.825281,
+          "maxM": 29.885983,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        23.436515145693633,
+        24.817374692194065
+      ],
+      "maxSampledGradePercent": 3.0679396335270654,
+      "strictPriorS004Clip": false
+    },
+    {
+      "id": "S060-1",
+      "routeId": "S060",
+      "name": "Воробьевская",
+      "pointsLegacyXN": [
+        [
+          -1042.985,
+          -1087.895
+        ],
+        [
+          -935.759,
+          -1071.867
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1213624482",
+        "1214508940",
+        "1214553005",
+        "1219939379",
+        "518635362",
+        "521338698",
+        "556726811",
+        "556726812"
+      ],
+      "modernP90M": 22.51208,
+      "modernMaxM": 23.167011,
+      "lengthM": 113.104374,
+      "nearestM": {
+        "actualGLB": [
+          429.590985,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          429.624853,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          10.1696,
+          "345"
+        ],
+        "kokuy": [
+          867.36426,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          8.514345,
+          "Q021"
+        ]
+      },
+      "conflicts": [
+        {
+          "type": "modernDiagnostic",
+          "p90M": 22.51208,
+          "maxM": 23.167011,
+          "criterion": "per original edge p90≤20m and max≤25m; diagnostic only"
+        }
+      ],
+      "DSMrelativeRangeM": [
+        24.634515307911528,
+        25.00139192896617
+      ],
+      "maxSampledGradePercent": 0.9700585863227097,
+      "strictPriorS004Clip": false
+    }
+  ],
+  "segments": [
+    {
+      "id": "S006-1",
+      "routeId": "S006",
+      "name": "Никольская",
+      "pointsLegacyXN": [
+        [
+          -267.325,
+          -1070.903
+        ],
+        [
+          -308.473,
+          -958.099
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214266440",
+        "123299978"
+      ],
+      "modernP90M": 3.902819,
+      "modernMaxM": 4.357593,
+      "lengthM": 125.265595,
+      "nearestM": {
+        "actualGLB": [
+          10.998552,
+          "nikolskaya-pair"
+        ],
+        "foundation": [
+          11.075358,
+          "nikolskaya-pair"
+        ],
+        "archivalProxyDiagnostic": [
+          12.939361,
+          "1209"
+        ],
+        "kokuy": [
+          230.100061,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          12.160406,
+          "Q102"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        25.951034952333927,
+        26.897538710143873
+      ],
+      "maxSampledGradePercent": 2.066158815800299,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S006-2",
+      "routeId": "S006",
+      "name": "Никольская",
+      "pointsLegacyXN": [
+        [
+          -308.473,
+          -958.099
+        ],
+        [
+          -362.392,
+          -817.627
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214266440",
+        "123299978"
+      ],
+      "modernP90M": 4.653115,
+      "modernMaxM": 4.795366,
+      "lengthM": 156.969605,
+      "nearestM": {
+        "actualGLB": [
+          38.492814,
+          "nikolskaya-pair"
+        ],
+        "foundation": [
+          38.767636,
+          "nikolskaya-pair"
+        ],
+        "archivalProxyDiagnostic": [
+          5.736305,
+          "1138"
+        ],
+        "kokuy": [
+          213.261461,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          6.230604,
+          "Q092"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        25.888838669853207,
+        27.29822852926778
+      ],
+      "maxSampledGradePercent": 2.92628002431749,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S006-3",
+      "routeId": "S006",
+      "name": "Никольская",
+      "pointsLegacyXN": [
+        [
+          -362.392,
+          -817.627
+        ],
+        [
+          -419.858,
+          -672.897
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214266440",
+        "123299978"
+      ],
+      "modernP90M": 4.748917,
+      "modernMaxM": 4.778709,
+      "lengthM": 162.453373,
+      "nearestM": {
+        "actualGLB": [
+          14.601892,
+          "ct-101"
+        ],
+        "foundation": [
+          14.659773,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          6.026067,
+          "1079"
+        ],
+        "kokuy": [
+          223.31707,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          7.5654,
+          "Q083"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.596166321490557,
+        27.112056765429866
+      ],
+      "maxSampledGradePercent": 7.005726146323401,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S007-1",
+      "routeId": "S007",
+      "name": "Пятницкая",
+      "pointsLegacyXN": [
+        [
+          -330.22,
+          -1201.75
+        ],
+        [
+          -373.034,
+          -1104.957
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265667",
+        "271943700",
+        "484415099",
+        "538069715",
+        "99994898"
+      ],
+      "modernP90M": 14.207706,
+      "modernMaxM": 15.747679,
+      "lengthM": 110.41475,
+      "nearestM": {
+        "actualGLB": [
+          41.732508,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          41.912052,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          13.23876,
+          "1102"
+        ],
+        "kokuy": [
+          346.69752,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          11.969636,
+          "Q077"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        22.636981863434837,
+        24.495559532823133
+      ],
+      "maxSampledGradePercent": 4.4444564611024395,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S007-2",
+      "routeId": "S007",
+      "name": "Пятницкая",
+      "pointsLegacyXN": [
+        [
+          -373.034,
+          -1104.957
+        ],
+        [
+          -396.446,
+          -973.707
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265667",
+        "271943700",
+        "484415099",
+        "538069715",
+        "99994898"
+      ],
+      "modernP90M": 13.829418,
+      "modernMaxM": 15.747679,
+      "lengthM": 139.085463,
+      "nearestM": {
+        "actualGLB": [
+          40.24009,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          40.418709,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          9.740516,
+          "1024"
+        ],
+        "kokuy": [
+          313.403972,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          10.58206,
+          "Q077"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.495559532823133,
+        27.347149329312895
+      ],
+      "maxSampledGradePercent": 5.094607032597888,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S007-3",
+      "routeId": "S007",
+      "name": "Пятницкая",
+      "pointsLegacyXN": [
+        [
+          -396.446,
+          -973.707
+        ],
+        [
+          -417.668,
+          -939.636
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265667",
+        "271943700",
+        "484415099",
+        "538069715",
+        "99994898"
+      ],
+      "modernP90M": 4.684673,
+      "modernMaxM": 5.66889,
+      "lengthM": 41.87515,
+      "nearestM": {
+        "actualGLB": [
+          80.396901,
+          "nikolskaya-pair"
+        ],
+        "foundation": [
+          80.707177,
+          "nikolskaya-pair"
+        ],
+        "archivalProxyDiagnostic": [
+          29.923251,
+          "1029"
+        ],
+        "kokuy": [
+          313.092341,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          29.898367,
+          "Q077"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        26.712050095337528,
+        26.891733604967868
+      ],
+      "maxSampledGradePercent": 1.0769007599612417,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S007-4",
+      "routeId": "S007",
+      "name": "Пятницкая",
+      "pointsLegacyXN": [
+        [
+          -417.668,
+          -939.636
+        ],
+        [
+          -445.399,
+          -838.201
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265667",
+        "271943700",
+        "484415099",
+        "538069715",
+        "99994898"
+      ],
+      "modernP90M": 3.584926,
+      "modernMaxM": 4.173281,
+      "lengthM": 109.703483,
+      "nearestM": {
+        "actualGLB": [
+          100.947096,
+          "ct-101"
+        ],
+        "foundation": [
+          101.228725,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          9.805023,
+          "930"
+        ],
+        "kokuy": [
+          307.984752,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          8.994666,
+          "Q069"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        26.791156294487394,
+        27.52586426209212
+      ],
+      "maxSampledGradePercent": 1.155069029450812,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S007-5",
+      "routeId": "S007",
+      "name": "Пятницкая",
+      "pointsLegacyXN": [
+        [
+          -445.399,
+          -838.201
+        ],
+        [
+          -490.804,
+          -702.694
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265667",
+        "271943700",
+        "484415099",
+        "538069715",
+        "99994898"
+      ],
+      "modernP90M": 3.620115,
+      "modernMaxM": 7.153615,
+      "lengthM": 149.090048,
+      "nearestM": {
+        "actualGLB": [
+          60.383405,
+          "ct-101"
+        ],
+        "foundation": [
+          60.589276,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          13.817863,
+          "1081"
+        ],
+        "kokuy": [
+          311.527502,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          13.692948,
+          "Q069"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.580715590045497,
+        27.380813067242936
+      ],
+      "maxSampledGradePercent": 7.105052637349473,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S010-3",
+      "routeId": "S010",
+      "name": "Рождественская",
+      "pointsLegacyXN": [
+        [
+          -373.034,
+          -1104.957
+        ],
+        [
+          -267.325,
+          -1070.903
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214274846",
+        "1214315674",
+        "1214315675",
+        "1214339399",
+        "460019350",
+        "477935834",
+        "477935835",
+        "99051529"
+      ],
+      "modernP90M": 14.553017,
+      "modernMaxM": 15.463078,
+      "lengthM": 115.860115,
+      "nearestM": {
+        "actualGLB": [
+          41.732508,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          41.912052,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          13.773207,
+          "1024"
+        ],
+        "kokuy": [
+          231.486466,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          11.969636,
+          "Q077"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.495559532823133,
+        26.191680971364303
+      ],
+      "maxSampledGradePercent": 3.3115849137462177,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S010-4",
+      "routeId": "S010",
+      "name": "Рождественская",
+      "pointsLegacyXN": [
+        [
+          -267.325,
+          -1070.903
+        ],
+        [
+          -181.48,
+          -1037.559
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214274846",
+        "1214315674",
+        "1214315675",
+        "1214339399",
+        "460019350",
+        "477935834",
+        "477935835",
+        "99051529"
+      ],
+      "modernP90M": 2.786266,
+      "modernMaxM": 3.063575,
+      "lengthM": 96.074713,
+      "nearestM": {
+        "actualGLB": [
+          60.843539,
+          "center07"
+        ],
+        "foundation": [
+          61.144569,
+          "center07"
+        ],
+        "archivalProxyDiagnostic": [
+          15.666215,
+          "1258"
+        ],
+        "kokuy": [
+          135.513591,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          15.232079,
+          "Q109"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.316471297556777,
+        25.951034952333927
+      ],
+      "maxSampledGradePercent": 3.6474533110960703,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S010-5",
+      "routeId": "S010",
+      "name": "Рождественская",
+      "pointsLegacyXN": [
+        [
+          -181.48,
+          -1037.559
+        ],
+        [
+          -118.339,
+          -1010.599
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214274846",
+        "1214315674",
+        "1214315675",
+        "1214339399",
+        "460019350",
+        "477935834",
+        "477935835",
+        "99051529"
+      ],
+      "modernP90M": 4.313683,
+      "modernMaxM": 4.394984,
+      "lengthM": 71.623976,
+      "nearestM": {
+        "actualGLB": [
+          17.954999,
+          "georg"
+        ],
+        "foundation": [
+          18.246018,
+          "center07"
+        ],
+        "archivalProxyDiagnostic": [
+          24.248161,
+          "1524"
+        ],
+        "kokuy": [
+          63.945501,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          18.382374,
+          "Q110"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        21.150636225282454,
+        23.316471297556777
+      ],
+      "maxSampledGradePercent": 4.628209686234738,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S044-1",
+      "routeId": "S044",
+      "name": "Павловская",
+      "pointsLegacyXN": [
+        [
+          -980.905,
+          -897.606
+        ],
+        [
+          -733.739,
+          -847.779
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265666",
+        "491794327",
+        "501391399",
+        "503101978",
+        "507957699",
+        "88106444",
+        "88106504",
+        "99051533"
+      ],
+      "modernP90M": 14.944408,
+      "modernMaxM": 16.654017,
+      "lengthM": 263.03876,
+      "nearestM": {
+        "actualGLB": [
+          250.853709,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          250.908309,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          4.550482,
+          "464"
+        ],
+        "kokuy": [
+          611.975394,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          5.439011,
+          "Q029"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        22.164390334083475,
+        23.596026913839864
+      ],
+      "maxSampledGradePercent": 1.4078590162453142,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S044-2",
+      "routeId": "S044",
+      "name": "Павловская",
+      "pointsLegacyXN": [
+        [
+          -733.739,
+          -847.779
+        ],
+        [
+          -613.716,
+          -784.731
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265666",
+        "491794327",
+        "501391399",
+        "503101978",
+        "507957699",
+        "88106444",
+        "88106504",
+        "99051533"
+      ],
+      "modernP90M": 4.304117,
+      "modernMaxM": 4.424655,
+      "lengthM": 141.436106,
+      "nearestM": {
+        "actualGLB": [
+          209.370961,
+          "ct-101"
+        ],
+        "foundation": [
+          209.585495,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          15.947437,
+          "920"
+        ],
+        "kokuy": [
+          476.635837,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          11.814608,
+          "Q069"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        22.895124632895072,
+        23.680249788659374
+      ],
+      "maxSampledGradePercent": 1.6297695027335288,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S044-3",
+      "routeId": "S044",
+      "name": "Павловская",
+      "pointsLegacyXN": [
+        [
+          -613.716,
+          -784.731
+        ],
+        [
+          -490.804,
+          -702.694
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265666",
+        "491794327",
+        "501391399",
+        "503101978",
+        "507957699",
+        "88106444",
+        "88106504",
+        "99051533"
+      ],
+      "modernP90M": 4.216482,
+      "modernMaxM": 4.818316,
+      "lengthM": 154.163495,
+      "nearestM": {
+        "actualGLB": [
+          78.325236,
+          "ct-101"
+        ],
+        "foundation": [
+          78.607679,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          5.827037,
+          "935"
+        ],
+        "kokuy": [
+          322.875641,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          7.541622,
+          "Q069"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        22.649870402135438,
+        23.580715590045497
+      ],
+      "maxSampledGradePercent": 2.2456296085763263,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S044-4",
+      "routeId": "S044",
+      "name": "Павловская",
+      "pointsLegacyXN": [
+        [
+          -490.804,
+          -702.694
+        ],
+        [
+          -419.858,
+          -672.897
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265666",
+        "491794327",
+        "501391399",
+        "503101978",
+        "507957699",
+        "88106444",
+        "88106504",
+        "99051533"
+      ],
+      "modernP90M": 4.512238,
+      "modernMaxM": 4.958228,
+      "lengthM": 80.275962,
+      "nearestM": {
+        "actualGLB": [
+          54.231861,
+          "ct-101"
+        ],
+        "foundation": [
+          54.440868,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          14.678808,
+          "616"
+        ],
+        "kokuy": [
+          243.157478,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          14.360807,
+          "Q039"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.580715590045497,
+        23.754923155334584
+      ],
+      "maxSampledGradePercent": 1.5725564499983358,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S044-5",
+      "routeId": "S044",
+      "name": "Павловская",
+      "pointsLegacyXN": [
+        [
+          -419.858,
+          -672.897
+        ],
+        [
+          -343.946,
+          -643.1
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265666",
+        "491794327",
+        "501391399",
+        "503101978",
+        "507957699",
+        "88106444",
+        "88106504",
+        "99051533"
+      ],
+      "modernP90M": 16.138487,
+      "modernMaxM": 17.386776,
+      "lengthM": 85.076127,
+      "nearestM": {
+        "actualGLB": [
+          56.820344,
+          "ct-101"
+        ],
+        "foundation": [
+          57.062136,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          19.355735,
+          "618"
+        ],
+        "kokuy": [
+          159.026982,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          19.657054,
+          "Q039"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.574076852305343,
+        23.735645737868676
+      ],
+      "maxSampledGradePercent": 1.0101181047993346,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S044-6",
+      "routeId": "S044",
+      "name": "Павловская",
+      "pointsLegacyXN": [
+        [
+          -343.946,
+          -643.1
+        ],
+        [
+          -270.872,
+          -599.823
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://1000inf.ru/news/116481/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214265666",
+        "491794327",
+        "501391399",
+        "503101978",
+        "507957699",
+        "88106444",
+        "88106504",
+        "99051533"
+      ],
+      "modernP90M": 17.232712,
+      "modernMaxM": 17.386776,
+      "lengthM": 88.599236,
+      "nearestM": {
+        "actualGLB": [
+          113.685954,
+          "ct-101"
+        ],
+        "foundation": [
+          113.959725,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          18.56497,
+          "1299"
+        ],
+        "kokuy": [
+          70.433515,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          19.83712,
+          "Q112"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        17.64869690744258,
+        23.735645737868676
+      ],
+      "maxSampledGradePercent": 12.026983690206801,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S049-1",
+      "routeId": "S049",
+      "name": "Кербицкий",
+      "pointsLegacyXN": [
+        [
+          -396.446,
+          -973.707
+        ],
+        [
+          -308.473,
+          -958.099
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254831"
+      ],
+      "modernP90M": 13.014967,
+      "modernMaxM": 14.8473,
+      "lengthM": 93.209463,
+      "nearestM": {
+        "actualGLB": [
+          38.222648,
+          "nikolskaya-pair"
+        ],
+        "foundation": [
+          38.477881,
+          "nikolskaya-pair"
+        ],
+        "archivalProxyDiagnostic": [
+          12.021248,
+          "1209"
+        ],
+        "kokuy": [
+          231.752297,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          7.418451,
+          "Q092"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        25.95701071046325,
+        26.891733604967868
+      ],
+      "maxSampledGradePercent": 1.5603159195024614,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S050-1",
+      "routeId": "S050",
+      "name": "Напалковский",
+      "pointsLegacyXN": [
+        [
+          -445.399,
+          -838.201
+        ],
+        [
+          -362.392,
+          -817.627
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287980/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "69029705",
+        "698229334"
+      ],
+      "modernP90M": 9.256699,
+      "modernMaxM": 9.454506,
+      "lengthM": 89.215844,
+      "nearestM": {
+        "actualGLB": [
+          85.121399,
+          "ct-101"
+        ],
+        "foundation": [
+          85.342503,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          6.370912,
+          "1084"
+        ],
+        "kokuy": [
+          223.31707,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          6.901394,
+          "Q083"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        26.550859691380857,
+        27.380813067242936
+      ],
+      "maxSampledGradePercent": 2.492041843783484,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S050-2",
+      "routeId": "S050",
+      "name": "Напалковский",
+      "pointsLegacyXN": [
+        [
+          -362.392,
+          -817.627
+        ],
+        [
+          -280.095,
+          -794.924
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287980/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "69029705",
+        "698229334"
+      ],
+      "modernP90M": 8.953326,
+      "modernMaxM": 9.351315,
+      "lengthM": 89.061828,
+      "nearestM": {
+        "actualGLB": [
+          90.12506,
+          "ct-101"
+        ],
+        "foundation": [
+          90.360255,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          13.364899,
+          "1272"
+        ],
+        "kokuy": [
+          136.183509,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          14.4775,
+          "Q110"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        26.98638471252463,
+        28.57933783856885
+      ],
+      "maxSampledGradePercent": 6.382280084165691,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S050-3",
+      "routeId": "S050",
+      "name": "Напалковский",
+      "pointsLegacyXN": [
+        [
+          -280.095,
+          -794.924
+        ],
+        [
+          -189.284,
+          -775.769
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287980/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "69029705",
+        "698229334"
+      ],
+      "modernP90M": 12.15092,
+      "modernMaxM": 14.464802,
+      "lengthM": 96.821527,
+      "nearestM": {
+        "actualGLB": [
+          143.019759,
+          "ct-101"
+        ],
+        "foundation": [
+          143.302443,
+          "ct-101"
+        ],
+        "archivalProxyDiagnostic": [
+          7.015475,
+          "1270"
+        ],
+        "kokuy": [
+          39.371294,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          8.049826,
+          "Q110"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        21.20879237573433,
+        27.77148931545381
+      ],
+      "maxSampledGradePercent": 8.606217023921944,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S051-5",
+      "routeId": "S051",
+      "name": "1-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -557.963,
+          -973.695
+        ],
+        [
+          -613.716,
+          -784.731
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "120912154",
+        "1214265664",
+        "1214265665",
+        "248261230",
+        "309338512",
+        "486826588",
+        "501391402",
+        "518902577",
+        "556726809",
+        "556726810",
+        "83944465",
+        "88106472",
+        "978752524"
+      ],
+      "modernP90M": 7.944278,
+      "modernMaxM": 9.407127,
+      "lengthM": 205.534633,
+      "nearestM": {
+        "actualGLB": [
+          26.420122,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          26.425442,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          7.200993,
+          "921"
+        ],
+        "kokuy": [
+          459.614893,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          7.0201,
+          "Q069"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        22.895124632895072,
+        26.393390707019616
+      ],
+      "maxSampledGradePercent": 4.579772032877307,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S052-1",
+      "routeId": "S052",
+      "name": "2-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -584.219,
+          -1331.818
+        ],
+        [
+          -600.493,
+          -1296.227
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287760/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1217999290",
+        "1217999291",
+        "493742235",
+        "521338696"
+      ],
+      "modernP90M": 12.437761,
+      "modernMaxM": 12.630989,
+      "lengthM": 40.827063,
+      "nearestM": {
+        "actualGLB": [
+          215.195368,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          215.287676,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          17.589183,
+          "896"
+        ],
+        "kokuy": [
+          648.381028,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          19.249936,
+          "Q064"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.976298360119614,
+        24.134022057972576
+      ],
+      "maxSampledGradePercent": 1.1195169897300001,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S052-3",
+      "routeId": "S052",
+      "name": "2-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -677.214,
+          -1008.756
+        ],
+        [
+          -733.739,
+          -847.779
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287760/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1217999290",
+        "1217999291",
+        "493742235",
+        "521338696"
+      ],
+      "modernP90M": 12.988826,
+      "modernMaxM": 13.543621,
+      "lengthM": 177.988514,
+      "nearestM": {
+        "actualGLB": [
+          152.087629,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          152.119911,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          0.997708,
+          "824"
+        ],
+        "kokuy": [
+          591.024977,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          3.29304,
+          "Q058"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        23.596026913839864,
+        26.54067210418489
+      ],
+      "maxSampledGradePercent": 3.57183357664993,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S053-2",
+      "routeId": "S053",
+      "name": "3-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -732.722,
+          -1357.241
+        ],
+        [
+          -821.518,
+          -1045.821
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287761/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254867"
+      ],
+      "modernP90M": 9.747643,
+      "modernMaxM": 22.725387,
+      "lengthM": 337.831794,
+      "nearestM": {
+        "actualGLB": [
+          306.827589,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          306.864014,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          3.355735,
+          "540"
+        ],
+        "kokuy": [
+          745.89896,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          4.809749,
+          "Q035"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.241542481257135,
+        26.026482997447633
+      ],
+      "maxSampledGradePercent": 1.7137929642846252,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S054-2",
+      "routeId": "S054",
+      "name": "4-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -935.759,
+          -1071.867
+        ],
+        [
+          -980.905,
+          -897.606
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254868",
+        "365190847"
+      ],
+      "modernP90M": 15.587101,
+      "modernMaxM": 23.015633,
+      "lengthM": 187.79637,
+      "nearestM": {
+        "actualGLB": [
+          429.590985,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          429.624853,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          4.866648,
+          "449"
+        ],
+        "kokuy": [
+          864.928648,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          6.845322,
+          "Q029"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        22.70152054013993,
+        24.907035419459607
+      ],
+      "maxSampledGradePercent": 4.04069501434108,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S056-1",
+      "routeId": "S056",
+      "name": "Пономаревская",
+      "pointsLegacyXN": [
+        [
+          -720.516,
+          -1398.933
+        ],
+        [
+          -672.71,
+          -1378.595
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214553006",
+        "194922541",
+        "484045886",
+        "484162265",
+        "488608525",
+        "488608526",
+        "493741176"
+      ],
+      "modernP90M": 5.571561,
+      "modernMaxM": 6.095272,
+      "lengthM": 54.198353,
+      "nearestM": {
+        "actualGLB": [
+          329.453192,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          329.545677,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          10.094636,
+          "845"
+        ],
+        "kokuy": [
+          757.47217,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          9.465517,
+          "Q060"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        25.44314687962002,
+        25.891507854465228
+      ],
+      "maxSampledGradePercent": 1.6658758267589062,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S056-2",
+      "routeId": "S056",
+      "name": "Пономаревская",
+      "pointsLegacyXN": [
+        [
+          -672.71,
+          -1378.595
+        ],
+        [
+          -584.219,
+          -1331.818
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214553006",
+        "194922541",
+        "484045886",
+        "484162265",
+        "488608525",
+        "488608526",
+        "493741176"
+      ],
+      "modernP90M": 0.788816,
+      "modernMaxM": 0.858162,
+      "lengthM": 104.420905,
+      "nearestM": {
+        "actualGLB": [
+          235.704969,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          235.792734,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          8.467639,
+          "841"
+        ],
+        "kokuy": [
+          653.494246,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          10.173778,
+          "Q060"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.134022057972576,
+        25.44314687962002
+      ],
+      "maxSampledGradePercent": 2.328438460891259,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S056-3",
+      "routeId": "S056",
+      "name": "Пономаревская",
+      "pointsLegacyXN": [
+        [
+          -584.219,
+          -1331.818
+        ],
+        [
+          -520.139,
+          -1305.379
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214553006",
+        "194922541",
+        "484045886",
+        "484162265",
+        "488608525",
+        "488608526",
+        "493741176"
+      ],
+      "modernP90M": 3.586879,
+      "modernMaxM": 3.834475,
+      "lengthM": 72.31686,
+      "nearestM": {
+        "actualGLB": [
+          182.90251,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          182.979294,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          7.342776,
+          "857"
+        ],
+        "kokuy": [
+          582.703596,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          7.304455,
+          "Q064"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.001930293476633,
+        24.635498201560257
+      ],
+      "maxSampledGradePercent": 1.9234961018082455,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S056-4",
+      "routeId": "S056",
+      "name": "Пономаревская",
+      "pointsLegacyXN": [
+        [
+          -520.139,
+          -1305.379
+        ],
+        [
+          -460.127,
+          -1272.839
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1214553006",
+        "194922541",
+        "484045886",
+        "484162265",
+        "488608525",
+        "488608526",
+        "493741176"
+      ],
+      "modernP90M": 1.406142,
+      "modernMaxM": 1.476816,
+      "lengthM": 71.217602,
+      "nearestM": {
+        "actualGLB": [
+          140.97605,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          141.055975,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          10.346456,
+          "858"
+        ],
+        "kokuy": [
+          511.999446,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          10.96485,
+          "Q064"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.456104635625792,
+        24.95517260535837
+      ],
+      "maxSampledGradePercent": 2.885233096371618,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S057-2",
+      "routeId": "S057",
+      "name": "Фричевский",
+      "pointsLegacyXN": [
+        [
+          -435.716,
+          -1451.812
+        ],
+        [
+          -381.807,
+          -1426.389
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287746/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "486829215"
+      ],
+      "modernP90M": 6.471588,
+      "modernMaxM": 6.717483,
+      "lengthM": 62.179668,
+      "nearestM": {
+        "actualGLB": [
+          314.086912,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          314.176409,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          13.611043,
+          "1107"
+        ],
+        "kokuy": [
+          544.770646,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          12.003421,
+          "Q087"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.142063984928036,
+        24.75693875494065
+      ],
+      "maxSampledGradePercent": 1.5838221254654186,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S058-1",
+      "routeId": "S058",
+      "name": "Пономаревский",
+      "pointsLegacyXN": [
+        [
+          -435.716,
+          -1451.812
+        ],
+        [
+          -520.139,
+          -1305.379
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287980/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "112254858",
+        "548595396",
+        "548595397"
+      ],
+      "modernP90M": 18.328712,
+      "modernMaxM": 20.300751,
+      "lengthM": 176.333529,
+      "nearestM": {
+        "actualGLB": [
+          182.90251,
+          "ryabchikov07"
+        ],
+        "foundation": [
+          182.979294,
+          "ryabchikov07"
+        ],
+        "archivalProxyDiagnostic": [
+          9.264857,
+          "1040"
+        ],
+        "kokuy": [
+          582.703596,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          6.455718,
+          "Q079"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.142063984928036,
+        25.284453274374087
+      ],
+      "maxSampledGradePercent": 1.7795076266764516,
+      "strictPriorS004Clip": false,
+      "component": 2
+    },
+    {
+      "id": "S055-1",
+      "routeId": "S055",
+      "name": "5-я Ильинская",
+      "pointsLegacyXN": [
+        [
+          -990.042,
+          -1324.991
+        ],
+        [
+          -1042.985,
+          -1087.895
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287978/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1217999287",
+        "1217999288",
+        "1217999289",
+        "1224964216",
+        "68347657"
+      ],
+      "modernP90M": 6.105194,
+      "modernMaxM": 6.88518,
+      "lengthM": 253.437634,
+      "nearestM": {
+        "actualGLB": [
+          542.407688,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          542.441511,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          8.278517,
+          "380"
+        ],
+        "kokuy": [
+          978.849382,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          9.769214,
+          "Q023"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.084624891603642,
+        24.634515307911528
+      ],
+      "maxSampledGradePercent": 1.247192286366274,
+      "strictPriorS004Clip": false,
+      "component": 3
+    },
+    {
+      "id": "S060-2",
+      "routeId": "S060",
+      "name": "Воробьевская",
+      "pointsLegacyXN": [
+        [
+          -935.759,
+          -1071.867
+        ],
+        [
+          -821.518,
+          -1045.821
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1213624482",
+        "1214508940",
+        "1214553005",
+        "1219939379",
+        "518635362",
+        "521338698",
+        "556726811",
+        "556726812"
+      ],
+      "modernP90M": 16.762569,
+      "modernMaxM": 16.811822,
+      "lengthM": 122.238096,
+      "nearestM": {
+        "actualGLB": [
+          307.353952,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          307.387757,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          12.267506,
+          "456"
+        ],
+        "kokuy": [
+          745.89896,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          14.146876,
+          "Q029"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.296154657124966,
+        24.857620055946832
+      ],
+      "maxSampledGradePercent": 0.8254120707183614,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S060-3",
+      "routeId": "S060",
+      "name": "Воробьевская",
+      "pointsLegacyXN": [
+        [
+          -821.518,
+          -1045.821
+        ],
+        [
+          -677.214,
+          -1008.756
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1213624482",
+        "1214508940",
+        "1214553005",
+        "1219939379",
+        "518635362",
+        "521338698",
+        "556726811",
+        "556726812"
+      ],
+      "modernP90M": 13.75726,
+      "modernMaxM": 13.968192,
+      "lengthM": 155.429132,
+      "nearestM": {
+        "actualGLB": [
+          152.087629,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          152.119911,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          11.13857,
+          "458"
+        ],
+        "kokuy": [
+          591.337827,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          12.469877,
+          "Q050"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        24.14407210787676,
+        26.073326728369327
+      ],
+      "maxSampledGradePercent": 2.459118712267623,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S060-4",
+      "routeId": "S060",
+      "name": "Воробьевская",
+      "pointsLegacyXN": [
+        [
+          -677.214,
+          -1008.756
+        ],
+        [
+          -557.963,
+          -973.695
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1213624482",
+        "1214508940",
+        "1214553005",
+        "1219939379",
+        "518635362",
+        "521338698",
+        "556726811",
+        "556726812"
+      ],
+      "modernP90M": 9.213397,
+      "modernMaxM": 9.781081,
+      "lengthM": 129.671963,
+      "nearestM": {
+        "actualGLB": [
+          26.420122,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          26.425442,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          11.759537,
+          "828"
+        ],
+        "kokuy": [
+          462.254823,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          11.698936,
+          "Q058"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        26.073326728369327,
+        26.444439442548795
+      ],
+      "maxSampledGradePercent": 1.7090726496484125,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "S060-5",
+      "routeId": "S060",
+      "name": "Воробьевская",
+      "pointsLegacyXN": [
+        [
+          -557.963,
+          -973.695
+        ],
+        [
+          -417.668,
+          -939.636
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1213624482",
+        "1214508940",
+        "1214553005",
+        "1219939379",
+        "518635362",
+        "521338698",
+        "556726811",
+        "556726812"
+      ],
+      "modernP90M": 7.415565,
+      "modernMaxM": 8.5274,
+      "lengthM": 150.611388,
+      "nearestM": {
+        "actualGLB": [
+          11.39725,
+          "ilyin-preserved"
+        ],
+        "foundation": [
+          11.430828,
+          "ilyin-preserved"
+        ],
+        "archivalProxyDiagnostic": [
+          16.276832,
+          "1030"
+        ],
+        "kokuy": [
+          314.333203,
+          "historic1899ShoulderMaskRaw"
+        ],
+        "graphicInterior": [
+          14.466687,
+          "Q077"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        26.393390707019616,
+        27.088492019825843
+      ],
+      "maxSampledGradePercent": 2.393674452803166,
+      "strictPriorS004Clip": false,
+      "component": 1
+    },
+    {
+      "id": "WALK-S004-01",
+      "routeId": "S004",
+      "name": "Покровская",
+      "pointsLegacyXN": [
+        [
+          34.659643341422694,
+          -790.9764568200841
+        ],
+        [
+          -15.481695085606578,
+          -605.267795979235
+        ]
+      ],
+      "sourceHistoricalPlan": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+      "sourceToponym": "https://www.ivanovonews.ru/news/1287981/",
+      "sourceRouteCategory": "aligned",
+      "modernEvidenceWays": [
+        "1553970736",
+        "1554849026",
+        "309338603",
+        "309338609",
+        "409937818",
+        "41422254",
+        "483513420",
+        "487785492",
+        "488212280",
+        "556777727",
+        "68347643"
+      ],
+      "modernP90M": 14.783992,
+      "modernMaxM": 15.721436,
+      "lengthM": 200.674678,
+      "nearestM": {
+        "actualGLB": [
+          21.41111,
+          "ct-103"
+        ],
+        "foundation": [
+          21.563074,
+          "ct-103"
+        ],
+        "archivalProxyDiagnostic": [
+          12.884083,
+          "1761"
+        ],
+        "kokuy": [
+          2.0,
+          "lowerHistoricGraphicMask"
+        ],
+        "graphicInterior": [
+          12.646175,
+          "Q162"
+        ]
+      },
+      "conflicts": [],
+      "DSMrelativeRangeM": [
+        18.51996746785737,
+        20.1597840756145
+      ],
+      "maxSampledGradePercent": 2.7236014194875846,
+      "strictPriorS004Clip": true,
+      "component": 4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N001",
+      "pointLegacyXN": [
+        -267.325,
+        -1070.903
+      ],
+      "edges": [
+        "S006-1",
+        "S010-3",
+        "S010-4"
+      ]
+    },
+    {
+      "id": "N002",
+      "pointLegacyXN": [
+        -308.473,
+        -958.099
+      ],
+      "edges": [
+        "S006-1",
+        "S006-2",
+        "S049-1"
+      ]
+    },
+    {
+      "id": "N003",
+      "pointLegacyXN": [
+        -362.392,
+        -817.627
+      ],
+      "edges": [
+        "S006-2",
+        "S006-3",
+        "S050-1",
+        "S050-2"
+      ]
+    },
+    {
+      "id": "N004",
+      "pointLegacyXN": [
+        -419.858,
+        -672.897
+      ],
+      "edges": [
+        "S006-3",
+        "S044-4",
+        "S044-5"
+      ]
+    },
+    {
+      "id": "N005",
+      "pointLegacyXN": [
+        -330.22,
+        -1201.75
+      ],
+      "edges": [
+        "S007-1"
+      ]
+    },
+    {
+      "id": "N006",
+      "pointLegacyXN": [
+        -373.034,
+        -1104.957
+      ],
+      "edges": [
+        "S007-1",
+        "S007-2",
+        "S010-3"
+      ]
+    },
+    {
+      "id": "N007",
+      "pointLegacyXN": [
+        -396.446,
+        -973.707
+      ],
+      "edges": [
+        "S007-2",
+        "S007-3",
+        "S049-1"
+      ]
+    },
+    {
+      "id": "N008",
+      "pointLegacyXN": [
+        -417.668,
+        -939.636
+      ],
+      "edges": [
+        "S007-3",
+        "S007-4",
+        "S060-5"
+      ]
+    },
+    {
+      "id": "N009",
+      "pointLegacyXN": [
+        -445.399,
+        -838.201
+      ],
+      "edges": [
+        "S007-4",
+        "S007-5",
+        "S050-1"
+      ]
+    },
+    {
+      "id": "N010",
+      "pointLegacyXN": [
+        -490.804,
+        -702.694
+      ],
+      "edges": [
+        "S007-5",
+        "S044-3",
+        "S044-4"
+      ]
+    },
+    {
+      "id": "N011",
+      "pointLegacyXN": [
+        -181.48,
+        -1037.559
+      ],
+      "edges": [
+        "S010-4",
+        "S010-5"
+      ]
+    },
+    {
+      "id": "N012",
+      "pointLegacyXN": [
+        -118.339,
+        -1010.599
+      ],
+      "edges": [
+        "S010-5"
+      ]
+    },
+    {
+      "id": "N013",
+      "pointLegacyXN": [
+        -980.905,
+        -897.606
+      ],
+      "edges": [
+        "S044-1",
+        "S054-2"
+      ]
+    },
+    {
+      "id": "N014",
+      "pointLegacyXN": [
+        -733.739,
+        -847.779
+      ],
+      "edges": [
+        "S044-1",
+        "S044-2",
+        "S052-3"
+      ]
+    },
+    {
+      "id": "N015",
+      "pointLegacyXN": [
+        -613.716,
+        -784.731
+      ],
+      "edges": [
+        "S044-2",
+        "S044-3",
+        "S051-5"
+      ]
+    },
+    {
+      "id": "N016",
+      "pointLegacyXN": [
+        -343.946,
+        -643.1
+      ],
+      "edges": [
+        "S044-5",
+        "S044-6"
+      ]
+    },
+    {
+      "id": "N017",
+      "pointLegacyXN": [
+        -270.872,
+        -599.823
+      ],
+      "edges": [
+        "S044-6"
+      ]
+    },
+    {
+      "id": "N018",
+      "pointLegacyXN": [
+        -280.095,
+        -794.924
+      ],
+      "edges": [
+        "S050-2",
+        "S050-3"
+      ]
+    },
+    {
+      "id": "N019",
+      "pointLegacyXN": [
+        -189.284,
+        -775.769
+      ],
+      "edges": [
+        "S050-3"
+      ]
+    },
+    {
+      "id": "N020",
+      "pointLegacyXN": [
+        -557.963,
+        -973.695
+      ],
+      "edges": [
+        "S051-5",
+        "S060-4",
+        "S060-5"
+      ]
+    },
+    {
+      "id": "N021",
+      "pointLegacyXN": [
+        -584.219,
+        -1331.818
+      ],
+      "edges": [
+        "S052-1",
+        "S056-2",
+        "S056-3"
+      ]
+    },
+    {
+      "id": "N022",
+      "pointLegacyXN": [
+        -600.493,
+        -1296.227
+      ],
+      "edges": [
+        "S052-1"
+      ]
+    },
+    {
+      "id": "N023",
+      "pointLegacyXN": [
+        -677.214,
+        -1008.756
+      ],
+      "edges": [
+        "S052-3",
+        "S060-3",
+        "S060-4"
+      ]
+    },
+    {
+      "id": "N024",
+      "pointLegacyXN": [
+        -732.722,
+        -1357.241
+      ],
+      "edges": [
+        "S053-2"
+      ]
+    },
+    {
+      "id": "N025",
+      "pointLegacyXN": [
+        -821.518,
+        -1045.821
+      ],
+      "edges": [
+        "S053-2",
+        "S060-2",
+        "S060-3"
+      ]
+    },
+    {
+      "id": "N026",
+      "pointLegacyXN": [
+        -935.759,
+        -1071.867
+      ],
+      "edges": [
+        "S054-2",
+        "S060-2"
+      ]
+    },
+    {
+      "id": "N027",
+      "pointLegacyXN": [
+        -720.516,
+        -1398.933
+      ],
+      "edges": [
+        "S056-1"
+      ]
+    },
+    {
+      "id": "N028",
+      "pointLegacyXN": [
+        -672.71,
+        -1378.595
+      ],
+      "edges": [
+        "S056-1",
+        "S056-2"
+      ]
+    },
+    {
+      "id": "N029",
+      "pointLegacyXN": [
+        -520.139,
+        -1305.379
+      ],
+      "edges": [
+        "S056-3",
+        "S056-4",
+        "S058-1"
+      ]
+    },
+    {
+      "id": "N030",
+      "pointLegacyXN": [
+        -460.127,
+        -1272.839
+      ],
+      "edges": [
+        "S056-4"
+      ]
+    },
+    {
+      "id": "N031",
+      "pointLegacyXN": [
+        -435.716,
+        -1451.812
+      ],
+      "edges": [
+        "S057-2",
+        "S058-1"
+      ]
+    },
+    {
+      "id": "N032",
+      "pointLegacyXN": [
+        -381.807,
+        -1426.389
+      ],
+      "edges": [
+        "S057-2"
+      ]
+    },
+    {
+      "id": "N033",
+      "pointLegacyXN": [
+        -990.042,
+        -1324.991
+      ],
+      "edges": [
+        "S055-1"
+      ]
+    },
+    {
+      "id": "N034",
+      "pointLegacyXN": [
+        -1042.985,
+        -1087.895
+      ],
+      "edges": [
+        "S055-1"
+      ]
+    },
+    {
+      "id": "N035",
+      "pointLegacyXN": [
+        34.659643341422694,
+        -790.9764568200841
+      ],
+      "edges": [
+        "WALK-S004-01"
+      ]
+    },
+    {
+      "id": "N036",
+      "pointLegacyXN": [
+        -15.481695085606578,
+        -605.267795979235
+      ],
+      "edges": [
+        "WALK-S004-01"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "edges": [
+        "S006-1",
+        "S006-2",
+        "S006-3",
+        "S007-1",
+        "S007-2",
+        "S007-3",
+        "S007-4",
+        "S007-5",
+        "S010-3",
+        "S010-4",
+        "S010-5",
+        "S044-1",
+        "S044-2",
+        "S044-3",
+        "S044-4",
+        "S044-5",
+        "S044-6",
+        "S049-1",
+        "S050-1",
+        "S050-2",
+        "S050-3",
+        "S051-5",
+        "S052-3",
+        "S053-2",
+        "S054-2",
+        "S060-2",
+        "S060-3",
+        "S060-4",
+        "S060-5"
+      ],
+      "lengthM": 3926.416509,
+      "nodeCount": 24
+    },
+    {
+      "edges": [
+        "S052-1",
+        "S056-1",
+        "S056-2",
+        "S056-3",
+        "S056-4",
+        "S057-2",
+        "S058-1"
+      ],
+      "lengthM": 581.49398,
+      "nodeCount": 8
+    },
+    {
+      "edges": [
+        "S055-1"
+      ],
+      "lengthM": 253.437634,
+      "nodeCount": 2
+    },
+    {
+      "edges": [
+        "WALK-S004-01"
+      ],
+      "lengthM": 200.674678,
+      "nodeCount": 2
+    }
+  ],
+  "nonSharedIntersections": [],
+  "sumLengthM": 4962.022801
+}

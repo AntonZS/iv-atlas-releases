@@ -1,0 +1,119 @@
+{
+  "id": "UDIN-DZERZHINSKOGO-12A",
+  "name": "Магазин М.С. Удина — двухэтажная фаза 1909–1917",
+  "address": "Сретенская улица, ныне Дзержинского 12А",
+  "status": "partial survives overbuilt 1931; local historic prior-phase proxy; world HOLD",
+  "date": "1903, 1909 (левый фланг), архитектор И.Е. Бондаренко; третий этаж 1931",
+  "parent": "Сретенская улица. Фрагмент (официальный ГИКЭ p1, конкретный #12А включён; provisional component key, no invented CT). #12 — соседний жилой дом, частично воссозданный 2010-е, excluded. Existing register candidate parent #353, component key is provisional and not a new federal registry number.",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=20",
+      "sha256": "7b61986d1bd7570dd81a92bee5fbda21b85608f0bfed869d23231161d62ec21b",
+      "pages": "1–3,19–21,61",
+      "date": "15.12.2023",
+      "evidence": "Actual GIKЭ by A.V. Snitko. p1 exact parent territory lists #12А. p19 #12 reconstructed and #12A distinct. p20 fig24 actual captioned pre-revolution photograph: nine second-floor axes, narrow flank and center, groups of three each side, prominent central figured attic with three arched openings and curved shoulders; side parapet and stylized metal railings, two narrow lower flank windows plus center, triple shop glazing left and right broad entrance with canopy. Lettering unreadable, no conjectural inscription. Two stages1903/1909, original red brick grey and green facing tile, central/flank risalits and figural attics, third storey1931. Fig25 actual modern 3-floor building with old lower core recognizable, lower renovation; fig26 actual side 4 window rhythm exposed, uncertain full side extent, rear not established. p61 actual 1988 plan Shlychkov and Tikhomirov, individually numbered rectangular 12A separate from #12 and service buildings."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/118638669",
+      "sha256MapXML": "c544baa2312627a6e067e0593b79c5e5ae39a4823c7ce91ba565a03e08a65767",
+      "evidence": "Current independent rectangle three floors, exact 12А tag; actual source API bbox=40.9635,57.0157,40.9656,57.0170. Front edge parallel to current street long direction, current dimensions approximate UTM/tangent-plane scale, no historical world placement."
+    }
+  ],
+  "plan": {
+    "render": "p61 at160dpi, 1322×1871 rotated printed sheet left orientation",
+    "scale": "graphic line from (895,856) to (898,544) approx312–315px/100m",
+    "traceRawOuterPx": [
+      [
+        600,
+        880
+      ],
+      [
+        663,
+        880
+      ],
+      [
+        663,
+        936
+      ],
+      [
+        600,
+        936
+      ]
+    ],
+    "streetSide": "x663, y880..936",
+    "roughWidthM": 17.8,
+    "roughDepthM": 20.0,
+    "note": "1988 graphic post-third-storey; thick lines at least ±1m, approximate rect. Confirms current isolated footprint scale but not 1909 dimensional survey."
+  },
+  "modern": {
+    "way": "118638669",
+    "wgsLatLon": [
+      [
+        57.0164472,
+        40.96441
+      ],
+      [
+        57.0163907,
+        40.9646611
+      ],
+      [
+        57.0162216,
+        40.9645328
+      ],
+      [
+        57.0162781,
+        40.9642817
+      ]
+    ],
+    "roughEdgeLengthsM": [
+      16.47206,
+      20.3681,
+      16.47206,
+      20.3681
+    ],
+    "frontageM": 16.47206,
+    "depthM": 20.3681,
+    "note": "Front street-side edge nodes 3→2 along WNW-ESE current road; independent corroboration of geometry, not exact historic depth or phase. No absolute position."
+  },
+  "photoRatio": {
+    "render": "p20 1654×2339 at200dpi, Fig24",
+    "wallFrontPxApprox": [
+      [
+        575,
+        850
+      ],
+      [
+        1130,
+        846
+      ],
+      [
+        1130,
+        1150
+      ],
+      [
+        574,
+        1150
+      ]
+    ],
+    "widthPx": 555,
+    "eaveLineYApprox": 820,
+    "baseLineYApprox": 1150,
+    "beltYApprox": 999,
+    "centerAtticTopYApprox": 744,
+    "ratioEavesM": 9.79,
+    "ratioAtticTopM": 12.05,
+    "note": "Near frontal perspective with minor skew, base partly obscured and roofline varies; rough proportions conditional on current frontage16.47m, not photogrammetric survey. ±1m or more height. p21 side photo post-addition, partial openings only."
+  },
+  "model": {
+    "widthM": 16.5,
+    "depthM": 20.4,
+    "areaM2": 336.6,
+    "beltM": 4.55,
+    "eavesM": 9.8,
+    "ridgeM": 11.15,
+    "atticCrestM": 12.15,
+    "frontNegativeY": true,
+    "heightNote": "Photo-ratio inference, not measured roof heights; neutral low roof behind documented front attic, no proof exact roof hidden. Shallow risalit geometry/ornament sizes hypothesized. Side only documented partial rhythm with neutral rear."
+  },
+  "excluded": "Third storey of 1931, later storefront alterations, neighboring 12 house, separate outbuildings/fence/gates, historic signage unreadable, unseen interiors/rear exact geometry. No copied photo payload. No claim exact 1917 color values (grey/green named source only)."
+}

@@ -1,0 +1,1350 @@
+{
+  "status": "Candidate historical preserved CT214 front-anchored estimated pose, not survey; CT215 HOLD distinct phase/orientation. Separate current corrected guide no automatic topology shifts.",
+  "baseVersion": "0.7.89",
+  "sourceLegal2022": "https://nasledie.ivanovoobl.ru/upload/medialibrary/03d/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D1%82%2005.03.2022%20%E2%84%96%2024-%D0%BE%20d%D0%9E%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80t%20%28%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB.%29.pdf#page=3",
+  "legalMapRegistration": {
+    "trainRMSM": 1.0140578722479336,
+    "fit": {
+      "scale": 0.1710644046421593,
+      "rotation": [
+        [
+          0.9993632967282774,
+          0.035679141699159055
+        ],
+        [
+          -0.03567914169915907,
+          0.9993632967282774
+        ]
+      ],
+      "translation": [
+        620857.2950251604,
+        6318670.732080153
+      ]
+    },
+    "controls": [
+      [
+        "77",
+        364415336,
+        [
+          [
+            420,
+            934
+          ],
+          [
+            393,
+            1023
+          ],
+          [
+            469,
+            1043
+          ],
+          [
+            495,
+            956
+          ]
+        ],
+        [
+          [
+            620933.95,
+            6318514.17
+          ],
+          [
+            620929.38,
+            6318498.93
+          ],
+          [
+            620944.03,
+            6318494.55
+          ],
+          [
+            620948.6,
+            6318509.8
+          ]
+        ]
+      ],
+      [
+        "57",
+        88559666,
+        [
+          [
+            767,
+            545
+          ],
+          [
+            742,
+            622
+          ],
+          [
+            542,
+            568
+          ]
+        ],
+        [
+          [
+            620990.76,
+            6318582.26
+          ],
+          [
+            620987.86,
+            6318569.68
+          ],
+          [
+            620954.08,
+            6318577.43
+          ]
+        ]
+      ],
+      [
+        "50",
+        88559683,
+        [
+          [
+            414,
+            703
+          ],
+          [
+            389,
+            779
+          ]
+        ],
+        [
+          [
+            620933.39,
+            6318552.28
+          ],
+          [
+            620929.08,
+            6318539.49
+          ]
+        ]
+      ]
+    ],
+    "leaveBuildingOut": {
+      "77": {
+        "RMSM": 2.226013209926677,
+        "errorsM": [
+          2.309758055799179,
+          3.1303503600713825,
+          1.9044231070961828,
+          1.0293863313169442
+        ]
+      },
+      "57": {
+        "RMSM": 2.6292757019635307,
+        "errorsM": [
+          3.1053543351120703,
+          2.845758832170488,
+          1.7313876727445472
+        ]
+      },
+      "50": {
+        "RMSM": 1.435053935116933,
+        "errorsM": [
+          1.7131487694244978,
+          1.0880629059059586
+        ]
+      }
+    },
+    "blueRaw": [
+      [
+        552,
+        743
+      ],
+      [
+        732,
+        799
+      ],
+      [
+        708,
+        879
+      ],
+      [
+        640,
+        857
+      ],
+      [
+        638,
+        868
+      ],
+      [
+        600,
+        857
+      ],
+      [
+        601,
+        846
+      ],
+      [
+        528,
+        822
+      ]
+    ],
+    "blueUTM": [
+      [
+        620956.1973035238,
+        6318547.081247018
+      ],
+      [
+        620987.3110833949,
+        6318538.606357329
+      ],
+      [
+        620983.6964261885,
+        6318524.783435992
+      ],
+      [
+        620971.937177562,
+        6318528.129423397
+      ],
+      [
+        620971.6624043297,
+        6318526.236706174
+      ],
+      [
+        620965.0989580669,
+        6318527.885286151
+      ],
+      [
+        620965.2027758119,
+        6318529.771899944
+      ],
+      [
+        620952.5765428862,
+        6318533.429281169
+      ]
+    ],
+    "blueAreaM2": 472.027314037521,
+    "redRaw": [
+      [
+        545,
+        719
+      ],
+      [
+        738,
+        777
+      ],
+      [
+        698,
+        920
+      ],
+      [
+        503,
+        865
+      ]
+    ],
+    "redMSK_NE": [
+      [
+        304808.07,
+        2216133.1
+      ],
+      [
+        304797.57,
+        2216168.22
+      ],
+      [
+        304777.24,
+        2216162.58
+      ],
+      [
+        304786.56,
+        2216127.52
+      ]
+    ],
+    "rawPixelToMSK_ENAffineResidualM": 0.21137004082599356,
+    "rawPixelToMSK_ENAffineSingularValues": [
+      0.18045363375292525,
+      0.14420993813881508
+    ],
+    "warning": "Red legal coordinate table p4 is unspecified local system; shape chart distorts physical scale; not converted to UTM. Direct raster-to-OSM similarity approximate, three non-target buildings and target blue entirely held out. Modern graphic, not historic survey."
+  },
+  "historicalDirectSources": {
+    "1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+    "1920": "https://etomesto.com/map-ivanovo_1920/",
+    "raw1915": [
+      [
+        4515,
+        5427
+      ],
+      [
+        4415,
+        5526
+      ],
+      [
+        4320,
+        5560
+      ],
+      [
+        4250,
+        5627
+      ],
+      [
+        4170,
+        5715
+      ],
+      [
+        4107,
+        5798
+      ],
+      [
+        4013,
+        5959
+      ],
+      [
+        3935,
+        6045
+      ]
+    ],
+    "raw1920": [
+      [
+        2860,
+        3455
+      ],
+      [
+        2910,
+        3475
+      ],
+      [
+        2977,
+        3485
+      ],
+      [
+        3040,
+        3500
+      ],
+      [
+        3135,
+        3521
+      ],
+      [
+        3205,
+        3544
+      ]
+    ],
+    "retainedSourceRead": true
+  },
+  "sourceModelSHA256": "9b4d4a0781ec117b0715d612a7bf9740a2b1eed90f3277687c68e4da4060e15f",
+  "sourceLocalDimensionsM": [
+    31.42,
+    11.35,
+    4.4,
+    2.84,
+    0.48
+  ],
+  "currentOSMSource": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9876,56.9938,40.9928,56.9962",
+  "targetOSMGrossWay": "364415333",
+  "targetModelLegacyAnchor": [
+    562.9305261415151,
+    -1346.8949345093754
+  ],
+  "localPhysicalToLegacyMatrixRows": [
+    [
+      -0.7760434992899037,
+      0.5626662873852357
+    ],
+    [
+      -0.5626662873852357,
+      -0.7760434992899036
+    ]
+  ],
+  "localPhysicalToViewerHorizontalMatrixRows": [
+    [
+      -0.8095932152063242,
+      0.5869913337451302
+    ],
+    [
+      -0.5869913337451302,
+      -0.8095932152063241
+    ]
+  ],
+  "modelLegacyBodyOutline": [
+    [
+      578.3153006962707,
+      -1351.3303750257273
+    ],
+    [
+      571.9290383344483,
+      -1360.1384687426676
+    ],
+    [
+      561.1420336943186,
+      -1352.317407348013
+    ],
+    [
+      559.5440614381446,
+      -1354.5213708859962
+    ],
+    [
+      556.129470041269,
+      -1352.0456392215012
+    ],
+    [
+      557.7274422974431,
+      -1349.841675683518
+    ],
+    [
+      547.5457515867595,
+      -1342.4594939930234
+    ],
+    [
+      553.9320139485819,
+      -1333.6514002760832
+    ],
+    [
+      564.1137046592654,
+      -1341.0335819665775
+    ],
+    [
+      564.3837844772104,
+      -1340.6610810869183
+    ],
+    [
+      567.798375874086,
+      -1343.1368127514133
+    ],
+    [
+      567.528296056141,
+      -1343.5093136310725
+    ]
+  ],
+  "modelBodyM2": 371.2249999999984,
+  "modelGroundM2": 330.93250961303994,
+  "modelFullM2": 398.9942481139329,
+  "bodyInLegalBlueM2": 369.1130000015221,
+  "bodyOutLegalBlueM2": 2.1119999984762936,
+  "bodyInCurrentGrossM2": 351.4622073499439,
+  "fullOutCurrentGrossM2": 36.00785257256542,
+  "frontSourceLengthM": 31.420000000121775,
+  "frontLegalBlueLengthM": 32.24734179917392,
+  "fitEndpointResidualsM": [
+    0.4136708992913714,
+    0.4136708997607775
+  ],
+  "heldOutRearFourCornerResidualsM": [
+    {
+      "source": 1,
+      "legal": 2,
+      "residualM": 2.9896797291803674
+    },
+    {
+      "source": 6,
+      "legal": 7,
+      "residualM": 2.7919566109164893
+    },
+    {
+      "source": 3,
+      "legal": 3,
+      "residualM": 2.23399749401134
+    },
+    {
+      "source": 4,
+      "legal": 6,
+      "residualM": 0.32898058914558415
+    }
+  ],
+  "currentOSMFrontSegmentDistanceM": [
+    0.07289622787698564,
+    0.5853182444610451
+  ],
+  "source1915_1920_modern": [
+    {
+      "source": "1915",
+      "bodyCrossM": 31.574219496272573,
+      "fullCrossM": 32.15706632338392,
+      "bodyClearanceM": 0.0,
+      "fullClearanceM": 0.0,
+      "guideDeviationMinM": 15.375872477180428,
+      "guideDeviationP90M": 31.27400321210792,
+      "guideDeviationMaxM": 31.56295752334631,
+      "guideEndpointDeviationM": [
+        30.382707525124257,
+        15.375872477180428
+      ]
+    },
+    {
+      "source": "1920",
+      "bodyCrossM": 0.0,
+      "fullCrossM": 0.0,
+      "bodyClearanceM": 32.76252612147697,
+      "fullClearanceM": 31.999213652740252,
+      "guideDeviationMinM": 15.035042280658798,
+      "guideDeviationP90M": 20.87110027929085,
+      "guideDeviationMaxM": 21.149348855236223,
+      "guideEndpointDeviationM": [
+        18.581849397347785,
+        15.035042280658798
+      ]
+    },
+    {
+      "source": "baselineS011",
+      "bodyCrossM": 0.0,
+      "fullCrossM": 0.0,
+      "bodyClearanceM": 5.550797522975836,
+      "fullClearanceM": 5.265090145070859,
+      "guideDeviationMinM": 10.621671155482277,
+      "guideDeviationP90M": 41.10166392389549,
+      "guideDeviationMaxM": 45.81343830292738,
+      "guideEndpointDeviationM": [
+        10.621671155482277,
+        45.81343830292738
+      ]
+    }
+  ],
+  "groundTIN": {
+    "minM": 23.724241438568736,
+    "maxM": 24.839293253347414,
+    "spanM": 1.1150518147786777,
+    "sampleCount": 33,
+    "technicalBaseProposedM": 24.889293253347414
+  },
+  "fullTIN": {
+    "minM": 23.716687124997183,
+    "maxM": 24.84969300262847,
+    "spanM": 1.1330058776312875,
+    "sampleCount": 169,
+    "technicalBaseProposedM": 24.89969300262847
+  },
+  "currentNearbyOSM": [
+    {
+      "way": "364415333",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "54",
+        "addr:street": "Советская улица",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Военная прокуратура"
+      },
+      "modelDistanceM": 0.0,
+      "fullOverlapM2": 362.9863955413696,
+      "groundOverlapM2": 311.5767601960056,
+      "bodyOverlapM2": 351.4622073499448,
+      "ribbonDistanceM": 14.172697663657841,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "588709948",
+      "tags": {
+        "building": "yes"
+      },
+      "modelDistanceM": 6.9281583419347905,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 35.25779634493099,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "364415337",
+      "tags": {
+        "addr:housenumber": "77",
+        "addr:street": "улица 10 Августа",
+        "building": "yes"
+      },
+      "modelDistanceM": 21.040542748272358,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 49.92544772839245,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "588709947",
+      "tags": {
+        "building": "yes"
+      },
+      "modelDistanceM": 23.115410494220008,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 14.730055641905853,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "88559683",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Советская улица",
+        "building": "yes"
+      },
+      "modelDistanceM": 23.49264270445115,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 14.94107464315475,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "688256149",
+      "tags": {
+        "addr:street": "улица 10 Августа",
+        "building": "yes",
+        "shop": "kiosk"
+      },
+      "modelDistanceM": 23.95560219480525,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 46.648561246200664,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "364415336",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "77",
+        "addr:street": "улица 10 Августа",
+        "brand": "Renault",
+        "brand:wikidata": "Q6686",
+        "brand:wikipedia": "en:Renault",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Renault",
+        "shop": "car"
+      },
+      "modelDistanceM": 25.96624430238008,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 51.819353493492414,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "364415338",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "79",
+        "addr:street": "улица 10 Августа",
+        "building": "residential",
+        "building:levels": "2"
+      },
+      "modelDistanceM": 26.23315797757439,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 51.32778561976551,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "88559666",
+      "tags": {
+        "addr:housenumber": "57",
+        "addr:street": "Советская улица",
+        "building": "yes"
+      },
+      "modelDistanceM": 28.720441393763572,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 12.512083257523553,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "685749571",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "47",
+        "addr:street": "улица Бубнова",
+        "building": "yes"
+      },
+      "modelDistanceM": 30.184758429746328,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 12.827900206060056,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "88559671",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Советская улица",
+        "building": "yes"
+      },
+      "modelDistanceM": 40.03492304437722,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 10.33253205848344,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "461859627",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "37",
+        "addr:street": "улица Бубнова",
+        "building": "yes"
+      },
+      "modelDistanceM": 41.43458521606134,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 24.6250029391145,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "364415335",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "73/17",
+        "addr:street": "улица 10 Августа",
+        "building": "yes",
+        "building:levels": "2",
+        "shop": "florist"
+      },
+      "modelDistanceM": 53.14023771985722,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 43.60524392114224,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "587897393",
+      "tags": {
+        "addr:housenumber": "68",
+        "addr:postcode": "153012",
+        "addr:street": "улица Бубнова",
+        "amenity": "car_wash",
+        "building": "commercial"
+      },
+      "modelDistanceM": 64.33094852285237,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 17.563043763418438,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "88559677",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "49",
+        "addr:street": "Советская улица",
+        "architect": "А.И.Толстопятов",
+        "building": "commercial",
+        "building:levels": "4",
+        "old_name": "Дом печати"
+      },
+      "modelDistanceM": 87.62954997407004,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 14.365552312157854,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "88559640",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "45",
+        "addr:street": "Советская улица",
+        "amenity": "university",
+        "building": "yes",
+        "name": "Сельскохозяйственная академия",
+        "wikidata": "Q4196594",
+        "wikipedia": "ru:Ивановская государственная сельскохозяйственная академия"
+      },
+      "modelDistanceM": 109.0880269887536,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 11.425460126326197,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "364415332",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "46",
+        "addr:street": "Советская улица",
+        "building": "apartments"
+      },
+      "modelDistanceM": 118.94686185783834,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 11.776842633070384,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "88559674",
+      "tags": {
+        "addr:housenumber": "47",
+        "addr:street": "Советская улица",
+        "building": "yes"
+      },
+      "modelDistanceM": 124.68707895138336,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 11.378861837943163,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "588709946",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "44",
+        "addr:street": "Советская улица",
+        "building": "house",
+        "building:levels": "1"
+      },
+      "modelDistanceM": 147.23441614180922,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 9.341296989878566,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "364415330",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "42",
+        "addr:street": "Советская улица",
+        "building": "commercial",
+        "building:levels": "3"
+      },
+      "modelDistanceM": 156.17735379913898,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 8.827945275518596,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "way": "120642586",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "43",
+        "addr:street": "Советская улица",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Средняя школа № 26"
+      },
+      "modelDistanceM": 217.8911263892242,
+      "fullOverlapM2": 0.0,
+      "groundOverlapM2": 0.0,
+      "bodyOverlapM2": 0.0,
+      "ribbonDistanceM": 14.960865810229347,
+      "ribbonOverlapM2": 0.0
+    }
+  ],
+  "currentSceneChecksNearest": [
+    {
+      "kind": "actualGLB",
+      "id": "fokin07",
+      "modelDistanceM": 325.1846701208281,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 116.69424624377037,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 325.3095127244701,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 116.81911058955701,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 361.06245284967446,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 152.19526061091125,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 365.5979535352779,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 156.3543131275355,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 368.2461953700907,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 159.0014364518725,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 371.16818433113525,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 161.91835620578084,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 374.1904717253459,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 164.93978592438614,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 377.1629975785548,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 167.90952030702422,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 380.0849861028412,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 170.82683630138675,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "fokin07",
+      "modelDistanceM": 383.10804928680477,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 173.84927531839793,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "civic07",
+      "modelDistanceM": 430.48025869628356,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 221.98743289556901,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 430.62300533725397,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 222.1071210577116,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 430.7899783501696,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 222.23529847296066,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 430.76300003322075,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 222.24734755185443,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 430.76265804992124,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 222.80404937448336,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 434.8779915808447,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 225.71342568847072,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 434.05937110246026,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 226.56417305307474,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 445.91835064178713,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 238.02218442172318,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 451.6967588966215,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 242.21536007643635,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 451.7174234120018,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 242.23789554639396,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 456.30205396270634,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 246.81483223576973,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 461.08655838962414,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 251.59380030627307,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 465.87286771961715,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 256.37504906311284,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 469.0604938165077,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 259.5595560481657,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 474.2917189070437,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 264.77908934866787,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 479.1447846116296,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 269.62339468630506,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "modelDistanceM": 479.1741023784966,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 269.65383684249724,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "pokrov-street",
+      "modelDistanceM": 486.8251209315788,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 281.53527715976236,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "modelDistanceM": 487.1351891586544,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 281.86329013876576,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "selivanov159-scene",
+      "modelDistanceM": 290.6067928238658,
+      "modelOverlapM2": 0.0,
+      "guideDistanceM": 309.2299955896527,
+      "guideOverlapM2": 0.0
+    }
+  ],
+  "currentSceneOverlaps": [],
+  "missingSceneAssets": [],
+  "wrapper": {
+    "file": "CT214-legacy-rigid.glb",
+    "sha256": "84097bbbd020eef7c2284e9da3b6f521e17e105e38fb3602786b0e021ea6f5d1",
+    "matrixColumnMajor": [
+      -0.7760434992899037,
+      0,
+      -0.5626662873852357,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0.5626662873852357,
+      0,
+      -0.7760434992899036,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "sourceBINIdentical": true,
+    "actualVertexErrorM": 0.0,
+    "foundationPolygonsLocalXZ": [
+      {
+        "outer": [
+          [
+            14.775580663151654,
+            3.993747440055967
+          ],
+          [
+            15.384774691679388,
+            4.435440389797315
+          ],
+          [
+            8.998512115216807,
+            13.243534402774822
+          ],
+          [
+            8.389318086689073,
+            12.801841453033473
+          ]
+        ],
+        "holes": []
+      },
+      {
+        "outer": [
+          [
+            5.634363516191365,
+            10.80437602549581
+          ],
+          [
+            -1.7884925989221296,
+            5.422472954460007
+          ],
+          [
+            -3.386464940952261,
+            7.626436610858174
+          ],
+          [
+            -6.801056226813924,
+            5.150705026853195
+          ],
+          [
+            -5.203083884783792,
+            2.946741370455028
+          ],
+          [
+            -15.384774691679388,
+            -4.435440389797315
+          ],
+          [
+            -8.998512115216807,
+            -13.243534402774822
+          ],
+          [
+            1.1831786916787876,
+            -5.861352642522479
+          ],
+          [
+            1.4532585203557082,
+            -6.233853536983488
+          ],
+          [
+            4.867849806217372,
+            -3.758121952978509
+          ],
+          [
+            4.597769977540451,
+            -3.3856210585175
+          ],
+          [
+            12.020626092653945,
+            1.996282012518303
+          ]
+        ],
+        "holes": [
+          [
+            [
+              1.1831786916787896,
+              -5.861352642522478
+            ],
+            [
+              1.183178691678792,
+              -5.861352642522476
+            ],
+            [
+              4.867849806217372,
+              -3.758121952978509
+            ]
+          ]
+        ]
+      }
+    ],
+    "technicalBaseProposedM": 24.889293253347414
+  },
+  "guide": {
+    "id": "S011-CORR-NEGOR-PILOT",
+    "pointsLegacyXN": [
+      [
+        409.90946840023895,
+        -1194.6337840588728
+      ],
+      [
+        415.8941087526356,
+        -1199.9505482901327
+      ],
+      [
+        477.2130196978214,
+        -1254.370651498283
+      ],
+      [
+        505.82737202709677,
+        -1277.5891427659644
+      ],
+      [
+        508.56351839170986,
+        -1280.0348281564907
+      ],
+      [
+        556.5491506555709,
+        -1317.6705364561062
+      ],
+      [
+        585.835472950824,
+        -1338.3540678528507
+      ],
+      [
+        613.3112200221981,
+        -1358.7851313235328
+      ],
+      [
+        624.2515594575672,
+        -1366.7596080090902
+      ]
+    ],
+    "sourceWay": "1217288009",
+    "sourceName": "Советская улица (историческая Негорелая)",
+    "sourceOSMTags": {
+      "highway": "residential",
+      "lanes": "2",
+      "maxspeed": "60",
+      "name": "Советская улица",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "startCurrentJunction": "ул. Марии Рябининой (same exact source node 1214339401)",
+    "endCurrentJunction": "ул. Бубнова (same exact source node 477935825)",
+    "lengthM": 287.01949567428346,
+    "widthVisualM": 2,
+    "bodyClearanceM": 14.876047835612688,
+    "fullClearanceM": 14.404286773524158,
+    "actualRibbonClearanceM": 13.404286773524277,
+    "actualRibbonOverlapM2": 0.0,
+    "existingStrictNearest": [
+      [
+        185.96862231520407,
+        "S045-3"
+      ],
+      [
+        267.5420975210233,
+        "S045-4"
+      ],
+      [
+        424.30591154873053,
+        "S045-5"
+      ]
+    ],
+    "baselineAxesNearOrIntersecting": [
+      {
+        "id": "S011",
+        "centerDistM": 10.621671155482277,
+        "intersection": "LINESTRING EMPTY"
+      },
+      {
+        "id": "S012",
+        "centerDistM": 5.487960608160686,
+        "intersection": "LINESTRING EMPTY"
+      }
+    ],
+    "actualTIN": {
+      "minM": 22.99068081070457,
+      "maxM": 26.751788835587593,
+      "spanM": 3.761108024883022,
+      "sampleCount": 134,
+      "technicalBaseProposedM": 26.801788835587594
+    },
+    "method": "retained historic topology N2→N3 documented in both 1915/1920, new exact modern named same-corridor alignment, no invented joins to unchanged old axes, modern centerline is one-way 2 lanes not historical surveyed center or width",
+    "currentOSMBuildingOverlap": []
+  },
+  "CT215_HOLD": {
+    "reason": "Modern gross way88559640 2968.6m² includes later university wings; historical source p6/7 local core 702.9m², no independent core map, plan arrow vs corner-entry fit disagreement. Cannot choose placement by gross overlap. Source 1920 axis crosses hypothetical A fit, but no placement because phase and orientation insufficient, not because map presumed true."
+  },
+  "globalHydroRailAndSeparatelyMountedCT291": [
+    {
+      "kind": "water",
+      "id": 0,
+      "modelDistanceM": 785.0941778043365,
+      "guideDistanceM": 746.8291472160798,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "water",
+      "id": 1,
+      "modelDistanceM": 1521.1616867498697,
+      "guideDistanceM": 1475.522027836895,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 0,
+      "modelDistanceM": 2258.3475568704694,
+      "guideDistanceM": 2224.386855190363,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 1,
+      "modelDistanceM": 1184.6572390082413,
+      "guideDistanceM": 1153.4172024611598,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 2,
+      "modelDistanceM": 3444.555260176637,
+      "guideDistanceM": 3289.1251433871557,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 3,
+      "modelDistanceM": 3444.5540042116604,
+      "guideDistanceM": 3289.1270396709256,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    },
+    {
+      "kind": "CT291 actual separate layer",
+      "id": "CT291",
+      "modelDistanceM": 1703.0790851265783,
+      "guideDistanceM": 1519.5339081882619,
+      "modelOverlapM2": 0.0,
+      "guideOverlapM2": 0.0
+    }
+  ]
+}

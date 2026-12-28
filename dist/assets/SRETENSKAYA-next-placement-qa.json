@@ -1,0 +1,33 @@
+{
+  "status": "PASS two detached retained current-site buildings, no historic survey",
+  "pairOverlapM2": 0,
+  "pairMinClearanceM": 113.68125244991849,
+  "all87SceneOverlapM2": 0,
+  "V17Roads14OverlapM2": 0,
+  "labels52OverlapM2": 0,
+  "currentBuilding32OverlapM2": 0,
+  "currentPaths41CrossM": 0,
+  "actualGLTFLoader": [
+    {
+      "id": "DURDIN-DZERZHINSKOGO-7",
+      "meshes": 232,
+      "triangles": 2780,
+      "capAreaM2": 214.5548796092195,
+      "capMinM": 0.10000061337873234,
+      "bottomMaxM": -0.14999916560321935,
+      "probes": 90,
+      "modelY": 22.01373036492584
+    },
+    {
+      "id": "DOMNICHEV-DZERZHINSKOGO-15-4",
+      "meshes": 224,
+      "triangles": 2684,
+      "capAreaM2": 259.55905677642966,
+      "capMinM": 0.10000016146541668,
+      "bottomMaxM": -0.14999989721805562,
+      "probes": 90,
+      "modelY": 21.7771261447407
+    }
+  ],
+  "sourceVisual": "Actually viewed 2013 embedded pp5/6 and 2023 p11/15 photos, own previews. Durdin earlyXX wooden upper floor, Domnichev midXIX masonry+wood; dormer unknown excluded. Official #353 broad district partial keys, no invented CT/curated queue."
+}

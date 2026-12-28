@@ -1,0 +1,116 @@
+{
+  "packageSHA256": "52c27a6dd95bbd6776bafcb86bd82f52c253f3c226f2e4e8d0641d0033704a0e",
+  "verifiedLocalZIPHashMatches": true,
+  "GLBs": [
+    "models/CT280-local.glb"
+  ],
+  "status": "Recovered summary of independently verified actual bytes before executor reset; no rerun since reset.",
+  "CT280": {
+    "decision": "PASS local partial only / HOLD absolute placement",
+    "sha256": "f916658cc04bd90f86b9095bd8b20bd76fa7a4bf4a6a1e3533452e76012fa725",
+    "nodes": 66,
+    "triangles": 1112,
+    "finite": true,
+    "overallBoundsXYZ": [
+      [
+        -3.5450000763,
+        0,
+        -0.7300000191
+      ],
+      [
+        3.5450000763,
+        3.4300001192,
+        0.7300000191
+      ]
+    ],
+    "outerEnvelopeM": [
+      7.090000153,
+      1.460000038,
+      3.430000119
+    ],
+    "minimumGroupSeparationM": 4.210000038,
+    "groundedGroups": [
+      {
+        "nodeCount": 33,
+        "groundName": "pier_ground",
+        "groundY0M2": 2.102400138,
+        "fullProjectionM2": 2.102400138,
+        "boundsXYZ": [
+          [
+            -3.5450000763,
+            0,
+            -0.7300000191
+          ],
+          [
+            -2.1050000191,
+            3.4300001192,
+            0.7300000191
+          ]
+        ]
+      },
+      {
+        "nodeCount": 33,
+        "groundName": "pier_ground.001",
+        "groundY0M2": 2.102400138,
+        "fullProjectionM2": 2.102400138,
+        "boundsXYZ": [
+          [
+            2.1050000191,
+            0,
+            -0.7300000191
+          ],
+          [
+            3.5450000763,
+            3.4300001192,
+            0.7300000191
+          ]
+        ]
+      }
+    ],
+    "totalGroundM2": 4.204800277,
+    "detachedNotGrounded": [],
+    "sourceOfficial": "https://nasledie.ivanovoobl.ru/upload/medialibrary/870/Приказ%20от%2030.01.2023%20№%2008-о%20bОб%20утверждении%20границ%20территорииl.pdf#page=4",
+    "sourcePhoto": "https://upload.wikimedia.org/wikivoyage/ru/a/a7/Passport_3700001393.pdf#page=7",
+    "sourceNativeGraphic": {
+      "rawPixels": [
+        [
+          503,
+          1063
+        ],
+        [
+          512,
+          1053
+        ],
+        [
+          560,
+          1095
+        ],
+        [
+          552,
+          1105
+        ]
+      ],
+      "recomputed21LegalControlAffineRMSM": 0.1747880103,
+      "maxResidualM": 0.371057722,
+      "leavePointOutRMSM": 0.1989483046,
+      "maxLeavePointOutM": 0.4045728999,
+      "graphicEnvelopeEdgeLengthsM": [
+        1.49273115,
+        7.04721379,
+        1.42306898,
+        7.12880131
+      ],
+      "graphicEnvelopeAreaM2": 10.3226036158
+    },
+    "limit": "Exact original ground width, height, profile and clear span not measured. Two permanent supports only; leaves/fence omitted. Graphic envelope includes gap. No absolute placement."
+  },
+  "CT279": {
+    "decision": "HOLD source-only, no GLB"
+  },
+  "CT281": {
+    "decision": "HOLD source-only, no GLB"
+  },
+  "CT282": {
+    "decision": "HOLD source-only, no GLB"
+  }
+}

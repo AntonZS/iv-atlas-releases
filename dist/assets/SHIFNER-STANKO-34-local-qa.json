@@ -1,0 +1,32 @@
+{
+  "scope": "Actual decoded active indexed GLB, rectangular core, triangle clipping to roof rectangle, micron-welded component AABB connectivity necessary not sufficient; no historic scale or GIS certification",
+  "sha256": "1a20b49f20bc8167a466234516d31537e6b118c706e23f0cc5f578cdd9a768ec",
+  "bytes": 28380,
+  "activeMeshNodes": 5,
+  "triangles": 448,
+  "finite": true,
+  "zeroAreaTriangles": 0,
+  "bodyAreaM2": 286.75,
+  "upperAreaM2": 286.75,
+  "bodyAreaProxyM2": 286.75,
+  "roofAreaM2": 306.10358124389677,
+  "fullProjectionM2": 306.10358124389677,
+  "bodyVsRoofGapM2": 0,
+  "maxTriangleOutsideRoofM2": 0.0,
+  "sumNumericOutsideM2": 0.0,
+  "groundMinM": 0.0,
+  "boundsMinM": [
+    -8.029999732971191,
+    0.0,
+    -9.529999732971191
+  ],
+  "boundsMaxM": [
+    8.029999732971191,
+    8.0,
+    9.529999732971191
+  ],
+  "weldedComponents": 45,
+  "connectedToMainAABB": 45,
+  "unreached": [],
+  "decision": "PASS local neutral 2F massing proxy, HOLD world and historic facade/roof"
+}

@@ -1,0 +1,243 @@
+{
+  "baseVersion": "0.7.81",
+  "scope": "Independent current OSM exact geometry + retained source graphics and published street comparisons only. No historic absolute pose accepted. Original 1915/1920 maps were unavailable in previous retrieval (HTTP403), not reread in this task. Existing source-native traces referenced without extrapolation.",
+  "method": "Rigid 2D fixed physical scale, no stretch, front midpoint fixed with orientation inferred from source and current road; front endpoints are training, remaining matched modern corners held out. All-vertex fit is nonindependent diagnostic, not a second validation. F=1.043231746605853 used exactly once through legacy transform. Modern OSM not a historic survey.",
+  "source1915": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+  "source1920": "https://etomesto.com/map-ivanovo_1920/",
+  "sourceLocal": "city-stream-preserved/next_grachev/manifest.json",
+  "CT242": {
+    "decision": "HOLD absolute location; local geometry PASS",
+    "OSMway": "https://www.openstreetmap.org/way/123304202",
+    "OSMquery": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9988333,56.9953444,41.0028333,56.9985444",
+    "OSMUTM": [
+      [
+        621538.5248818075,
+        6318825.255967112
+      ],
+      [
+        621528.4722481366,
+        6318847.806169552
+      ],
+      [
+        621534.6410751743,
+        6318850.54869876
+      ],
+      [
+        621536.7299618124,
+        6318845.853831193
+      ],
+      [
+        621547.2133155249,
+        6318850.516050508
+      ],
+      [
+        621545.1247448486,
+        6318855.199784171
+      ],
+      [
+        621556.982319664,
+        6318860.470346698
+      ],
+      [
+        621567.035085141,
+        6318837.920211454
+      ]
+    ],
+    "modernAreaM2": 711.312269,
+    "historicalModelBodyM2": 592.398089,
+    "frontSourceWidthM": 30.07,
+    "OSMFrontWidthM": 31.19639048,
+    "sourceDocument": "2012 order №68 p3 dimensions, legal unnamed CRS not transformed; 1973 passport 3710006001 p2–3 U shape and some late mezzanines. Current civic school OSM43 exists opposite cathedral.",
+    "modernFrontMatchIndices": [
+      0,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "frontOnly": {
+      "anchorLegacy": [
+        1184.3584518050948,
+        -1269.923525021956
+      ],
+      "cornerResidualsM": [
+        0.563195239,
+        0.563195239,
+        2.594164671,
+        3.062149227,
+        2.887620053,
+        2.931480672,
+        3.105763695,
+        2.60837924
+      ],
+      "heldRearRMSM": 2.87192697,
+      "heldRearMaxM": 3.105763695,
+      "bodyIoU": 0.832824225,
+      "bodyOverlapM2": 592.398089,
+      "bodyOutsideM2": 0,
+      "fullOutsideM2": 5.362452129,
+      "currentRoadBodyClearM": 18.706,
+      "currentRoadFullClearM": 18.531,
+      "priorS043ClearM": 61.37,
+      "prior1915GarelinskyApproachClearM": 145.298847,
+      "prior1920ApproachClearM": 83.51782,
+      "graphicBlockOverlapM2": 0,
+      "bodyLegacyOutline": [
+        [
+          1169.368886587,
+          -1260.139986046
+        ],
+        [
+          1173.551081195,
+          -1259.902956427
+        ],
+        [
+          1173.817942903,
+          -1264.611513942
+        ],
+        [
+          1188.144591427,
+          -1263.799538325
+        ],
+        [
+          1187.87772972,
+          -1259.090980811
+        ],
+        [
+          1198.146596861,
+          -1258.508983583
+        ],
+        [
+          1199.348017024,
+          -1279.707063998
+        ],
+        [
+          1170.57030675,
+          -1281.338066461
+        ]
+      ]
+    },
+    "allVertexNonIndependent": {
+      "anchorLegacy": [
+        1184.2516740208514,
+        -1268.1586457139972
+      ],
+      "RMSM": 1.683864162,
+      "cornerResidualsM": [
+        1.972903157,
+        1.886887144,
+        0.90216262,
+        1.891589343,
+        1.797530062,
+        1.822963679,
+        1.865563016,
+        0.896579196
+      ],
+      "bodyIoU": 0.832824225,
+      "bodyOutsideM2": 0,
+      "fullOutsideM2": 0,
+      "currentRoadBodyClearM": 20.485,
+      "currentRoadFullClearM": 20.311
+    },
+    "sourceGraph": "Existing PREOB114_INDEPENDENT_GEO_QA.json directly traced approach lines do not cover this target; TOP0099/0100/0101 are segment ambiguities (Запольная/Гарелинская/Притыкинский). No source-native historic axis or parcel boundary at target. Nearest S043 is not local frontage. Nearby cathedral control alone cannot establish parcel transform.",
+    "next": "Obtain original 1774 plan and 2012 chart with ≥3 independent non-target building/road corners, not simply align house. Seek pre-1917 cadastral plan and phase distinction between modern and original U."
+  },
+  "CT243": {
+    "decision": "HOLD absolute location; local geometry PASS",
+    "OSMway": "https://www.openstreetmap.org/way/122911311",
+    "OSMquery": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9711,57.01467,40.9751,57.01787",
+    "OSMUTM": [
+      [
+        619796.5568228316,
+        6320937.594975413
+      ],
+      [
+        619795.084265471,
+        6320923.585157876
+      ],
+      [
+        619805.0116705702,
+        6320922.546599655
+      ],
+      [
+        619806.4841952041,
+        6320936.5564211
+      ]
+    ],
+    "modernAreaM2": 140.610241,
+    "historicalModelBodyM2": 143.809003,
+    "sourceDocument": "1988 passport 3700001431 p6 plan with north arrow down, 10m scale; p3 trapezoid; local historic narrow frontage north, right long façade west. Current OSM rectangle oversimplifies asymmetric form.",
+    "modernFrontMatchIndices": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "frontOnly": {
+      "anchorLegacy": [
+        324.96745267884717,
+        1194.8728797114265
+      ],
+      "cornerResidualsM": [
+        0.310323293,
+        0.310323293,
+        0.999266341,
+        0.434893324
+      ],
+      "heldRearRMSM": 0.770605419,
+      "heldRearMaxM": 0.999266341,
+      "bodyIoU": 0.913010355,
+      "bodyOverlapM2": 135.742974,
+      "bodyOutsideM2": 8.066029,
+      "fullOutsideM2": 12.243718,
+      "currentPogranBodyClearM": 3.684,
+      "currentPogranFullClearM": 3.493,
+      "currentKarlMarxBodyClearM": 5.974,
+      "currentKarlMarxFullClearM": 5.795,
+      "priorS003ClearM": 211.744,
+      "Q218BodyOverlapM2": 10.732,
+      "bodyLegacyOutline": [
+        [
+          326.151824007,
+          1186.55538033
+        ],
+        [
+          317.055557603,
+          1191.166535063
+        ],
+        [
+          324.331119169,
+          1202.916605943
+        ],
+        [
+          332.348784286,
+          1198.887772711
+        ]
+      ]
+    },
+    "allVertexNonIndependent": {
+      "anchorLegacy": [
+        325.3014610184024,
+        1194.8620510618514
+      ],
+      "RMSM": 0.394196517,
+      "cornerResidualsM": [
+        0.362274867,
+        0.412505992,
+        0.518153166,
+        0.227324879
+      ],
+      "bodyIoU": 0.948857843,
+      "bodyOutsideM2": 5.331263,
+      "fullOutsideM2": 9.848962,
+      "currentPogranBodyClearM": 4.218,
+      "currentPogranFullClearM": 4.026,
+      "Q218BodyOverlapM2": 9.965
+    },
+    "sourceGraph": "TOP0144 2-я Троицкая (Большая Троицкая) continuity, TOP0184 Вознесенская and TOP0185 Бураковский historical segments in Пограничный, joined in 1927; all untraced. Existing S003 distant, Q218 overlap is graphic not cadastral boundary. No independent historic local street traces, no two non-target control buildings available.",
+    "next": "Retain source plan compass and precise current geometry; need 1915/1920 street-corner trace and independent local street/neighbor controls before default-off placement."
+  }
+}

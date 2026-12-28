@@ -1,0 +1,310 @@
+{
+  "key": "DURINGER-SERVICE31A",
+  "sourceQueueId": "OKN-DEC-ensemble-168",
+  "name": "Служебный корпус усадьбы А.Я. Дюрингера",
+  "address": "Марии Рябининой, 31А",
+  "date": "1910 г., надстройка 1913 г.",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf",
+    "SHA256": "e42669ea14f3ba9d72a5fe3db712e5fccf2aaffae0576f3ee261564f46bda8d0",
+    "pages": [
+      7,
+      9,
+      15,
+      48,
+      53,
+      54,
+      191,
+      193,
+      194
+    ],
+    "facts": "Служебный корпус кирпичный, 1910 г., надстроен 2 этажом в 1913 г. Вальмовая кровля и квадратная трехъярусная башня у юго-западного угла; шатровая крыша башни с полицей и шпилем утрачена. Исторический руст, широкие рустованные рамки прямоугольных нижних окон и многообломный карниз утрачены. Центральный тамбур поздний, исключён. Исторический вид и детали по 1988 снимку только приблизительно, 2026 фото подтверждает сохранность и перестройку."
+  },
+  "plan1988": {
+    "page53": {
+      "raster": "1190×1684",
+      "scale": "0–10m = 283 px",
+      "main_outer_px": [
+        [
+          605,
+          605
+        ],
+        [
+          791,
+          605
+        ],
+        [
+          791,
+          1069
+        ],
+        [
+          605,
+          1069
+        ]
+      ],
+      "tower_outer_px": [
+        [
+          610,
+          1069
+        ],
+        [
+          698,
+          1069
+        ],
+        [
+          698,
+          1156
+        ],
+        [
+          610,
+          1156
+        ]
+      ],
+      "rear": "x519..608 y705..859, later/rear phase NOT included"
+    },
+    "page54": {
+      "scale": "0–10m = 286 px",
+      "main_outer_px": [
+        [
+          566,
+          621
+        ],
+        [
+          754,
+          621
+        ],
+        [
+          754,
+          1085
+        ],
+        [
+          566,
+          1085
+        ]
+      ],
+      "tower_outer_px": [
+        [
+          570,
+          1085
+        ],
+        [
+          653,
+          1085
+        ],
+        [
+          653,
+          1171
+        ],
+        [
+          570,
+          1171
+        ]
+      ],
+      "note": "Minor wall deviations and scan tolerance; not original height survey."
+    },
+    "adopted_proxy": {
+      "main_length_m": 16.3,
+      "main_depth_m": 6.56,
+      "tower_square_m": 3.08,
+      "tower_setback_backwall_m": 0.18,
+      "main_area": 106.928,
+      "tower_outside_area": 9.4864,
+      "source_area": 116.4144
+    },
+    "exclude": "rear two-storey appendix x519..608 and all modern volumes: 1988 p48 marks modern additions #6, 2026 p194 protected purple separates core and tower (not rear), blue front later entrance. Exact date of rear not established; not represented."
+  },
+  "graphic2026": {
+    "page": 194,
+    "scale": "legal map graph, not measured historical footprint, p193 corner coordinate table",
+    "control_pixels": [
+      [
+        430.0,
+        894.0
+      ],
+      [
+        601.0,
+        722.0
+      ],
+      [
+        671.0,
+        647.0
+      ],
+      [
+        684.0,
+        619.0
+      ],
+      [
+        876.0,
+        416.0
+      ],
+      [
+        770.0,
+        320.0
+      ],
+      [
+        743.0,
+        354.0
+      ],
+      [
+        582.0,
+        523.0
+      ],
+      [
+        464.0,
+        656.0
+      ],
+      [
+        435.0,
+        630.0
+      ],
+      [
+        266.0,
+        752.0
+      ]
+    ],
+    "control_MSK37_NE": [
+      [
+        305291.56,
+        2216250.5
+      ],
+      [
+        305318.19,
+        2216277.09
+      ],
+      [
+        305329.86,
+        2216287.92
+      ],
+      [
+        305334.08,
+        2216289.84
+      ],
+      [
+        305365.4,
+        2216319.46
+      ],
+      [
+        305380.03,
+        2216303.28
+      ],
+      [
+        305374.86,
+        2216298.79
+      ],
+      [
+        305348.62,
+        2216274.0
+      ],
+      [
+        305328.32,
+        2216255.52
+      ],
+      [
+        305332.29,
+        2216251.14
+      ],
+      [
+        305313.47,
+        2216225.29
+      ]
+    ],
+    "affine": [
+      [
+        0.0005044126761811002,
+        0.15495033064109875
+      ],
+      [
+        -0.153726091744943,
+        0.00026183001000390504
+      ],
+      [
+        305428.8802525359,
+        2216183.6848552814
+      ]
+    ],
+    "rms_m": 0.1471574828651749,
+    "loo_max_m": 0.3824218605693789,
+    "purple_graph_trace_px": [
+      [
+        542.0,
+        565.0
+      ],
+      [
+        579.0,
+        596.0
+      ],
+      [
+        506.0,
+        674.0
+      ],
+      [
+        489.0,
+        655.0
+      ],
+      [
+        479.0,
+        671.0
+      ],
+      [
+        461.0,
+        657.0
+      ],
+      [
+        472.0,
+        645.0
+      ]
+    ],
+    "purple_graph_trace_NE": [
+      [
+        305342.29840237054,
+        2216267.8158684443
+      ],
+      [
+        305337.5515567954,
+        2216273.5571474084
+      ],
+      [
+        305325.524099514,
+        2216262.2661960125
+      ],
+      [
+        305328.43632024166,
+        2216259.6270656213
+      ],
+      [
+        305325.97165864694,
+        2216258.0817515953
+      ],
+      [
+        305328.1147445032,
+        2216255.2889800235
+      ],
+      [
+        305329.9650061436,
+        2216256.9902917
+      ]
+    ],
+    "area_m2": 124.91229403178453,
+    "edges_m": [
+      7.449485019615615,
+      16.49682733377626,
+      3.9301448813269437,
+      2.9090466162658,
+      3.520282664722457,
+      2.513549195733594,
+      16.410538514365175
+    ],
+    "comparison": "Confirms distinct projecting tower and no rear volume. Main long edges16.50/16.41 m and width7.45m vs 1988 6.56m. Approximate raster edge uncertainty and different surveys; no rescaling or registration as historical geometry."
+  },
+  "OSM": {
+    "way": 471115314,
+    "version": 1,
+    "current_gross_m2": 264.25,
+    "dimensions_m": [
+      22.207,
+      11.899
+    ],
+    "decision": "current footprint gross significantly larger than measured original core; world HOLD. OSM no independently surveyed phase boundary."
+  },
+  "limits": "Local original-phase approximate model only; heights, pitch, original exact rustication, color and 1917 fenestration interpretation. Current survival confirmed, not claim authentic every detail. Historic flared cap form known, exact pitch/height not surveyed; separate inferred roof. No rear extension, modern canopy, gate, main/office/old house, no source photos redistributed."
+}

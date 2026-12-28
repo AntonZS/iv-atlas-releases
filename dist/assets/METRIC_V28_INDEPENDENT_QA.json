@@ -1,0 +1,67 @@
+{
+  "status": "PASS bounded current Hutor Granichny branch; exact shared present junction only; no historical metrology",
+  "sourceSHA256": "075913126c2861562b68c2e4ab5479eaf27abc5789c96e31a28e4a49363d0a93",
+  "sourceBBox": [
+    40.9554,
+    57.0235,
+    40.9585,
+    57.0254
+  ],
+  "currentSourceWay": 487100518,
+  "nodeCount": 5,
+  "startNode": "688357638",
+  "stopNode": "1022724558",
+  "sharedNodes": [
+    "688357638"
+  ],
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M124",
+  "historicalRef": null,
+  "toponymID": "TOP0223",
+  "newLengthM": 140.35881312411075,
+  "combinedLengthM": 26129.90749943565,
+  "sourceRecords": 123,
+  "components": 17,
+  "cycleRank": 23,
+  "effectiveComponent": {
+    "id": 11,
+    "edges": 50,
+    "nodes": 40,
+    "cycles": 11
+  },
+  "old122RecordsExact": true,
+  "old16UnrelatedMeshesExact": true,
+  "oldComponentSurfaceLossM2": 8.942828699787242e-10,
+  "addedAreaM2": 280.03527541142097,
+  "minNewComponentClearanceM": 1303.3032333953638,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 36.14202651944033,
+  "current53BuildingsOverlapM2": 0,
+  "closestCurrentBuildingM": 2.8191646599405793,
+  "currentRailWaterWays": 0,
+  "oldGraphicRailGapM": 282.5123865904869,
+  "oldGraphicWaterGapM": 1020.3893459403262,
+  "KokuyMinGapM": 2742.5254402484375,
+  "all95SceneOverlapM2": 0,
+  "closestSceneM": 349.34248528453054,
+  "closestScene": "150",
+  "old59LabelOverlapM2": 0,
+  "old59LabelMinGapM": 11.334123962437484,
+  "actualRoadMesh": {
+    "triangles": 7451,
+    "samples": 67059,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "component11AreaM2": 19540.609052946504
+  },
+  "actualLabelMesh": {
+    "labels": 59,
+    "triangles": 1156,
+    "samples": 10404,
+    "old59Exact": true,
+    "newGlyph": null,
+    "association": "M124 → label-45 (existing M89)"
+  },
+  "limits": "Exact current bounded 5 vertices and one shared present junction, historical semantic TOP0223 (Hutor, not homonymous Yamy). Technical 2m ribbon not historic width, grade, measured length or junction geometry. Stop third Grachevskaya, no onward to Frolova/Gagarina."
+}

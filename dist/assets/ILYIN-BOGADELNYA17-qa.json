@@ -1,0 +1,36 @@
+{
+  "asset": "public/ILYIN-BOGADELNYA17-local.glb",
+  "sha256": "ae1022d26fad8e8e1e93471ab706eb54183ea5b264db523ef983666821bfe162",
+  "status": "PASS local geometry, independent review pending; no world placement.",
+  "meshNodes": 316,
+  "aabbConnectedToGround": 316,
+  "detachedNodes": [],
+  "triangleCount": 5034,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 270.6863588019054,
+  "sourceRoundedArea": 270.68635751030035,
+  "bodyIoU": 0.9999999657947723,
+  "currentOSMArea": 271.6803131742454,
+  "bodyVsOSMIoU": 0.9959653762606113,
+  "bodyOutsideOSM": 0.05119000055438571,
+  "bodyMissingFromOSM": 1.0451443728943832,
+  "roofArea": 271.7167571226494,
+  "roofGap": 0.0,
+  "positiveHeightTopRoofGap": 0.0,
+  "fullProjectionArea": 283.87742913436773,
+  "bounds": [
+    [
+      -0.2141699641942978,
+      0.0,
+      -27.310461044311523
+    ],
+    [
+      13.965539932250977,
+      6.449999809265137,
+      0.2141699641942978
+    ]
+  ],
+  "groundDatum": "local support-relative only",
+  "limitations": "AABB diagnostic only, not watertight claim. Rounded corner inferred, no absolute site collision checks. Single-storey verified, roof form/height approximate; final continuous cross-gable roof replaces intersecting provisional roof geometry. Exact WGS/UTM proxy stored for independent direct candidate assessment."
+}

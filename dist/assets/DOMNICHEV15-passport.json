@@ -1,0 +1,63 @@
+{
+  "key": "DOMNICHEV-DZERZHINSKOGO-15-4",
+  "name": "Дом И.П. Домничева",
+  "address": "Дзержинского,15/4 (Сретенская)",
+  "phase": "середина XIX века, каменно-деревянный жилой дом; в 1894–97 снимал жильё городской судья С.П. Шестернин. Не смешивать с бывшим домом Домничева/Гладцыновых Советская46.",
+  "queue": "OKN-DEC-353",
+  "legalParcel2013": "37:24:020129:16",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=42",
+      "evidence": "2013 official assessment attached to 15.12.2023 report, explicit identity and original phase"
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=15",
+      "evidence": "15.12.2023 act current photo actually inspected; fig13: low masonry lower floor, timber-clad upper 5 front axes, two side windows visible partly obscured; hip with small dormer observed 2023, historic dormer date unknown, omitted because dating/dimensions not known"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/682250915",
+      "evidence": "15.45×16.59m, 2 levels, existing exact rectangle; historical projection measurements not available; street way88106583"
+    }
+  ],
+  "OSM": {
+    "way": 682250915,
+    "WGS84LatLon": [
+      [
+        57.0156584,
+        40.9652573
+      ],
+      [
+        57.0157099,
+        40.965021
+      ],
+      [
+        57.0155716,
+        40.9649194
+      ],
+      [
+        57.0155201,
+        40.9651557
+      ]
+    ],
+    "UTM37N": [
+      [
+        619325.5430589382,
+        6320845.809923289
+      ],
+      [
+        619311.0328529096,
+        6320851.12843076
+      ],
+      [
+        619305.3078762807,
+        6320835.559660606
+      ],
+      [
+        619319.8181271548,
+        6320830.241132639
+      ]
+    ],
+    "front": "A-B faces northeast street"
+  },
+  "uncertainty": "Modern original body proxy (not measured 1917 dimensions), no later gross noted; roof form/photo 2023, heights/angles/colors, partial side and obscured window pattern interpretive, rear blank. No entrance canopy, signs, fences or additions. Current building confirmed on source 2023 and mapped present; world pending independent fit and terrain QA. The small roof dormer appearing in fig13 is deliberately omitted until its 1917 phase can be established."
+}

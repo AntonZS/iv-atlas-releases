@@ -1,0 +1,20 @@
+{
+  "status": "PASS direct current-site retained one-storey base only; historical mezzanine and roof 1917 HOLD",
+  "sourceBodyIoU": 0.9999999651892695,
+  "all82SceneOverlapM2": 0,
+  "currentBuilding37OverlapM2": 0,
+  "currentPaths14CrossM": 0,
+  "V17Roads14OverlapM2": 0,
+  "labels52OverlapM2": 0,
+  "actualGLTFLoader": {
+    "meshes": 204,
+    "triangles": 2444,
+    "capAreaM2": 145.18560480583392,
+    "capMinM": 0.10000014067432872,
+    "bottomMaxM": -0.14999911106460218,
+    "probes": 90,
+    "modelY": 19.969890451824053
+  },
+  "sourceHeritage": "OKN-DEC-468 official district parent, component3730527000, not curated queue",
+  "sourceVisual": "Actual viewed 1988 p5,p26 and GIKЭ2023 p10 fig7 and own preview, roof later condition only"
+}

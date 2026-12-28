@@ -1,0 +1,54 @@
+{
+  "status": "PASS standalone extraction, HOLD absolute and technical current-terrain registration",
+  "originalSHA256": "ac4e0529bf819157b6c89a3cbd2b221676725c9e8c67404a167aa64e8c15c4ea",
+  "candidateSHA256": "c5fc7677d55eeaf99b8bd98017bbe052a2ec44fdbf5a605237327f686ae26c5d",
+  "binaryExact": true,
+  "activeNodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "triangles": 1750,
+  "decodedVertexErrorM": 0,
+  "rigidOrthResidual": 8.881784197001252e-16,
+  "determinant": 1.0000000000000007,
+  "fullProjectionM2": 324.3528599311485,
+  "actualY0HorizontalFaceProjectionM2": 306.2966873897718,
+  "verticalBoundsM": [
+    0,
+    9.949999809265137
+  ],
+  "foundationUnionM2": 307.4109790728833,
+  "independentFoundationTIN": {
+    "minimumM": 24.552273146408275,
+    "maximumM": 25.47639370998772,
+    "sampleCount": 78,
+    "technicalCapAtPoint1ClearanceM": 25.57639370998772
+  },
+  "independentFullEnvelopeTIN": {
+    "minimumM": 24.549473473103298,
+    "maximumM": 25.479868840965405,
+    "sampleCount": 155
+  },
+  "sourceFoundationMaxM": 26.179999999999996,
+  "sourceFoundationBaseM": 26.279999999999998,
+  "sourceMaxDiscrepancyM": 0.703606290012276,
+  "siblingClearanceM": {
+    "CT32": 22.872493183365727,
+    "CT33": 27.430940375065695
+  },
+  "oldSiblingIntersectionsM2": 0,
+  "v5NearestRoad": {
+    "id": "M12",
+    "centerClearanceM": 15.418843351434067,
+    "ribbonOverlapM2": 0
+  },
+  "scope": "The actual source local rigid extraction is exact, no world placement authorized. Independent current DSM TIN calculation contradicts source max26.18; source proposed cap is more than needed but not penetrating. Reconcile before applying any world placement. Source phase and gross modern outline fit unresolved. No historic vertical claim. Do not duplicate CT31 over existing assembly."
+}

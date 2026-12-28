@@ -1,0 +1,3351 @@
+{
+  "title": "Existing scene QA Ryabchikov CT31–33, after .93 primary metric frame",
+  "baseVersion": "0.7.93",
+  "sourceGIKЭ": "https://nasledie.ivanovoobl.ru/upload/medialibrary/08e/go73bo2h102pmcrmbvlabhonujvxhrr3/%D0%A0%D0%AF%D0%91%D0%A7%D0%98%D0%9A%D0%9E%D0%92%20_merged_2_merged_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8C.pdf",
+  "sourcePages": "4–6 documented phases; p65–66 27 points MSK37 zone2 legal territory; p67 purple graphics, blue nonheritage. Source chart metric but old prior common translation derived Golubev and Pravdin—not independent individual survey.",
+  "architectureSource": {
+    "url": "https://www.naukaru11.ru/ru/nauka/publications/article/6a9c14ac32807fdbab86114a/istoriko-arhitekturnyy-analiz-kompleksa-dorevolyucionnoy-promyshlennoy-usad-by-ryabchikovyh-v-g-ivanovo/view",
+    "claims": "Независимое архитектурное исследование; размеры в публикации отличаются от графического современного контура, не приняты как точные обмеры макета."
+  },
+  "OSMSource": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9717,56.9925,40.9755,56.9945",
+  "objectOSM": {
+    "CT-31": {
+      "id": "322219621",
+      "version": "4",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "22",
+        "addr:street": "улица Багаева",
+        "building": "retail",
+        "building:levels": "2"
+      },
+      "nodeIds": [
+        "6460286590",
+        "3289922440",
+        "3289922442",
+        "3289922443",
+        "1235043827",
+        "6460286590"
+      ],
+      "wgsLonLat": [
+        [
+          40.9734712,
+          56.9933236
+        ],
+        [
+          40.9732364,
+          56.9932108
+        ],
+        [
+          40.9730524,
+          56.9933249
+        ],
+        [
+          40.9732935,
+          56.9934403
+        ],
+        [
+          40.9733968,
+          56.9933767
+        ],
+        [
+          40.9734712,
+          56.9933236
+        ]
+      ],
+      "utm": [
+        [
+          619896.0239568771,
+          6318374.584640319
+        ],
+        [
+          619882.1239369693,
+          6318361.619197353
+        ],
+        [
+          619870.5801409006,
+          6318373.994287773
+        ],
+        [
+          619884.8544775702,
+          6318387.260099316
+        ],
+        [
+          619891.3338422973,
+          6318380.363464601
+        ],
+        [
+          619896.0239568771,
+          6318374.584640319
+        ]
+      ]
+    },
+    "CT-32": {
+      "id": "107467356",
+      "version": "2",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "20А",
+        "addr:street": "улица Багаева",
+        "building": "commercial",
+        "building:levels": "2"
+      },
+      "nodeIds": [
+        "1235043762",
+        "1235043744",
+        "1235043736",
+        "1235043782",
+        "1235043762"
+      ],
+      "wgsLonLat": [
+        [
+          40.9735819,
+          56.9935139
+        ],
+        [
+          40.9734929,
+          56.9935744
+        ],
+        [
+          40.9738277,
+          56.9937205
+        ],
+        [
+          40.9739167,
+          56.99366
+        ],
+        [
+          40.9735819,
+          56.9935139
+        ]
+      ],
+      "utm": [
+        [
+          619902.1363290177,
+          6318395.957134024
+        ],
+        [
+          619896.5355721869,
+          6318402.533858304
+        ],
+        [
+          619916.4026491968,
+          6318419.380808551
+        ],
+        [
+          619922.0034177329,
+          6318412.804110839
+        ],
+        [
+          619902.1363290177,
+          6318395.957134024
+        ]
+      ]
+    },
+    "CT-33": {
+      "id": "756260897",
+      "version": "1",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "20Б",
+        "addr:street": "улица Красной Армии",
+        "building": "commercial",
+        "building:levels": "2"
+      },
+      "nodeIds": [
+        "7063445026",
+        "7063445027",
+        "7063445028",
+        "1235043720",
+        "7063445026"
+      ],
+      "wgsLonLat": [
+        [
+          40.9739833,
+          56.9936174
+        ],
+        [
+          40.974092,
+          56.9935402
+        ],
+        [
+          40.9738115,
+          56.993423
+        ],
+        [
+          40.9737028,
+          56.9935002
+        ],
+        [
+          40.9739833,
+          56.9936174
+        ]
+      ],
+      "utm": [
+        [
+          619926.1859677609,
+          6318408.180154309
+        ],
+        [
+          619933.0371383928,
+          6318399.779542964
+        ],
+        [
+          619916.3754725194,
+          6318386.24407403
+        ],
+        [
+          619909.5243163004,
+          6318394.644712601
+        ],
+        [
+          619926.1859677609,
+          6318408.180154309
+        ]
+      ]
+    }
+  },
+  "actualAssetSHA256": "ac4e0529bf819157b6c89a3cbd2b221676725c9e8c67404a167aa64e8c15c4ea",
+  "existingGroupAnchor": [
+    -438.9753510646581,
+    -1111.9695998332106
+  ],
+  "priorLegalChartResidualRMSM": 0.23821935664888502,
+  "priorCommonShiftM": 21.892737540416388,
+  "notes": {
+    "CT31": "1886 wood upper & gates, actual current footprint roughly matches but chart quadrilateral not exact original. GIKЭ p5 hip roof vs independent article three-slope; no shape change here.",
+    "CT32": "early 6-axis eastern + eight-axis western 1901; later one-storey eastern appendage excluded. Old model chart ~199m² vs independent source rough180m². OSM gross26×8.6, not enough to determine exact historic phase.",
+    "CT33": "early two-storey block; lost one-storey 1886 linkage not included. Independent article 6.5×17.5 ≈113.75m² vs 2026 graphic/model177.64; modern OSM gross~233m², cannot assert 1915 extent. Current location reassessment needed."
+  },
+  "individualLOO": {
+    "CT-31": {
+      "trainingResidualsM": [
+        0.7255104128859959,
+        1.5560946927936452,
+        1.5018538782155126,
+        1.9017543790830624
+      ],
+      "heldoutM": [
+        1.4832825061039134,
+        2.831324335667731,
+        3.0350663678536485,
+        2.8870826191342145
+      ],
+      "yawDeg": 0.7862725177635593,
+      "correspondenceCaveat": "Current OSM gross shape; not all corners proven historical phase. CT31 5th boundary point omitted, CT32/33 rectangles may include/exclude late appendages."
+    },
+    "CT-32": {
+      "trainingResidualsM": [
+        1.81308320403844,
+        1.9691027164886021,
+        2.328842122111287,
+        2.66391885640297
+      ],
+      "heldoutM": [
+        3.215306764933342,
+        3.26567084492411,
+        3.8456454462135645,
+        4.3365139323375175
+      ],
+      "yawDeg": 4.465863354061246,
+      "correspondenceCaveat": "Current OSM gross shape; not all corners proven historical phase. CT31 5th boundary point omitted, CT32/33 rectangles may include/exclude late appendages."
+    },
+    "CT-33": {
+      "trainingResidualsM": [
+        1.125348955445694,
+        1.2741378069510945,
+        1.0091374217164835,
+        1.366102143401296
+      ],
+      "heldoutM": [
+        1.9441755427904857,
+        2.004081346578596,
+        1.7327117447078166,
+        2.200668975853139
+      ],
+      "yawDeg": 1.0733554338351168,
+      "correspondenceCaveat": "Current OSM gross shape; not all corners proven historical phase. CT31 5th boundary point omitted, CT32/33 rectangles may include/exclude late appendages."
+    }
+  },
+  "existing": {
+    "yawDegUTM": 0.0,
+    "rigidLegacyRowMatrix": [
+      [
+        1.0,
+        -2.2302000084830568e-17
+      ],
+      [
+        -4.116266652566937e-18,
+        1.0
+      ]
+    ],
+    "legacyTranslation": [
+      0.0,
+      0.0
+    ],
+    "proposedGroupAnchorLegacyXN": [
+      -438.9753510646581,
+      -1111.9695998332106
+    ],
+    "records": {
+      "CT-31": {
+        "sourceAreaM2": 298.1320051834633,
+        "actualGLBGroundM2": 307.4016322240985,
+        "actualGLBFullM2": 324.3528599311483,
+        "sourceOwnOSMIoU": 0.7319039188394129,
+        "actualGroundOwnOSMIoU": 0.7255055813942719,
+        "actualFullOwnOSMIoU": 0.7276801255409343,
+        "bodyOutOwnOSMM2": 33.551910212971,
+        "groundOutOwnOSMM2": 40.2644925568865,
+        "centerShiftUTM_EN": [
+          0.0,
+          0.0
+        ],
+        "sourceCornerResidualM": [
+          2.915420317147651,
+          1.6714018703302438,
+          0.40647995512615176,
+          3.7058279574845177
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -477.3817816121333,
+            -1118.0816003961809
+          ],
+          [
+            -461.7707492114528,
+            -1112.1204056696924
+          ],
+          [
+            -455.1415557282647,
+            -1128.510935269713
+          ],
+          [
+            -470.21631848795096,
+            -1132.7941023070916
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619870.6809162311,
+            6318376.907965854
+          ],
+          [
+            619883.7158469928,
+            6318388.483661583
+          ],
+          [
+            619896.2309398126,
+            6318374.934474592
+          ],
+          [
+            619883.10033941,
+            6318365.194081844
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 16.921318896948435,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 17.643020742476647,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 104.5768924740794,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 161.30515870749355,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 15.921318897197652
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1395.808363045348
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 903.8844235705789
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 614.8698328408325
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 13.037026039261614,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 36.361465180487556,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 88.88330585327593,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "520704659",
+            "name": null,
+            "centerClearanceM": 3.7784323211292343,
+            "crossingM": 0.0
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 11.270333242219758,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 11.302179345280244,
+            "crossingM": 0.0
+          },
+          {
+            "way": "507957695",
+            "name": null,
+            "centerClearanceM": 12.296933841582245,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 1.1309335342234417,
+            "fullOverlapM2": 2.839868044441789,
+            "distanceM": 0.0
+          },
+          {
+            "way": "322219621",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "22",
+              "addr:street": "улица Багаева",
+              "building": "retail",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 264.5800949704923,
+            "fullOverlapM2": 274.7402580940962,
+            "distanceM": 0.0
+          },
+          {
+            "way": "556726813",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:street": "улица Багаева",
+              "building": "yes",
+              "shop": "kiosk"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.7215619291825359
+          },
+          {
+            "way": "546842379",
+            "tags": {
+              "building": "yes",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.690973758302209
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.7045607006388473
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.697751064298274
+          },
+          {
+            "kind": "houses",
+            "id": 1020,
+            "fullOverlapM2": 0.0,
+            "distanceM": 19.28327219894634
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.597080154833833,
+          "maxM": 26.115012756759597,
+          "spanM": 1.5179326019257644,
+          "samples": 69
+        },
+        "fullSupport": {
+          "minM": 24.594264417125355,
+          "maxM": 26.118478253083488,
+          "spanM": 1.5242138359581325,
+          "samples": 147
+        }
+      },
+      "CT-32": {
+        "sourceAreaM2": 198.67604517622684,
+        "actualGLBGroundM2": 198.76972144757667,
+        "actualGLBFullM2": 211.85698926088983,
+        "sourceOwnOSMIoU": 0.23544966414134622,
+        "actualGroundOwnOSMIoU": 0.23563895898794138,
+        "actualFullOwnOSMIoU": 0.24299365513689797,
+        "bodyOutOwnOSMM2": 117.92963297344085,
+        "groundOutOwnOSMM2": 117.95290712464985,
+        "centerShiftUTM_EN": [
+          0.0,
+          0.0
+        ],
+        "sourceCornerResidualM": [
+          5.841096723153576,
+          7.7723079181094965,
+          8.217995835949264,
+          6.691518579940208
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -442.7087431707957,
+            -1099.0219330585953
+          ],
+          [
+            -415.7237125872253,
+            -1091.4663551518106
+          ],
+          [
+            -413.69091184591633,
+            -1097.6578304462096
+          ],
+          [
+            -442.0360676741819,
+            -1105.2852548596013
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619897.4856100549,
+            6318408.297176704
+          ],
+          [
+            619921.0316134336,
+            6318425.624322022
+          ],
+          [
+            619925.2991837364,
+            6318420.3322833935
+          ],
+          [
+            619900.4524182848,
+            6318402.433310794
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 39.13508379053763,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 53.53677720054077,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 56.1778789800648,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 158.5611233602894,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 38.135083790480024
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1360.6658423421857
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 863.9939170997769
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 563.3454405319186
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 35.76103196211284,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 40.24008959888059,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 75.57455478148339,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 2.2292825052999796,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 29.319288083854822,
+            "crossingM": 0.0
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 29.35301369213296,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 39.13508379053746,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "107467348",
+            "tags": {
+              "building": "yes"
+            },
+            "sourceBodyOverlapM2": 3.9600407082480182,
+            "fullOverlapM2": 5.760141731402017,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 80.74641220278637,
+            "fullOverlapM2": 85.40457262283014,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.976897495882608
+          },
+          {
+            "way": "546842379",
+            "tags": {
+              "building": "yes",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.779262874563055
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 10.886973721822876
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 14.28062328875036
+          },
+          {
+            "kind": "houses",
+            "id": 1025,
+            "fullOverlapM2": 0.0,
+            "distanceM": 16.468878768195314
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 17.15744257438339
+          }
+        ],
+        "groundSupport": {
+          "minM": 25.390549763148005,
+          "maxM": 26.37,
+          "spanM": 0.9794502368519957,
+          "samples": 39
+        },
+        "fullSupport": {
+          "minM": 25.384446230786786,
+          "maxM": 25.700554277552246,
+          "spanM": 0.31610804676546067,
+          "samples": 46
+        }
+      },
+      "CT-33": {
+        "sourceAreaM2": 177.64155361600095,
+        "actualGLBGroundM2": 177.64157125629526,
+        "actualGLBFullM2": 188.1411671123603,
+        "sourceOwnOSMIoU": 0.564037804054633,
+        "actualGroundOwnOSMIoU": 0.5640377789338015,
+        "actualFullOwnOSMIoU": 0.5689340323681779,
+        "bodyOutOwnOSMM2": 29.65967306258808,
+        "groundOutOwnOSMM2": 29.659688555205395,
+        "centerShiftUTM_EN": [
+          0.0,
+          0.0
+        ],
+        "sourceCornerResidualM": [
+          3.817675182011169,
+          2.786948599661418,
+          3.5865754234008986,
+          4.752459830820313
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -433.2240006029068,
+            -1113.7993885475512
+          ],
+          [
+            -414.4862682932482,
+            -1107.9917228076965
+          ],
+          [
+            -411.678363733943,
+            -1115.9419272556672
+          ],
+          [
+            -430.5190779942488,
+            -1121.5488203483553
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619912.192238409,
+            6318397.375433278
+          ],
+          [
+            619928.3349607261,
+            6318409.9546716325
+          ],
+          [
+            619934.0076599824,
+            6318403.232311579
+          ],
+          [
+            619917.6903837011,
+            6318390.811007687
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 20.819680216967818,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 57.45265238714253,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 61.13852646327026,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 176.27102227813938,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 19.819680217118314
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1376.79862495014
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 859.8777209826803
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 572.6897279784026
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 21.057140004828177,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 41.732508158910875,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 81.78162999540763,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 0.0,
+            "crossingM": 9.15044150853377
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 10.809925624091315,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 20.819680216967615,
+            "crossingM": 0.0
+          },
+          {
+            "way": "1214274846",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 21.503092654025583,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 147.9818805534127,
+            "fullOverlapM2": 152.60805970525595,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 1.204223257917824
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.6186794323355564
+          },
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 5.242134359365488
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.9558237958491222
+          },
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 4.0275576168099585
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 21.232388752157913
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.637290024212387,
+          "maxM": 25.675340920748898,
+          "spanM": 1.038050896536511,
+          "samples": 15
+        },
+        "fullSupport": {
+          "minM": 24.73638428743135,
+          "maxM": 25.677557051171263,
+          "spanM": 0.9411727637399139,
+          "samples": 33
+        }
+      }
+    }
+  },
+  "diagnosticGroupByHouseFront": {
+    "yawDegUTM": -3.6650676870991887,
+    "rigidLegacyRowMatrix": [
+      [
+        0.9979547771077178,
+        -0.06392388323532962
+      ],
+      [
+        0.06392388323532927,
+        0.9979547771077182
+      ]
+    ],
+    "legacyTranslation": [
+      69.39080963543279,
+      -35.315243935662735
+    ],
+    "proposedGroupAnchorLegacyXN": [
+      -439.76815385305423,
+      -1116.949609003128
+    ],
+    "records": {
+      "CT-31": {
+        "sourceAreaM2": 298.1320051852556,
+        "actualGLBGroundM2": 307.4016322240966,
+        "actualGLBFullM2": 324.35285993114667,
+        "sourceOwnOSMIoU": 0.7758300322271536,
+        "actualGroundOwnOSMIoU": 0.756720605136021,
+        "actualFullOwnOSMIoU": 0.7548739800870471,
+        "bodyOutOwnOSMM2": 24.6101199814537,
+        "groundOutOwnOSMM2": 33.72183050998066,
+        "centerShiftUTM_EN": [
+          -0.21131568355485797,
+          -3.673330913297832
+        ],
+        "sourceCornerResidualM": [
+          0.07434888414476201,
+          2.55853611212649,
+          4.140522230658898,
+          0.0743488836225595
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -478.4867374998405,
+            -1120.5940209805922
+          ],
+          [
+            -462.52657042423095,
+            -1115.6429360383133
+          ],
+          [
+            -456.95868141988177,
+            -1132.4237071426048
+          ],
+          [
+            -472.2764095991613,
+            -1135.7344767737993
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619870.5294260668,
+            6318374.048654695
+          ],
+          [
+            619884.2776609119,
+            6318384.767432154
+          ],
+          [
+            619895.9010409302,
+            6318370.445942938
+          ],
+          [
+            619882.1746518033,
+            6318361.564830432
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 13.93399077158236,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 14.739906437121643,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 107.6431924043417,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 163.62375050670525,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 12.933990771669416
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1399.534054452999
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 905.4661352715121
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 617.6433273313836
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 10.171222177328387,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 34.4939893876258,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 91.89259794978598,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "520704659",
+            "name": null,
+            "centerClearanceM": 1.0720498344459304,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 9.245598463525079,
+            "crossingM": 0.0
+          },
+          {
+            "way": "507957695",
+            "name": null,
+            "centerClearanceM": 9.343027619683387,
+            "crossingM": 0.0
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 13.570258879866547,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "322219621",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "22",
+              "addr:street": "улица Багаева",
+              "building": "retail",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 273.5218852038012,
+            "fullOverlapM2": 280.59094184852523,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.4723427549341
+          },
+          {
+            "way": "556726813",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:street": "улица Багаева",
+              "building": "yes",
+              "shop": "kiosk"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.9336369371708546
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.8638922543163137
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 6.682166773682425
+          },
+          {
+            "kind": "houses",
+            "id": 1020,
+            "fullOverlapM2": 0.0,
+            "distanceM": 21.442603752623835
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.5423068386526,
+          "maxM": 26.1574021699711,
+          "spanM": 1.6150953313185,
+          "samples": 72
+        },
+        "fullSupport": {
+          "minM": 24.539464481226705,
+          "maxM": 26.160785287450413,
+          "spanM": 1.6213208062237072,
+          "samples": 150
+        }
+      },
+      "CT-32": {
+        "sourceAreaM2": 198.67604518237573,
+        "actualGLBGroundM2": 198.7697214475779,
+        "actualGLBFullM2": 211.856989260891,
+        "sourceOwnOSMIoU": 0.5199654765949435,
+        "actualGroundOwnOSMIoU": 0.520173293913543,
+        "actualFullOwnOSMIoU": 0.5338099388124267,
+        "bodyOutOwnOSMM2": 53.735129594313605,
+        "groundOutOwnOSMM2": 53.75864465826481,
+        "centerShiftUTM_EN": [
+          2.147958141984418,
+          -5.517172446474433
+        ],
+        "sourceCornerResidualM": [
+          2.9719551890672964,
+          7.488924770835695,
+          5.909558151579939,
+          1.682489025510018
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -442.66624520115863,
+            -1103.7897701718025
+          ],
+          [
+            -415.25342313989614,
+            -1097.9746330499856
+          ],
+          [
+            -413.62056307303277,
+            -1104.283389914607
+          ],
+          [
+            -442.39532132747684,
+            -1110.083282113941
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619899.2858185663,
+            6318403.660207494
+          ],
+          [
+            619923.8912835341,
+            6318419.446762968
+          ],
+          [
+            619927.811838045,
+            6318413.892748072
+          ],
+          [
+            619901.8717179324,
+            6318397.618684594
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 32.77625018677114,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 53.99891070048378,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 55.19303650652985,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 163.30916565886702,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 31.77625018676137
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1367.0143529312254
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 863.1335607118697
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 566.999815321608
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 30.93674916975684,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 41.38037454243422,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 73.76177159040893,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 0.0,
+            "crossingM": 29.476924961255566
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 22.866880906195806,
+            "crossingM": 0.0
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 29.850588138284902,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 32.77625018677096,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 144.9409155880623,
+            "fullOverlapM2": 152.04432316836002,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.4606163510093726
+          },
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.795034834731097
+          },
+          {
+            "way": "107467348",
+            "tags": {
+              "building": "yes"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 4.088333036766083
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 6.406141520811855
+          },
+          {
+            "way": "546842379",
+            "tags": {
+              "building": "yes",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 8.466692365820832
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 5.122643713469015
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 9.251635591689967
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 18.81182692046147
+          },
+          {
+            "kind": "houses",
+            "id": 1025,
+            "fullOverlapM2": 0.0,
+            "distanceM": 22.418436290338125
+          },
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 24.78381801478188
+          }
+        ],
+        "groundSupport": {
+          "minM": 25.245006625857403,
+          "maxM": 25.681596071721508,
+          "spanM": 0.4365894458641044,
+          "samples": 47
+        },
+        "fullSupport": {
+          "minM": 25.210605015939635,
+          "maxM": 25.682360300496065,
+          "spanM": 0.4717552845564299,
+          "samples": 54
+        }
+      },
+      "CT-33": {
+        "sourceAreaM2": 177.64155361792558,
+        "actualGLBGroundM2": 177.64157125629268,
+        "actualGLBFullM2": 188.14116711235576,
+        "sourceOwnOSMIoU": 0.3717104612631934,
+        "actualGroundOwnOSMIoU": 0.37171039924155136,
+        "actualFullOwnOSMIoU": 0.3821026595111716,
+        "bodyOutOwnOSMM2": 66.4453633114229,
+        "groundOutOwnOSMM2": 66.44538969598129,
+        "centerShiftUTM_EN": [
+          1.2394716260023415,
+          -6.255280355922878
+        ],
+        "sourceCornerResidualM": [
+          4.686348086891422,
+          6.272269581877876,
+          4.235214425603288,
+          2.363014405936332
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -434.1455333851251,
+            -1119.143304047247
+          ],
+          [
+            -415.07487536772,
+            -1114.5453048899788
+          ],
+          [
+            -412.7809215400622,
+            -1122.6587415613708
+          ],
+          [
+            -431.94151671965204,
+            -1127.049795689414
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619913.264208336,
+            6318391.820696674
+          ],
+          [
+            619930.1780289516,
+            6318403.342302186
+          ],
+          [
+            619935.4094069145,
+            6318396.271069893
+          ],
+          [
+            619918.3314851205,
+            6318384.918233999
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 14.896513156039823,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 57.901438217836244,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 60.3704950311717,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 181.28184119391744,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 13.896513155733023
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1383.518742020735
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 860.377460248181
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 577.3856546117039
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 17.051065656913337,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 44.745393037664726,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 79.03856977068907,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 2.0453295298989143,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 4.719220240431102,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 14.896513156039791,
+            "crossingM": 0.0
+          },
+          {
+            "way": "1214274846",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 15.125283741656842,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 111.19619030650335,
+            "fullOverlapM2": 116.34828845338687,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.6121384864313671
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 4.136951006530322
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.6004164864305982
+          },
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.784049745374851
+          },
+          {
+            "kind": "houses",
+            "id": 1103,
+            "fullOverlapM2": 0.0,
+            "distanceM": 20.59898856492376
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.388066095164472,
+          "maxM": 25.689999999999998,
+          "spanM": 1.3019339048355256,
+          "samples": 25
+        },
+        "fullSupport": {
+          "minM": 24.38087820153914,
+          "maxM": 25.689451109289152,
+          "spanM": 1.308572907750012,
+          "samples": 51
+        }
+      }
+    }
+  },
+  "diagnosticGroupByHouseAllCorners": {
+    "yawDegUTM": 0.7862725177635593,
+    "rigidLegacyRowMatrix": [
+      [
+        0.9999058405059219,
+        0.013722613531914632
+      ],
+      [
+        -0.0137226135319146,
+        0.9999058405059221
+      ]
+    ],
+    "legacyTranslation": [
+      -16.16843859744989,
+      4.495926726430346
+    ],
+    "proposedGroupAnchorLegacyXN": [
+      -439.84332688739016,
+      -1113.392859704527
+    ],
+    "records": {
+      "CT-31": {
+        "sourceAreaM2": 298.1320051766818,
+        "actualGLBGroundM2": 307.40163222409774,
+        "actualGLBFullM2": 324.35285993114655,
+        "sourceOwnOSMIoU": 0.827324014162765,
+        "actualGroundOwnOSMIoU": 0.8092846004363609,
+        "actualFullOwnOSMIoU": 0.8114183446374216,
+        "bodyOutOwnOSMM2": 14.67515343755111,
+        "groundOutOwnOSMM2": 23.21459013373945,
+        "centerShiftUTM_EN": [
+          -0.036382532329298556,
+          -2.0154897766187787
+        ],
+        "sourceCornerResidualM": [
+          0.7255104128859959,
+          1.5560946927936452,
+          1.5018538782155126,
+          1.9017543790830624
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -478.16226848304143,
+            -1120.0313213678573
+          ],
+          [
+            -462.63450918089904,
+            -1113.8564637804018
+          ],
+          [
+            -455.7810189959731,
+            -1130.1544801963685
+          ],
+          [
+            -470.79558607747526,
+            -1134.6441090757714
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619870.6384898948,
+            6318374.717448028
+          ],
+          [
+            619883.5133444951,
+            6318386.470927112
+          ],
+          [
+            619896.2131891568,
+            6318373.094755688
+          ],
+          [
+            619883.2174887703,
+            6318363.175093936
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 15.418843351434122,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 16.1688346988211,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 105.74253872583843,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 162.95537966760946,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 14.41884335171499
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1397.8141897903174
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 904.421581484716
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 616.6508532842541
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 11.218887763984918,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 34.99104106256509,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 90.00916280853424,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "520704659",
+            "name": null,
+            "centerClearanceM": 2.246153842376213,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 9.732208968147338,
+            "crossingM": 0.0
+          },
+          {
+            "way": "507957695",
+            "name": null,
+            "centerClearanceM": 10.395105782101353,
+            "crossingM": 0.0
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 12.903110076563495,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "322219621",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "22",
+              "addr:street": "улица Багаева",
+              "building": "retail",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 283.45685173913046,
+            "fullOverlapM2": 292.1939275533106,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.5621841089854562
+          },
+          {
+            "way": "556726813",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:street": "улица Багаева",
+              "building": "yes",
+              "shop": "kiosk"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.3080567250713027
+          },
+          {
+            "way": "546842379",
+            "tags": {
+              "building": "yes",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 9.140412091749536
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.2636258305473898
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 4.910821167376232
+          },
+          {
+            "kind": "houses",
+            "id": 1020,
+            "fullOverlapM2": 0.0,
+            "distanceM": 20.8423373288549
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.552281994947375,
+          "maxM": 26.179999999999996,
+          "spanM": 1.6277180050526212,
+          "samples": 77
+        },
+        "fullSupport": {
+          "minM": 24.549473473103298,
+          "maxM": 26.179999999999996,
+          "spanM": 1.6305265268966984,
+          "samples": 155
+        }
+      },
+      "CT-32": {
+        "sourceAreaM2": 198.67604517038725,
+        "actualGLBGroundM2": 198.76972144757846,
+        "actualGLBFullM2": 211.85698926088975,
+        "sourceOwnOSMIoU": 0.3488023664900474,
+        "actualGroundOwnOSMIoU": 0.34900071820122835,
+        "actualFullOwnOSMIoU": 0.35596412802808186,
+        "bodyOutOwnOSMM2": 89.10865468578551,
+        "groundOutOwnOSMM2": 89.13190829301902,
+        "centerShiftUTM_EN": [
+          -0.5575859163654968,
+          -1.6398211168125272
+        ],
+        "sourceCornerResidualM": [
+          3.9661431634705098,
+          6.14615522608455,
+          6.636148033841124,
+          5.131952571105789
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -443.7540432863195,
+            -1100.4976439722554
+          ],
+          [
+            -416.87523587545314,
+            -1092.5724723495289
+          ],
+          [
+            -414.7576633188637,
+            -1098.7354693185134
+          ],
+          [
+            -442.995481984059,
+            -1106.7511451561602
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619897.0099177926,
+            6318406.47153374
+          ],
+          [
+            619920.3159303727,
+            6318424.120160247
+          ],
+          [
+            619924.6557194442,
+            6318418.887182132
+          ],
+          [
+            619900.056914235,
+            6318400.648932331
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 38.55135040072353,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 54.68571371188424,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 54.94682449644672,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 159.69127453429692,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 37.55135040069178
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1362.121290381376
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 864.9692740798572
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 564.9959246520485
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 35.78694438559146,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 41.533448503487534,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 74.17148093442394,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 1.3312665977480564,
+            "crossingM": 0.0
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 28.317371950715327,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 28.68315154692095,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 38.55135040072335,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 109.56739048460301,
+            "fullOverlapM2": 114.68672095229542,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467348",
+            "tags": {
+              "building": "yes"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.39240225291402253
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 5.502948118642878
+          },
+          {
+            "way": "546842379",
+            "tags": {
+              "building": "yes",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 6.57698829151657
+          },
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 9.332255143784018
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 10.539215972041848
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 13.11722232339279
+          },
+          {
+            "kind": "houses",
+            "id": 1025,
+            "fullOverlapM2": 0.0,
+            "distanceM": 18.06882358810849
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 18.556228611069052
+          },
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 24.241662722292748
+          }
+        ],
+        "groundSupport": {
+          "minM": 25.37164359939896,
+          "maxM": 26.37,
+          "spanM": 0.9983564006010397,
+          "samples": 47
+        },
+        "fullSupport": {
+          "minM": 25.365526002591434,
+          "maxM": 26.369999999999997,
+          "spanM": 1.0044739974085637,
+          "samples": 56
+        }
+      },
+      "CT-33": {
+        "sourceAreaM2": 177.6415536070257,
+        "actualGLBGroundM2": 177.6415712562981,
+        "actualGLBFullM2": 188.14116711236144,
+        "sourceOwnOSMIoU": 0.660286740266403,
+        "actualGroundOwnOSMIoU": 0.6602866098710932,
+        "actualFullOwnOSMIoU": 0.6879098202032803,
+        "bodyOutOwnOSMM2": 14.450235028965082,
+        "groundOutOwnOSMM2": 14.45026507001831,
+        "centerShiftUTM_EN": [
+          -0.3689527795650065,
+          -1.4739971933886409
+        ],
+        "sourceCornerResidualM": [
+          2.5896824922269692,
+          1.6891346285487383,
+          2.20143321605751,
+          3.2065746070120693
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -434.0674084865887,
+            -1115.1435525673307
+          ],
+          [
+            -415.4111368647969,
+            -1109.079303015435
+          ],
+          [
+            -412.4943991132802,
+            -1116.990227087004
+          ],
+          [
+            -431.25639811411355,
+            -1122.8551360773226
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619911.8650362421,
+            6318395.752632077
+          ],
+          [
+            619927.8336185422,
+            6318408.552206316
+          ],
+          [
+            619933.598032009,
+            6318401.908323497
+          ],
+          [
+            619917.4527449071,
+            6318389.264273512
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 20.15912615620486,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 58.600928997358736,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 59.94103475594188,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 177.2993949497368,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 19.159126156691702
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1378.1639163638174
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 860.6224233745097
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 574.1464932676557
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 20.91524694047543,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 42.85814344873219,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 80.53185940740275,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 0.3660708715174459,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 10.106096995372765,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 20.159126156204643,
+            "crossingM": 0.0
+          },
+          {
+            "way": "1214274846",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 20.66103518840411,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 163.1913185780605,
+            "fullOverlapM2": 171.51515908646823,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.3342406893971916
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.490225351567729
+          },
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 6.268135783897538
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.7623437520550107
+          },
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 5.304261270763644
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 22.55580099042603
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.60159972836308,
+          "maxM": 25.689999999999998,
+          "spanM": 1.0884002716369174,
+          "samples": 20
+        },
+        "fullSupport": {
+          "minM": 24.690496632357014,
+          "maxM": 25.649280952415825,
+          "spanM": 0.9587843200588111,
+          "samples": 38
+        }
+      }
+    }
+  },
+  "diagnosticGroupByAllGrossCorners": {
+    "yawDegUTM": 0.42981585055339755,
+    "rigidLegacyRowMatrix": [
+      [
+        0.9999718623672373,
+        0.007501631409241671
+      ],
+      [
+        -0.007501631409242245,
+        0.9999718623672379
+      ]
+    ],
+    "legacyTranslation": [
+      -10.749313188992064,
+      0.18830567543747384
+    ],
+    "proposedGroupAnchorLegacyXN": [
+      -441.37072645019873,
+      -1115.04303724696
+    ],
+    "records": {
+      "CT-31": {
+        "sourceAreaM2": 298.1320051790208,
+        "actualGLBGroundM2": 307.40163222410075,
+        "actualGLBFullM2": 324.3528599311494,
+        "sourceOwnOSMIoU": 0.7232099692107171,
+        "actualGroundOwnOSMIoU": 0.7068436500566063,
+        "actualFullOwnOSMIoU": 0.7074036679247397,
+        "bodyOutOwnOSMM2": 35.37573039010628,
+        "groundOutOwnOSMM2": 44.29033116141408,
+        "centerShiftUTM_EN": [
+          -1.0481759288813919,
+          -4.050779483281076
+        ],
+        "sourceCornerResidualM": [
+          1.5569609737962342,
+          3.629126612461126,
+          3.6993677141350583,
+          0.4782226609895612
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -479.73022635617536,
+            -1121.4429767182762
+          ],
+          [
+            -464.1643518988476,
+            -1115.3648415151972
+          ],
+          [
+            -457.4123892337663,
+            -1131.7051801583018
+          ],
+          [
+            -472.454597084819,
+            -1136.1013119912527
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619869.6291388276,
+            6318372.761517506
+          ],
+          [
+            619882.5768662144,
+            6318384.434670768
+          ],
+          [
+            619895.1932478958,
+            6318370.979748633
+          ],
+          [
+            619882.1360857935,
+            6318361.141129032
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 13.357195095705,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 13.87041865435365,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 107.86172094856911,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 163.87052049054915,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 12.35719509600112
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1399.813727325804
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 905.9991849456047
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 618.8633036366418
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 9.914977493958615,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 32.99726752654658,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 92.11411572554687,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "520704659",
+            "name": null,
+            "centerClearanceM": 0.1703835861453448,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 8.954629389947506,
+            "crossingM": 0.0
+          },
+          {
+            "way": "507957695",
+            "name": null,
+            "centerClearanceM": 9.07091197423948,
+            "crossingM": 0.0
+          },
+          {
+            "way": "556726809",
+            "name": "улица Багаева",
+            "centerClearanceM": 13.357195095704974,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "322219621",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "22",
+              "addr:street": "улица Багаева",
+              "building": "retail",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 262.7562747889144,
+            "fullOverlapM2": 270.25654657497626,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 2.6864487952366263
+          },
+          {
+            "way": "556726813",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:street": "улица Багаева",
+              "building": "yes",
+              "shop": "kiosk"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.1387998740100405
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 3.058713825198374
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.063065382189537
+          },
+          {
+            "kind": "houses",
+            "id": 1020,
+            "fullOverlapM2": 0.0,
+            "distanceM": 21.637425323505898
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.533329165671574,
+          "maxM": 26.17999999999999,
+          "spanM": 1.6466708343284147,
+          "samples": 72
+        },
+        "fullSupport": {
+          "minM": 24.530517306894538,
+          "maxM": 26.179999999999996,
+          "spanM": 1.6494826931054583,
+          "samples": 150
+        }
+      },
+      "CT-32": {
+        "sourceAreaM2": 198.67604517347476,
+        "actualGLBGroundM2": 198.76972144757966,
+        "actualGLBFullM2": 211.8569892608875,
+        "sourceOwnOSMIoU": 0.5465576882701838,
+        "actualGroundOwnOSMIoU": 0.5465043251958909,
+        "actualFullOwnOSMIoU": 0.5487646857954407,
+        "bodyOutOwnOSMM2": 48.94215831712228,
+        "groundOutOwnOSMM2": 49.01218432153114,
+        "centerShiftUTM_EN": [
+          -1.3324531260877848,
+          -3.8445338010787964
+        ],
+        "sourceCornerResidualM": [
+          1.8482282592329795,
+          4.052638907450881,
+          4.247300919161906,
+          3.8842880267171807
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -445.20114213131893,
+            -1102.1237413205336
+          ],
+          [
+            -418.273550003157,
+            -1094.3659442569626
+          ],
+          [
+            -416.19436029461116,
+            -1100.5419960159388
+          ],
+          [
+            -444.4815004306722,
+            -1108.3818407228084
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619896.1976081406,
+            6318404.350924071
+          ],
+          [
+            619919.612967133,
+            6318421.854215283
+          ],
+          [
+            619923.9201162796,
+            6318416.594339299
+          ],
+          [
+            619899.2083214523,
+            6318398.509479058
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 37.426408387715206,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 52.620307498330625,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 56.95567616806272,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 160.8421187177929,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 36.42640838772095
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1364.3362802467307
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 866.2417001175165
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 567.279850010801
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 35.56801655251898,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 43.339747489600825,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 72.19342382941795,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 0.0,
+            "crossingM": 2.7291501212091838
+          },
+          {
+            "way": "546842378",
+            "name": null,
+            "centerClearanceM": 26.97580853277798,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 27.48234971953535,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 37.42640838771501,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 149.73388685635481,
+            "fullOverlapM2": 154.7946049142067,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467348",
+            "tags": {
+              "building": "yes"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 1.6127695170948686
+          },
+          {
+            "way": "546842379",
+            "tags": {
+              "building": "yes",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 5.36798947123144
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.48400859878064
+          },
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.948239964989936
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 9.031161363458809
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 9.823946544321968
+          },
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 11.868044726478042
+          },
+          {
+            "kind": "houses",
+            "id": 1025,
+            "fullOverlapM2": 0.0,
+            "distanceM": 20.426378970726653
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 20.55110717618447
+          },
+          {
+            "kind": "houses",
+            "id": 1021,
+            "fullOverlapM2": 0.0,
+            "distanceM": 22.51793836191866
+          }
+        ],
+        "groundSupport": {
+          "minM": 25.334619210003762,
+          "maxM": 26.369999999999997,
+          "spanM": 1.0353807899962355,
+          "samples": 47
+        },
+        "fullSupport": {
+          "minM": 25.328507846713425,
+          "maxM": 26.369999999999997,
+          "spanM": 1.0414921532865726,
+          "samples": 56
+        }
+      },
+      "CT-33": {
+        "sourceAreaM2": 177.64155361848765,
+        "actualGLBGroundM2": 177.64157125629274,
+        "actualGLBFullM2": 188.1411671123617,
+        "sourceOwnOSMIoU": 0.763386574102985,
+        "actualGroundOwnOSMIoU": 0.7633866498986721,
+        "actualFullOwnOSMIoU": 0.8036701017798713,
+        "bodyOutOwnOSMM2": 0.0,
+        "groundOutOwnOSMM2": 0.0,
+        "centerShiftUTM_EN": [
+          -1.2290547823067755,
+          -3.7542068604379892
+        ],
+        "sourceCornerResidualM": [
+          1.8321039821917469,
+          2.1174464651368714,
+          0.35610300100074327,
+          0.7886323915379628
+        ],
+        "newSourceOutlineLegacy": [
+          [
+            -435.6058114174606,
+            -1116.8296299642711
+          ],
+          [
+            -416.9121733109889,
+            -1110.8815640774135
+          ],
+          [
+            -414.0447082560579,
+            -1118.81048096037
+          ],
+          [
+            -432.84283153807473,
+            -1124.558552382318
+          ]
+        ],
+        "newSourceOutlineUTM": [
+          [
+            619910.9857535785,
+            6318393.539811662
+          ],
+          [
+            619927.0336568682,
+            6318406.239792819
+          ],
+          [
+            619932.7566251755,
+            6318399.560176416
+          ],
+          [
+            619916.532988067,
+            6318387.0168158375
+          ]
+        ],
+        "actualMetricRoadCenters": [
+          {
+            "id": "M13",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 19.094420166903568,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M12",
+            "name": "улица Багаева",
+            "centerClearanceM": 57.78340370526042,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M14",
+            "name": "улица Варенцовой",
+            "centerClearanceM": 60.726885857451,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          },
+          {
+            "id": "M09",
+            "name": "Большая Воробьёвская улица",
+            "centerClearanceM": 178.51643122118634,
+            "centerCrossingM": 0.0,
+            "nominal2mRibbonOverlapM2": 0.0
+          }
+        ],
+        "actualMetricRibbonMeshes": [
+          {
+            "name": "Ильинская сеть: текущая метрическая геометрия",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 18.09442016663911
+          },
+          {
+            "name": "Александровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 1380.4145164043882
+          },
+          {
+            "name": "Негорелая · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 862.055502826446
+          },
+          {
+            "name": "Покровская · current corridor",
+            "actualRibbonOverlapM2": 0.0,
+            "clearanceM": 576.5364650642441
+          }
+        ],
+        "rawHistoricalAxes": [
+          {
+            "id": "S010",
+            "name": "Рождественская",
+            "centerClearanceM": 20.772048584165386,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S007",
+            "name": "Пятницкая",
+            "centerClearanceM": 44.97880462225947,
+            "crossingM": 0.0
+          },
+          {
+            "id": "S051",
+            "name": "1-я Ильинская",
+            "centerClearanceM": 78.48444895708172,
+            "crossingM": 0.0
+          }
+        ],
+        "currentOSMRoads": [
+          {
+            "way": "1163808806",
+            "name": null,
+            "centerClearanceM": 2.5272811389303986,
+            "crossingM": 0.0
+          },
+          {
+            "way": "492347437",
+            "name": null,
+            "centerClearanceM": 8.935802097262439,
+            "crossingM": 0.0
+          },
+          {
+            "way": "99051529",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 19.094420166903493,
+            "crossingM": 0.0
+          },
+          {
+            "way": "1214274846",
+            "name": "улица Красной Армии",
+            "centerClearanceM": 19.335138382315105,
+            "crossingM": 0.0
+          }
+        ],
+        "modernBuildingOverlap": [
+          {
+            "way": "756260897",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20Б",
+              "addr:street": "улица Красной Армии",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 177.64155361848765,
+            "fullOverlapM2": 187.5171297327491,
+            "distanceM": 0.0
+          },
+          {
+            "way": "107467349",
+            "tags": {
+              "abandoned": "*",
+              "addr:city": "Иваново",
+              "addr:housenumber": "20",
+              "addr:street": "улица Красной Армии",
+              "architect": "И.В.Уваров",
+              "building": "retail",
+              "name": "Рекона-Фа",
+              "shop": "mall",
+              "start_date": "2003"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.2542712358453121
+          },
+          {
+            "way": "107467357",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "9/18",
+              "addr:street": "улица Варенцовой",
+              "architect": "И.А.Голосов",
+              "building": "commercial",
+              "building:levels": "4",
+              "description": "Здание построено в стиле конструктивизма.",
+              "old_name": "Дом облпотребсоюза",
+              "start_date": "1932"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 4.6160726431402885
+          },
+          {
+            "way": "107467356",
+            "tags": {
+              "addr:city": "Иваново",
+              "addr:housenumber": "20А",
+              "addr:street": "улица Багаева",
+              "building": "commercial",
+              "building:levels": "2"
+            },
+            "sourceBodyOverlapM2": 0.0,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.387201972003887
+          }
+        ],
+        "otherSceneAndProxyCollisions": [
+          {
+            "kind": "houses",
+            "id": 1022,
+            "fullOverlapM2": 0.0,
+            "distanceM": 0.6044686444026659
+          },
+          {
+            "kind": "houses",
+            "id": 1023,
+            "fullOverlapM2": 0.0,
+            "distanceM": 7.434158329913893
+          },
+          {
+            "kind": "houses",
+            "id": 1024,
+            "fullOverlapM2": 0.0,
+            "distanceM": 24.760886073495612
+          },
+          {
+            "kind": "houses",
+            "id": 1103,
+            "fullOverlapM2": 0.0,
+            "distanceM": 24.822542720801266
+          }
+        ],
+        "groundSupport": {
+          "minM": 24.559773896502175,
+          "maxM": 25.679488707537747,
+          "spanM": 1.1197148110355712,
+          "samples": 20
+        },
+        "fullSupport": {
+          "minM": 24.552482420260937,
+          "maxM": 25.681712707790822,
+          "spanM": 1.1292302875298859,
+          "samples": 38
+        }
+      }
+    }
+  },
+  "decisions": "Existing geometry is safe against .93 current road ribbons if zero intersections, but remains early provisional placement. No common correction: house front fit makes CT33 worse and held-out error >4m, all-corner diagnostics cannot prove phase. CT31 standalone current-corner fit near threshold, candidate only, not approved group movement. CT32/33 require independently distinguish current old cores and dimensions; HOLD; no model rescale or road/blocks changes."
+}

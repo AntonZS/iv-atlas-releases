@@ -1,0 +1,27 @@
+{
+  "id": "GARELINA-SMOLNAYA-MATERNITY",
+  "status": "PASS LOCAL GEOMETRY; source uncertainty and world HOLD",
+  "sha256": "ed49c18b8bdd6821c1ae07fa0ce3cf90afa39417a04a3600ac853f7e192890a3",
+  "meshNodes": 147,
+  "triangles": 1748,
+  "aabbConnected": 147,
+  "boundsMin": [
+    -16.649999618530273,
+    0.0,
+    -7.599999904632568
+  ],
+  "boundsMax": [
+    16.649999618530273,
+    9.0,
+    8.645000457763672
+  ],
+  "mainBodyM2": 477.42002361297637,
+  "centralUpperM2": 182.50000476837158,
+  "roofUnionProjectedM2": 506.1599820518495,
+  "bodyRoofUncoveredM2": 0.0,
+  "upperRoofUncoveredM2": 0.0,
+  "porchM2": 3.9099988126754397,
+  "porchRoofUncoveredM2": 0.0,
+  "bodyPorchOverlapM2": 0.1359998741149866,
+  "worldPlacement": false
+}

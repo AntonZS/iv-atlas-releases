@@ -1,0 +1,870 @@
+{
+  "baseVersion": "0.9.37",
+  "records": [
+    {
+      "id": 4,
+      "registryId": "PR-C2",
+      "name": "Дом усадьбы Ильинского, проспект Ленина 2, литера Б, Георгиевская / площадь Революции",
+      "address": "пр. Ленина, 2, литера Б",
+      "phase": "XIX век: первая половина по советскому паспорту 1988, вторая половина по другой описи в ГИКЭ 2023; точная датировка спорна, обе до1917. Усадьба Ф.И.Ильинского с1901.",
+      "phaseCaveat": "No directly measured historical plan, heights/roof pitch/colors relief dimensions estimates retained from existing CT04. Main lower openings represented framed; square left six ornate upper and lower, four remaining plain as protection-described current evidence not exact original 1917. Upper corners slightly rounded with schematic .20m radius; roofing unchanged type and estimated height; no contemporary dormers, canopies, rear shops, attached #2A/#2В or invented rear fenestration. Absolute estimated site after independent actual QA only. Современный контур, не исторический обмер; исходные размеры старого CT04 19,97×20,43 сохранены.",
+      "asset": "LENINA2-CT04-R2-local.glb",
+      "sourceAsset": "LENINA2-CT04-R2-local.glb",
+      "sourceSHA256": "14bed346743216f0a25a90c31fcccaa5ce4506b92d5be5f4ec20907ef3daf47a",
+      "wrapper": "CT04-R2-legacy-rigid.glb",
+      "wrapperSHA256": "580a70ed4116d5c2e825df78b925edbdff1dadd40c8f9b44cfa95308a7f17b6c",
+      "sourceBINSHA256": "3063e2ef8c7765cb10e052a1165c9c58c6f4a55189b7a9edc7abc9a997235f27",
+      "originalBINByteExact": true,
+      "activeMeshes": 454,
+      "activeTriangles": 5508,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -66.23005015110681,
+        -958.194601395704
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.3504786762913125,
+          -0.8921891958632385
+        ],
+        [
+          0.8921891958632385,
+          0.3504786762913126
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.3504786762913125,
+        0.0,
+        0.8921891958632385,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8921891958632385,
+        0.0,
+        0.3504786762913126,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 407.9870920661924,
+      "groundM2": 411.8654810638436,
+      "fullM2": 420.7498804446849,
+      "groundTIN": {
+        "minM": 18.893610992680404,
+        "maxM": 19.833768679749383,
+        "samples": 36
+      },
+      "terrainGround": {
+        "minM": 18.893610992680404,
+        "maxM": 19.833768679749383
+      },
+      "technicalFoundation": {
+        "level": 19.933768679749384,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -12.656066764367203,
+                    -5.311546322718189
+                  ],
+                  [
+                    -12.6132422343217,
+                    -5.328369082591024
+                  ],
+                  [
+                    -12.630065328437047,
+                    -5.371194463494449
+                  ],
+                  [
+                    5.59736021532345,
+                    -12.531473927083569
+                  ],
+                  [
+                    5.614183309438797,
+                    -12.488648546180144
+                  ],
+                  [
+                    5.657007839484301,
+                    -12.505471306052979
+                  ],
+                  [
+                    12.656066764367203,
+                    5.311546322718189
+                  ],
+                  [
+                    12.6132422343217,
+                    5.328369082591024
+                  ],
+                  [
+                    12.630065328437047,
+                    5.371194463494449
+                  ],
+                  [
+                    -5.59736021532345,
+                    12.531473927083569
+                  ],
+                  [
+                    -5.614183309438797,
+                    12.488648546180144
+                  ],
+                  [
+                    -5.657007839484301,
+                    12.505471306052979
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Actual p16 fig14 current and fig15 archival (not dated; likely later than 1917), brick plaster 2F hipped, upper slightly rounded corners, classical upper pilasters, cornice and console frieze; street 7 axes. p112 expressly main 7 windows each floor, square-facing 10 axes of which six left have same frames/pilasters/entablature; protection general cutoff1962, not measured 1917. #2A/#2В separate excluded.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af2/4j1x52z9f4v9m13ih2ma2ox6qo2hxr8n/11.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%D0%BF%D1%80.%29_compressed.pdf#page=16"
+        },
+        {
+          "title": "Modern rectangular footprint current v4 407.088021m²; independent old CT04 rigid fit IoU.997696. For this local revision retain original 19.97×20.43m dimensions exactly, no scale/translation. Current anchor only orientation hint, not approved world placement.",
+          "url": "https://www.openstreetmap.org/way/105191199"
+        },
+        {
+          "title": "Original 1988 passport visually independently reviewed by archive agent; #2,2а,2б ensemble; main #2 residential/commercial first half XIX; F.I. Ilyinsky estate since 1901. Distinguish original old address nomenclature from current lit.Б. Another embedded inventory GIKЭ dates second half XIX, not harmonized.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/4/49/Passport_3700001410.pdf#page=2"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "scene93OverlapM2": 0,
+        "sceneMinGapM": 12.201032853521058,
+        "closestScene": "CT03",
+        "roads116NoOverlap": true,
+        "roadClearanceM": 110.16599217892636,
+        "labels56NoOverlap": true,
+        "labelClearanceM": 201.3632617080811,
+        "currentOSMSHA256": "17618f595ec756fed50b1a29f6d666238c4b7c1f49e2946cbbce53c1b98c1220",
+        "currentWay": 105191199,
+        "currentBodyIoU": 0.9967388234492696,
+        "bodyOutsideCurrentM2": 1.1151466401309533,
+        "current18NeighborsNoOverlap": true,
+        "currentMinBuildingGapM": 1.8552347136152583,
+        "nearestCurrent": "105191318",
+        "currentPedestrianAxisGapM": 0.36952324239159334,
+        "oldCT01GapM": 57.051459491776676,
+        "oldCT02GapM": 59.01664019656689,
+        "oldCT05ContextGapM": 6.774780774773263,
+        "noSupportClip": true
+      },
+      "decision": "PASS direct current-site estimated retained building only after staged runtime guard."
+    }
+  ],
+  "guard": {
+    "originalAsset": "center07.glb",
+    "originalSHA256": "9346658c217a11bc73a3daee0e63a32dedaa035107869e1875a2b5592add412f",
+    "priorRemainingAsset": "center07-retained-central.glb",
+    "priorRemainingSHA256": "bd91f75a2cd6c13c3c87d39ed7e481fd8bfb9154582927650a5014265e977ef8",
+    "newRemainingAsset": "center07-retained-CT01-02.glb",
+    "newRemainingSHA256": "d4dc770648470a37a854862aea4a4e2e049ff1e40f3b72d05db4c535d28368c7",
+    "retainedRoots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "removedCT04Roots": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "remainingLayout": {
+      "units": [
+        {
+          "prefix": "CT-01",
+          "group": "CT-01",
+          "level": 22.493,
+          "gradeMin": 21.385,
+          "gradeMax": 22.393,
+          "gradeSpan": 1.008,
+          "maxSupport": 1.725,
+          "minClearance": 0.1,
+          "floorArea": 202.68,
+          "layers": [
+            {
+              "localTop": 0.0,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -32.609,
+                      31.857
+                    ],
+                    [
+                      -36.811,
+                      21.139
+                    ],
+                    [
+                      -51.617,
+                      26.944
+                    ],
+                    [
+                      -47.415,
+                      37.662
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.32,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -33.125,
+                      30.502
+                    ],
+                    [
+                      -32.982,
+                      30.446
+                    ],
+                    [
+                      -34.265,
+                      27.176
+                    ],
+                    [
+                      -34.407,
+                      27.232
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.5,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -36.64,
+                      21.575
+                    ],
+                    [
+                      -36.489,
+                      21.515
+                    ],
+                    [
+                      -36.634,
+                      21.144
+                    ],
+                    [
+                      -36.786,
+                      21.204
+                    ],
+                    [
+                      -36.769,
+                      21.247
+                    ],
+                    [
+                      -36.811,
+                      21.139
+                    ],
+                    [
+                      -34.57,
+                      26.855
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -32.763,
+                      31.465
+                    ],
+                    [
+                      -32.609,
+                      31.857
+                    ],
+                    [
+                      -32.634,
+                      31.793
+                    ],
+                    [
+                      -32.483,
+                      31.734
+                    ],
+                    [
+                      -32.628,
+                      31.362
+                    ],
+                    [
+                      -32.78,
+                      31.422
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -33.045,
+                      32.028
+                    ],
+                    [
+                      -32.985,
+                      32.18
+                    ],
+                    [
+                      -32.614,
+                      32.034
+                    ],
+                    [
+                      -32.673,
+                      31.883
+                    ],
+                    [
+                      -32.609,
+                      31.857
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -47.35,
+                      37.637
+                    ],
+                    [
+                      -47.291,
+                      37.788
+                    ],
+                    [
+                      -46.92,
+                      37.643
+                    ],
+                    [
+                      -46.979,
+                      37.491
+                    ],
+                    [
+                      -34.498,
+                      32.598
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.52,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -36.387,
+                      22.183
+                    ],
+                    [
+                      -36.244,
+                      22.127
+                    ],
+                    [
+                      -36.587,
+                      21.252
+                    ],
+                    [
+                      -36.489,
+                      21.515
+                    ],
+                    [
+                      -36.627,
+                      21.57
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -36.264,
+                      22.495
+                    ],
+                    [
+                      -35.921,
+                      23.37
+                    ],
+                    [
+                      -35.779,
+                      23.314
+                    ],
+                    [
+                      -36.121,
+                      22.439
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -35.313,
+                      24.501
+                    ],
+                    [
+                      -35.656,
+                      23.626
+                    ],
+                    [
+                      -35.799,
+                      23.682
+                    ],
+                    [
+                      -35.456,
+                      24.557
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -35.191,
+                      24.813
+                    ],
+                    [
+                      -35.334,
+                      24.869
+                    ],
+                    [
+                      -34.991,
+                      25.744
+                    ],
+                    [
+                      -34.848,
+                      25.688
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -34.868,
+                      26.056
+                    ],
+                    [
+                      -34.525,
+                      26.93
+                    ],
+                    [
+                      -34.383,
+                      26.875
+                    ],
+                    [
+                      -34.725,
+                      26.0
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -32.767,
+                      31.417
+                    ],
+                    [
+                      -32.628,
+                      31.362
+                    ],
+                    [
+                      -32.526,
+                      31.624
+                    ],
+                    [
+                      -32.864,
+                      30.748
+                    ],
+                    [
+                      -33.007,
+                      30.804
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.56,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -33.039,
+                      32.042
+                    ],
+                    [
+                      -34.368,
+                      32.563
+                    ],
+                    [
+                      -34.312,
+                      32.705
+                    ],
+                    [
+                      -32.929,
+                      32.163
+                    ],
+                    [
+                      -32.985,
+                      32.18
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -35.039,
+                      32.99
+                    ],
+                    [
+                      -35.095,
+                      32.848
+                    ],
+                    [
+                      -36.478,
+                      33.39
+                    ],
+                    [
+                      -36.422,
+                      33.533
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -37.205,
+                      33.675
+                    ],
+                    [
+                      -38.588,
+                      34.217
+                    ],
+                    [
+                      -38.532,
+                      34.36
+                    ],
+                    [
+                      -37.149,
+                      33.818
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -39.259,
+                      34.645
+                    ],
+                    [
+                      -39.315,
+                      34.502
+                    ],
+                    [
+                      -40.698,
+                      35.044
+                    ],
+                    [
+                      -40.642,
+                      35.187
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -42.808,
+                      35.871
+                    ],
+                    [
+                      -42.752,
+                      36.014
+                    ],
+                    [
+                      -41.369,
+                      35.472
+                    ],
+                    [
+                      -41.425,
+                      35.329
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -43.479,
+                      36.299
+                    ],
+                    [
+                      -43.535,
+                      36.156
+                    ],
+                    [
+                      -44.918,
+                      36.699
+                    ],
+                    [
+                      -44.862,
+                      36.841
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -45.589,
+                      37.126
+                    ],
+                    [
+                      -45.645,
+                      36.984
+                    ],
+                    [
+                      -46.974,
+                      37.505
+                    ],
+                    [
+                      -46.92,
+                      37.643
+                    ],
+                    [
+                      -46.972,
+                      37.669
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.62,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -32.864,
+                      30.748
+                    ],
+                    [
+                      -32.526,
+                      31.624
+                    ],
+                    [
+                      -32.521,
+                      31.622
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "prefix": "CT-02",
+          "group": "CT-02",
+          "level": 24.09,
+          "gradeMin": 22.619,
+          "gradeMax": 23.99,
+          "gradeSpan": 1.371,
+          "maxSupport": 1.846,
+          "minClearance": 0.1,
+          "floorArea": 434.45,
+          "layers": [
+            {
+              "localTop": 0.0,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -45.055,
+                      2.354
+                    ],
+                    [
+                      -54.943,
+                      -22.866
+                    ],
+                    [
+                      -68.463,
+                      -17.565
+                    ],
+                    [
+                      -58.576,
+                      7.654
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.34,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -53.538,
+                      -19.323
+                    ],
+                    [
+                      -50.521,
+                      -11.626
+                    ],
+                    [
+                      -50.378,
+                      -11.682
+                    ],
+                    [
+                      -53.395,
+                      -19.379
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -49.45,
+                      -8.896
+                    ],
+                    [
+                      -46.433,
+                      -1.2
+                    ],
+                    [
+                      -46.29,
+                      -1.256
+                    ],
+                    [
+                      -49.308,
+                      -8.952
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            },
+            {
+              "localTop": 0.4,
+              "polygons": [
+                {
+                  "outer": [
+                    [
+                      -54.522,
+                      -21.793
+                    ],
+                    [
+                      -53.77,
+                      -19.874
+                    ],
+                    [
+                      -53.279,
+                      -20.067
+                    ],
+                    [
+                      -54.031,
+                      -21.985
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -49.623,
+                      -9.297
+                    ],
+                    [
+                      -49.132,
+                      -9.489
+                    ],
+                    [
+                      -49.884,
+                      -11.408
+                    ],
+                    [
+                      -50.375,
+                      -11.215
+                    ]
+                  ],
+                  "holes": []
+                },
+                {
+                  "outer": [
+                    [
+                      -45.737,
+                      -0.831
+                    ],
+                    [
+                      -46.228,
+                      -0.638
+                    ],
+                    [
+                      -45.476,
+                      1.281
+                    ],
+                    [
+                      -44.985,
+                      1.088
+                    ]
+                  ],
+                  "holes": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "drape": {},
+      "notes": "Technical terrain interface. No historic elevation source; no claim of historic plinth height."
+    },
+    "removedFoundationPrefix": "CT-04",
+    "sourceBINByteExact": true,
+    "retainedWorldVerticesExact": true,
+    "legacyFallback": "Keep existing whole/rest and CT03 gate intact; only when existing CT03 ready AND CT04 R2 ready AND new residual ready AND estimates ON, show new residual+CT04 R2; hide prior residual. On CT04 or new residual fail/delay show prior residual with CT04 at old source, CT03 unchanged. On CT03 failure or estimates OFF use original full exactly as existing guard; CT04 hidden. CT05 context unchanged. Residual 2D pin CT01/02 only when CT04 active, otherwise prior CT01/02/04."
+  }
+}

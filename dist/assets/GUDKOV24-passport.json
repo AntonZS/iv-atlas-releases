@@ -1,0 +1,60 @@
+{
+  "key": "GUDKOV-STEPANOVA-24",
+  "name": "Дом Н.М. Гудкова, Степанова 24 (Широкая/Напалковская)",
+  "date": "1893",
+  "status": "Local retained original core; direct present location candidate only after independent GIS QA",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1b5/Иваново.%20Застройка%20Степанова%202019.pdf",
+      "pages": "12,27",
+      "facts": "2020 GIKЭ actual text p12 confirms 1893 rectangular two-floor house under hip: lower brick plastered, upper log boarded, front three bays 2+3+2, lower segmental arches, upper carved casing with complex columns and arched caps, frieze. Actual p27 photo6 shows retained frontage and upper dormer, exact historic dormer date and geometry unverified."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/591569888",
+      "facts": "Modern 4-corner two-storey building mapped at exact address. Current proxy, not historical survey, no rescale. No modern attached volume."
+    }
+  ],
+  "OSM": {
+    "way": 591569888,
+    "rawWGS84LonLat": [
+      [
+        40.9743422,
+        56.9974515
+      ],
+      [
+        40.9741505,
+        56.9973535
+      ],
+      [
+        40.9743342,
+        56.9972469
+      ],
+      [
+        40.9745259,
+        56.9973448
+      ]
+    ],
+    "UTM37N": [
+      [
+        619924.3233271396,
+        6318824.258333563
+      ],
+      [
+        619935.8237816832,
+        6318812.717535316
+      ],
+      [
+        619947.1521904714,
+        6318823.9492996065
+      ],
+      [
+        619935.6514103333,
+        6318835.501195463
+      ]
+    ],
+    "area": 260.03589755095504,
+    "frontLength": 16.292651069875095,
+    "depth": 15.952597742979318
+  },
+  "uncertainty": "Modern footprint exact mapped corners, not original surveyed dimensions. Height 7.0 eave/9.55 ridge inferred, not historic elevations. Seven street axes, pilasters and arch caps photo/description supported, simplified carved detail. Historical colour unknown, representative brick/wood/light trim. Visible late-state dormer omitted: historic phase unconfirmed. No unseen side/rear openings asserted or modern infrastructure included."
+}

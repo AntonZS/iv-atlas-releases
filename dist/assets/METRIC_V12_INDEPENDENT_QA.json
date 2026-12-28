@@ -1,0 +1,261 @@
+{
+  "status": "PASS current bounded metric geometry and directly confirmed historical topology; no historic metrology",
+  "baseVersion": "0.8.2",
+  "combinedLengthM": 20317.716314357753,
+  "combinedEdges": 99,
+  "combinedComponents": 11,
+  "combinedCycleRank": 18,
+  "newLengthM": 1634.9945582403627,
+  "newEdges": 11,
+  "prior88RecordsExact": true,
+  "unrelated10MeshesExact": true,
+  "mergedPrior11And12AreaComparison": {
+    "oldSurfaceLostM2": 5.6860074288429396e-09,
+    "addedSurfaceM2": 3254.02395586621,
+    "oldAreaM2": 13200.356402065225,
+    "newAreaM2": 16454.38035792584
+  },
+  "effectiveComponentAliases": {
+    "12": 11
+  },
+  "mergedNorthSourceRecords": 36,
+  "mergedNorthEffectiveEdges": 38,
+  "mergedNorthEffectiveNodes": 32,
+  "mergedNorthCycleRank": 7,
+  "mergedNorthLengthM": 8241.808773295847,
+  "nodeIncidenceOnlySplits": {
+    "M81": [
+      {
+        "index": 1,
+        "nodeID": "1022722376",
+        "legacyXN": [
+          -701.8154614461737,
+          2384.0280569272404
+        ]
+      }
+    ],
+    "M82A": [
+      {
+        "index": 1,
+        "nodeID": "1022723157",
+        "legacyXN": [
+          -608.5381558579887,
+          2423.3718127398556
+        ]
+      }
+    ]
+  },
+  "actualThreeTriangles": 5751,
+  "actualThreeTerrainProbes": 51759,
+  "actualThreeTerrainMinGapM": 0.07999302341869097,
+  "actualThreeTerrainMaxGapM": 0.08000870321995279,
+  "newToOldExactNodeCrossings": [
+    {
+      "new": "M89",
+      "old": "M83",
+      "sharedSourceNodeIDs": [
+        "688357638"
+      ],
+      "exactPoint": [
+        -344.74369531266956,
+        2304.051005198747
+      ]
+    },
+    {
+      "new": "M89",
+      "old": "M84",
+      "sharedSourceNodeIDs": [
+        "688357638"
+      ],
+      "exactPoint": [
+        -344.74369531266956,
+        2304.051005198747
+      ]
+    },
+    {
+      "new": "M93",
+      "old": "M82C",
+      "sharedSourceNodeIDs": [
+        "1022721601"
+      ],
+      "exactPoint": [
+        -528.3520702893027,
+        2457.7912436965635
+      ]
+    },
+    {
+      "new": "M94",
+      "old": "M82A",
+      "sharedSourceNodeIDs": [
+        "1022723157"
+      ],
+      "exactPoint": [
+        -608.5381558579887,
+        2423.3718127398556
+      ]
+    },
+    {
+      "new": "M95",
+      "old": "M81",
+      "sharedSourceNodeIDs": [
+        "1022722376"
+      ],
+      "exactPoint": [
+        -701.8154614461737,
+        2384.0280569272404
+      ]
+    },
+    {
+      "new": "M100",
+      "old": "M78",
+      "sharedSourceNodeIDs": [
+        "1022724724"
+      ],
+      "exactPoint": [
+        -711.3368760309144,
+        2379.6977592723574
+      ]
+    },
+    {
+      "new": "M100",
+      "old": "M81",
+      "sharedSourceNodeIDs": [
+        "1022724724"
+      ],
+      "exactPoint": [
+        -711.3368760309144,
+        2379.6977592723574
+      ]
+    }
+  ],
+  "allAcceptedConflicts": 0,
+  "allPrior43LabelsRemainClear": true,
+  "nearestExistingLabelRibbonM": [
+    4.681071160672387,
+    "M93",
+    "label-41"
+  ],
+  "nearestByCategoryM": {
+    "actualGLB": [
+      16.08012985850204,
+      "M95",
+      "garelina-ct58"
+    ],
+    "currentOSMBuilding": [
+      2.1993424384263185,
+      "M100",
+      "1459750019"
+    ],
+    "currentOSMRail": [
+      390.9764920810394,
+      "M98",
+      "29352198"
+    ],
+    "foundation": [
+      16.170250743067488,
+      "M95",
+      "garelina-ct58"
+    ],
+    "kokuy": [
+      2656.9501032594467,
+      "M92",
+      "researchMask"
+    ],
+    "old1915GraphicDiagnostic": [
+      0.0,
+      "M100",
+      "Q051"
+    ],
+    "rail": [
+      338.9588557895254,
+      "M98",
+      "2"
+    ],
+    "water": [
+      727.072836065559,
+      "M92",
+      "0"
+    ]
+  },
+  "heldM82BUnchanged": true,
+  "boundedAlternativeAroundHeldM82B": {
+    "lengthM": 601.534721636856,
+    "segments": [
+      [
+        "M93",
+        "1022721601",
+        "1022724403",
+        221.28312817701263
+      ],
+      [
+        "M90",
+        "1022724403",
+        "1022722231",
+        96.21241996511765
+      ],
+      [
+        "M94",
+        "1022722231",
+        "5774127707",
+        6.179799532504176
+      ],
+      [
+        "M94",
+        "5774127707",
+        "1022723157",
+        214.01807052259062
+      ],
+      [
+        "M82A",
+        "1022723157",
+        "1022723180",
+        52.91854491110329
+      ],
+      [
+        "M82A",
+        "1022723180",
+        "13516573959",
+        10.9227585285278
+      ]
+    ]
+  },
+  "heldNew": {
+    "M97": {
+      "lengthM": 146.88471883972892,
+      "labelID": "label-41",
+      "intersectionM2": 20.012253449270546,
+      "scope": "No physical obstacle, display HOLD only; preserve existing glyph until separate label decision."
+    },
+    "M99": {
+      "lengthM": 333.36071610149975,
+      "scope": "Modern 4th Northern junction historical identity not independently verified (1951 enlargement), no full route."
+    }
+  },
+  "sources": {
+    "primary1915": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+    "rawPixelCrop": [
+      8650,
+      2850,
+      10500,
+      4650
+    ],
+    "directFindings": [
+      "Granychniy from 1st Grachevskaya through Novo-Uspenskaya, Uspenskaya, Preobrazhenskaya and Krestovaya continuous; each of the four old rows visibly reaches the same first unnamed transverse lane, current bounded 2nd Northern candidate.",
+      "The unnamed first transverse crosses Preobrazhenskaya and Krestovaya and continues a short stretch beyond toward park-edge lane. Modern offsets W1N/K2 are exact current source topology only; no historical junction metrology.",
+      "Krestovaya row continuous between first and second unnamed transverse lanes, current Zvezdnaya 2nd→3rd North. Novo-Uspenskaya visible past second lane toward rail-side junction but identification of modern 4th Northern precise old crossing not verified; M99 HOLD.",
+      "Srednyaya current 3rd Napornaya branch is physically clear but existing label geometry overlaps; M97 display HOLD pending separate typography revision."
+    ],
+    "registerSources": [
+      "https://www.ivanovonews.ru/news/1287760/",
+      "https://www.ivanovonews.ru/news/1287978/",
+      "https://www.ivanovonews.ru/news/1287980/"
+    ],
+    "sourceCaveats": "Current 1st–4th Western fragments reflect historic row names respectively Krestovaya, Preobrazhenskaya, Uspenskaya, Novo-Uspenskaya; counterpart current Zvezdnaya/Napornaya/Detская offset segments not automatically joined. Martynovsky ambiguous HOLD; no labels invented."
+  },
+  "notes": [
+    "Current WGS84/UTM37N exact nodes; 2m illustrative ribbon. No historical width, grade, pavement or red line positions.",
+    "Preserve all older source record component IDs including 12; effectiveComponentBySource maps old12 to11 for viewer grouping. Source incidence split M81 index1 and M82A index1 only; no source record split/change.",
+    "M82B 27.19m current building obstacle remains physically absent; alternative route network connects via actual other historical streets; 601.53m exact source path, not a historical travel-time or turn-permission reconstruction.",
+    "Current six placed cores and active earlier models remain unchanged; old 43 glyphs preserved. No actual WebGL claim."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "segments": [
+    {
+      "id": "M125",
+      "lengthUTMM": 92.75848339419487,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 5.806190389576063,
+        "actualScene": 393.4514045638548,
+        "labels": 79.58248049887793,
+        "Kokuy": 2763.840516401655
+      }
+    },
+    {
+      "id": "M126",
+      "lengthUTMM": 66.36921537796307,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 2.822293150421534,
+        "actualScene": 418.4627266759628,
+        "labels": 62.78426207134754,
+        "Kokuy": 2776.4789030590246
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m technical current ribbon; exact present shared endpoints only. Current20m coverage complete; no historical width/measurement."
+}

@@ -1,0 +1,291 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9892,56.9952,40.9940,56.9975",
+  "sourceSHA256": "5c2da76d70d19a58a9e2a93826319dd16c78f1c6b3d04f80d41ad10bf0f88515",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M118",
+      "historicalRef": "S045",
+      "historicalSemantics": {
+        "names": [
+          "Воскресенская"
+        ],
+        "aliases": [
+          "Куваевская (с 1873)",
+          "Новая Задняя",
+          "Малая Круглиха"
+        ],
+        "source": "https://culture37.ru/object/zastrojka-uliczy-arseniya-kompleks/",
+        "toponymSource": "https://www.ivanovonews.ru/news/1287746/",
+        "scope": "Official historic ensemble and 1988 passport embedded in GIKЭ2021 p22 attest original streets Novaya Zadnyaya and Malaya Kruglikha, later Kuvaevskaya from1873, Voskresenskaya from1899, Arsenia from1927. TOP0004/S045. Bounded east continuation from exact M117 endpoint506589936 at present Marii Ryabinina to Bubnova junction506589937, stopping before divided modern geometry; no M.Ryabinina extension or inferred old junction. Earlier two names describe prior merged corridors, not identical current historic geometry. Exact modern vertices only, no historic width/length/grade or exact historical junction coordinates."
+      },
+      "currentName": "улица Арсения",
+      "startHistoricalNode": "506589936",
+      "endHistoricalNode": "506589937",
+      "sourceWayIds": [
+        "68369878",
+        "1214339396"
+      ],
+      "nodes": [
+        {
+          "id": "506589936",
+          "wgsLonLat": [
+            40.9897954,
+            56.9969398
+          ],
+          "utmEN": [
+            620875.8956100747,
+            6318805.796067424
+          ],
+          "viewerPhysicalXN": [
+            593.9090021209714,
+            -1120.6687908437646
+          ],
+          "legacyXN": [
+            569.2972861046935,
+            -1074.228036569873
+          ]
+        },
+        {
+          "id": "1142360973",
+          "wgsLonLat": [
+            40.9904382,
+            56.9966987
+          ],
+          "utmEN": [
+            620915.7200061622,
+            6318780.102276197
+          ],
+          "viewerPhysicalXN": [
+            622.0757348176012,
+            -1158.7842549044815
+          ],
+          "legacyXN": [
+            596.2967833767714,
+            -1110.7639876514281
+          ]
+        },
+        {
+          "id": "4148263741",
+          "wgsLonLat": [
+            40.9906653,
+            56.9966605
+          ],
+          "utmEN": [
+            620929.6376060846,
+            6318776.253126738
+          ],
+          "viewerPhysicalXN": [
+            633.7332530462662,
+            -1167.3058631978874
+          ],
+          "legacyXN": [
+            607.4712115578469,
+            -1118.9324586753698
+          ]
+        },
+        {
+          "id": "1142361035",
+          "wgsLonLat": [
+            40.9909108,
+            56.9966593
+          ],
+          "utmEN": [
+            620944.5527805776,
+            6318776.554258968
+          ],
+          "viewerPhysicalXN": [
+            647.7913974368463,
+            -1172.298025762324
+          ],
+          "legacyXN": [
+            620.9467834394716,
+            -1123.7177449558903
+          ]
+        },
+        {
+          "id": "4148263749",
+          "wgsLonLat": [
+            40.9913242,
+            56.9965158
+          ],
+          "utmEN": [
+            620970.12770108,
+            6318761.316517287
+          ],
+          "viewerPhysicalXN": [
+            666.3263024387901,
+            -1195.5944337860717
+          ],
+          "legacyXN": [
+            638.7135980156643,
+            -1146.0487448507292
+          ]
+        },
+        {
+          "id": "4148263742",
+          "wgsLonLat": [
+            40.991924,
+            56.9963009
+          ],
+          "utmEN": [
+            621007.2563007105,
+            6318738.463183636
+          ],
+          "viewerPhysicalXN": [
+            692.975739366159,
+            -1230.0997273066223
+          ],
+          "legacyXN": [
+            664.2586765795334,
+            -1179.1241316311002
+          ]
+        },
+        {
+          "id": "1142361023",
+          "wgsLonLat": [
+            40.9920761,
+            56.9962464
+          ],
+          "utmEN": [
+            621016.6716200005,
+            6318732.667462546
+          ],
+          "viewerPhysicalXN": [
+            699.7335339776612,
+            -1238.8502034232988
+          ],
+          "legacyXN": [
+            670.7364267376249,
+            -1187.5119861467876
+          ]
+        },
+        {
+          "id": "11251085129",
+          "wgsLonLat": [
+            40.9927243,
+            56.9960311
+          ],
+          "utmEN": [
+            621056.7418240234,
+            6318709.855804074
+          ],
+          "viewerPhysicalXN": [
+            729.149286126745,
+            -1274.3566329568337
+          ],
+          "legacyXN": [
+            698.9331838290265,
+            -1221.5470216497379
+          ]
+        },
+        {
+          "id": "11154571796",
+          "wgsLonLat": [
+            40.9932034,
+            56.9958667
+          ],
+          "utmEN": [
+            621086.3760562473,
+            6318692.4092960395
+          ],
+          "viewerPhysicalXN": [
+            750.7002793554941,
+            -1301.1544510198112
+          ],
+          "legacyXN": [
+            719.5910992911136,
+            -1247.2343324032345
+          ]
+        },
+        {
+          "id": "1142360922",
+          "wgsLonLat": [
+            40.9933088,
+            56.9958305
+          ],
+          "utmEN": [
+            621092.8956036639,
+            6318688.567527557
+          ],
+          "viewerPhysicalXN": [
+            755.4402625947806,
+            -1307.0532850133384
+          ],
+          "legacyXN": [
+            724.1346566116302,
+            -1252.888717454992
+          ]
+        },
+        {
+          "id": "506589937",
+          "wgsLonLat": [
+            40.9933951,
+            56.9958009
+          ],
+          "utmEN": [
+            621098.2335941117,
+            6318685.426406196
+          ],
+          "viewerPhysicalXN": [
+            759.3227575348034,
+            -1311.8789475029419
+          ],
+          "legacyXN": [
+            727.8562601313223,
+            -1257.514403459376
+          ]
+        }
+      ],
+      "lengthUTMM": 255.43437198205814,
+      "lengthViewerPhysicalM": 255.43437198205814,
+      "tagsByWay": {
+        "68369878": {
+          "highway": "residential",
+          "lanes": "1",
+          "maxspeed": "60",
+          "name": "улица Арсения",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "1214339396": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "60",
+          "name": "улица Арсения",
+          "oneway": "yes",
+          "priority_road": "end",
+          "surface": "asphalt"
+        }
+      }
+    }
+  ],
+  "note": "Current exact geometry only, historical identity from official historic ensemble, GIKЭ2021 p22 and TOP0004/S045."
+}

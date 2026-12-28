@@ -1,0 +1,43 @@
+{
+  "id": "CT-302",
+  "name": "Дом Фурмановых — раннее пятиосное ядро",
+  "target": "conditional local hypothesis of late XIX to 1917 phase",
+  "status": "local illustrative research; no metric world placement",
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/b/be/Passport_3700000046.pdf",
+  "pages": {
+    "2": "1949 passport late area 214.2 m², volume 1583 m³, height 8.5 m; area type and height datum not stated",
+    "3": "real 1949 corner photograph, source for late front/side metric ratio and surviving right-hand early part; caption in original passport",
+    "5": "1969 repairs not substantially altering late appearance",
+    "6": "brick lower floor, timber upper floor, metal hipped roof (late phase)",
+    "12": "late aerial view of shared roof; not proof of prior hip geometry",
+    "13": "late corner view",
+    "14": "museum model, not survey; labels explicitly separate left three-axis addition at end of 1930s from right five-axis part built late XIX century"
+  },
+  "photoFit": "CT302-photo-fit.json",
+  "model": {
+    "widthM": 13.7,
+    "depthM": 9.1,
+    "eavesM": 5.5,
+    "beltM": 2.67,
+    "ridgeM": 7.4,
+    "frontAxes": 5,
+    "observedSideUpperAxes": 4,
+    "observedSideLowerApproxAxes": 3,
+    "roof": "simple low hip as hypothesis; no early roof photograph",
+    "rear": "plain without invented windows",
+    "left": "plain, historical seam wall unseen",
+    "materials": "brick lower and wood upper supported by late passport; colors illustrative"
+  },
+  "confidence": {
+    "identity": "documented lost building; 2015 article p56 confirms absent, exact year not established",
+    "earlyFront": "five-bay phase marked in photographed museum model; actual 1949 photo shows late retained geometry",
+    "dimensions": "conditional proxy from late area and perspective, not measured historical dimensions; approximate W 12.7–14.6 m and D 8.5–9.7 conditional perturbation; uncertainty from interpretation larger Sensitivity ranges are conditional perturbation experiments, not statistical confidence or full error bounds.",
+    "depthRetention": "assumes early right-hand body shares late side depth; no early plan",
+    "vertical": "eaves and belt proxy from photo; stated height 8.5m and volume 1583m³ are not fitted/reconciled, no datum, no survey claim",
+    "roof": "early silhouette unknown, neutral illustrative assumption",
+    "world": "HOLD"
+  },
+  "lossSource": "https://director-iv.ru/media/pdf/2015/dir_11-2015.pdf#page=56",
+  "integration": "Use existing CT302 queue record, no new ID; local gallery only, not actual city scene; no archival photo redistribution.",
+  "sourceSHA256": "2d36ff7893bdd4cbadc9e62d8833de4d20345a09f0e45da46e997f26801b6833"
+}

@@ -1,0 +1,147 @@
+{
+  "basis": "Actual .8.9 source/compiled UI and headless GLTFLoader+placeAssembly+reconstructionGroup. No WebGL claim; canonical read only.",
+  "id": "CT26–28",
+  "asset": "assets/kokushkin07.glb",
+  "assetSHA256": "4666709b82c9344b51476ef4ef36f35d5d8520f4d18cb0124c6a28f2b0e3882e",
+  "sourceAnchorLegacyXN": [
+    -371.07614385848296,
+    307.83186310583613
+  ],
+  "sourceCommonShiftRaw": [
+    12.0,
+    0.0
+  ],
+  "sourceCommonShiftM": 26.16425220487479,
+  "sourceDiagramRMSM": 0.6694849002974987,
+  "sourceModernTieRMSBeforeShiftM": 2.174913876764693,
+  "actualRuntime": {
+    "reconstructed": true,
+    "experimentalPlacement": false,
+    "isIllustrative": false,
+    "defaultGroup": "detailed",
+    "detailedChecked": true,
+    "experimentalChecked": false,
+    "illustrativeChecked": false,
+    "genericFactoryToggleChecked": false,
+    "sourcePinEligibleWhenIllustrativeOff": true,
+    "activeImportedMeshes": 21,
+    "assignedFoundationPrefixes": [
+      "CT-26",
+      "CT-27",
+      "CT-28"
+    ],
+    "supportVertices": 2788,
+    "unassigned": [],
+    "parentFOnce": 1.043231746605853
+  },
+  "actualProjected": {
+    "fullM2": 3813.3541650541006,
+    "supportM2": 3666.0612241100234,
+    "V16physicalComponents": 14,
+    "V16FullMinGapM": 141.18388929698887,
+    "V16SupportMinGapM": 141.2902230772986,
+    "V16NearestComponent": 5,
+    "allV16OverlapsM2": 0,
+    "metricLabelFullMinGapM": 144.5817585494566,
+    "metricLabelSupportMinGapM": 144.72005989303352,
+    "all52LabelOverlapM2": 0,
+    "allSevenActualProjectedPairChecks": [
+      {
+        "id": 291,
+        "bodyGapM": 328.20996337598973,
+        "supportGapM": 328.6510002706642,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      },
+      {
+        "id": 214,
+        "bodyGapM": 1897.4431421712072,
+        "supportGapM": 1897.9644612894674,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      },
+      {
+        "id": 206,
+        "bodyGapM": 1024.0451409569055,
+        "supportGapM": 1024.3357649673605,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      },
+      {
+        "id": 200,
+        "bodyGapM": 1480.0677379838605,
+        "supportGapM": 1480.579320074179,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      },
+      {
+        "id": 243,
+        "bodyGapM": 1122.133644857124,
+        "supportGapM": 1122.4252453513297,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      },
+      {
+        "id": 194,
+        "bodyGapM": 889.0977476493424,
+        "supportGapM": 889.4901880590473,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      },
+      {
+        "id": 108,
+        "bodyGapM": 1007.0927728430772,
+        "supportGapM": 1007.5129077179346,
+        "bodyOverlapM2": 0,
+        "supportOverlapM2": 0,
+        "crossBodySupportOverlapM2": 0
+      }
+    ]
+  },
+  "otherLegacyGroupsDiagnostic": [
+    {
+      "asset": "kuvaev07",
+      "sourcePlacementBasis": "common local translation14.753525m",
+      "actualV16FullGapM": 4.2993577574525075,
+      "actualV16SupportGapM": 4.517949922176325,
+      "allRoadOverlapM2": 0,
+      "allLabelOverlapM2": 0,
+      "defaultDetailed": true
+    },
+    {
+      "asset": "gandurin07",
+      "sourcePlacementBasis": "legal diagram RMS1.708m/max3.251m, OSM tie RMS1.011m/max1.289m; approximate current proxy",
+      "actualV16FullGapM": 10.965738460882672,
+      "actualV16SupportGapM": 11.135857513617779,
+      "allRoadOverlapM2": 0,
+      "allLabelOverlapM2": 0,
+      "defaultDetailed": true
+    },
+    {
+      "asset": "fokin07",
+      "sourcePlacementBasis": "shiftRaw[-2.13078,-1.54420] /5.737590m",
+      "actualV16FullGapM": 12.53272946087956,
+      "actualV16SupportGapM": 12.657618728375143,
+      "allRoadOverlapM2": 0,
+      "allLabelOverlapM2": 0,
+      "defaultDetailed": true
+    },
+    {
+      "asset": "yamanovsky07",
+      "sourcePlacementBasis": "common shift raw[0,9] /19.623189m",
+      "actualV16FullGapM": 139.46060587272825,
+      "actualV16SupportGapM": 139.6874855882711,
+      "allRoadOverlapM2": 0,
+      "allLabelOverlapM2": 0,
+      "defaultDetailed": true
+    }
+  ],
+  "decision": "HOLD absolute metric placement for existing CT26–28; keep unchanged local model/preview/source passport, foundation and old anchor archived. Source-only optional display default OFF in dedicated group is appropriate, not physical conflict removal. Do not move or remove models. User-visible caveat common >26m modern map vs graphic historical placement; exact location not surveyed. Separate from generic factory mass toggle and seven verified primary placements. No blanket change to other old groups; source status review separately. Existing metric roads/labels/walk unaffected. In source review, morphology/phase confidence and position are independent.",
+  "integrationGuard": "Exact allowlist asset kokushkin07.glb only; separate default-off Three group, mount unchanged GLB+current support, set on change; suppress own 2D/3D pins while OFF (source directory/preview accessible), avoid toggle coupling. Explicit user selection of research preview can enable only this layer or show own preview. Preserve existing detailed, experimental, illustrative and independent seven groups. Test true actual GLTFLoader and explicit both toggle states, one model instance, unchanged D/GLB/support anchors."
+}

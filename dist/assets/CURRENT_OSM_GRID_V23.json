@@ -1,0 +1,143 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9922,56.9968,40.9965,56.9995",
+  "sourceSHA256": "98b9be41d77abb0a8adf6f319b1696ab8db92f90fb04252aad24c9a07b39d1a9",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M119",
+      "historicalRef": "S042",
+      "historicalSemantics": {
+        "names": [
+          "1-я Борисовская"
+        ],
+        "aliases": [
+          "Новая Волостная",
+          "Благовещенская (официальное название 1899 не закрепилось)"
+        ],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf#page=5",
+        "toponymSource": "https://www.ivanovonews.ru/news/1287980/",
+        "scope": "TOP0268/S042 names 1-я Борисовская, earlier Новая Волостная, formal 1899 Благовещенская did not persist; not 2-я Борисовская (Сакко). Official GIKЭ2026 p5 original Düringer house on Новая Волостная. Bounded exact contemporary III Internatsionala from M.Ryabinina506589963 to Bubnova506589966; no forced present or historical join to other components and no historical width, length, grade or exact junction coordinates."
+      },
+      "currentName": "улица Третьего Интернационала",
+      "startHistoricalNode": "506589963",
+      "endHistoricalNode": "506589966",
+      "sourceWayIds": [
+        "111622023"
+      ],
+      "nodes": [
+        {
+          "id": "506589963",
+          "wgsLonLat": [
+            40.9929311,
+            56.9988546
+          ],
+          "utmEN": [
+            621060.132935711,
+            6319024.443788893
+          ],
+          "viewerPhysicalXN": [
+            843.5561919269484,
+            -981.2898150873277
+          ],
+          "legacyXN": [
+            808.599042994476,
+            -940.6249553658113
+          ]
+        },
+        {
+          "id": "11208506078",
+          "wgsLonLat": [
+            40.9930139,
+            56.9988131
+          ],
+          "utmEN": [
+            621065.296563843,
+            6319019.972099368
+          ],
+          "viewerPhysicalXN": [
+            846.8051139116848,
+            -987.2984396074436
+          ],
+          "legacyXN": [
+            811.7133289575966,
+            -946.3845812012643
+          ]
+        },
+        {
+          "id": "5414019590",
+          "wgsLonLat": [
+            40.9935266,
+            56.9985641
+          ],
+          "utmEN": [
+            621097.2442552237,
+            6318993.17028489
+          ],
+          "viewerPhysicalXN": [
+            867.2121852423778,
+            -1023.6652333018714
+          ],
+          "legacyXN": [
+            831.2747268896355,
+            -981.2443271903476
+          ]
+        },
+        {
+          "id": "506589966",
+          "wgsLonLat": [
+            40.9958314,
+            56.997433
+          ],
+          "utmEN": [
+            621240.9056829446,
+            6318871.381290141
+          ],
+          "viewerPhysicalXN": [
+            958.529959923503,
+            -1188.3838694184012
+          ],
+          "legacyXN": [
+            918.8082734656738,
+            -1139.13698781196
+          ]
+        }
+      ],
+      "lengthUTMM": 236.8698711370954,
+      "lengthViewerPhysicalM": 236.86987113709552,
+      "tagsByWay": {
+        "111622023": {
+          "highway": "residential",
+          "name": "улица Третьего Интернационала"
+        }
+      }
+    }
+  ],
+  "note": "Current exact bounded geometry; historical identity TOP0268/S042 and GIKЭ2026 p5."
+}

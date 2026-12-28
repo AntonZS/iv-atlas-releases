@@ -1,0 +1,1204 @@
+{
+  "basis": "Все продолжения связаны с единственной подписью семейства; современные алиасы явно отмечены.",
+  "records": [
+    {
+      "edgeID": "M01",
+      "labelID": "label-09",
+      "label": "2-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "2-я Ильинская",
+          "Андреевская (1899)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "scope": "1927 Зеленая; exclude separate homonymous Glinishchevo street and later extents"
+      },
+      "actualLabelEdgeID": "M06"
+    },
+    {
+      "edgeID": "M02",
+      "labelID": "label-06",
+      "label": "Воробьёвская",
+      "historicalSemantics": {
+        "names": [
+          "Воробьёвская"
+        ],
+        "source": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+        "scope": "bounded historic cross-street between old Ilyinskaya; not all modern extension, earlier Orechovsky, Staraya Konnaya/Kobylinskaya separate periods"
+      },
+      "actualLabelEdgeID": "M08"
+    },
+    {
+      "edgeID": "M03",
+      "labelID": "label-06",
+      "label": "Воробьёвская",
+      "historicalSemantics": {
+        "names": [
+          "Воробьёвская"
+        ],
+        "source": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+        "scope": "bounded historic cross-street between old Ilyinskaya; not all modern extension, earlier Orechovsky, Staraya Konnaya/Kobylinskaya separate periods"
+      },
+      "actualLabelEdgeID": "M08"
+    },
+    {
+      "edgeID": "M04",
+      "labelID": "label-16",
+      "label": "4-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "4-я Ильинская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "scope": "1927 Futbolnaya; exclude similarly named later lane"
+      },
+      "actualLabelEdgeID": "M04"
+    },
+    {
+      "edgeID": "M05",
+      "labelID": "label-03",
+      "label": "Павловская",
+      "historicalSemantics": {
+        "names": [
+          "Павловская"
+        ],
+        "source": "https://1000inf.ru/news/116481/",
+        "scope": "1899 Pavlovskaya → Pochtovaya1927; bounded source intersections"
+      },
+      "actualLabelEdgeID": "M05"
+    },
+    {
+      "edgeID": "M06",
+      "labelID": "label-09",
+      "label": "2-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "2-я Ильинская",
+          "Андреевская (1899)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "scope": "1927 Зеленая; exclude separate homonymous Glinishchevo street and later extents"
+      },
+      "actualLabelEdgeID": "M06"
+    },
+    {
+      "edgeID": "M07",
+      "labelID": "label-06",
+      "label": "Воробьёвская",
+      "historicalSemantics": {
+        "names": [
+          "Воробьёвская"
+        ],
+        "source": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+        "scope": "bounded historic cross-street between old Ilyinskaya; not all modern extension, earlier Orechovsky, Staraya Konnaya/Kobylinskaya separate periods"
+      },
+      "actualLabelEdgeID": "M08"
+    },
+    {
+      "edgeID": "M08",
+      "labelID": "label-06",
+      "label": "Воробьёвская",
+      "historicalSemantics": {
+        "names": [
+          "Воробьёвская"
+        ],
+        "source": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+        "scope": "bounded historic cross-street between old Ilyinskaya; not all modern extension, earlier Orechovsky, Staraya Konnaya/Kobylinskaya separate periods"
+      },
+      "actualLabelEdgeID": "M08"
+    },
+    {
+      "edgeID": "M09",
+      "labelID": "label-06",
+      "label": "Воробьёвская",
+      "historicalSemantics": {
+        "names": [
+          "Воробьёвская"
+        ],
+        "source": "https://culture37.ru/object/fragment-zastrojki-ul-b-vorobevska/",
+        "scope": "bounded historic cross-street between old Ilyinskaya; not all modern extension, earlier Orechovsky, Staraya Konnaya/Kobylinskaya separate periods"
+      },
+      "actualLabelEdgeID": "M08"
+    },
+    {
+      "edgeID": "M10",
+      "labelID": "label-03",
+      "label": "Павловская",
+      "historicalSemantics": {
+        "names": [
+          "Павловская"
+        ],
+        "source": "https://1000inf.ru/news/116481/",
+        "scope": "1899 Pavlovskaya → Pochtovaya1927; bounded source intersections"
+      },
+      "actualLabelEdgeID": "M05"
+    },
+    {
+      "edgeID": "M11",
+      "labelID": "label-08",
+      "label": "1-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Ильинская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "scope": "historical named I04/I18/I03 junctions; Golubev 1915 permit independently supports intersection I18, current road center only"
+      },
+      "actualLabelEdgeID": "M12"
+    },
+    {
+      "edgeID": "M12",
+      "labelID": "label-08",
+      "label": "1-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Ильинская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "scope": "historical named I04/I18/I03 junctions; Golubev 1915 permit independently supports intersection I18, current road center only"
+      },
+      "actualLabelEdgeID": "M12"
+    },
+    {
+      "edgeID": "M13",
+      "labelID": "label-23",
+      "label": "Рождественская",
+      "historicalSemantics": {
+        "names": [
+          "Рождественская"
+        ],
+        "source": "https://1000inf.ru/news/116481/",
+        "scope": "historic shared nodes I03 and Pyatnitskaya, not the entire modern route"
+      },
+      "actualLabelEdgeID": "M13"
+    },
+    {
+      "edgeID": "M14",
+      "labelID": "label-12",
+      "label": "Пятницкая",
+      "historicalSemantics": {
+        "names": [
+          "Пятницкая"
+        ],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=4",
+        "scope": "pre-1917 junctions with Vorobyevskaya and Rozhdestvenskaya, not later Novikovsky extension"
+      },
+      "actualLabelEdgeID": "M34"
+    },
+    {
+      "edgeID": "S002-CORR-VITOV-PILOT",
+      "labelID": "label-02",
+      "label": "Александровская",
+      "historicalSemantics": {
+        "names": [
+          "Александровская"
+        ],
+        "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+        "scope": "only bounded documented current corridor; do not claim full modern street historic"
+      },
+      "actualLabelEdgeID": "M24"
+    },
+    {
+      "edgeID": "S011-CORR-NEGOR-PILOT",
+      "labelID": "label-04",
+      "label": "Негорелая",
+      "historicalSemantics": {
+        "names": [
+          "Негорелая"
+        ],
+        "source": "https://etomesto.com/map-ivanovo_voznesensk-1915/",
+        "scope": "only bounded documented current corridor; do not claim full modern street historic"
+      },
+      "actualLabelEdgeID": "M25"
+    },
+    {
+      "edgeID": "WALK-S004-CORR-206-CLIP",
+      "labelID": "label-20",
+      "label": "Покровская",
+      "historicalSemantics": {
+        "names": [
+          "Покровская"
+        ],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/ef4/0woa5no0n6z0g1kteq3dm1ajkbbufyo7/Акт%20экспертизы%20от%2001.04.2024.pdf#page=33",
+        "scope": "only bounded documented current corridor; do not claim full modern street historic"
+      },
+      "actualLabelEdgeID": "WALK-S004-CORR-206-CLIP"
+    },
+    {
+      "edgeID": "M15",
+      "labelID": "label-22",
+      "label": "Бубнова",
+      "historicalSemantics": {
+        "names": [
+          "Краснопрудная (план 1915)"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "alternateNaming": "Official retrospective Negorelaya card calls Bubnova here former Predtechenskaya; two old streets merged in 1963. Name conflict unresolved, one current route only.",
+        "crosswalkSources": [
+          "https://culture37.ru/object/negorelaya-ulicza/",
+          "https://www.ivanovonews.ru/news/1287746/"
+        ],
+        "scope": "Direct 1915 crop [3280,5100,4450,6300] names Krasnoprudnaya across Negorelaya onward Mikhailovskaya. This segment Soviet/Pushkin only; no claim other parts."
+      },
+      "actualLabelEdgeID": "M15"
+    },
+    {
+      "edgeID": "M16",
+      "labelID": "label-07",
+      "label": "Михайловская",
+      "historicalSemantics": {
+        "names": [
+          "Михайловская"
+        ],
+        "source": "https://ivanovo.ac.ru/upload/medialibrary/10a/10aa963a96279acad3ff7006c2024fd3.pdf#page=102",
+        "scope": "Bounded historic Mikhailovskaya between named current junctions only"
+      },
+      "actualLabelEdgeID": "M26"
+    },
+    {
+      "edgeID": "M17",
+      "labelID": "label-26",
+      "label": "Фроловский пер. (1915)",
+      "historicalSemantics": {
+        "names": [
+          "Фроловский переулок (план 1915)",
+          "Фроловская (объединение 1899)"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "crosswalkSource": "https://www.ivanovonews.ru/news/1287979/",
+        "scope": "Direct 1915 map retains Frolovsky lane wording; historical register says Frolovskaya union 1899, 1931 merged into Semenovsky. Bounded pre-1917 historical segment N2/P2 only; naming discrepancy retained"
+      },
+      "actualLabelEdgeID": "M17"
+    },
+    {
+      "edgeID": "M18",
+      "labelID": "label-04",
+      "label": "Негорелая",
+      "historicalSemantics": {
+        "names": [
+          "Негорелая"
+        ],
+        "source": "https://culture37.ru/object/negorelaya-ulicza/",
+        "scope": "Historic street from Krutitskaya to former Predtechenskaya; bounded stretch to N2/N3 and Nozdrina only; not continuation southeast beyond N3"
+      },
+      "actualLabelEdgeID": "M25"
+    },
+    {
+      "edgeID": "M19",
+      "labelID": "label-25",
+      "label": "Никитский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Никитский переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct Vlasov 1915 crop [3850,5100,5300,6100] verified Никитскій переул. crossing Negorelaya and Mikhailovskaya; current Nazdrina only this segment, not historic metric"
+      },
+      "actualLabelEdgeID": "M19"
+    },
+    {
+      "edgeID": "M20",
+      "labelID": "label-07",
+      "label": "Михайловская",
+      "historicalSemantics": {
+        "names": [
+          "Михайловская"
+        ],
+        "source": "https://ivanovo.ac.ru/upload/medialibrary/10a/10aa963a96279acad3ff7006c2024fd3.pdf#page=102",
+        "scope": "Bounded historic Mikhailovskaya between named current junctions only"
+      },
+      "actualLabelEdgeID": "M26"
+    },
+    {
+      "edgeID": "M21",
+      "labelID": "label-15",
+      "label": "Ивановская",
+      "historicalSemantics": {
+        "names": [
+          "Ивановская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Lenina to Pogranichny, bounded direct old named topology"
+      },
+      "actualLabelEdgeID": "M21"
+    },
+    {
+      "edgeID": "M22",
+      "labelID": "label-05",
+      "label": "Пограничный пер.",
+      "historicalSemantics": {
+        "names": [
+          "Пограничный переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Ivanovskaya to Kuvaevsky only"
+      },
+      "actualLabelEdgeID": "M43"
+    },
+    {
+      "edgeID": "M23",
+      "labelID": "label-14",
+      "label": "Куваевский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Куваевский переулок"
+        ],
+        "source": "https://ivgazeta.ru/article/2026/09/06/po_burylinskoy_volne_nashey_pamyati",
+        "scope": "Demidova east of Aleksandrovskaya to Pogranichny only. West is distinct Kokushkinsky, do not extend."
+      },
+      "actualLabelEdgeID": "M23"
+    },
+    {
+      "edgeID": "M24",
+      "labelID": "label-02",
+      "label": "Александровская",
+      "historicalSemantics": {
+        "names": [
+          "Александровская"
+        ],
+        "source": "https://ivgazeta.ru/article/2026/09/06/po_burylinskoy_volne_nashey_pamyati",
+        "scope": "Baturina to eastern Kuvaevsky junction; current eastern carriageway only, no historic center/width, previous midpoint guide remains distinct"
+      },
+      "actualLabelEdgeID": "M24"
+    },
+    {
+      "edgeID": "M25",
+      "labelID": "label-04",
+      "label": "Негорелая",
+      "historicalSemantics": {
+        "names": [
+          "Негорелая"
+        ],
+        "source": "https://culture37.ru/object/negorelaya-ulicza/",
+        "scope": "Only from Nikitsky to historical Petrovskaya junction, actual current line"
+      },
+      "actualLabelEdgeID": "M25"
+    },
+    {
+      "edgeID": "M26",
+      "labelID": "label-07",
+      "label": "Михайловская",
+      "historicalSemantics": {
+        "names": [
+          "Михайловская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "from Nikitsky to Petrovskaya, current line"
+      },
+      "actualLabelEdgeID": "M26"
+    },
+    {
+      "edgeID": "M27",
+      "labelID": "label-13",
+      "label": "Петровская",
+      "historicalSemantics": {
+        "names": [
+          "Петровская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current eastern carriageway between 10 Avgusta, Negorelaya, Mikhailovskaya, then to Voskresenskaya. Do not cross historical obstruction at Sadovaya or transfer historic center/width."
+      },
+      "actualLabelEdgeID": "M28"
+    },
+    {
+      "edgeID": "M28",
+      "labelID": "label-13",
+      "label": "Петровская",
+      "historicalSemantics": {
+        "names": [
+          "Петровская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current eastern carriageway between 10 Avgusta, Negorelaya, Mikhailovskaya, then to Voskresenskaya. Do not cross historical obstruction at Sadovaya or transfer historic center/width."
+      },
+      "actualLabelEdgeID": "M28"
+    },
+    {
+      "edgeID": "M30",
+      "labelID": "label-17",
+      "label": "Соковская",
+      "historicalSemantics": {
+        "names": [
+          "Соковская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Bounded surviving historical corridor within Sadovaya–Uvod, modern endpoint Naumova not proven historic named crossing, no route from Sadovaya through CT41 historic obstruction or across Sokov bridge"
+      },
+      "actualLabelEdgeID": "M30"
+    },
+    {
+      "edgeID": "M31",
+      "labelID": "label-01",
+      "label": "Большая Шереметевская",
+      "historicalSemantics": {
+        "names": [
+          "Большая Шереметевская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Bounded surviving historical corridor within left-bank Uvod–Genkina; currently mapped Naberezhnaya to Gromoboya only, endpoints modern nodes not historical exact junctions. No bridge or historical river geometry claim."
+      },
+      "actualLabelEdgeID": "M31"
+    },
+    {
+      "edgeID": "M32A",
+      "labelID": "label-08",
+      "label": "1-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Ильинская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "scope": "bounded former Ilyinskaya from Rozhdestvenskaya to Ponomarevskaya/old Sheremetevskaya junction"
+      },
+      "actualLabelEdgeID": "M12"
+    },
+    {
+      "edgeID": "M32B",
+      "labelID": "label-08",
+      "label": "1-я Ильинская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Ильинская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "scope": "bounded former Ilyinskaya from Rozhdestvenskaya to Ponomarevskaya/old Sheremetevskaya junction"
+      },
+      "actualLabelEdgeID": "M12"
+    },
+    {
+      "edgeID": "M33",
+      "labelID": "label-21",
+      "label": "Шереметевская",
+      "historicalSemantics": {
+        "names": [
+          "Шереметевская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287979/",
+        "scope": "bounded old Sheremetevskaya from 1st Ilyinskaya to Pyatnitskaya; not Bolshaya Sheremetevskaya"
+      },
+      "actualLabelEdgeID": "M33"
+    },
+    {
+      "edgeID": "M34",
+      "labelID": "label-12",
+      "label": "Пятницкая",
+      "historicalSemantics": {
+        "names": [
+          "Пятницкая"
+        ],
+        "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%2015.09.2022_compressed.pdf#page=4",
+        "scope": "bounded historic Pyatnitskaya between Sheremetevskaya and Rozhdestvenskaya, excludes later Novikovsky extension"
+      },
+      "actualLabelEdgeID": "M34"
+    },
+    {
+      "edgeID": "M35",
+      "labelID": "label-19",
+      "label": "Пономаревская",
+      "historicalSemantics": {
+        "names": [
+          "Пономаревская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "scope": "old bounded route from 2nd to 1st Ilyinskaya, current OSM lane; not later extensions"
+      },
+      "actualLabelEdgeID": "M35"
+    },
+    {
+      "edgeID": "M36",
+      "labelID": "label-11",
+      "label": "1-я Кладбищенская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Кладбищенская"
+        ],
+        "source": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/",
+        "scope": "historical road after old Kazan chapel toward cemetery gates, bounded current route samples; terminates at current Uspensky Cathedral stop_position node, not proven historical gate position; no passage through former chapel or post1927 extension"
+      },
+      "actualLabelEdgeID": "M41"
+    },
+    {
+      "edgeID": "M37",
+      "labelID": "label-22",
+      "label": "Бубнова",
+      "historicalSemantics": {
+        "names": [
+          "Краснопрудная (план 1915)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "scope": "Direct 1915 crop [2850,4750,4350,6300] four-sided block, reads Krasnoprudnaya on the crossway between 1st Kladbishchenskaya and Cherkasskaya; retrospective Predtechenskaya alternative naming conflict retained; not full modern Bubnova"
+      },
+      "actualLabelEdgeID": "M15"
+    },
+    {
+      "edgeID": "M39",
+      "labelID": "label-28",
+      "label": "Запрудная",
+      "historicalSemantics": {
+        "names": [
+          "Запрудная улица"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 source confirms distinct perpendicular Zaprudnaya side of the block between historical Kladbishchenskaya and Cherkasskaya. 1899 source denominates 2nd Krasnoprudnaya+Zaprudnaya; numbered modern name later."
+      },
+      "actualLabelEdgeID": "M39"
+    },
+    {
+      "edgeID": "M41",
+      "labelID": "label-11",
+      "label": "1-я Кладбищенская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Кладбищенская"
+        ],
+        "source": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/",
+        "scope": "historical road after old Kazan chapel toward cemetery gates, bounded current route samples; terminates at current Uspensky Cathedral stop_position node, not proven historical gate position; no passage through former chapel or post1927 extension"
+      },
+      "actualLabelEdgeID": "M41"
+    },
+    {
+      "edgeID": "M40",
+      "labelID": "label-27",
+      "label": "Часовенная",
+      "historicalSemantics": {
+        "names": [
+          "Часовенная"
+        ],
+        "source": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/",
+        "scope": "old Big Golyava before chapel; Moscow to exact early current node, stopped well before approximate historical chapel and modern Ryabininoi junction; no passage through uncertain chapel site"
+      },
+      "actualLabelEdgeID": "M40"
+    },
+    {
+      "edgeID": "M42",
+      "labelID": "label-05",
+      "label": "Пограничный пер.",
+      "historicalSemantics": {
+        "names": [
+          "Пограничный переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "historic named longitudinal lane north of Kuvaevsky through Babikovsky to Derbenevsky, bounded current segment"
+      },
+      "actualLabelEdgeID": "M43"
+    },
+    {
+      "edgeID": "M43",
+      "labelID": "label-05",
+      "label": "Пограничный пер.",
+      "historicalSemantics": {
+        "names": [
+          "Пограничный переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "historic named longitudinal lane north of Kuvaevsky through Babikovsky to Derbenevsky, bounded current segment"
+      },
+      "actualLabelEdgeID": "M43"
+    },
+    {
+      "edgeID": "M44",
+      "labelID": "label-18",
+      "label": "Бабиковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Бабиковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287761/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "east side of Aleksandrovskaya only, western modern Komsomolskaya beyond old bounds not included"
+      },
+      "actualLabelEdgeID": "M44"
+    },
+    {
+      "edgeID": "M45",
+      "labelID": "label-02",
+      "label": "Александровская",
+      "historicalSemantics": {
+        "names": [
+          "Александровская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "current east carriageway only from Babikovsky to Voznesenskaya plaza approach, no historic metric or width"
+      },
+      "actualLabelEdgeID": "M24"
+    },
+    {
+      "edgeID": "M46",
+      "labelID": "label-10",
+      "label": "Дербеневский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Дербеневский переулок (план 1915)"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "crosswalkSources": [
+          "https://www.ivanovonews.ru/news/1287760/",
+          "https://culture37.ru/object/ul-kalinina-i-ul-gromoboya-fragment-za/"
+        ],
+        "scope": "bounded current corridor Lenina–Pogr only, direct 1915 topology; Shuyская begins beyond Pogr, modern Gromoboya merge not entire old name"
+      },
+      "actualLabelEdgeID": "M49"
+    },
+    {
+      "edgeID": "M47",
+      "labelID": "label-01",
+      "label": "Большая Шереметевская",
+      "historicalSemantics": {
+        "names": [
+          "Большая Шереметевская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "scope": "direct 1915 crop [5350,6100,7650,7000] confirms uninterrupted Bolshaya Sheremetevskaya from Sokov bridge to Ivanovo station, 1st Troitskaya at far end; modern Gromoboya→Furmanova bounded left-bank current route, no railway crossing or station square/bridge geometry claim"
+      },
+      "actualLabelEdgeID": "M31"
+    },
+    {
+      "edgeID": "M48",
+      "labelID": "label-10",
+      "label": "Дербеневский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Дербеневский переулок (план 1915)"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "crosswalkSources": [
+          "https://www.ivanovonews.ru/news/1287760/",
+          "https://culture37.ru/object/ul-kalinina-i-ul-gromoboya-fragment-za/"
+        ],
+        "scope": "bounded existing current approach west of Alexandrovskaya to Voznesenskaya then current road end before historic named Derbenev bridge; no modern crossing or bridge reconstruction"
+      },
+      "actualLabelEdgeID": "M49"
+    },
+    {
+      "edgeID": "M49",
+      "labelID": "label-10",
+      "label": "Дербеневский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Дербеневский переулок (план 1915)"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "crosswalkSources": [
+          "https://www.ivanovonews.ru/news/1287760/",
+          "https://culture37.ru/object/ul-kalinina-i-ul-gromoboya-fragment-za/"
+        ],
+        "scope": "bounded existing current approach west of Alexandrovskaya to Voznesenskaya then current road end before historic named Derbenev bridge; no modern crossing or bridge reconstruction"
+      },
+      "actualLabelEdgeID": "M49"
+    },
+    {
+      "edgeID": "M50",
+      "labelID": "label-02",
+      "label": "Александровская",
+      "historicalSemantics": {
+        "names": [
+          "Александровская"
+        ],
+        "source": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/dumskie-zaboty-avgust-1872-g-popytka-vvedeniya-izvoznyh-i-gruzovyh-sborov-v-ivanovo-voznesenske-1233",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "north bank current approach from Ivanovskaya to early modern approach node, stops before Tulyakov modern bridge deck, no crossing or historic profile claim"
+      },
+      "actualLabelEdgeID": "M24"
+    },
+    {
+      "edgeID": "M51",
+      "labelID": "label-03",
+      "label": "Павловская",
+      "historicalSemantics": {
+        "names": [
+          "Павловская"
+        ],
+        "source": "https://1000inf.ru/news/116481/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "extend verified old Ilyinsky/Pochtovaya current node toward Lenina, clip before uncertain lost Kazan chapel; no connection to separate south approach"
+      },
+      "actualLabelEdgeID": "M05"
+    },
+    {
+      "edgeID": "M53",
+      "labelID": "label-24",
+      "label": "Георгиевская",
+      "historicalSemantics": {
+        "names": [
+          "Георгиевская"
+        ],
+        "source": "https://base.garant.ru/410673912/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "south bank modern current bounded approach sample toward named historic Tulyakov bridge, official historical area Georgievskaya extends to Pochtovaya; M52 changed plaza/Kokuy comparison only; M53 early clip Krutitskaya toward Pochtovaya before lost chapel area. Current altered plaza and approach geometry not historical; clip endpoints modern only; no crossing through lost Kazan chapel or bridge."
+      },
+      "actualLabelEdgeID": "M54"
+    },
+    {
+      "edgeID": "M54",
+      "labelID": "label-24",
+      "label": "Георгиевская",
+      "historicalSemantics": {
+        "names": [
+          "Георгиевская"
+        ],
+        "source": "https://base.garant.ru/410673912/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "south bank modern current bounded approach sample toward named historic Tulyakov bridge, official historical area Georgievskaya extends to Pochtovaya; M52 changed plaza/Kokuy comparison only; M53 early clip Krutitskaya toward Pochtovaya before lost chapel area. Current altered plaza and approach geometry not historical; clip endpoints modern only; no crossing through lost Kazan chapel or bridge."
+      },
+      "actualLabelEdgeID": "M54"
+    },
+    {
+      "edgeID": "M55",
+      "labelID": "label-29",
+      "label": "Сретенская",
+      "historicalSemantics": {
+        "names": [
+          "Сретенская"
+        ],
+        "source": "https://culture37.ru/object/sretenskaya-ulicza-fragment/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Lenina to Voikova to Timiryazeva bounded historical Sretenskaya corridor; protected surviving frontage independently documented, direct plan shows both perpendicular crossings."
+      },
+      "actualLabelEdgeID": "M55"
+    },
+    {
+      "edgeID": "M56",
+      "labelID": "label-29",
+      "label": "Сретенская",
+      "historicalSemantics": {
+        "names": [
+          "Сретенская"
+        ],
+        "source": "https://culture37.ru/object/sretenskaya-ulicza-fragment/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Lenina to Voikova to Timiryazeva bounded historical Sretenskaya corridor; protected surviving frontage independently documented, direct plan shows both perpendicular crossings."
+      },
+      "actualLabelEdgeID": "M55"
+    },
+    {
+      "edgeID": "M57",
+      "labelID": "label-31",
+      "label": "Бочаровский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Бочаровский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Voikova northward from Sretenskaya through 1st Grachevskaya, terminates at Hutorovskaya boulevard. Never extrapolate to Rear Hutorovskaya."
+      },
+      "actualLabelEdgeID": "M57"
+    },
+    {
+      "edgeID": "M58",
+      "labelID": "label-32",
+      "label": "1-я Грачевская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Грачевская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Ya.Garelina between Timiryazeva and Voikova, distinct from separate Grachevskaya north of boundary."
+      },
+      "actualLabelEdgeID": "M63"
+    },
+    {
+      "edgeID": "M59",
+      "labelID": "label-30",
+      "label": "Худяковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Худяковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Timiryazeva bounded Sretenskaya to 1st Grachevskaya and Hutorovskaya; current street incorporates former Zubkovsky elsewhere. Historical name only bounded south-of-rail corridor."
+      },
+      "actualLabelEdgeID": "M59"
+    },
+    {
+      "edgeID": "M60",
+      "labelID": "label-31",
+      "label": "Бочаровский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Бочаровский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Voikova northward from Sretenskaya through 1st Grachevskaya, terminates at Hutorovskaya boulevard. Never extrapolate to Rear Hutorovskaya."
+      },
+      "actualLabelEdgeID": "M57"
+    },
+    {
+      "edgeID": "M61",
+      "labelID": "label-33",
+      "label": "Хуторовская",
+      "historicalSemantics": {
+        "names": [
+          "Хуторовская (Садовая)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Gagarina bounded Voikova to Timiryazeva; old boulevard source topology confirmed, no historic breadth or carriageway transfer."
+      },
+      "actualLabelEdgeID": "M61"
+    },
+    {
+      "edgeID": "M62",
+      "labelID": "label-30",
+      "label": "Худяковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Худяковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Timiryazeva bounded Sretenskaya to 1st Grachevskaya and Hutorovskaya; current street incorporates former Zubkovsky elsewhere. Historical name only bounded south-of-rail corridor."
+      },
+      "actualLabelEdgeID": "M59"
+    },
+    {
+      "edgeID": "M63",
+      "labelID": "label-32",
+      "label": "1-я Грачевская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Грачевская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Ya.Garelina between Timiryazeva and Voikova, distinct from separate Grachevskaya north of boundary."
+      },
+      "actualLabelEdgeID": "M63"
+    },
+    {
+      "edgeID": "M64",
+      "labelID": "label-34",
+      "label": "Жарковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Жарковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Frolova between 1st Grachevskaya and Hutorovskaya before railway, no rail crossing."
+      },
+      "actualLabelEdgeID": "M64"
+    },
+    {
+      "edgeID": "M65",
+      "labelID": "label-33",
+      "label": "Хуторовская",
+      "historicalSemantics": {
+        "names": [
+          "Хуторовская (Садовая)"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Gagarina bounded Voikova to Timiryazeva; old boulevard source topology confirmed, no historic breadth or carriageway transfer."
+      },
+      "actualLabelEdgeID": "M61"
+    },
+    {
+      "edgeID": "M67",
+      "labelID": "label-30",
+      "label": "Худяковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Худяковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Timiryazeva bounded Sretenskaya to 1st Grachevskaya and Hutorovskaya; current street incorporates former Zubkovsky elsewhere. Historical name only bounded south-of-rail corridor."
+      },
+      "actualLabelEdgeID": "M59"
+    },
+    {
+      "edgeID": "M68",
+      "labelID": "label-35",
+      "label": "Николаевская",
+      "historicalSemantics": {
+        "names": [
+          "Николаевская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287761/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 crop shows bounded historical Nikolaevskaya begins Sretenskaya mouth after plaza, toward 1st Grachevskaya and Hutorovskaya. Current modern carriageway clip ends before divided crossing; no old width or plaza link."
+      },
+      "actualLabelEdgeID": "M68"
+    },
+    {
+      "edgeID": "M69",
+      "labelID": "label-35",
+      "label": "Николаевская",
+      "historicalSemantics": {
+        "names": [
+          "Николаевская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287761/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 crop shows bounded historical Nikolaevskaya begins Sretenskaya mouth after plaza, toward 1st Grachevskaya and Hutorovskaya. Current modern carriageway clip ends before divided crossing; no old width or plaza link."
+      },
+      "actualLabelEdgeID": "M68"
+    },
+    {
+      "edgeID": "M70",
+      "labelID": "label-32",
+      "label": "1-я Грачевская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Грачевская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Ya.Garelina from Voikova towards Nikolayevskaya, current divided intersection geometry not historical. No forced connection across carriageways."
+      },
+      "actualLabelEdgeID": "M63"
+    },
+    {
+      "edgeID": "M71A",
+      "labelID": "label-37",
+      "label": "Зубковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Зубковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current lower Timiryazeva from Sretenskaya toward factory/river side, opposite Khudyakovsky; old Zubkovskaya bridge source not deck grade, stop before water."
+      },
+      "actualLabelEdgeID": "M71A"
+    },
+    {
+      "edgeID": "M72",
+      "labelID": "label-29",
+      "label": "Сретенская",
+      "historicalSemantics": {
+        "names": [
+          "Сретенская"
+        ],
+        "source": "https://culture37.ru/object/sretenskaya-ulicza-fragment/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 crop [7342,3480,10284,5585] Sretenskaya extends from Khudyakovsky to Lepeshkinsky. Clip modern current terminus before factory; no claim exact historic intersection."
+      },
+      "actualLabelEdgeID": "M55"
+    },
+    {
+      "edgeID": "M74",
+      "labelID": "label-05",
+      "label": "Пограничный пер.",
+      "historicalSemantics": {
+        "names": [
+          "Пограничный переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 current named historical Pogr from 1st to 2nd Troitskaya and earlier crossways (north clip only); no forced connection where current named geometry gap south of 9 January."
+      },
+      "actualLabelEdgeID": "M43"
+    },
+    {
+      "edgeID": "M75",
+      "labelID": "label-36",
+      "label": "1-я Троицкая",
+      "historicalSemantics": {
+        "names": [
+          "1-я Троицкая"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287981/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Furmanova bounded Pogr→Bolshaya Sheremetevskaya, direct 1915 named west and east junctions. Excludes station plaza and railway."
+      },
+      "actualLabelEdgeID": "M75"
+    },
+    {
+      "edgeID": "M76A",
+      "labelID": "label-05",
+      "label": "Пограничный пер.",
+      "historicalSemantics": {
+        "names": [
+          "Пограничный переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 current named historical Pogr from 1st to 2nd Troitskaya and earlier crossways (north clip only); no forced connection where current named geometry gap south of 9 January."
+      },
+      "actualLabelEdgeID": "M43"
+    },
+    {
+      "edgeID": "M76B",
+      "labelID": "label-05",
+      "label": "Пограничный пер.",
+      "historicalSemantics": {
+        "names": [
+          "Пограничный переулок"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 current named historical Pogr from 1st to 2nd Troitskaya and earlier crossways (north clip only); no forced connection where current named geometry gap south of 9 January."
+      },
+      "actualLabelEdgeID": "M43"
+    },
+    {
+      "edgeID": "M83",
+      "labelID": "label-32",
+      "label": "1-я Грачевская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Грачевская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 crop [8650,2850,10500,4650] confirms 1st Grachevskaya continuous across Granychniy into Petropavlovskaya to first internal unnamed transverse lane. Distinct northern 2nd/3rd Grachevskaya, no whole-street extension."
+      },
+      "actualLabelEdgeID": "M63"
+    },
+    {
+      "edgeID": "M84",
+      "labelID": "label-32",
+      "label": "1-я Грачевская",
+      "historicalSemantics": {
+        "names": [
+          "1-я Грачевская"
+        ],
+        "source": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 crop [8650,2850,10500,4650] confirms 1st Grachevskaya continuous across Granychniy into Petropavlovskaya to first internal unnamed transverse lane. Distinct northern 2nd/3rd Grachevskaya, no whole-street extension."
+      },
+      "actualLabelEdgeID": "M63"
+    },
+    {
+      "edgeID": "M82C",
+      "labelID": "label-41",
+      "label": "2-й Северный (ныне)",
+      "historicalSemantics": {
+        "names": [
+          "2-й Северный (современное имя; историческое название не установлено)"
+        ],
+        "source": "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 transverse lane and 1907 hospital block corroborate historical local topology; label current name only, historical name unknown. Visible old transverse lane from hospital towards 1st Grachevskaya, independently corroborated in direct 1915 crop. M82B current small building clearance conflict, no connection across exact clipped source nodes."
+      },
+      "actualLabelEdgeID": "M82C"
+    },
+    {
+      "edgeID": "M85",
+      "labelID": "label-38",
+      "label": "Вознесенская",
+      "historicalSemantics": {
+        "names": [
+          "Вознесенская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Zhideleva from Derbenevsky to Babikovsky and Kokushkinsky, factory-side historic named corridor, actual bounded OSM way; no river/plaza crossing."
+      },
+      "actualLabelEdgeID": "M86"
+    },
+    {
+      "edgeID": "M86",
+      "labelID": "label-38",
+      "label": "Вознесенская",
+      "historicalSemantics": {
+        "names": [
+          "Вознесенская"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Zhideleva from Derbenevsky to Babikovsky and Kokushkinsky, factory-side historic named corridor, actual bounded OSM way; no river/plaza crossing."
+      },
+      "actualLabelEdgeID": "M86"
+    },
+    {
+      "edgeID": "M87",
+      "labelID": "label-18",
+      "label": "Бабиковский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Бабиковский переулок"
+        ],
+        "source": "https://www.ivanovonews.ru/news/1287761/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current Komsomolskaya from Voznesenskaya to Alexandrovskaya; historic lane both sides of Aleksandrovskaya, direct 1915 source crop shows continuous Babikovsky both sides of Aleksandrovskaya; actual exact current divided crossing validated, historical geometry/width not inferred; no old width asserted."
+      },
+      "actualLabelEdgeID": "M44"
+    },
+    {
+      "edgeID": "M88",
+      "labelID": "label-42",
+      "label": "Кокушкинский пер.",
+      "historicalSemantics": {
+        "names": [
+          "Кокушкинский переулок"
+        ],
+        "source": "https://ivgazeta.ru/article/2026/09/06/po_burylinskoy_volne_nashey_pamyati",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Current western Demidova from Voznesenskaya to west Lenina carriageway; old separate Kokushkinsky, eastern Kuvaevsky distinct with offset source junction, no through-road transfer."
+      },
+      "actualLabelEdgeID": "M88"
+    },
+    {
+      "edgeID": "M78",
+      "labelID": "label-40",
+      "label": "Преображенская",
+      "historicalSemantics": {
+        "names": [
+          "Преображенская"
+        ],
+        "source": "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "crosswalkSource": "https://www.ivanovonews.ru/news/1287760/",
+        "scope": "Bounded current Detская between 2nd and 3rd North lanes around preserved 1907 Garelina hospital, old street identity, no modern grade/metric historical transfer."
+      },
+      "actualLabelEdgeID": "M78"
+    },
+    {
+      "edgeID": "M79",
+      "labelID": "label-43",
+      "label": "3-й Северный (ныне)",
+      "historicalSemantics": {
+        "names": [
+          "3-й Северный (современное имя; историческое название не установлено)"
+        ],
+        "source": "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 transverse lane and 1907 hospital block corroborate historical local topology; label current name only, historical name unknown."
+      },
+      "actualLabelEdgeID": "M79"
+    },
+    {
+      "edgeID": "M80",
+      "labelID": "label-39",
+      "label": "Успенская",
+      "historicalSemantics": {
+        "names": [
+          "Успенская"
+        ],
+        "source": "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "crosswalkSource": "https://www.ivanovonews.ru/news/1287978/",
+        "scope": "Bounded current 1st Napornaya between 2nd and 3rd North lanes around hospital, same old corridor identity."
+      },
+      "actualLabelEdgeID": "M80"
+    },
+    {
+      "edgeID": "M81",
+      "labelID": "label-41",
+      "label": "2-й Северный (ныне)",
+      "historicalSemantics": {
+        "names": [
+          "2-й Северный (современное имя; историческое название не установлено)"
+        ],
+        "source": "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 transverse lane and 1907 hospital block corroborate historical local topology; label current name only, historical name unknown. Visible old transverse lane from hospital towards 1st Grachevskaya, independently corroborated in direct 1915 crop. M82B current small building clearance conflict, no connection across exact clipped source nodes."
+      },
+      "actualLabelEdgeID": "M82C"
+    },
+    {
+      "edgeID": "M82A",
+      "labelID": "label-41",
+      "label": "2-й Северный (ныне)",
+      "historicalSemantics": {
+        "names": [
+          "2-й Северный (современное имя; историческое название не установлено)"
+        ],
+        "source": "https://culture37.ru/object/bolnicza-hronikov-m-a-garelinoj-glavn/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Direct 1915 transverse lane and 1907 hospital block corroborate historical local topology; label current name only, historical name unknown. Visible old transverse lane from hospital towards 1st Grachevskaya, independently corroborated in direct 1915 crop. M82B current small building clearance conflict, no connection across exact clipped source nodes."
+      },
+      "actualLabelEdgeID": "M82C"
+    }
+  ]
+}

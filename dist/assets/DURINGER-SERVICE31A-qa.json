@@ -1,0 +1,28 @@
+{
+  "sha": "d72b9e0cc5a42bffdcdceca195175005f300f75c274a47abbcc087ce8ef04afb",
+  "nodes": 304,
+  "triangles": 3650,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 116.41439353508358,
+  "sourceArea": 116.4144,
+  "IoU": 0.9999999444426966,
+  "roofGap": 0.0,
+  "full": 124.30711796287392,
+  "bounds": [
+    [
+      -11.395000457763672,
+      0.0,
+      -3.4230000972747803
+    ],
+    [
+      8.293000221252441,
+      11.840000450611115,
+      3.450000047683716
+    ]
+  ],
+  "groundConnectedAABB": 304,
+  "detached": [],
+  "world": "HOLD; approximate 1988 measured main/tower vs 2026 graph width +13%, no current gross fit.",
+  "preview": "Own render visually checked, separate attached SW tower with documented flared hip cap and spire as rough inferred silhouette, later rear and blue central entrance excluded. 1988 photo-derived dormer/upper rhythm approximate historical interpretation, exact 1917 facade not claimed."
+}

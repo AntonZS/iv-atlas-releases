@@ -1,0 +1,754 @@
+{
+  "version": "0.9.9",
+  "scope": "Начало промышленного этапа. Восемь обзорных карточек (Дмитриевка — два различаемых предприятия), не полный перечень, не новые объекты. Существующие CT и источники.",
+  "factorySourceLayer": {
+    "defaultVisible": false,
+    "originalAssetsAnchorsFoundationsUnchanged": true,
+    "exactAllowlist": [
+      {
+        "asset": "kuvaev07.glb",
+        "components": [
+          "CT-21",
+          "CT-22",
+          "CT-23-В",
+          "CT-23-В1",
+          "CT-23-В2"
+        ],
+        "shiftM": 14.753525,
+        "source": "kuvaev07-anchors.json",
+        "reason": "Сдвиг к графическому берегу старого плана (OSM пересекал условный старый берег); не исторический обмер.",
+        "shiftLegacyXN": [
+          10,
+          10
+        ]
+      },
+      {
+        "asset": "yamanovsky07.glb",
+        "components": [
+          "CT-24",
+          "CT-25"
+        ],
+        "shiftRaw": [
+          0,
+          9
+        ],
+        "shiftM": 19.623189,
+        "source": "yamanovsky07-anchors.json",
+        "reason": "Сдвиг к условной графике Уводьской по плану 1915; не современная геопривязка."
+      },
+      {
+        "asset": "kokushkin07.glb",
+        "components": [
+          "CT-26",
+          "CT-27",
+          "CT-28"
+        ],
+        "shiftRaw": [
+          12,
+          0
+        ],
+        "shiftM": 26.164252,
+        "source": "kokushkin07-anchors.json",
+        "reason": "Сдвиг к старой фабричной графике и в обход старого графического проезда; не метрическое положение."
+      }
+    ],
+    "priorIndependentAudit": "CT26_28_LEGACY_FACTORY_ACTUAL_AUDIT.json",
+    "partitionGuard": "При включённой оценочной посадке только неперенесённые части; при выключенной полные исходные ансамбли, опоры и позиции прежние."
+  },
+  "enterprises": [
+    {
+      "title": "Кокушкины и Маракушевы — будущая НИМ",
+      "area": "Вознесенская → Жиделёва, 1",
+      "phase": "Торговый дом 1886; более ранние набойные корпуса и промышленные фазы 1880-х–1914",
+      "status": "Условная группа + частичные локальные модели; посадка HOLD",
+      "context": "ОКН ансамбль 100. Три старых CT — один общий GLB. Запад А61 (староткацкий 1880-х) не центральный А61 1912. А43 юг — красильно-заварочный, северный А43 — электростанция 1910-х с неустановленным точным годом до 1917. А50 — только два крыла (даты 1912/1914), А69 — старое заводоуправление; А61 центр — только продольный блок. Не полные корпуса, не современная посадка. Соседние предприятия Дербенёвых и Ивана Гарелина не объединяем.",
+      "componentIDs": [
+        "CT-26",
+        "CT-27",
+        "CT-28",
+        "CT-315",
+        "CT-316",
+        "CT-317"
+      ],
+      "sourceLinks": [
+        {
+          "title": "Официальная карточка",
+          "url": "https://culture37.ru/object/fabrika-torgovogo-doma-z-l-kokushkina/"
+        },
+        {
+          "title": "ГИКЭ 2026, с. 49–56",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=49"
+        },
+        {
+          "title": "ГИКЭ А50, с. 8",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/66c/pc4gc0zu6ywx2t91mu30zqly3egcx6ii/Акт%20ГИКЭ.pdf#page=8"
+        }
+      ],
+      "preview": "kokushkin07-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Сопоставление всех 12 ИЦГФО",
+          "url": "#nim-phases"
+        },
+        {
+          "title": "Независимый GIS HOLD А69",
+          "url": "CT316-gis-HOLD.html"
+        },
+        {
+          "title": "А50 — источники",
+          "url": "north-source-review-082.html#A50"
+        }
+      ],
+      "sharedLegacyAsset": "kokushkin07.glb",
+      "id": "nim",
+      "components": [
+        {
+          "id": "CT-26",
+          "name": "Фабрика Кокушкиных и Маракушевых — Староткацкий корпус",
+          "date": "1880-е",
+          "modelState": "прежняя условная посадка",
+          "review": "kokushkin07.html",
+          "glb": "kokushkin07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-27",
+          "name": "Фабрика Кокушкиных и Маракушевых — Отделочный корпус",
+          "date": "1890-е",
+          "modelState": "прежняя условная посадка",
+          "review": "kokushkin07.html",
+          "glb": "kokushkin07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-28",
+          "name": "Фабрика Кокушкиных и Маракушевых — Красильно-заварочный корпус",
+          "date": "1890-е",
+          "modelState": "прежняя условная посадка",
+          "review": "kokushkin07.html",
+          "glb": "kokushkin07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-315",
+          "name": "А50 · частичная условная реконструкция двух производственных крыльев фабрики Кокушкиных и Маракушевых",
+          "date": "1912/1914 (даты ГИКЭ расходятся)",
+          "modelState": "частичная локальная / HOLD",
+          "review": "CT315-review.html",
+          "glb": "CT315-two-wings-local.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-316",
+          "name": "Старый административный корпус фабрики Кокушкиных и Маракушевых (А69)",
+          "date": "1900-е",
+          "modelState": "локальная / GIS HOLD",
+          "review": "CT316-review.html",
+          "glb": "CT316-local.glb",
+          "registryStatus": "review"
+        },
+        {
+          "id": "CT-317",
+          "name": "Новоткацкий корпус А61 · только основной продольный блок фабрики Кокушкиных и Маракушевых",
+          "date": "1912",
+          "modelState": "частичная локальная / HOLD",
+          "review": "CT317-review.html",
+          "glb": "CT317-local-main-block.glb",
+          "registryStatus": "partial"
+        }
+      ],
+      "distinctModelAssets": [
+        "CT315-two-wings-local.glb",
+        "CT316-local.glb",
+        "CT317-local-main-block.glb",
+        "kokushkin07.glb"
+      ]
+    },
+    {
+      "title": "Мануфактура Ямановских",
+      "area": "Уводьская → Зверева, 8 / 10Б / 9 / 9А",
+      "phase": "1751 — основание; машинная фабрика 1882/87; дом служащих 1910",
+      "status": "Условная группа; отдельная ранняя фаза HOLD",
+      "context": "ОКН 369 охватывает также поздние фазы 1882–1970-х. CT24 ткацкий корпус и CT25 дом служащих — два компонента одного GLB. Зверева 9А (RH-002) — два бывших набойных корпуса, позднее жильё; опись 1817 не доказывает точную форму нынешних крыльев. Частный дом CT197 на Ленина37Б не завод.",
+      "componentIDs": [
+        "CT-24",
+        "CT-25"
+      ],
+      "sourceLinks": [
+        {
+          "title": "Официальная карточка",
+          "url": "https://culture37.ru/object/manufaktura-yamanovskogo-odno-iz-sta/"
+        },
+        {
+          "title": "ГИКЭ 2026, с. 8",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/733/s8qffmo8t4t1j6i2fwjqskzgd6u6n43l/Акт%20ГИКЭ%20ДМ%20Иваново%202.0%20(2).pdf#page=8"
+        },
+        {
+          "title": "Опись 1817 в публикации Снитко, с. 3",
+          "url": "https://aud.susu.ru/images/AGD42/AGD42_3-13.pdf#page=3"
+        }
+      ],
+      "preview": "yamanovsky07-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Зверева 9А / 1817: HOLD",
+          "url": "yamanov-zubkov-source-review.html"
+        }
+      ],
+      "sharedLegacyAsset": "yamanovsky07.glb",
+      "id": "yamanov",
+      "components": [
+        {
+          "id": "CT-24",
+          "name": "Мануфактура Ямановских — ткацкий корпус",
+          "date": "1882, расширение 1887",
+          "modelState": "прежняя условная посадка",
+          "review": "yamanovsky07.html",
+          "glb": "yamanovsky07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-25",
+          "name": "Мануфактура Ямановских — дом служащих",
+          "date": "1910",
+          "modelState": "прежняя условная посадка",
+          "review": "yamanovsky07.html",
+          "glb": "yamanovsky07.glb",
+          "registryStatus": "confirmed"
+        }
+      ],
+      "distinctModelAssets": [
+        "yamanovsky07.glb"
+      ]
+    },
+    {
+      "title": "Куваевская мануфактура — позднее БИМ",
+      "area": "Александровская → Ленина, 21 / Батурина",
+      "phase": "Исторический ансамбль 1751–1917; отделочный 1883 + поздняя XIX, заводоуправление и вспомогательные 1893",
+      "status": "Условная группа, посадка HOLD",
+      "context": "ОКН 405 и ансамбль 145; CT21 и CT22, отдельные В, В1, В2 CT23 — один старый групповой GLB. CT150 больница — социальная инфраструктура, не производственный корпус. Сдвиг к старой графике берега не подтверждает исторический берег или абсолютное положение.",
+      "componentIDs": [
+        "CT-21",
+        "CT-22",
+        "CT-23-В",
+        "CT-23-В1",
+        "CT-23-В2"
+      ],
+      "sourceLinks": [
+        {
+          "title": "Официальная карточка ансамбля",
+          "url": "https://culture37.ru/object/arhitekturnyj-ansambl-bolshoj-ivan/"
+        },
+        {
+          "title": "Предмет охраны 2016, с.6–8",
+          "url": "https://culture37.ru/wp-content/uploads/2019/09/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82-13.09.2016-%E2%84%96-217-%D0%BE-%D0%9E-%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%A0.pdf#page=2"
+        }
+      ],
+      "preview": "kuvaev07-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Отдельная проверка фронта",
+          "url": "kuvaev07-frontage.json"
+        },
+        {
+          "title": "CT22 GIS HOLD",
+          "url": "CT22-gis-HOLD.html"
+        }
+      ],
+      "sharedLegacyAsset": "kuvaev07.glb",
+      "id": "kuvaev",
+      "components": [
+        {
+          "id": "CT-21",
+          "name": "Куваевская мануфактура — отделочный корпус",
+          "date": "1883, надстройка конец XIX в.",
+          "modelState": "прежняя условная посадка",
+          "review": "kuvaev07.html",
+          "glb": "kuvaev07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-22",
+          "name": "Куваевская мануфактура — заводоуправление (лит. А)",
+          "date": "1893 (программа строительства)",
+          "modelState": "прежняя условная посадка",
+          "review": "kuvaev07.html",
+          "glb": "kuvaev07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-23-В",
+          "name": "Куваевская мануфактура — вспомогательный корпус лит. В",
+          "date": "1893 (программа строительства)",
+          "modelState": "прежняя условная посадка",
+          "review": "kuvaev07.html",
+          "glb": "kuvaev07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-23-В1",
+          "name": "Куваевская мануфактура — вспомогательный корпус лит. В1",
+          "date": "1893 (программа строительства)",
+          "modelState": "прежняя условная посадка",
+          "review": "kuvaev07.html",
+          "glb": "kuvaev07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-23-В2",
+          "name": "Куваевская мануфактура — вспомогательный корпус лит. В2",
+          "date": "1893 (программа строительства)",
+          "modelState": "прежняя условная посадка",
+          "review": "kuvaev07.html",
+          "glb": "kuvaev07.glb",
+          "registryStatus": "confirmed"
+        }
+      ],
+      "distinctModelAssets": [
+        "kuvaev07.glb"
+      ]
+    },
+    {
+      "title": "Товарищество А. М. Гандурина с братьями",
+      "area": "Негорелая → Советская, 22 лит. В / 22А лит. Б",
+      "phase": "Конец XIX века",
+      "status": "Прежний ансамбль по источникам; точная посадка не доказана",
+      "context": "ОКН 471. Западный CT14 и восточный CT15 — один GLB. Приказ об охране и форма по плану; здесь обычная прежняя детализация, не один из трёх специально сдвинутых к старой графике ансамблей. Частный дом Гандурина CT205 на Покровской не фабрика.",
+      "componentIDs": [
+        "CT-14",
+        "CT-15"
+      ],
+      "sourceLinks": [
+        {
+          "title": "Официальная карточка",
+          "url": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/"
+        },
+        {
+          "title": "Предмет охраны 2018",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2018/02/Rasporyazhenie-ot-13.02.2018-10-o.pdf"
+        }
+      ],
+      "preview": "gandurin07-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Дом CT205 — отдельный объект",
+          "url": "ct205-review.html"
+        }
+      ],
+      "sharedLegacyAsset": "gandurin07.glb",
+      "id": "gandurin",
+      "components": [
+        {
+          "id": "CT-14",
+          "name": "Мануфактура Гандуриных — западный корпус",
+          "date": "конец XIX в.",
+          "modelState": "прежняя исследовательская детализация",
+          "review": "gandurin07.html",
+          "glb": "gandurin07.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-15",
+          "name": "Мануфактура Гандуриных — восточный корпус",
+          "date": "конец XIX в.",
+          "modelState": "прежняя исследовательская детализация",
+          "review": "gandurin07.html",
+          "glb": "gandurin07.glb",
+          "registryStatus": "confirmed"
+        }
+      ],
+      "distinctModelAssets": [
+        "gandurin07.glb"
+      ]
+    },
+    {
+      "title": "Дмитриевка — два предприятия Зубковых",
+      "area": "Дмитриевская / Дмитриевский проезд → Наговицыной-Икрянистовой, 6; Фабричный проезд, 2",
+      "phase": "Производственные фазы 1867/1883, Б5 1888; дом специалистов рубеж XIX–XX",
+      "status": "Локальные производственные модели; отдельный дом — экспериментальная посадка",
+      "context": "ОКН 495 включает территорию двух исторически разных предприятий. Товарищество Иваново-Вознесенской мануфактуры — В2 приготовительный CT116 и В3 котельная CT117 (индивидуальные даты не установлены), Б5 старое ткачество CT119. Соседняя фабрика наследников Н.Ф. Зубкова — дом специалистов CT124, не производственный блок. Рабфаковская 6 — отдельный особняк HOLD; юридическая граница не контур 1917.",
+      "componentIDs": [
+        "CT-116",
+        "CT-117",
+        "CT-119",
+        "CT-124"
+      ],
+      "sourceLinks": [
+        {
+          "title": "Предмет охраны, с.7",
+          "url": "https://nasledie.ivanovoobl.ru/wp-content/uploads/sites/32/2016/12/balashovka-pdf.pdf#page=7"
+        },
+        {
+          "title": "Охранный документ",
+          "url": "https://base.garant.ru/402667280/"
+        },
+        {
+          "title": "Название 2024",
+          "url": "https://base.garant.ru/409078732/"
+        }
+      ],
+      "preview": "dmitriev-ct116-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Б5 / отдельно",
+          "url": "dmitriev119-review.html"
+        },
+        {
+          "title": "Дом специалистов",
+          "url": "zubkov124-review.html"
+        },
+        {
+          "title": "Особняк Зубкова — HOLD",
+          "url": "yamanov-zubkov-source-review.html"
+        }
+      ],
+      "sharedLegacyAsset": null,
+      "id": "dmitrievka",
+      "components": [
+        {
+          "id": "CT-116",
+          "name": "Товарищество Иваново-Вознесенской мануфактуры — В2 и В3 — В2, приготовительный корпус",
+          "date": "Старый ткацкий ансамбль 1867/1883, до 1917; отдельные точные годы В2/В3 не установлены",
+          "modelState": "локальная / без посадки",
+          "review": "dmitriev-review.html",
+          "glb": "dmitriev-ct116.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-117",
+          "name": "Товарищество Иваново-Вознесенской мануфактуры — В2 и В3 — В3, паровая котельная",
+          "date": "Старый ткацкий ансамбль 1867/1883, до 1917; отдельные точные годы В2/В3 не установлены",
+          "modelState": "локальная / без посадки",
+          "review": "dmitriev-review.html",
+          "glb": "dmitriev-ct117.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-119",
+          "name": "Товарищество Иваново-Вознесенской мануфактуры — ткацкий корпус Б5",
+          "date": "1888 (разрешение 1887–1888)",
+          "modelState": "локальная / без посадки",
+          "review": "dmitriev119-review.html",
+          "glb": "dmitriev-ct119.glb",
+          "registryStatus": "confirmed"
+        },
+        {
+          "id": "CT-124",
+          "name": "Жилой дом специалистов фабрики наследников Н.Ф. Зубкова",
+          "date": "Рубеж XIX и XX веков",
+          "modelState": "экспериментальная посадка",
+          "review": "zubkov124-review.html",
+          "glb": "zubkov-ct124.glb",
+          "registryStatus": "confirmed"
+        }
+      ],
+      "distinctModelAssets": [
+        "dmitriev-ct116.glb",
+        "dmitriev-ct117.glb",
+        "dmitriev-ct119.glb",
+        "zubkov-ct124.glb"
+      ]
+    },
+    {
+      "title": "Фабрика Никона Гарелина, сыновья",
+      "area": "Западный исторически названный участок → Колотилова, 49 (позднее комбинат Самойлова)",
+      "phase": "Главный прядильный 1843–48 + 1899; ткачество 1867/1895–96; крахмальный 1911",
+      "status": "Локальное габаритное исследование; графический участок HOLD",
+      "context": "Западный участок имеет собственное название на плане 1915. Не предприятие Ивана Гарелина, сыновья (342). CT181 — набойный И.Е. Грачёва 1788, позднее административный: первоначальный владелец иной. CT182 — два ранних соединённых набойных корпуса, источники без отдельной модели; осторожно с ОКН 378. Не отождествлять позднее объединение с собственностью 1917.",
+      "componentIDs": [
+        "CT-162",
+        "CT-164",
+        "CT-179",
+        "CT-183",
+        "CT-181",
+        "CT-182"
+      ],
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2025, с.12–33",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/АКТ%20ГИКЭ%20Иваново.%20Комбинат%20Самойлова%20-%20достместо%20(3).pdf#page=12"
+        },
+        {
+          "title": "ГИКЭ 2025, с.96",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/АКТ%20ГИКЭ%20Иваново.%20Комбинат%20Самойлова%20-%20достместо%20(3).pdf#page=96"
+        }
+      ],
+      "preview": "garelin-spinning-ct164-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Западная источниковая геометрия",
+          "url": "factory-metric-evidence-west.json"
+        },
+        {
+          "title": "Габариты и фазы",
+          "url": "factory-metric2-review.html"
+        }
+      ],
+      "sharedLegacyAsset": null,
+      "id": "garelin",
+      "components": [
+        {
+          "id": "CT-162",
+          "name": "Фабрики Никона Гарелина, сыновья",
+          "date": "до 1917",
+          "modelState": "источниковая графика / HOLD",
+          "review": "sosnevo-factory-phase-review.html",
+          "glb": null,
+          "registryStatus": "review"
+        },
+        {
+          "id": "CT-164",
+          "name": "Главный прядильный корпус фабрики Гарелиных и ленточное отделение",
+          "date": "1843–48; 1899",
+          "modelState": "локальная / без посадки",
+          "review": "garelin-spinning-ct164-review.html",
+          "glb": "garelin-spinning-ct164.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-179",
+          "name": "Староткацкий корпус фабрики Гарелиных",
+          "date": "1867; 1895–96",
+          "modelState": "локальная / без посадки",
+          "review": "old-weaving-ct179-review.html",
+          "glb": "old-weaving-ct179.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-183",
+          "name": "Крахмальный корпус фабрики Гарелиных",
+          "date": "1911",
+          "modelState": "локальная / без посадки",
+          "review": "starch-ct183-review.html",
+          "glb": "starch-ct183.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-181",
+          "name": "Набойный корпус И. Е. Грачёва (позднее административный)",
+          "date": "1788",
+          "modelState": "локальная / без посадки",
+          "review": "grachev-naboy-ct181-review.html",
+          "glb": "grachev-naboy-ct181.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-182",
+          "name": "Два ранних набойных корпуса (позднее соединённые)",
+          "date": "1820-е; перестройки XIX–XX вв.",
+          "modelState": "источниковая графика / HOLD",
+          "review": "factory-metric2-review.html",
+          "glb": null,
+          "registryStatus": "review"
+        }
+      ],
+      "distinctModelAssets": [
+        "garelin-spinning-ct164.glb",
+        "grachev-naboy-ct181.glb",
+        "old-weaving-ct179.glb",
+        "starch-ct183.glb"
+      ]
+    },
+    {
+      "title": "Товарищество Покровской мануфактуры П. Н. Грязнова",
+      "area": "Восточный исторически названный участок → Колотилова, 49 (позднее комбинат Самойлова)",
+      "phase": "Отделочный 1893; палилка 1904; контроль 1907–08; электростанция 1910; склад 1912",
+      "status": "Локальное габаритное исследование; графический участок HOLD",
+      "context": "Восточный участок отдельно назван на плане 1915. Позднее объединение с западной фабрикой около 1925 не доказывает общую собственность до 1917. CT174 набойный 1820-х — атрибуция владельца спорная (Грачёв 1975 / Гарелин 2025); CT180 бывшая граверная конца 1900-х, конструктивный пролёт не точная ширина корпуса. Не выдумывать точные фасады и координаты.",
+      "componentIDs": [
+        "CT-163",
+        "CT-169",
+        "CT-170",
+        "CT-171",
+        "CT-172",
+        "CT-173",
+        "CT-174",
+        "CT-180"
+      ],
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ 2025, с.35",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/АКТ%20ГИКЭ%20Иваново.%20Комбинат%20Самойлова%20-%20достместо%20(3).pdf#page=35"
+        },
+        {
+          "title": "ГИКЭ 2025, с.52–62",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/АКТ%20ГИКЭ%20Иваново.%20Комбинат%20Самойлова%20-%20достместо%20(3).pdf#page=52"
+        },
+        {
+          "title": "ГИКЭ 2025, с.101–105",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/АКТ%20ГИКЭ%20Иваново.%20Комбинат%20Самойлова%20-%20достместо%20(3).pdf#page=101"
+        }
+      ],
+      "preview": "pokrov-decorating-ct169-preview.jpg",
+      "additionalLinks": [
+        {
+          "title": "Восточная источниковая геометрия",
+          "url": "factory-metric-evidence-east.json"
+        },
+        {
+          "title": "Габариты и фазы",
+          "url": "factory-metric-review.html"
+        }
+      ],
+      "sharedLegacyAsset": null,
+      "id": "gryaznov",
+      "components": [
+        {
+          "id": "CT-163",
+          "name": "Товарищество Покровской мануфактуры (П. Н. Грязнов)",
+          "date": "до 1917",
+          "modelState": "источниковая графика / HOLD",
+          "review": "sosnevo-factory-phase-review.html",
+          "glb": null,
+          "registryStatus": "review"
+        },
+        {
+          "id": "CT-169",
+          "name": "Первоначальный отделочный корпус Покровской мануфактуры",
+          "date": "1893",
+          "modelState": "локальная / без посадки",
+          "review": "pokrov-decorating-ct169-review.html",
+          "glb": "pokrov-decorating-ct169.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-170",
+          "name": "Электростанция отделочного производства",
+          "date": "1910",
+          "modelState": "локальная / без посадки",
+          "review": "pokrov-power-ct170-review.html",
+          "glb": "pokrov-power-ct170.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-171",
+          "name": "Контрольная палатка",
+          "date": "1907–08",
+          "modelState": "локальная / без посадки",
+          "review": "pokrov-control-ct171-review.html",
+          "glb": "pokrov-control-ct171.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-172",
+          "name": "Палилка",
+          "date": "1904",
+          "modelState": "локальная / без посадки",
+          "review": "pokrov-palilka-ct172-review.html",
+          "glb": "pokrov-palilka-ct172.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-173",
+          "name": "Склад товара",
+          "date": "1912",
+          "modelState": "локальная / без посадки",
+          "review": "pokrov-warehouse-ct173-review.html",
+          "glb": "pokrov-warehouse-ct173.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-174",
+          "name": "Набойный корпус 1820-х (восточный комплекс)",
+          "date": "1820-е",
+          "modelState": "локальная / без посадки",
+          "review": "old-naboy-ct174-review.html",
+          "glb": "old-naboy-ct174.glb",
+          "registryStatus": "partial"
+        },
+        {
+          "id": "CT-180",
+          "name": "Длинный производственный зал старой граверной",
+          "date": "конец 1900-х",
+          "modelState": "локальная / без посадки",
+          "review": "old-engraver-ct180-review.html",
+          "glb": "old-engraver-ct180.glb",
+          "registryStatus": "partial"
+        }
+      ],
+      "distinctModelAssets": [
+        "old-engraver-ct180.glb",
+        "old-naboy-ct174.glb",
+        "pokrov-control-ct171.glb",
+        "pokrov-decorating-ct169.glb",
+        "pokrov-palilka-ct172.glb",
+        "pokrov-power-ct170.glb",
+        "pokrov-warehouse-ct173.glb"
+      ]
+    },
+    {
+      "title": "Фабрика Витова в Петрищеве",
+      "area": "Сосновая улица, Петрищево",
+      "phase": "ОКН 482; дата и индивидуальный исторический объём требуют проверки",
+      "status": "Только источники; производство и посадка HOLD",
+      "context": "Отдельный исторический объект. Спиннинг будущей Красной Талки 1926 (483) и рабочий дом 484 не дореволюционные автоматически. CT291–295 частная усадьба А.Н. Витова Ленина60, CT36–39 Витовы–Кошелевы Московская32 и CT269 Рабфаковская8А (Витов с 1896) — не модель данной фабрики. Нет достоверного самостоятельного производственного CT.",
+      "componentIDs": [],
+      "sourceLinks": [
+        {
+          "title": "Официальный перечень, позиция 482",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=74"
+        }
+      ],
+      "preview": null,
+      "additionalLinks": [
+        {
+          "title": "Памятники — официальный реестр",
+          "url": "heritage-registry.html"
+        }
+      ],
+      "sharedLegacyAsset": null,
+      "id": "vitov",
+      "components": [],
+      "distinctModelAssets": []
+    }
+  ],
+  "nimCrosswalk": "nim-factory-crosswalk-089.json",
+  "currentSiteEstimatedComponents": [
+    {
+      "id": "CT22",
+      "sourceRecordIDs": [
+        "CT-22"
+      ],
+      "review": "estimated-current-sites-review.html#CT22",
+      "downloadFilename": "CT22-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT22",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT25",
+      "sourceRecordIDs": [
+        "CT-25"
+      ],
+      "review": "estimated-current-sites-review.html#CT25",
+      "downloadFilename": "CT25-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT25",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT27",
+      "sourceRecordIDs": [
+        "CT-27"
+      ],
+      "review": "estimated-current-sites-review.html#CT27",
+      "downloadFilename": "CT27-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT27",
+      "recipe": "shared-bin-g-recipes.json"
+    },
+    {
+      "id": "CT23",
+      "sourceRecordIDs": [
+        "CT-23-В",
+        "CT-23-В1",
+        "CT-23-В2"
+      ],
+      "review": "estimated-current-sites-review.html#CT23",
+      "downloadFilename": "CT23-legacy-rigid-batch-g.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "estimated-current-sites-review.html#CT23",
+      "recipe": "shared-bin-g-recipes.json"
+    }
+  ]
+}

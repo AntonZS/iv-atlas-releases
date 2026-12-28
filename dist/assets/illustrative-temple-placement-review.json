@@ -1,0 +1,274 @@
+{
+  "version": "0.7.94",
+  "policy": "1915/1920 graphics only historical identity and topology; three original GLBs unchanged, optional default OFF; no new absolute placements, no claim replacement footprint or catalog point is historic center",
+  "records": [
+    {
+      "id": "CT41/T11",
+      "index": 15,
+      "name": "Церковь Александра Невского",
+      "asset": "assets/nevsky07.glb",
+      "legacyIllustrativePosition": [
+        532.9499999999999,
+        -685.52
+      ],
+      "status": "HOLD metric placement; optional illustrative original",
+      "phase": "1874 разрешение, 1875 освящение часовни; церковь с 1882, фазы 1885–87, колокольня 1891; снос весной 1924.",
+      "finding": "Историческая атрибуция Садовая × Соковская; сейчас Садовая × Шереметевский. 1915 отказ в ограде, поскольку мешала движению; в 1923 церковь посреди улицы. Памятная часовня 1995 у библиотеки не исходный храм. Справочная точка отличается от прежней графической посадки на 39,8 м: это диагностическое расхождение, не метрический сдвиг.",
+      "modernReference": {
+        "type": "current intersection nodes, not church center",
+        "catalogLatLon": [
+          57.000348,
+          40.986389
+        ],
+        "nodes": [
+          {
+            "id": "243304405",
+            "latLon": [
+              57.0003249,
+              40.9863894
+            ]
+          },
+          {
+            "id": "4805476483",
+            "latLon": [
+              57.0002625,
+              40.9865195
+            ]
+          },
+          {
+            "id": "4805476484",
+            "latLon": [
+              57.0004217,
+              40.9867324
+            ]
+          }
+        ]
+      },
+      "links": [
+        [
+          "Официальный городской путеводитель, с. 60",
+          "https://ivgoradm.ru/files/putevoditel.pdf#page=60"
+        ],
+        [
+          "Муниципальная статья, разрешение 1874, документы 1915 и 1923",
+          "https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame"
+        ],
+        [
+          "Соборы.ру: карточка",
+          "https://sobory.ru/article/?object=37002"
+        ],
+        [
+          "Фото Соковской",
+          "https://sobory.ru/photo/504386"
+        ],
+        [
+          "Фото 263475",
+          "https://sobory.ru/photo/263475"
+        ],
+        [
+          "Фото 263476",
+          "https://sobory.ru/photo/263476"
+        ],
+        [
+          "Современный перекрёсток OSM",
+          "https://www.openstreetmap.org/node/243304405"
+        ],
+        [
+          "Паспорт модели",
+          "nevsky07.html"
+        ]
+      ],
+      "sourceOnlySupplement082": {
+        "id": "CT41",
+        "name": "Церковь Александра Невского, Садовая/Соковская",
+        "source": {
+          "type": "official scanned archive inventory, not actual case",
+          "url": "https://www.vlarhiv.ru/view/media/files/opisiPDF/40_1-14.pdf#page=13",
+          "pdfPage1Based": 13,
+          "printedPage": 1712,
+          "fund": 40,
+          "inventory": 1,
+          "case": 18167,
+          "department": "Строительное отделение",
+          "date": "09.06.1887",
+          "catalogExtentSheets": 4,
+          "directScanRead": true
+        },
+        "findings": [
+          {
+            "phase": "1887",
+            "claim": "В описи записано дело по отношению Владимирской духовной консистории о рассмотрении проекта теплой Александро-Невской церкви в Иваново-Вознесенске."
+          }
+        ],
+        "hold": [
+          "Видна только запись описи, не проект. Не установлены чертежи в составе дела, реализация, фаза 1915, идентичность конкретного объема, метрика и посадка.",
+          "Никаких запросов и заказов архиву; резерв открытой описи."
+        ],
+        "existingSiteEvidence": {
+          "status": "junction-context only; exact center and azimuth HOLD",
+          "urls": [
+            "https://sobory.ru/photo/504386",
+            "https://russian-church.ru/viewpage.php?page=674",
+            "https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame"
+          ],
+          "note": "Два независимо наблюденных вида поддерживают ось вдоль магистрали качественно; не обеспечивают современных метрических контролей."
+        }
+      }
+    },
+    {
+      "id": "T05",
+      "index": 4,
+      "name": "Вознесенская площадь — храмовый ансамбль",
+      "asset": "assets/voznesensk.glb",
+      "legacyIllustrativePosition": [
+        10.45,
+        767.03
+      ],
+      "status": "HOLD metric placement; optional illustrative original",
+      "phase": "Храм К.А. Тона 1848–1851, колокольня 1856–57, расширение 1900, утрата 1930.",
+      "finding": "Музейная публикация указывает строительство фабрики-кухни Нарпит на месте церкви, ныне Ленина 43. Контур позднего корпуса не равен прежнему храму, а площадь включает дополнительные строения. Новый храм у железной дороги — другое место. Каталожная точка и прежняя графика расходятся на 21,4 м, не доказанный сдвиг.",
+      "modernReference": {
+        "type": "modern replacement site neighborhood, not original footprint",
+        "catalogLatLon": [
+          57.0117,
+          40.970498
+        ],
+        "osmWay": "110407222"
+      },
+      "links": [
+        [
+          "Музейная научная публикация, с. 129",
+          "https://static3.rosfoto.org/wp-content/uploads/2020/04/photography-in-museum-2018.pdf#page=129"
+        ],
+        [
+          "Соборы.ру",
+          "https://sobory.ru/article/?object=37000"
+        ],
+        [
+          "Современный корпус OSM",
+          "https://www.openstreetmap.org/way/110407222"
+        ],
+        [
+          "Колокольня до сноса",
+          "https://pastvu.com/p/1298435"
+        ],
+        [
+          "Фасад 1923",
+          "https://pastvu.com/p/1298870"
+        ],
+        [
+          "Ряды 1890-х",
+          "https://pastvu.com/p/1300833"
+        ],
+        [
+          "Паспорт ансамбля",
+          "voznesensk-evidence.json"
+        ],
+        [
+          "Источниковая проверка 1856",
+          "voznesensk1856-source.html"
+        ]
+      ]
+    },
+    {
+      "id": "CT43/T14",
+      "index": 20,
+      "name": "Спасская церковь Ф.О. Шехтеля",
+      "asset": "assets/spas07.glb",
+      "legacyIllustrativePosition": [
+        -612.37,
+        1822.48
+      ],
+      "status": "HOLD metric placement; optional illustrative original",
+      "phase": "1897–1903, утрачена в 1937.",
+      "finding": "Муниципальный источник подтверждает место нынешнего колледжа на Ермака 41, напротив Куваевской больницы. Поздний колледж не историческое основание церкви; памятная часовня и Никольская церковь 2016 не исходный храм. Каталожная точка от прежней графической посадки 86,1 м; это расхождение, не доказанный метрический перенос.",
+      "modernReference": {
+        "type": "modern college replacement neighborhood only",
+        "catalogLatLon": [
+          57.019731,
+          40.954724
+        ],
+        "osmWay": "116797230"
+      },
+      "links": [
+        [
+          "Ивановская городская дума — историческое место",
+          "https://www.ivgorduma.ru/news/-2373?print_version=1"
+        ],
+        [
+          "Государственный институт искусствознания",
+          "https://svodokn.ru/object/110590853"
+        ],
+        [
+          "Соборы.ру",
+          "https://sobory.ru/article/?object=35526"
+        ],
+        [
+          "Современный колледж OSM",
+          "https://www.openstreetmap.org/way/116797230"
+        ],
+        [
+          "Научная публикация 2023, с.45",
+          "https://kultnasledie.ru/ssl/u/dd/c63398c5c511eeb061e92ab3496536/-/%D0%9A%D0%9D%D0%90%20%E2%84%96%204-2023%20%2843%29.pdf#page=45"
+        ],
+        [
+          "Паспорт модели",
+          "spas07.html"
+        ]
+      ]
+    },
+    {
+      "id": "CT120/T19",
+      "name": "Деревянная Успенская церковь",
+      "status": "HOLD local, no scene placement",
+      "phase": "Перенос 1904–05 на новое Посадское кладбище; пожар 2015; восстановление завершено 2022, облик раннего XX века.",
+      "finding": "ГИКЭ 2019, с.17–19: укрепление существующего фундамента и сохранение сводов подвала; правительственный отчёт 2020 с.65 подтверждает работы. Преемственность места подтверждена, но основание современной реплики на OSM не тождественно доказанному контуру или азимуту 1905. OSM 2019 после пожара, 95,867 м от условного знака 1915; кандидат только для сравнения, локальная модель остаётся HOLD.",
+      "modernReference": {
+        "type": "modern post-fire OSM outline, no historical footprint",
+        "osmWay": "675662389",
+        "catalogLatLon": [
+          57.028084,
+          40.966483
+        ]
+      },
+      "links": [
+        [
+          "ГИКЭ 2019, с.11–13 — история",
+          "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=11"
+        ],
+        [
+          "ГИКЭ 2019, с.18–19 — фундамент",
+          "https://nasledie.ivanovoobl.ru/upload/medialibrary/da4/%D0%90%D0%BA%D1%82%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE3.pdf#page=18"
+        ],
+        [
+          "Отчёт правительства 2020, с.65",
+          "https://ivanovoobl.ru/upload/documents/otchet_2020.pdf#page=65"
+        ],
+        [
+          "Завершение 2022",
+          "https://www.ivanovonews.ru/reports/1296604/"
+        ],
+        [
+          "Соборы.ру старый объект",
+          "https://sobory.ru/article/?object=01820"
+        ],
+        [
+          "Соборы.ру новый объект",
+          "https://sobory.ru/article/?object=64441"
+        ],
+        [
+          "Фото 1905",
+          "https://sobory.ru/photo/601695"
+        ],
+        [
+          "OSM послепожарный контур",
+          "https://www.openstreetmap.org/way/675662389"
+        ],
+        [
+          "Паспорт исследования",
+          "wood-uspensky-review.html"
+        ]
+      ]
+    }
+  ]
+}

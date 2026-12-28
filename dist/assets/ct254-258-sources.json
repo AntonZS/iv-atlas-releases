@@ -1,0 +1,101 @@
+{
+  "baseline": "Site .81 commit 0a4b19b0539302bfecff2edee42e78724f625ca0. Address and name registry check no CT same buildings on Stepanova9/28a; source queue OKN-DEC-488 and 490. Local independent geometry only; no site edit.",
+  "objects": [
+    {
+      "id": "CT254",
+      "name": "Усадьба А.И. и Г.И. Латышевых — жилой дом",
+      "address": "Степанова 28А (Широкая)",
+      "officialQueue": "OKN-DEC-490",
+      "phase": "дом приобретен И.С. Латышевым в 1872 году, уже существовал; вероятно вторая половина XIX в. Фасадная реконструкция 1910-х по паспорту; точный год завершения не найден. Модель исследовательская фаза после реконструкции, не доказано что именно к 1915 завершены все элементы.",
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f5/Passport_3700001487.pdf",
+          "title": "Паспорт Тихомирова А.М. 07.12.1988",
+          "pages": "2–3 phase history/detail, 5 separate tent/iron gates, 6 block diagram, 7–8 measured plans at 10m ruler, 9/11/13/15/17/19 facade, canopy and fence photos; primary archive lead GAIO F2 Op1 assessment lists 1890s–1908."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf",
+          "title": "Застройка улице Степанова 1988 passport",
+          "pages": "7–8 Latyshev group and explanation; pp13/15 tent and residence photos"
+        }
+      ],
+      "scale": {
+        "method": "Actual p7 web screenshot 1418×1073; ruler 0–10m x470→756 =286px; exterior body pixel trace [(337,753),(872,754),(876,225),(587,224),(586,357),(337,357)], porch outline excluded from core; 10/286m/px; p8 ruler 289px/10m with approx same frontage18.69m, depth18.20m, rear step4.6m. Adopt p7 physical trace with approximate line reading±0.15–0.3m; document 0.3m inter-floor difference not survey precision. Body exact computed from trace in generated.json.",
+        "height": "Wall7.25m and hip rises1.8/1.5m approximate; no original elevation gauge. Roof style not measured."
+      },
+      "facade": "p3 records late (1988) visible state: central darker plaster, white ceramic pilasters, gray cement plaster flanks, yellow tile at plinth/under upper windows, rusticated ground floor, 2 floors, rectangular attic with inset triangular pediment, cast iron canopy. Passport attributes redesign to 1910s but colors not independently proved for 1915; render approximates 1988 material contrast, not measured color. Porch canopy shown p17 and porch p7; model simple estimated structural form without exact decorative ironwork. Upper 9 axes p8; ground 8 windows + entry p7. Side and rear openings approximated by measured-plan counts, no exact profiles.",
+      "asset": "models/CT254-local.glb",
+      "preview": "models/CT254-preview.png"
+    },
+    {
+      "id": "CT255",
+      "name": "Усадьба Латышевых — палатка",
+      "address": "Степанова 28А, правее жилого дома",
+      "phase": "существовала до1872, фасад реконструирован 1910-е; паспорт p5 одноэтажная двускатная крыша, фигурный щипец с кольцом и боковыми лопатками; позднее декор утрачен по инвентарю",
+      "source": "https://upload.wikimedia.org/wikivoyage/ru/f/f5/Passport_3700001487.pdf#page=6 (#4 shaded outline) and p5; https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf#page=13 photo",
+      "metric": "p6 1549×1099 view, ruler50m=285px, #4 shaded x815–850 y707–778 ≈6.14×12.46m, adjacent unshaded extension excluded. Coarse ±0.5m, not measured individual footprint.",
+      "status": "HOLD",
+      "reason": "No individual dimensioned plan, modern independent geometric identification uncertain, exact extent/decor not established."
+    },
+    {
+      "id": "CT256",
+      "name": "Женская гимназия (арх. С.В. Напалков)",
+      "address": "Степанова 9 (Широкая), Театральная",
+      "officialQueue": "OKN-DEC-488",
+      "phase": "1900 project proposal, 1902 submissions, 1903 commission selected С.В. Напалков, 5 Sept 1904 consecrated, lessons 6 Sept. Passport p2 explicitly 1970s repair lost balcony railings and metal ridge ornament; interiors entirely rebuilt. Plan title 1905 denotes object, not a conclusive document date; earlier completion date retained. Two floors, red brick not plastered.",
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/8/8e/Passport_3700001485.pdf",
+          "title": "Паспорт гимназии",
+          "pages": "p2 historical record and phases, p3 formal facade and bibliography; p5 first-floor plan and p6 second-floor plan; p9 pre-alteration historic facade photograph, IGOIRM photo8175 listed p3; pp7,11,13,15–21 other photos. Archival source GAIO F2 Op1 D3615 case construction (not yet retrieved)."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/2/2a/Passport_3700001484.pdf#page=5",
+          "title": "Паспорт улицы Степанова, p5",
+          "pages": "independent narrative identifies symmetry, two one-storey fligels, front courtyard."
+        },
+        {
+          "title": "ГИКЭ 20.09.2019: независимая архивная проверка агентом",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/39d/Акт_ГИКЭ_Иваново_Гимназия_женская_20_09_2019.pdf#page=46",
+          "observed": "p46 roof separate hipped, epancha ridge with lost metal crest, porch on rusticated piers and two curved ramps; p79 1979 measured reconstruction plans. This source independently read by archival agent, not re-read by modeler."
+        },
+        {
+          "title": "ГАИО предметно-тематический указатель Ф2 Оп1",
+          "url": "https://ivarh.ru/files/catalog/docs/predmetno-tematicheskiy-ukazatel-k-f-2-op-1_c79c9f294767ce9fc3eb2d2d.doc",
+          "observed": "archive agent actually downloaded and decoded; construction Д3615, additions Д3223. Original drawing not obtained."
+        },
+        {
+          "title": "ГАИО указатель Оп2–4",
+          "url": "https://ivarh.ru/files/catalog/docs/predmetno-tematicheskiy-ukazatel-k-f-2-op-2-4_db08f52bd6601a7f62567fc2.doc",
+          "observed": "addition Op2 D450 undated, not adopted."
+        }
+      ],
+      "scale": {
+        "method": "Actual p6 1800px page raster: ruler x506→715=209px/10m, traced external wall silhouette excluding pilasters/porch: [(371,1511),(845,1511),(845,1463),(1060,1463),(1060,1314),(1090,1314),(1090,1111),(1068,1111),(1068,774),(1090,774),(1090,568),(1130,568),(1130,380),(815,380),(815,1020),(739,1106),(469,1106),(395,1022),(395,380),(80,380),(80,568),(123,568),(123,770),(145,770),(145,1106),(121,1106),(121,1315),(156,1315),(156,1464),(371,1464)]. Second-floor outline conservative structural core; p5 first-floor plan confirms same major U profile and chamfered courtyard corners but small vestibules/porch differ; p5 scale text only, not used as precise ruler. Graphical uncertainty ±0.25m and unresolved exact ground-storey vestibule projections. No later additions. Original footprint not legal cadastral geometry; no current positioning.",
+        "height": "H9.6m wall and roof ridges2.1–2.8m assigned by architectural interpretation, no historical measured elevations. Continuous silhouette roof cap with overlapping hip envelopes for major portions; framing, pediment proportions uncertain."
+      },
+      "facade": "Main entrance from Stepanova, front recessed behind courtyard. p3 states central risalit, projecting porch & ramps, upper arched windows four Corinthian columns, rusticated first-floor pilasters/porch piers, red brick decor, gypsum caps & keystones, side/rear pediments. Main front proportions and 7 upper axes inferred from p6 and p9. Porch roughly 5.1×5.32m interpretive, p5 documented projection, no exact balustrades/cast metal ridge, ramps not modeled. Wings and courtyard opening rhythm regularized from scaled plans, not exact façade survey. Materials red brick/cream gypsum supported late description; hue speculative. No fligels, modern additions, fences or interior. Historical balcony above porch, balconies near entrance, 1970s balcony rail removal explicitly documented p2; no exact ornamental railing, ridge crest geometry or coat of arms claimed. p9 historic photo suggests central ornament but not clearly enough for heraldic identification.",
+      "asset": "models/CT256-local.glb",
+      "preview": "models/CT256-preview.png"
+    },
+    {
+      "id": "CT257",
+      "name": "Женская гимназия, сторожка / сохранившийся одноэтажный флигель",
+      "address": "Степанова 9, красная линия",
+      "phase": "комплекс 1904",
+      "source": "https://upload.wikimedia.org/wikivoyage/ru/8/8e/Passport_3700001485.pdf#page=3",
+      "status": "HOLD",
+      "reason": "Passport describes surviving one-storey wing, second lost. No individual scaled measured footprint."
+    },
+    {
+      "id": "CT258",
+      "name": "Женская гимназия, второй одноэтажный флигель",
+      "address": "Степанова 9, красная линия",
+      "phase": "комплекс 1904",
+      "source": "https://upload.wikimedia.org/wikivoyage/ru/8/8e/Passport_3700001485.pdf#page=3",
+      "status": "HOLD/lost",
+      "reason": "Passport p3 explicitly second wing no longer preserved; no original individual plan or historical absolute position."
+    }
+  ],
+  "placement": "None. Metrics in local physical meters; front -Y in Blender, +Z exported GLB. No relocation or proxy deletion. Source rasters and downloaded PDFs private, excluded from archive."
+}

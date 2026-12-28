@@ -1,0 +1,70 @@
+{
+  "key": "ILYINSKY-LATYSHEV-STANKO-27",
+  "name": "Дом Ф.И. Ильинского, позднее А.И. Латышева, Панская улица (Станко,27)",
+  "date": "Конец XIX века (владелец Ф.И. Ильинский), начало XX века А.И. Латышев",
+  "status": "local historical two-storey core; present site candidate only after independent direct QA",
+  "sources": [
+    {
+      "url": "https://culture37.ru/object/panskaya-ulicza/",
+      "facts": "Individual description lines138–140; late XIX ownership, square-like brick plastered two-storey body, courtyard tambour, hip, six equal rectangular window axes each storey, plain lower, decorated upper: dentils brackets and cartouche/floral relief, grouped cornice consoles, rounded right upper corner, side dentil cornice."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=42",
+      "facts": "Actually viewed photo p42 and signed reverse p43 explicitly house27, V.A. Aleksandrov May1988; six axes, hip with no mansard, prominent cornice, side 3 upper apertures one infilled; no exact dimensions."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33",
+      "facts": "Actual viewed printed pp54–55 on PDF p33; preserved form since 2013, two-storey with mansard built 2000s, 6 axes; original lower plain, upper decorated; photo45 #25 and27. Modern mansard excluded."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/120776141",
+      "facts": "Current API geometry, OSM version3 2019-05-12, levels2, official 2026 current photos corroborate core form; not a historical survey."
+    }
+  ],
+  "OSM": {
+    "way": 120776141,
+    "rawWGS84LonLat": [
+      [
+        40.9772248,
+        56.989715
+      ],
+      [
+        40.9771676,
+        56.9896047
+      ],
+      [
+        40.9774445,
+        56.9895621
+      ],
+      [
+        40.9775017,
+        56.9896723
+      ]
+    ],
+    "UTM37N": [
+      [
+        620135.6593231698,
+        6317979.584663702
+      ],
+      [
+        620132.5397786185,
+        6317967.208975372
+      ],
+      [
+        620149.4987495268,
+        6317962.955103124
+      ],
+      [
+        620152.6185704292,
+        6317975.319675886
+      ]
+    ],
+    "area": 223.07446361497176,
+    "frontLength": 12.762806112133044,
+    "depthEdges": [
+      17.484339374825776,
+      17.48731507904538
+    ]
+  },
+  "uncertainty": "Present 4-corner core model unscaled. Exact historic dimensions, rear tambour, paraphernalia and original colors unknown; omit unmeasured courtyard tambour. Original hip supported by late XIX–early XX description and 1988 image; 2000s mansard excluded; roof slope and ridge/eave heights estimated. Upper rounded right corner represented by simplified moulding rather than altered structural outline; relief motifs schematic, no exact sculpture. Six street axes and side upper apertures source supported, rear not documented and omitted; #25 and #29 separate; no adjacent or gate geometry. No direct placement until independent checked. Current OSM 12.76×17.49 proxy not exactly square, modern contour only."
+}

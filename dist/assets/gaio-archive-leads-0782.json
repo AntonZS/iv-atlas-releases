@@ -1,0 +1,221 @@
+{
+  "source": "https://ivarh.ru/files/catalog/docs/f-1157-kollekciya-kartograficheskih-materialov-mejevyh-arhivov-vladimirskoy-i-kostromskoy-gubernskih-chertejnyh-imennoy-ukazatel_dd95d51987bad343441ba3cb.ods",
+  "checked": "Actual official ODS XML; 15 named entries F1157 Op2, all б/д; seven Negorelaya candidates are not identified as six published 1905 plans.",
+  "rows": [
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7362,
+      "person": "Симов Ф.Г.",
+      "sector": "Воздвиженская, Георгиевская, Негорелая, Кокуй",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7366,
+      "person": "Дубов",
+      "sector": "Георгиевская, Федоровская, Кокуй",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7367,
+      "person": "Ситнин",
+      "sector": "Георгиевская, Покровская",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7386,
+      "person": "Серебряков",
+      "sector": "Кокуй, Федоровская, Краснопрудная",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7388,
+      "person": "Мясников О.Г.",
+      "sector": "Крутицкая, Соборный пер.",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7389,
+      "person": "Фокин, фабрикант",
+      "sector": "Крутицкая",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7393,
+      "person": "Потемкин, священник",
+      "sector": "Михайловская, Негорелая, Покровская, Петровская",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7394,
+      "person": "Устинова М.Г.",
+      "sector": "Михайловская, Воскресенская, Екатерининская, Крутицкая",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7395,
+      "person": "Качалов",
+      "sector": "Михайловская, Негорелая, Кокуй, Петровская",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7396,
+      "person": "Щапов, купец",
+      "sector": "Михайловская, Негорелая, Кокуй",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7400,
+      "person": "Блинов С.В.",
+      "sector": "Негорелая, Краснопрудная, Запрудная",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7408,
+      "person": "Симов",
+      "sector": "Никольская, Пятницкая, Сенная, Рождественская, Воздвиженская, Кокуй",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7422,
+      "person": "Шереметев, граф",
+      "sector": "Садовая, Крутицкая, Соковская, Задняя Соковская",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7425,
+      "person": "Щапов Н.Т., купец",
+      "sector": "Садовая, Воскресенская, Бурковская, Негорелая",
+      "date": "б/д"
+    },
+    {
+      "fond": 1157,
+      "opis": 2,
+      "delo": 7426,
+      "person": "Лукичев В.Г.",
+      "sector": "Садовая, Воскресенская, Бурковская, Негорелая",
+      "date": "б/д"
+    }
+  ],
+  "sevenNegorelayaIndexCandidates": [
+    7362,
+    7393,
+    7395,
+    7396,
+    7400,
+    7425,
+    7426
+  ],
+  "engineeringF2": {
+    "op1": {
+      "Город → план": [
+        329,
+        330,
+        987
+      ],
+      "Город → план расширения": [
+        5941
+      ],
+      "Город → переименование улиц": [
+        5944
+      ],
+      "Город → территория": [
+        2410
+      ],
+      "Дамба Покровская": [
+        5939
+      ],
+      "Землемерные работы": [
+        4770
+      ],
+      "на землемерные работы": [
+        3108,
+        3214
+      ],
+      "Земляные работы": [
+        980
+      ],
+      "Пруды и водохранилища": [
+        960
+      ],
+      "Строительство → дамб": [
+        944,
+        1444,
+        1560
+      ],
+      "Строительство → мостов": [
+        105,
+        594,
+        1027,
+        2544,
+        2582
+      ],
+      "Строительство → гимназии женской": [
+        3615
+      ],
+      "Строительство → пристройки к женской гимназии": [
+        3223
+      ]
+    },
+    "op2": {
+      "Дамбы": [
+        614,
+        751
+      ],
+      "Ремонт → дамбы": [
+        751
+      ],
+      "Ремонт → мостов": [
+        103,
+        751
+      ],
+      "Река Уводь": [
+        "639а"
+      ],
+      "Город → улицы и переулки": [
+        536,
+        647,
+        671
+      ],
+      "Город → территория": [
+        702,
+        743
+      ],
+      "Строительство → пристройки к женской гимназии": [
+        450
+      ]
+    }
+  },
+  "sources": [
+    "https://ivarh.ru/files/catalog/docs/predmetno-tematicheskiy-ukazatel-k-f-2-op-1_c79c9f294767ce9fc3eb2d2d.doc",
+    "https://ivarh.ru/files/catalog/docs/predmetno-tematicheskiy-ukazatel-k-f-2-op-2-4_db08f52bd6601a7f62567fc2.doc"
+  ],
+  "d7389": "Actual cropped published facsimile Fig2 PDF p44; no scale or date; estates Udin/Baburin with riverbank and Krutitskaya. Named index Fokin, historical ownership phase unknown.",
+  "decision": "Precise primary retrieval leads, no historical grades, plan sizes or final locations; modern terrain and axes unchanged."
+}

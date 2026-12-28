@@ -1,0 +1,23 @@
+{
+  "id": "OKN-DEC-290",
+  "formerId": "3700032000",
+  "title": "Дом В.Х. Селезнёва",
+  "address": "Иваново, ул. 8 Марта, 4",
+  "historicDate": "1905 documented use, not construction date",
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/d/dc/Passport_3700032000.pdf",
+  "pages": {
+    "1": "address, memorial function and 1905",
+    "2": "exterior then retained; no capital renovation, internal layout changed",
+    "3": "two floors, brick/plastered lower and log upper, iron roof, wooden enclosure to right, three street windows, carved surrounds upstairs; 130.4m² overall useful area, 71.3m² dwelling area and 240m² house plot, none is footprint",
+    "5": "attributed photo; gable front, 3+1 facade bays, side windows, right enclosure",
+    "6–7": "duplicate card/photo, not independent scale; later pages describe other monuments"
+  },
+  "loss": "Официальное сообщение профильного комитета, с.3: дом снесён в период 1997–2002 для строительства многоквартирного дома. Точный год не назван. Поставлен на охрану в 1966 по этому же источнику; более ранняя карточка 1976 снятия с учёта сама по себе не доказывала физической утраты.",
+  "otherSources": [
+    "https://base.garant.ru/28318568/f7ee959fd36b5699076b35abf4f52c5c/",
+    "https://nasledie.ivanovoobl.ru/upload/medialibrary/feb/%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B,%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%81%20%D1%83%D1%82%D1%80%D0%B0%D1%82%D0%BE%D0%B9%20%D0%9E%D0%9A%D0%9D.pdf#page=3"
+  ],
+  "hold": "No measured building outline or linear scale; original construction date/phase and precise loss unverified.",
+  "observedPdfSha256": "85f3415d092f1eb4134ceaf862eddd0e79f83cb09d8f69ad01da078d2f051a07",
+  "lossSourceObserved": "Веб-текст официального отчёта, p3, строки108–113, прочитано. Не реконструировать масштаб на основании полезной площади."
+}

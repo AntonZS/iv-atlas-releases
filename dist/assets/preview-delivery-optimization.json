@@ -1,0 +1,596 @@
+{
+  "version": "0.9.9",
+  "scope": "Только авторские непрозрачные превью/фасады локальных моделей CT. Все исходные размеры растров, имена/ссылки и формат PNG сохранены. Палитра 256 цветов, без масштабирования; исходные полноцветные PNG сохранены в приватном исходном снимке. Хеши исходников в паспортах относятся к исходным PNG, а не к производным превью. Геометрия, исходные GLB/BIN, карты, надписи, материалы, нормали, архивные фотографии, QA и данные не изменены.",
+  "sourceCommit": "48f46a3b60a203060d9b4f8fa330abf9d24f64fe",
+  "method": "Pillow median-cut palette 256, no dithering, PNG compression 6; MAE<=1.5 and p95<=4 on RGB channels, full original pixel size",
+  "files": [
+    {
+      "path": "CT204-preview.png",
+      "originalSHA256": "4e37eb69353e6bef2289e972851d75ec1c35148b002c1215d7aa13d1372913f2",
+      "previewSHA256": "534d3bb3c611305e0182ac2ed21632fa723792f10e833f91371dfefe342e74b8",
+      "originalBytes": 868548,
+      "previewBytes": 326250,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.17475508509755086,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 18
+    },
+    {
+      "path": "CT205-preview.png",
+      "originalSHA256": "c1fe0700862aca5f5bd02bca94fe5d2d21ca065a0635901a89892d638d8f9e2c",
+      "previewSHA256": "6504c706f7e2f7322676323f43e951658feeddadf4a1f8aba041351635544606",
+      "originalBytes": 818762,
+      "previewBytes": 329316,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.1120568700705687,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 14
+    },
+    {
+      "path": "CT206-preview.png",
+      "originalSHA256": "8e1beb7c369e116b0f6139b9e2c55329f35d1080e5081080c74297ceb1567673",
+      "previewSHA256": "a17fdec856f91f21766870645f7f1435dc6d207c76aab958c53bce43b351c6ae",
+      "originalBytes": 755661,
+      "previewBytes": 299971,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.06963553341635534,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 17
+    },
+    {
+      "path": "CT208-preview.png",
+      "originalSHA256": "4ecdbea9e5ff4ead07a7061826abba1154027701a78705fc1f612883bc610d11",
+      "previewSHA256": "9eac519d1cce393c0f70668baa1775b2d89cee41f9bbfc387b36aa1620892c2b",
+      "originalBytes": 696388,
+      "previewBytes": 277046,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.09587546699875467,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 14
+    },
+    {
+      "path": "CT209-preview.png",
+      "originalSHA256": "1970138c3aaacf6ac02b49cc1414b2681aa3503078319c119fa7330308f09127",
+      "previewSHA256": "49ec1c163761b9d4de98a9de678c7f3da596f991776069e7872df5a82068d521",
+      "originalBytes": 709656,
+      "previewBytes": 286105,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.06520132835201328,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 9
+    },
+    {
+      "path": "CT214-preview.png",
+      "originalSHA256": "1bd6667c0a321ba1824833789367197b535c2ff17af7aea3d5a92988112d84ed",
+      "previewSHA256": "444069510f643904c6b9db47d48cd369df43f1625e58b4eaaa90111dda37e83a",
+      "originalBytes": 747783,
+      "previewBytes": 275434,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.1269983395599834,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 15
+    },
+    {
+      "path": "CT215-preview.png",
+      "originalSHA256": "6d3a5067c23989ff8a3c7930906b87d88a6fe53b9d66a49cb0491960f7d1b4b8",
+      "previewSHA256": "ed832d856ab962d06ad0ef3248d24a49dcc2b0369506fcbf45d92dc209cd780e",
+      "originalBytes": 822529,
+      "previewBytes": 307247,
+      "dimensions": [
+        1100,
+        730
+      ],
+      "meanAbsoluteRGBError": 0.16011664591116645,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 16
+    },
+    {
+      "path": "CT217-preview.png",
+      "originalSHA256": "198c68e590f7c21ee35b555a12847c1364f8bcfa412f6fbb779b8b90040f64a0",
+      "previewSHA256": "052795eff8b4a0713715db95b88a22b98fed20b8e28710141c78f4f6feb142a2",
+      "originalBytes": 687504,
+      "previewBytes": 275254,
+      "dimensions": [
+        900,
+        1100
+      ],
+      "meanAbsoluteRGBError": 0.04062929292929293,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 12
+    },
+    {
+      "path": "CT222-attic-preview.png",
+      "originalSHA256": "396e4279027064f5c012adb7e93c1c034073c4602b490c99ed2bffdcd4411926",
+      "previewSHA256": "7317c1455d45537e6f33e2e6622b3543afe55e7215cc714db4c764c1f31c9c6c",
+      "originalBytes": 1020996,
+      "previewBytes": 385089,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "meanAbsoluteRGBError": 0.13205185185185186,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 10
+    },
+    {
+      "path": "CT222-base-preview.png",
+      "originalSHA256": "1b8e23afbc51d28e97d723a79e433f21fef25fb8f1d4a69ed7e3bb7cbfd380cf",
+      "previewSHA256": "4a97bcdefeccbe56a3af8602416beaa412a7566c8f8562eca590ab2eee5f8fe5",
+      "originalBytes": 1040222,
+      "previewBytes": 396972,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "meanAbsoluteRGBError": 0.1018074074074074,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 11
+    },
+    {
+      "path": "CT234-preview.png",
+      "originalSHA256": "be8fe54802c29431d3033b83787a165767c3d82858791315578c9a9b0f22128d",
+      "previewSHA256": "24a1500f62b6fb1bf7b4bb58577f983a39355415a91c668b710f42bbb1fbe035",
+      "originalBytes": 554848,
+      "previewBytes": 216890,
+      "dimensions": [
+        900,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.15853015873015874,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 49
+    },
+    {
+      "path": "CT235-preview.png",
+      "originalSHA256": "0d822aadd32fb9c81d95b507d66f1f0d67e8f7c86829a9ecf3a46607ec64f944",
+      "previewSHA256": "7722c896307c4cfbc7c1698b4c7d05d59f0463d59ab9e64442cdda9e41cb4bfd",
+      "originalBytes": 429898,
+      "previewBytes": 162385,
+      "dimensions": [
+        900,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.050821164021164024,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 29
+    },
+    {
+      "path": "CT236-preview.png",
+      "originalSHA256": "0b90223bcca670a4a1bdf0cf84ac474fcbdd3481284ac8741fc3a5985613b6a1",
+      "previewSHA256": "60b5aea34615f1534192424ac97a6cb92d2093e4749c599d5dde280e3fec4d99",
+      "originalBytes": 699158,
+      "previewBytes": 275464,
+      "dimensions": [
+        900,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.27073597883597883,
+      "p95AbsoluteRGBError": 2.0,
+      "maxRGBError": 40
+    },
+    {
+      "path": "CT242-preview.png",
+      "originalSHA256": "1a59e6d74785fc3444be602acedef829bf9b6e3862fd65faa6749144e89d516b",
+      "previewSHA256": "d37082704b0ac287c230b3cd1591dc04375643b099fe13c92742c8e0a0c77820",
+      "originalBytes": 688473,
+      "previewBytes": 275393,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.21373412698412697,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 24
+    },
+    {
+      "path": "CT243-preview.png",
+      "originalSHA256": "7369f934089f009a3b2189f688750c17ed352d46b27ed8ce1f24c57e9efd3888",
+      "previewSHA256": "36f2797873f862495baef19528360eba19970d8fe888ebff049be5632648a0e5",
+      "originalBytes": 805055,
+      "previewBytes": 308736,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.3412857142857143,
+      "p95AbsoluteRGBError": 2.0,
+      "maxRGBError": 22
+    },
+    {
+      "path": "CT254-preview.png",
+      "originalSHA256": "c6780dd39ea979445e58ab8938b1b49d2d233eb9f03d2f85ab22f4d25c5fa018",
+      "previewSHA256": "00325a623ef5298b0dd90cc5b34d1008d64f6f9bb42cfe53c5453a3e406d3d32",
+      "originalBytes": 773174,
+      "previewBytes": 297118,
+      "dimensions": [
+        1050,
+        800
+      ],
+      "meanAbsoluteRGBError": 0.17183968253968254,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 26
+    },
+    {
+      "path": "CT256-preview.png",
+      "originalSHA256": "c6cf4f94326fae4180c6102d1565bb0b6e4d1965436c2e8e139860de948d4df2",
+      "previewSHA256": "8f485efa9e71a628aab6a3f062eafe3a073141f89451e9df788589ae21bd7724",
+      "originalBytes": 725323,
+      "previewBytes": 265626,
+      "dimensions": [
+        1050,
+        800
+      ],
+      "meanAbsoluteRGBError": 0.1792968253968254,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 25
+    },
+    {
+      "path": "CT267-preview.png",
+      "originalSHA256": "1725a94fbb501a5aac6163dbae9a2cdd497b848af1cf81205dbe809e68133cee",
+      "previewSHA256": "51a58ba50866d173a53001e008b6b2c620f17cc83fcfeca5b8ce6fa568279bdf",
+      "originalBytes": 674725,
+      "previewBytes": 264895,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.2058561507936508,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 14
+    },
+    {
+      "path": "CT280-preview.png",
+      "originalSHA256": "e66093c3c6d8ec237ec42e24fc21a705e0e212d446f91e1d9e8e18889092bfd6",
+      "previewSHA256": "6fa8788ed2362f0d96998491a4c286151ded4f00c590246d6fa34d8a0505759b",
+      "originalBytes": 526305,
+      "previewBytes": 202027,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.08604265873015873,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 28
+    },
+    {
+      "path": "CT291-preview.png",
+      "originalSHA256": "a43b152d3fe58a7e50652310e1d2597d6da05ab8e64090fde58703a0b26e78ab",
+      "previewSHA256": "5f21e9f21094e3801729d481f9b6e25e2536c7da579cbe390224534ee1688f80",
+      "originalBytes": 622664,
+      "previewBytes": 238903,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.18281299603174603,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 19
+    },
+    {
+      "path": "CT292-preview.png",
+      "originalSHA256": "d2cc989b4c43f8b3ea1ed0b65a5a081061f1a51d1d7cc77612ce0591ace6714a",
+      "previewSHA256": "7ee1032118d73b67fcaf8806391e3f447d0abdb5c0ebc388ed6b441b9713b626",
+      "originalBytes": 635793,
+      "previewBytes": 242205,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.18933779761904762,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 20
+    },
+    {
+      "path": "CT293-preview.png",
+      "originalSHA256": "8fd1bb2f864e558957cc07d9a336497ba664958f6e8ff8cb624587765e13b70a",
+      "previewSHA256": "f47d49e0cdc9fc4df79f7cf492cf6ce4d9ad59e0a70c7d2a2adaef708634b8c1",
+      "originalBytes": 523038,
+      "previewBytes": 204818,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.11591369047619048,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 25
+    },
+    {
+      "path": "CT294-preview.png",
+      "originalSHA256": "7502cad400a0b302ad83b93780c4b41b1d26fa743b9b5187940e7c393e644714",
+      "previewSHA256": "f58a044c607942d9263aa296614cbfe2eed028f3c274d76049190952a8c7a697",
+      "originalBytes": 476085,
+      "previewBytes": 181291,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.07883928571428571,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 29
+    },
+    {
+      "path": "CT295-preview.png",
+      "originalSHA256": "aa0d293045ab411389f9e048526c2ed0e74029bdff34f6e0399bde64eb88c5bc",
+      "previewSHA256": "1a56c9f55e51a817d58d4ada1b833dab540c0b62a4bb9e7bbe73598cd544e95b",
+      "originalBytes": 552815,
+      "previewBytes": 224003,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.11353869047619047,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 26
+    },
+    {
+      "path": "CT296-preview.png",
+      "originalSHA256": "a6f166e34f05cf5fd6d74d0c9c73bfd6b51aaec38cbe9de030b08f37186c1bc7",
+      "previewSHA256": "4fda5848bf86f477c8f4af0ced70e4962317315c99eb6bd2d8c36defd6c7c868",
+      "originalBytes": 712321,
+      "previewBytes": 282358,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.27098710317460317,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 19
+    },
+    {
+      "path": "CT297-preview.png",
+      "originalSHA256": "e51acd9eb5030be66f7217413c61049a3ce697d88458bb865ecf5011f4b71c2f",
+      "previewSHA256": "f1ee5dccd7354986885e64aca50acd647b8a2d87d0bba2584bfef591391da03f",
+      "originalBytes": 514770,
+      "previewBytes": 197681,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.09958333333333333,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 20
+    },
+    {
+      "path": "CT298-preview.png",
+      "originalSHA256": "a710de60a0b276d61b60c8d322dda9d953dbcca6c92c64e96a1831c97a5f14b2",
+      "previewSHA256": "bbc20b0322b52b451172c0e0956fbbb73b0383508b7950d31e2c55b28c8261dd",
+      "originalBytes": 823001,
+      "previewBytes": 340196,
+      "dimensions": [
+        960,
+        700
+      ],
+      "meanAbsoluteRGBError": 0.20827827380952382,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 9
+    },
+    {
+      "path": "CT305-local-preview.png",
+      "originalSHA256": "cf0653111b889dc012f8d7021b19f959a621d2aeda88734f1cfe6295466041d1",
+      "previewSHA256": "7b6ec2c89244bd1e29607ee4e92e1fa8d98c2462d5c816c8dca7bbfac900465a",
+      "originalBytes": 571766,
+      "previewBytes": 222908,
+      "dimensions": [
+        1100,
+        650
+      ],
+      "meanAbsoluteRGBError": 0.05824988344988345,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 31
+    },
+    {
+      "path": "CT305-proposal-preview.png",
+      "originalSHA256": "da2f259a583ffa38572ca4191f73504cc54256dd9e0661f480cb5ea1332e919f",
+      "previewSHA256": "faf7d119adfd8c88ca49961c0b34eb169db1946444d53ecb26252a2c710b42b2",
+      "originalBytes": 649836,
+      "previewBytes": 259677,
+      "dimensions": [
+        1100,
+        650
+      ],
+      "meanAbsoluteRGBError": 0.09755850815850815,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 32
+    },
+    {
+      "path": "CT309-preview.png",
+      "originalSHA256": "117cfcd90a8c4a89b00b880a444d870154cca2b1c24d02840563fcaa5d4084a2",
+      "previewSHA256": "fd3251226fafb4a9fc3dca4e8a5fc4cc0e07b5129c148da953460c43b2070570",
+      "originalBytes": 1016046,
+      "previewBytes": 410117,
+      "dimensions": [
+        1000,
+        740
+      ],
+      "meanAbsoluteRGBError": 0.5075545045045045,
+      "p95AbsoluteRGBError": 2.0,
+      "maxRGBError": 23
+    },
+    {
+      "path": "CT312-preview.png",
+      "originalSHA256": "c8733455e16bba52566c86cab8a5691ef48aaf8274846809ab71fce712596ea0",
+      "previewSHA256": "ba03fa9e7e73f1a57324c4e503b14a5f933d7d59f793f292671777b87c9a4880",
+      "originalBytes": 942312,
+      "previewBytes": 324379,
+      "dimensions": [
+        1250,
+        1000
+      ],
+      "meanAbsoluteRGBError": 0.16397653333333334,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 21
+    },
+    {
+      "path": "CT315-two-wings-captioned.png",
+      "originalSHA256": "92c2a496f6e50beeb10be04c6bef7245f266928f44d8a721e98c60c753bd3e75",
+      "previewSHA256": "13e20be8ec7bdc771951212540a5320012548aa3fbacd839adfee9caa201b6d7",
+      "originalBytes": 767845,
+      "previewBytes": 402440,
+      "dimensions": [
+        1300,
+        1142
+      ],
+      "meanAbsoluteRGBError": 0.0753662041402847,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 18
+    },
+    {
+      "path": "CT316-preview.png",
+      "originalSHA256": "fa4a6012788f139d5723ad30a1ec622e0c897b27ace78ba43f139d3873bdb1a3",
+      "previewSHA256": "e300277ee1bc13a693035e700246270267748a011e55e7f730f2dd0a6f39afcc",
+      "originalBytes": 995309,
+      "previewBytes": 335710,
+      "dimensions": [
+        1250,
+        1000
+      ],
+      "meanAbsoluteRGBError": 0.21662586666666667,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 18
+    },
+    {
+      "path": "CT317-preview-captioned.png",
+      "originalSHA256": "c27ce321f9d4c4344d8e34fab188cd9a8db090260e0fe32f88f3bbfbe967bca6",
+      "previewSHA256": "76763ea89278eaaa203b251901a7e60eed3166104f432765deb4f179844e15bb",
+      "originalBytes": 695069,
+      "previewBytes": 396412,
+      "dimensions": [
+        1200,
+        1042
+      ],
+      "meanAbsoluteRGBError": 0.06169785668586052,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 25
+    },
+    {
+      "path": "CT318-front.png",
+      "originalSHA256": "14a7168c3e6c93bc4dfb53cc642a931af6ca401ee9c9a67e147e2f87ebb82c19",
+      "previewSHA256": "384b118ed614e513ff5809b0e1b5ffc01169e4dab207280c88077ee749df5de1",
+      "originalBytes": 903828,
+      "previewBytes": 346975,
+      "dimensions": [
+        1200,
+        820
+      ],
+      "meanAbsoluteRGBError": 0.17102777777777778,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 31
+    },
+    {
+      "path": "CT318-preview.png",
+      "originalSHA256": "64c33b45547baf4a0d08e12c5368bc731d96fdc46b06fc097b532a1bb8d11706",
+      "previewSHA256": "392919de6cd9da9db754cd5ec0859ae05b6ff04906af6f6f37710b42972fad52",
+      "originalBytes": 971268,
+      "previewBytes": 367719,
+      "dimensions": [
+        1200,
+        820
+      ],
+      "meanAbsoluteRGBError": 0.13643631436314363,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 37
+    },
+    {
+      "path": "CT319-front.png",
+      "originalSHA256": "7c33e83ac332221b5625f08628079c40d076c0684a480f46f391c3db8acfd39b",
+      "previewSHA256": "db8913c6bdd142287a126bc314c9454bf81668108d7423bb9a110c11ae179252",
+      "originalBytes": 858546,
+      "previewBytes": 322894,
+      "dimensions": [
+        1050,
+        850
+      ],
+      "meanAbsoluteRGBError": 0.19674285714285714,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 14
+    },
+    {
+      "path": "CT319-preview.png",
+      "originalSHA256": "01b37b1caeac51ae2f66ea355f101486011ab646cfffb741a70e5bca0c60ef6f",
+      "previewSHA256": "e5703cf25f96254d54f22ad827390a371022b3e234302131d258fb992ccc2245",
+      "originalBytes": 823206,
+      "previewBytes": 306011,
+      "dimensions": [
+        1050,
+        850
+      ],
+      "meanAbsoluteRGBError": 0.10726834733893557,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 15
+    },
+    {
+      "path": "CT320-front.png",
+      "originalSHA256": "c3a60b2d0b1c8f61faa0792098f9c5a580e469c93775fe13ad4ef10a70222c5a",
+      "previewSHA256": "2ed8863f92459232fdce04bb7ff5eb5ca3696f015c04811379bc2913bee7df31",
+      "originalBytes": 1036762,
+      "previewBytes": 399624,
+      "dimensions": [
+        1350,
+        880
+      ],
+      "meanAbsoluteRGBError": 0.12509624017957352,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 31
+    },
+    {
+      "path": "CT320-preview.png",
+      "originalSHA256": "76568d20ec203f5a718fcec2513db84da877a90b09b63610b3e6c2d8aa8be03e",
+      "previewSHA256": "66fccb3a5136858b11dd6baee34bbedecc1e42b0fc6714b3aa37493bfa1ac93a",
+      "originalBytes": 1124979,
+      "previewBytes": 421171,
+      "dimensions": [
+        1350,
+        880
+      ],
+      "meanAbsoluteRGBError": 0.13766638608305276,
+      "p95AbsoluteRGBError": 1.0,
+      "maxRGBError": 33
+    },
+    {
+      "path": "CT321-front.png",
+      "originalSHA256": "26e92deddce8ea4daeba6995b04810b0e0d70ba854643bae4a58dafd2b211e67",
+      "previewSHA256": "03a0a22ce4c38c6dbc6ffa9a9a19ba7c9a8856d10159843bea41aacc775df448",
+      "originalBytes": 917000,
+      "previewBytes": 343973,
+      "dimensions": [
+        1350,
+        850
+      ],
+      "meanAbsoluteRGBError": 0.05673231663035585,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 9
+    },
+    {
+      "path": "CT321-preview.png",
+      "originalSHA256": "9f796afb65fa3ca99c6851a4cae3c5ebebc19c5586e854ea1d61ba4a7196b063",
+      "previewSHA256": "5fe30f9ef03c27b99fa3188f9763af838001d09fad10e07f0b0b9ae47abbb978",
+      "originalBytes": 1037351,
+      "previewBytes": 408558,
+      "dimensions": [
+        1350,
+        850
+      ],
+      "meanAbsoluteRGBError": 0.050701525054466234,
+      "p95AbsoluteRGBError": 0.0,
+      "maxRGBError": 9
+    }
+  ]
+}

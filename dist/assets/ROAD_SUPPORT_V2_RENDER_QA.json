@@ -1,0 +1,11 @@
+{
+  "status": "Blender independent Cycles actual geometry render, WebGL not available (Chromium executable missing after reset)",
+  "components": 8,
+  "terrainTriangles": 25344,
+  "roadTriangles": 1508,
+  "renderScope": "actual triangle mesh and current terrain only; no landmarks rendered in this independent view, scene GLB obstacle QA separately verified",
+  "screenshots": [
+    "road-support-v2-top.png",
+    "road-support-v2-oblique.png"
+  ]
+}

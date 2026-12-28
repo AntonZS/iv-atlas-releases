@@ -1,0 +1,13 @@
+{
+  "status": "PASS actual GLTFLoader, existing technical support adapter and SVG",
+  "meshes": 317,
+  "meshNodes": 316,
+  "triangles": 5034,
+  "capAreaM2": 276.345583019295,
+  "capTerrainProbes": 468,
+  "minCapGapM": 0.09999909721798872,
+  "maxBottomGapM": -0.14999991701584037,
+  "svgPaths": 1,
+  "exactBIN": true,
+  "confirmedCurrentSource": "OSM481231212 exact checked in bbox40.9498,56.9852,40.9514,56.9865; footprint difference0, surrounding current buildings clear, residential axis112243132 0.453m from body buffer and width unknown, future road HOLD. Building takes priority."
+}

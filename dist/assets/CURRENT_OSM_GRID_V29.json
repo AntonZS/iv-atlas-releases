@@ -1,0 +1,169 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9558,57.0240,40.9585,57.0259",
+  "sourceSHA256": "1a2732efb314ab95f51d4e230aac8de1f0c99a4438a8df420c487fd3e2024f0a",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M125",
+      "historicalRef": null,
+      "historicalSemantics": {
+        "names": [
+          "2-я Грачевская"
+        ],
+        "aliases": [],
+        "source": "https://www.ivanovonews.ru/news/1287760/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "TOP0091 Hutor/Petropavlovskaya, actual prior direct 1915 crop [8850,2870,10350,5050], HN-G2/HN06 old Granichny topology. Exact one bounded current edge from M124 existing node1023777695 to modern endpoint1280383016; latter crossing historic identity unconfirmed, no continuation or historical measured shape, width, length, grade or exact old junction. Not other homonymous Grachevskaya."
+      },
+      "currentName": "Зубчатая улица",
+      "startHistoricalNode": "1023777695",
+      "endHistoricalNode": "1280383016",
+      "sourceWayIds": [
+        "88106430"
+      ],
+      "nodes": [
+        {
+          "id": "1023777695",
+          "wgsLonLat": [
+            40.9573983,
+            57.0245794
+          ],
+          "utmEN": [
+            618819.9766495506,
+            6321824.916336723
+          ],
+          "viewerPhysicalXN": [
+            -261.67162772894415,
+            2430.369333220473
+          ],
+          "legacyXN": [
+            -250.82789953458655,
+            2329.654308477155
+          ]
+        },
+        {
+          "id": "1280383016",
+          "wgsLonLat": [
+            40.9563705,
+            57.0251958
+          ],
+          "utmEN": [
+            618755.6302224357,
+            6321891.727066094
+          ],
+          "viewerPhysicalXN": [
+            -298.23779199622663,
+            2515.6163382844
+          ],
+          "legacyXN": [
+            -285.8787541373632,
+            2411.368659426767
+          ]
+        }
+      ],
+      "lengthUTMM": 92.75848339419487,
+      "lengthViewerPhysicalM": 92.75848339419478,
+      "tagsByWay": {
+        "88106430": {
+          "highway": "residential",
+          "name": "Зубчатая улица"
+        }
+      }
+    },
+    {
+      "id": "M126",
+      "historicalRef": null,
+      "historicalSemantics": {
+        "names": [
+          "3-я Грачевская"
+        ],
+        "aliases": [],
+        "source": "https://www.ivanovonews.ru/news/1287746/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "TOP0016 Hutor/Petropavlovskaya, actual prior direct 1915 crop [8850,2870,10350,5050], HN-G3/HN07 old Granichny topology. Exact one bounded current edge from M124 existing node1022724558 to modern endpoint1023774672; latter crossing historic identity unconfirmed, no continuation or historical measured shape, width, length, grade or exact old junction. Not other homonymous Grachevskaya."
+      },
+      "currentName": "Веретённая улица",
+      "startHistoricalNode": "1022724558",
+      "endHistoricalNode": "1023774672",
+      "sourceWayIds": [
+        "88106573"
+      ],
+      "nodes": [
+        {
+          "id": "1022724558",
+          "wgsLonLat": [
+            40.9578883,
+            57.0248022
+          ],
+          "utmEN": [
+            618849.0053353601,
+            6321850.564361054
+          ],
+          "viewerPhysicalXN": [
+            -225.44930972488376,
+            2444.0962932029556
+          ],
+          "legacyXN": [
+            -216.10664213237519,
+            2342.812420303356
+          ]
+        },
+        {
+          "id": "1023774672",
+          "wgsLonLat": [
+            40.9571716,
+            57.0252523
+          ],
+          "utmEN": [
+            618804.0706464972,
+            6321899.408464964
+          ],
+          "viewerPhysicalXN": [
+            -250.2105184279781,
+            2505.673523519431
+          ],
+          "legacyXN": [
+            -239.84174105325707,
+            2401.837877031275
+          ]
+        }
+      ],
+      "lengthUTMM": 66.36921537796307,
+      "lengthViewerPhysicalM": 66.3692153779632,
+      "tagsByWay": {
+        "88106573": {
+          "highway": "residential",
+          "name": "Веретённая улица"
+        }
+      }
+    }
+  ],
+  "note": "Hutor TOP0091/TOP0016 prior direct 1915 topology; bounded current branches only."
+}

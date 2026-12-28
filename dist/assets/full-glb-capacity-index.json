@@ -1,0 +1,493 @@
+{
+  "schema": "iv-full-glb-gzip-v1",
+  "records": {
+    "APTECHNYI3-local.glb": {
+      "file": "full-glb-APTECHNYI3-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 104992,
+      "sha256": "ff602493a617c3a2042d8b13b46214524b3f72e1904270f83a19a98f2097174d",
+      "compressedBytes": 11660,
+      "compressedSHA256": "8ac7a07956178ecc0d3ff71cfd0a576439ec966b9c4884d6573e2c93984888d3"
+    },
+    "CT185-B1-local-metric.glb": {
+      "file": "full-glb-CT185-B1-local-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 367748,
+      "sha256": "2b81e36ba72a7152905f4115d64a7e4ad09b8fb3571702b71b890e15ea7a9236",
+      "compressedBytes": 24699,
+      "compressedSHA256": "803a359294a90221166bb0055b87aeae2a53ef7a2520246bcd998885498c4bef"
+    },
+    "CT186-local-msk-metric.glb": {
+      "file": "full-glb-CT186-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 59448,
+      "sha256": "e727e09a1edcf16397c501f04baa89d573fcbd33eaabca988b5e786db660cf8f",
+      "compressedBytes": 10109,
+      "compressedSHA256": "a9998bc0aea68f86be41e67cd2b275e6768a8a8a7f6f806a85c34a2917f9bbf9"
+    },
+    "CT187-local-msk-metric.glb": {
+      "file": "full-glb-CT187-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 87540,
+      "sha256": "2964d12202d97238982920091532abeb15abc7da1e11fe8316a914cc7b7996bf",
+      "compressedBytes": 13119,
+      "compressedSHA256": "52384f2d63d691f4c1afc6d47e614615b3adc69b06198c1d5fdeba2863ad8658"
+    },
+    "CT188-fence-local-metric.glb": {
+      "file": "full-glb-CT188-fence-local-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 789072,
+      "sha256": "621efa159eaf94fd4f09f9bb08868509aed2a25382f8136347bed40650d711a1",
+      "compressedBytes": 35754,
+      "compressedSHA256": "dddeda0e6c7c7d6004bbaf86b34e9615e241b2d36fb8a5fdd8e5e78c505ad3da"
+    },
+    "CT189-avans.glb": {
+      "file": "full-glb-CT189-avans.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 527572,
+      "sha256": "bb5f141191e209707cfcb4e16edd2442170f45f100865564afc590d3d18879c7",
+      "compressedBytes": 78993,
+      "compressedSHA256": "1ffd7b73b630b96e13ac1c87a51674dd6b1b00521e9bdcc20d88484f43ae03e1"
+    },
+    "CT192-local-msk-metric.glb": {
+      "file": "full-glb-CT192-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 490476,
+      "sha256": "2c87931016500e4da351a08bc646811cad53041231ec5eff674074436533f2cf",
+      "compressedBytes": 49606,
+      "compressedSHA256": "f7bd99827fbe3fd60ca54bb95bd975474d2641e1f652e5c3efea3d75f7df95f1"
+    },
+    "CT201-local-msk-metric.glb": {
+      "file": "full-glb-CT201-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 347092,
+      "sha256": "04a8ea23ba7795c2f92875271a555456b99c4ef11afcc2edea3134422a5a873d",
+      "compressedBytes": 53601,
+      "compressedSHA256": "6de35d392faf8d395ba96bdd03d9da27108560a65dfae1ea0c6ae07512190ee9"
+    },
+    "CT208-local-msk-metric.glb": {
+      "file": "full-glb-CT208-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 604792,
+      "sha256": "ea4e750e0d78fec2cd963dd0d6d28079c4639fd1934222fd0f3f31a62decc821",
+      "compressedBytes": 56428,
+      "compressedSHA256": "0e236d9e46d0a40140201a9404c3624ded1cca4fcd32a0a40c81ecac7da181db"
+    },
+    "CT215-local-msk-metric.glb": {
+      "file": "full-glb-CT215-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1022736,
+      "sha256": "94b87cb567a3a39e030201394b7ec7f1137b85f13418b1d6014b9f950da7d88c",
+      "compressedBytes": 105089,
+      "compressedSHA256": "7d97cbcaf200693241f81dce51c66ae98e1f5098e96be016804695b307b6805a"
+    },
+    "CT217-local-support-datum.glb": {
+      "file": "full-glb-CT217-local-support-datum.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 113072,
+      "sha256": "bea89b2a35c38269c9c21426542e0c5e1a533203af23f2a6d34deeea6ebc89d1",
+      "compressedBytes": 21456,
+      "compressedSHA256": "25fe46969a1b8a13ceaf3777ec5bc0f7be1ddf9428f9632b69a0f15151f443b8"
+    },
+    "CT223-local.glb": {
+      "file": "full-glb-CT223-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 226492,
+      "sha256": "30fb2c506f48a3c77e0f7b6917653176182b6b0dfa164a4bffcff3fbae528c07",
+      "compressedBytes": 33474,
+      "compressedSHA256": "aaeded488c1312499d61ec57d56700e773093ef3a73c281b5975cc3c726ce2a4"
+    },
+    "CT234-local.glb": {
+      "file": "full-glb-CT234-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 83792,
+      "sha256": "9540db10b65fe3750195b4635d30937786ef2efeb189806ae12b561b07d019dc",
+      "compressedBytes": 4845,
+      "compressedSHA256": "1168f1785a53fcfead803dd92175a0ae515a6a98117bb927658638661c2bb9d3"
+    },
+    "CT237-local.glb": {
+      "file": "full-glb-CT237-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 214204,
+      "sha256": "35c28bff7ff6a86ead169867936d997eb9ea569fbb284e6353646c01817afe66",
+      "compressedBytes": 32039,
+      "compressedSHA256": "abf4c72e2bc13b9150964b31bb03f86e46d9bd1a3a647900d86c770c03f1011d"
+    },
+    "CT238-local.glb": {
+      "file": "full-glb-CT238-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 103500,
+      "sha256": "e8dc8b59ee063526329a68708a3ee303c666367ed2bcc27522f170c374225c5a",
+      "compressedBytes": 15667,
+      "compressedSHA256": "51b9af5b3dbfabb60971d5a71031676b356a1e8afafcf17f38ed3b3d758e68e1"
+    },
+    "CT255-local.glb": {
+      "file": "full-glb-CT255-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 83176,
+      "sha256": "15e41d5812f08b99396f176be0b3ab7caf230c5288d4d2b2a9cf7aef1843cac3",
+      "compressedBytes": 14762,
+      "compressedSHA256": "726710ba1eec329219ce8f6e712f3832db6ab981fa9e7c116c28a53e2b74bc94"
+    },
+    "CT267-local.glb": {
+      "file": "full-glb-CT267-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 275416,
+      "sha256": "a98664fd0bd3a7f0fdb0cc65f0c2f09d547e8f0cf0d732559d88b8c47a047a87",
+      "compressedBytes": 14962,
+      "compressedSHA256": "7828e4c204cda4a9b74914afd58660de85efb292418543c74131da9cbae1406e"
+    },
+    "CT280-local.glb": {
+      "file": "full-glb-CT280-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 120148,
+      "sha256": "f916658cc04bd90f86b9095bd8b20bd76fa7a4bf4a6a1e3533452e76012fa725",
+      "compressedBytes": 7454,
+      "compressedSHA256": "c1c53bb9a5419252d5388a42b372227e997d9f8c4cbca81daf422fb2343cc22c"
+    },
+    "CT292-local.glb": {
+      "file": "full-glb-CT292-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 534988,
+      "sha256": "2db61acff88b0447008f64c25a8a3c0a4848de97d57f32bc4156f1969f528f5d",
+      "compressedBytes": 45236,
+      "compressedSHA256": "2aebe47758d096ed312378a3550319789d687bfdc1ef908ad7a7d63ac9c977a2"
+    },
+    "CT293-local.glb": {
+      "file": "full-glb-CT293-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 234928,
+      "sha256": "9637d685645266ee6d4c4c79562d2c815c39daf18c477bc4f0ffd3279ae93968",
+      "compressedBytes": 22065,
+      "compressedSHA256": "60dda849d2236a97633931e87b896ca3af5d5c4199a46a3c57af994ccf04fdd2"
+    },
+    "CT294-local.glb": {
+      "file": "full-glb-CT294-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 303044,
+      "sha256": "66b602d42215d61b251ef2042cf82cbdacab623f6620e693f06bd8f73bac208a",
+      "compressedBytes": 26567,
+      "compressedSHA256": "bdf8bc03f04c7069c5d1fe13bd9ecbf1695a0aeb66050bca3b422877434107ee"
+    },
+    "CT295-local.glb": {
+      "file": "full-glb-CT295-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 243864,
+      "sha256": "d97bde39cc80dd024d329b481274a53308424392dd1402763fa7eec565c7ce17",
+      "compressedBytes": 22026,
+      "compressedSHA256": "1f17122db3225a271371ca295530728f3ea80ee899fb97f968ddc68d7a6983a8"
+    },
+    "CT296-local.glb": {
+      "file": "full-glb-CT296-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1027076,
+      "sha256": "058996ba8ef8f4a2308de7e9b973ca612529e0faa9c29abd9fde3231c8cc8246",
+      "compressedBytes": 89084,
+      "compressedSHA256": "93ac4249d0097be819e59c4bb048de29e2470c7da848f327fff82663a2a311bd"
+    },
+    "CT297-local.glb": {
+      "file": "full-glb-CT297-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 405808,
+      "sha256": "9e12d363f8e89677feb798f37709cc88b7a33096e07d8935f38f71a3bdb104a0",
+      "compressedBytes": 34188,
+      "compressedSHA256": "69c043d98136c8797c914e172d9c0deec2a83ae44265ac8f69cb020fa9ea33c9"
+    },
+    "CT298-local.glb": {
+      "file": "full-glb-CT298-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 559268,
+      "sha256": "22671e22b98b2a1dd826166995980218a0d4bdf094714c863a86dd6f2fcd8f09",
+      "compressedBytes": 52771,
+      "compressedSHA256": "d1d712f56c3e502c9cd91b20a622fbb0bd846a7b11fed5d3648dc6463ca56335"
+    },
+    "CT302-local.glb": {
+      "file": "full-glb-CT302-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 166336,
+      "sha256": "c69e09d61b029f15f3eeeded3969b4fbe2a4eadf5f1f92e00cb151e2a43e7ed2",
+      "compressedBytes": 19887,
+      "compressedSHA256": "861b3a2baf10fec4ae107a4b9dbec7691a8f18b851d836b7f7c0b0ec96791c66"
+    },
+    "CT303-local.glb": {
+      "file": "full-glb-CT303-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 147028,
+      "sha256": "1a1aeb7dceccc2745dd074f56aaf41c6d54d05649d4da55423d37a9a8bbb43bb",
+      "compressedBytes": 22142,
+      "compressedSHA256": "12ed2759034e6e02cfab912d6050554482452910cd96a5098d8418c1f92670d3"
+    },
+    "CT305-local.glb": {
+      "file": "full-glb-CT305-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 827092,
+      "sha256": "66b4ec83017c76005ade23f73652ad299354f9e6c458749ea054ce3b23ab7ca0",
+      "compressedBytes": 196972,
+      "compressedSHA256": "055933b0745221a047039802d144d3bf0404caf1b5fa175ff48cd3805aaaad44"
+    },
+    "CT315-two-wings-local.glb": {
+      "file": "full-glb-CT315-two-wings-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 3568836,
+      "sha256": "279eb10d8cf805b37a0b42891b1298a8b8f08e42dd2765bb01c02d00b2fc2b3a",
+      "compressedBytes": 233771,
+      "compressedSHA256": "16a89154896f5f60f2f647be433a3d07f30a134025fdd9ce51d266ecf20e3d16"
+    },
+    "CT316-local.glb": {
+      "file": "full-glb-CT316-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1222952,
+      "sha256": "c2a9aafd9a75c1b12b224baa1b89de9e30393b67a7740147ef435e64a23c9630",
+      "compressedBytes": 92030,
+      "compressedSHA256": "43ebbb5348f0ebc3af8401126761697c0b8fb9e6f3810dff97c007737b05ed12"
+    },
+    "CT317-local-main-block.glb": {
+      "file": "full-glb-CT317-local-main-block.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 2803416,
+      "sha256": "523f76c9700b2d39c87e56940e6f8a2f2d5c6b173c75eac24c4e8a70ca482d1d",
+      "compressedBytes": 199852,
+      "compressedSHA256": "b67d3d9188dd8383d74d011e4074dcb715ac8e5969f1831a72f6abf306e96adf"
+    },
+    "CT318-local.glb": {
+      "file": "full-glb-CT318-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 723944,
+      "sha256": "c8d90de487c30b4b521e4e6cf4d2d26c393199ac31f07bc4845282d53ac5ff01",
+      "compressedBytes": 51617,
+      "compressedSHA256": "f2dec8e9cfe0be0a206ae8d908a1e8e8a710a765c0d5bfbcaefecef84ac904a7"
+    },
+    "CT319-local.glb": {
+      "file": "full-glb-CT319-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 450512,
+      "sha256": "524f332a2fd7abf8180b4c95e1c5ec099975983889a52754b03881fd4c83af71",
+      "compressedBytes": 39773,
+      "compressedSHA256": "ce5b6498327ebca89aeb1deca94dd101eff79122e5f65df5f2a9ce1b86c1c854"
+    },
+    "CT320-local.glb": {
+      "file": "full-glb-CT320-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1051104,
+      "sha256": "c04c8c78c5186b4fbbe7a94fe5bacc023bb40b747158248c8ae6d75244816ad7",
+      "compressedBytes": 112303,
+      "compressedSHA256": "8eab7f992f9b13dfe1aad797c9588b6e05a13892dbc0f2148e7c7caaf55772d7"
+    },
+    "CT321-local.glb": {
+      "file": "full-glb-CT321-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 822892,
+      "sha256": "5038eecc023091d757e6e004be18e6b578dbeb7f7a8413985b8648550c78decc",
+      "compressedBytes": 62568,
+      "compressedSHA256": "bbd9c4fedaeeafcbe96439496d3281b4fc800580d4d3416a1b63c2852a179554"
+    },
+    "CT322-local.glb": {
+      "file": "full-glb-CT322-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 630984,
+      "sha256": "487f87b64dcdb94f72d523eb13064531ba16fa1c6bc5691690a42284aa57412b",
+      "compressedBytes": 48679,
+      "compressedSHA256": "fc52291c5501141142ae19bfc9de4072417aab009d83eceff8441c56edf0ee1f"
+    },
+    "CT323-local.glb": {
+      "file": "full-glb-CT323-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 289564,
+      "sha256": "1fea0a52ae997750273ff93428951a8fd4be2690e2fc649d660a4f9c53f20276",
+      "compressedBytes": 25488,
+      "compressedSHA256": "e036ff4435355f78e43596f5503ba401dc28ec2a98dcf3f19c88a8d23fb75343"
+    },
+    "KOKURINA-STANKO-9-local.glb": {
+      "file": "full-glb-KOKURINA-STANKO-9-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 120428,
+      "sha256": "c99f4eff23a4ae653342ceaa6858087cdd07fcad63e9d93c71031fdb7e7dcf30",
+      "compressedBytes": 16710,
+      "compressedSHA256": "cc2b61ffccc9750781e810e24409eb5bf976a9e35de8a186221d4c5a81125a78"
+    },
+    "NEBURCHILOV-ADMIN-1914-local.glb": {
+      "file": "full-glb-NEBURCHILOV-ADMIN-1914-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 911956,
+      "sha256": "7c9730046755e6a1734458d67a2a74e4f58d5d801e9ad3d80e977ebec90285b9",
+      "compressedBytes": 88845,
+      "compressedSHA256": "6f8b2e8f2bee1516ff340afc741852778f8db0254dc68a91856e64bd4176641f"
+    },
+    "OKN-DEC-419-school-local.glb": {
+      "file": "full-glb-OKN-DEC-419-school-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 647004,
+      "sha256": "ed4b9fa0a4adc4fa4debd38a7bc815ae1f5995940a14d0673aff320ce9b1b214",
+      "compressedBytes": 102948,
+      "compressedSHA256": "e2bfcf71ab75606ca426aaab8cf221bd7787bb066f3330907a67d3e623e5403b"
+    },
+    "PAVLOV-STANKO-30-local.glb": {
+      "file": "full-glb-PAVLOV-STANKO-30-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 34836,
+      "sha256": "0221d6e7085a7112d63476cafbdc709e0314405382b8fd83eeab81daf779756f",
+      "compressedBytes": 4865,
+      "compressedSHA256": "68da177b1480f4bac9864cbfe165facd6cbec83e594bcd58eef8894e086640fc"
+    },
+    "UDIN-DZERZHINSKOGO-12A-local.glb": {
+      "file": "full-glb-UDIN-DZERZHINSKOGO-12A-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 206592,
+      "sha256": "3e6ebfbe032bef9467ade1572fdbd0837e880df1588115f554b60870b3d1f17d",
+      "compressedBytes": 35711,
+      "compressedSHA256": "a414ac110ae864cd5aa4b7e164ed109c84f908e19d0bf6787d9f73053f431f58"
+    },
+    "VOLKOV-STANKO-25-local.glb": {
+      "file": "full-glb-VOLKOV-STANKO-25-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 75784,
+      "sha256": "7ed4b446f4c1f375d20704dcb81a2c4401858238b5a3f46cc137b15c0e8fd474",
+      "compressedBytes": 9391,
+      "compressedSHA256": "0437b4f90ca68f9edb1f62dade4d58aa1db70782cbfc0933b2a4e236a1eeb8d7"
+    },
+    "ct190.glb": {
+      "file": "full-glb-ct190.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 231968,
+      "sha256": "a45d2a1d61395150dc227a8b803a5614a2315f3a703c665b47f58ef2b4e3dd78",
+      "compressedBytes": 20625,
+      "compressedSHA256": "e4563b536af213b05f87e22e262c6b860148db978dc1c9ad7c19041aab100a0e"
+    },
+    "ct199.glb": {
+      "file": "full-glb-ct199.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 168636,
+      "sha256": "720c71b7958ba61a2c0124caf3ef60e80333e99a76167f1aad891b2394f4cbcf",
+      "compressedBytes": 14214,
+      "compressedSHA256": "987d233aff86bd35218031084960f3254babdb069db701149e0ef2b0c99a8cf5"
+    },
+    "ct203.glb": {
+      "file": "full-glb-ct203.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 227380,
+      "sha256": "a996754c259d569d4f3ca06347deb31636de70f1910a55639772ba180d4c557f",
+      "compressedBytes": 19316,
+      "compressedSHA256": "7ff65f9c810b8fe493c7d3b510870dab9c1febca63870bfdf4deaec36caa82c7"
+    },
+    "ct207.glb": {
+      "file": "full-glb-ct207.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 328100,
+      "sha256": "c61916d0136b0eeea990d420069d8555c3972ff588416a8f083696b11478068b",
+      "compressedBytes": 30973,
+      "compressedSHA256": "993c82f6b82d3eb6ab70f024fcd09ee1d7e182bcca3e4e2396061b4967455d80"
+    },
+    "ct211.glb": {
+      "file": "full-glb-ct211.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 179756,
+      "sha256": "1147fa7c604ad5ea0138bd74643740653ca05def56590533f25e846e47dc8507",
+      "compressedBytes": 15718,
+      "compressedSHA256": "4c6e84288fe84d03d47002024f9f216d8dc23e73fd0277a86e147261315f4340"
+    },
+    "ct212.glb": {
+      "file": "full-glb-ct212.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 183248,
+      "sha256": "1d100633b7efd47a3ec467f35af1d8f2fdd7f92c0db0cfe99ade12bfedcbc054",
+      "compressedBytes": 15845,
+      "compressedSHA256": "7447d42e7bf8732a8b2dfede17d63779bc9bd460a1c9180e4e98afc070915ef8"
+    },
+    "ct216.glb": {
+      "file": "full-glb-ct216.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 183212,
+      "sha256": "988fa80dcdeca055367c026edd9a7a47efe1849e0134345255c80f37a90454fa",
+      "compressedBytes": 16749,
+      "compressedSHA256": "51d1b82a75f3e5d3d4f38938044795c671411b549336331cb66152ea62023f37"
+    },
+    "ct220.glb": {
+      "file": "full-glb-ct220.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 135904,
+      "sha256": "232ce74e628a069c620671a6ab229482398cca784291155391dd2979d3c7ef8d",
+      "compressedBytes": 13359,
+      "compressedSHA256": "901bf3271636a3563e7dbb969b880b9a047c4a6b890cd0c3ab7cc7d68d88c49c"
+    },
+    "ct226.glb": {
+      "file": "full-glb-ct226.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 295612,
+      "sha256": "d4c165fa6c5998b52b6099f485ef6db37013861f166062ab3fab4b22ebf749a1",
+      "compressedBytes": 29802,
+      "compressedSHA256": "246d9c77fb39d213843b9ddc70e52d790afd4521cef1ac194a55045dc828dec7"
+    },
+    "garelin-ey-ct137.glb": {
+      "file": "full-glb-garelin-ey-ct137.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 286456,
+      "sha256": "8bfef375be89abf7a0daec3563e492abd28112a38e6eb46745b75baa03f83911",
+      "compressedBytes": 36966,
+      "compressedSHA256": "84ea537cf73ebdb048deea66291e616b5746a5dc74346bee412116d7093f6b6e"
+    },
+    "garelina-ct60-chapel.glb": {
+      "file": "full-glb-garelina-ct60-chapel.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 504860,
+      "sha256": "22c877b0c013107bab569514e39046665b25859f2187c0f38d3e0af7ba3ac27a",
+      "compressedBytes": 52966,
+      "compressedSHA256": "f11f4786a64db14e5870a88ee47e211f8d77d679b8181d74625b07f00ed6dbf2"
+    },
+    "garelina-wood-ct136.glb": {
+      "file": "full-glb-garelina-wood-ct136.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 356764,
+      "sha256": "f1c3be51f04be3ee1665fd652ec41f949a870c0aa8e9a5138bb3c4115a560ede",
+      "compressedBytes": 36708,
+      "compressedSHA256": "a34211c14e9641381fd033af6a9d971a75e086df369a96c1243e50ab9a6db616"
+    },
+    "konstantinov-factory-ct176.glb": {
+      "file": "full-glb-konstantinov-factory-ct176.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 273268,
+      "sha256": "0ab91659229209ba8761c61d478308979a9a7ebd286d3c5b48ed8e018d38d6df",
+      "compressedBytes": 31429,
+      "compressedSHA256": "a89163422b1743d92e5b9eecdad6a0bf8020377db6d424a7d8d39b52e4f094c7"
+    },
+    "lermontov-ct143.glb": {
+      "file": "full-glb-lermontov-ct143.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 458332,
+      "sha256": "aff42820ef3c4fc64edf7cb6e029dae031fabca36d8d704099cdb956ba42f78a",
+      "compressedBytes": 50752,
+      "compressedSHA256": "b2cfedb694e352b9f82b203eee5e01e029c6e815b2615cf28d48343cfe5ede0e"
+    },
+    "orehovy-ct144.glb": {
+      "file": "full-glb-orehovy-ct144.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 452752,
+      "sha256": "07056bd3c2864d7051b6d818f92b98dc6c6983bed1461197a8e5427cd4de309d",
+      "compressedBytes": 52940,
+      "compressedSHA256": "504ff167aee3d1ccbe5e28d39354c8007771232d042f2705c199185f92036568"
+    },
+    "pokrov1908-r2.glb": {
+      "file": "full-glb-pokrov1908-r2.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1703648,
+      "sha256": "815fde4d67dc9581fd2274e9d38d7ca8a01b80a906dc4acd33d8c4542bb4dacc",
+      "compressedBytes": 201800,
+      "compressedSHA256": "7b7f3e536463d9d52c2b45cdb2b725f673030c119d3f540ff0bd29cd21fb5165"
+    },
+    "zemstvo-infect-ct152.glb": {
+      "file": "full-glb-zemstvo-infect-ct152.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 307772,
+      "sha256": "f0a0e849e6d6d34d04bc4c121edbc08aafa4af12f56d2e6eb6fe4f3117174b74",
+      "compressedBytes": 29819,
+      "compressedSHA256": "655b6619c9fd49dad1c7045deae3b52a5d46fbe2773e0320f8d36749c491f38f"
+    },
+    "zemstvo-night-ct153.glb": {
+      "file": "full-glb-zemstvo-night-ct153.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 94240,
+      "sha256": "a39604f6e063af6211a1c5be1d1b79e01aea325d7b9912a7b1852d1c041e2aaf",
+      "compressedBytes": 10816,
+      "compressedSHA256": "a44aa76b68459fb7c88d0dd2c30f9773a439510162a0efe446c86ddca54ea029"
+    }
+  }
+}

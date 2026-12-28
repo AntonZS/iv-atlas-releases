@@ -1,0 +1,30 @@
+{
+  "scope": "Actual decoded indexed GLB, rectangle base/upper and roof closure plan checked; AABB component contact necessary not sufficient; no historic measurement or GIS certification.",
+  "sha256": "c69e09d61b029f15f3eeeded3969b4fbe2a4eadf5f1f92e00cb151e2a43e7ed2",
+  "bytes": 166336,
+  "activeMeshNodes": 9,
+  "triangles": 2928,
+  "zeroAreaTriangles": 0,
+  "finite": true,
+  "bodyAreaM2": 124.67000349044793,
+  "upperAreaM2": 124.67000349044793,
+  "bodyAreaProxyM2": 124.66999999999999,
+  "bodyVsRoofGapM2": 0,
+  "roofAreaM2": 135.84440184173582,
+  "fullProjectionM2": 135.84440184173582,
+  "groundMinM": 0.0,
+  "boundsMinM": [
+    -7.090000152587891,
+    0.0,
+    -4.789999961853027
+  ],
+  "boundsMaxM": [
+    7.090000152587891,
+    7.400000095367432,
+    4.789999961853027
+  ],
+  "weldedComponents": 293,
+  "connectedToMainAABB": 293,
+  "unreached": [],
+  "decision": "PASS local conditional proxy; HOLD world and early roof/depth"
+}

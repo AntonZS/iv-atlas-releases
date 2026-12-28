@@ -1164,6 +1164,20 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "APTECHNYI-3",
+        "KUMOSHENSKY-APTECHNYI-17"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Двухэтажный кирпичный дом, Аптечный переулок 3",
+          "url": "APTECHNYI-3-review.html"
+        },
+        {
+          "title": "Жилой дом Д.И. Кумошенского",
+          "url": "KUMOSHENSKY-APTECHNYI-17-review.html"
+        }
       ]
     },
     {
@@ -1435,6 +1449,20 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "KUVAEV-ARSENIA-37",
+        "SHCHAPOV-PUSHKINA-43"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Жилой дом усадьбы Товарищества Куваевской мануфактуры",
+          "url": "KUVAEV-ARSENIA-37-review.html"
+        },
+        {
+          "title": "Жилой дом усадьбы Н.Т. Щапова",
+          "url": "SHCHAPOV-PUSHKINA-43-review.html"
         }
       ]
     },
@@ -3797,6 +3825,40 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "MURASHKIN-DZERZHINSKOGO-3",
+        "MURASHKIN-DZERZHINSKOGO-5",
+        "DURDIN-DZERZHINSKOGO-7",
+        "DOMNICHEV-DZERZHINSKOGO-15-4",
+        "YUDINA-DZERZHINSKOGO-11",
+        "UDIN-DZERZHINSKOGO-12A"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Магазин Ф.А. Мурашкина — отдельный корпус",
+          "url": "MURASHKIN-DZERZHINSKOGO-3-review.html"
+        },
+        {
+          "title": "Дом И.А. Мурашкина — отдельный корпус",
+          "url": "MURASHKIN-DZERZHINSKOGO-5-review.html"
+        },
+        {
+          "title": "Дом И.И. Дурдина — отдельный корпус",
+          "url": "DURDIN-DZERZHINSKOGO-7-review.html"
+        },
+        {
+          "title": "Дом И.П. Домничева — отдельный корпус",
+          "url": "DOMNICHEV-DZERZHINSKOGO-15-4-review.html"
+        },
+        {
+          "title": "Дом Юдиной — частичная модель главного объёма",
+          "url": "YUDINA-DZERZHINSKOGO-11-review.html"
+        },
+        {
+          "title": "Магазин М.С. Удина — условная двухэтажная фаза 1909–1917",
+          "url": "UDIN-DZERZHINSKOGO-12A-review.html"
+        }
       ]
     },
     {
@@ -5651,6 +5713,20 @@
           "modernKey": "дальний тупик",
           "modernLabel": "дальний тупик",
           "candidates": []
+        }
+      ],
+      "partialModelKeys": [
+        "GARELIN-NEW-VOLODINA4",
+        "ILYIN-BOGADELNYA17"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Новый дом Гарелина — локальная часть HOLD",
+          "url": "GARELIN-NEW-VOLODINA4-review.html"
+        },
+        {
+          "title": "Богадельня комплекса храма Ильи Пророка, ул. Кольцова 17/1 — локальная часть HOLD",
+          "url": "ILYIN-BOGADELNYA17-review.html"
         }
       ]
     },
@@ -8346,6 +8422,15 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-419"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Александровский приют и городские училища — условная ранняя двухэтажная фаза",
+          "url": "OKN-DEC-419-school-review.html"
         }
       ]
     },
@@ -11329,6 +11414,30 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "MARTYANOV-VI-SMIRNOVA-12",
+        "PROROKOV-OLD-17-6",
+        "ZHOKHOV-PROROKOVA-5",
+        "ZHOKHOV-SMIRNOVA-8"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Мартьянова, Смирнова12 — сохранившийся нижний корпус",
+          "url": "MARTYANOV-VI-SMIRNOVA-12-review.html"
+        },
+        {
+          "title": "Старый дом Пророкова17/6 — локальная часть HOLD",
+          "url": "PROROKOV-OLD-17-6-review.html"
+        },
+        {
+          "title": "Жилой дом Е.И. Жохова — главный уличный объём — локальная часть HOLD",
+          "url": "ZHOKHOV-PROROKOVA-5-review.html"
+        },
+        {
+          "title": "Бывший дом (контора) Е.И. Жохова — локальная часть HOLD",
+          "url": "ZHOKHOV-SMIRNOVA-8-review.html"
+        }
       ]
     },
     {
@@ -11989,6 +12098,45 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "VOLKOV-VI-STANKO-23",
+        "KOKURINA-STANKO-9",
+        "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9",
+        "VOLKOV-STANKO-25",
+        "PAVLOV-STANKO-30",
+        "ILYINSKY-LATYSHEV-STANKO-27",
+        "SHIFNER-STANKO-34"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Волкова, Станко23 — отдельная изученная часть",
+          "url": "VOLKOV-VI-STANKO-23-review.html"
+        },
+        {
+          "title": "Дом Кокуриной, Станко9 — локальная двухэтажная фаза",
+          "url": "KOKURINA-STANKO-9-review.html"
+        },
+        {
+          "title": "Гимназия Диомидовской, Маяковского9 — основной корпус",
+          "url": "SELIVANOVSKAYA-DIOMIDOVSKAYA-MAYAKOVSKOGO-9-review.html"
+        },
+        {
+          "title": "Дом Волкова, Станко25 — локальная двухэтажная фаза, отдельная от №23",
+          "url": "VOLKOV-STANKO-25-review.html"
+        },
+        {
+          "title": "Дом Павлова, Станко30 — условная двухэтажная масса, не исторический фасад",
+          "url": "PAVLOV-STANKO-30-review.html"
+        },
+        {
+          "title": "Дом Ф.И. Ильинского, позднее А.И. Латышева",
+          "url": "ILYINSKY-LATYSHEV-STANKO-27-review.html"
+        },
+        {
+          "title": "Дом М.М. Шифнера — условная двухэтажная масса",
+          "url": "SHIFNER-STANKO-34-review.html"
+        }
       ]
     },
     {
@@ -12030,6 +12178,20 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "GUDKOV-STEPANOVA-24",
+        "ERASSI-STEPANOVA-3"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Н.М. Гудкова",
+          "url": "GUDKOV-STEPANOVA-24-review.html"
+        },
+        {
+          "title": "Бывший дом И.С. Ерасси — условная масса сохранившегося корпуса",
+          "url": "ERASSI-STEPANOVA-3-review.html"
         }
       ]
     },
@@ -12431,6 +12593,35 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "TSIPERKUS-VARENTSOVOI-33",
+        "PAVLYCHEV-TEATRALNAYA31",
+        "SAMOKATOV-VARENTSOVA10A",
+        "KOTOMIN-VRACHEBNYI-3A",
+        "KERBITSKAYA-VRACHEBNYI-4A"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Циперкуса, Варенцовой33 — отдельная изученная часть",
+          "url": "TSIPERKUS-VARENTSOVOI-33-review.html"
+        },
+        {
+          "title": "Дом Павлычева, Театральная31 — отдельная локальная часть HOLD",
+          "url": "PAVLYCHEV-TEATRALNAYA31-review.html"
+        },
+        {
+          "title": "Набойный корпус мануфактуры И.В. Самокатова (усадьба Ф.С. Лебедева), ул. Варенцовой 10А — локальная часть HOLD",
+          "url": "SAMOKATOV-VARENTSOVA10A-review.html"
+        },
+        {
+          "title": "Механическая мастерская И.И. Котомина — локальная часть HOLD",
+          "url": "KOTOMIN-VRACHEBNYI-3A-review.html"
+        },
+        {
+          "title": "Дом Кербицкой4А — локальная часть HOLD",
+          "url": "KERBITSKAYA-VRACHEBNYI-4A-review.html"
         }
       ]
     },

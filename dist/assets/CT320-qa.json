@@ -1,0 +1,33 @@
+{
+  "id": "CT-320",
+  "sha256": "c04c8c78c5186b4fbbe7a94fe5bacc023bb40b747158248c8ae6d75244816ad7",
+  "nodes": 769,
+  "triangles": 10344,
+  "bodyAreaM2": 514.7342701726599,
+  "groundAreaM2": 514.7342701726598,
+  "fullProjectionM2": 536.1805874525467,
+  "roofAreaM2": 515.1899978003025,
+  "bodyRoofGapM2": 0.0,
+  "groundDecorativeRoofOverhangDifferenceM2": 0.0,
+  "AABBConnectedGroundedNodes": 769,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "boundsM": [
+    [
+      -16.333322525024414,
+      0.0,
+      -12.798373222351074
+    ],
+    [
+      15.885430335998535,
+      10.149999618530273,
+      6.833232402801514
+    ]
+  ],
+  "sourceGabaritM": [
+    31.41,
+    15.58,
+    16.46
+  ],
+  "caveat": "Main structural body roof fully covers; technical closure of 0.718m² seam labeled nonhistorical. Small external plinth and decorative details beyond roof projection; not body roof gap. AABB graph is not watertight proof. Side/rear neutral inferred, metric heights not surveyed."
+}

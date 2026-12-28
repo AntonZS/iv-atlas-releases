@@ -1,0 +1,194 @@
+{
+  "id": "CT-322",
+  "sourceQueueId": "OKN-DEC-487",
+  "name": "Дом И.Г. Генералова (здание Совета рабочих и солдатских депутатов, 1917)",
+  "address": "ул. Степанова, 5 (бывший №7)",
+  "date": "Середина XIX века; май–июнь 1917 Совет рабочих и солдатских депутатов",
+  "sources": [
+    {
+      "title": "Приказ №139-о от 24.05.2024, p2 охранная штриховка, p3 координаты территории; actual viewed",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d56/pykiwabpwd76ny9g17ked94njy7cz82c/5.%20Приказ%20от%2024.05.2024%20№%20139-о%20fОб%20утверждении%20границ%20территорииn.pdf#page=2",
+      "sha256": "6aff404c5ab856600885c5d61fdeae57b6cde06989a43fc9a210ace00f9e7820"
+    },
+    {
+      "title": "Паспорт 3700047000, pp2,6,9,11 actual viewed",
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/7/75/Passport_3700047000.pdf",
+      "sha256": "49dbc6f01976dabcc73bcb9043ea315c06d4c225e7ebd25b56c21eec64179156"
+    },
+    {
+      "title": "ГИКЭ 2020, p29 fig11 прежний №7, соседний №5 4 этажа отличается",
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1b5/Иваново.%20Застройка%20Степанова%202019.pdf#page=29"
+    },
+    {
+      "title": "Современный контур прежнего №7 (ныне №5), source comparison",
+      "url": "https://www.openstreetmap.org/way/107607459"
+    }
+  ],
+  "geometry": {
+    "sourceRasterSize": [
+      1192,
+      1684
+    ],
+    "legalControlPixels": [
+      [
+        642,
+        713
+      ],
+      [
+        439,
+        886
+      ],
+      [
+        482,
+        937
+      ],
+      [
+        435,
+        978
+      ],
+      [
+        569,
+        1131
+      ],
+      [
+        824,
+        918
+      ]
+    ],
+    "legalControlNE": [
+      [
+        304953.47,
+        2215215.74
+      ],
+      [
+        304931.79,
+        2215192.16
+      ],
+      [
+        304925.91,
+        2215197.39
+      ],
+      [
+        304920.69,
+        2215192.03
+      ],
+      [
+        304902.7,
+        2215208.55
+      ],
+      [
+        304929.37,
+        2215238.49
+      ]
+    ],
+    "graphicPixelTrace": [
+      [
+        649,
+        729
+      ],
+      [
+        813,
+        918
+      ],
+      [
+        733,
+        991
+      ],
+      [
+        641,
+        883
+      ],
+      [
+        520,
+        969
+      ],
+      [
+        454,
+        885
+      ]
+    ],
+    "sourceTraceNE": [
+      [
+        304951.566,
+        2215216.709
+      ],
+      [
+        304929.333,
+        2215237.103
+      ],
+      [
+        304920.223,
+        2215227.776
+      ],
+      [
+        304932.934,
+        2215216.328
+      ],
+      [
+        304922.103,
+        2215202.13
+      ],
+      [
+        304932.01,
+        2215193.893
+      ]
+    ],
+    "graphicAffine": {
+      "Nminus304900": [
+        0.00364737785,
+        -0.120800619,
+        137.262597
+      ],
+      "Eminus2215200": [
+        0.120015046,
+        0.00376242215,
+        -63.9235626
+      ]
+    },
+    "graphicRMSM": 0.076,
+    "graphicLOOmaxM": 0.302,
+    "graphicAreaM2": 629.412,
+    "localOutlineXY": [
+      [
+        -14.783427,
+        -15.329915
+      ],
+      [
+        15.386451,
+        -15.329915
+      ],
+      [
+        15.795064,
+        -2.298489
+      ],
+      [
+        -1.310547,
+        -2.454431
+      ],
+      [
+        -2.926344,
+        15.329915
+      ],
+      [
+        -15.795064,
+        14.703126
+      ]
+    ],
+    "localBasis": "Rigid relative transform of the 2024 hatched chart; positive X along street front from NW to SE, positive Y inward SW; no absolute location. Prose/table discrepancy reported; graphic registered to numeric parcel table, not historical survey.",
+    "localGraphicEdgeLengthsM": [
+      30.17,
+      13.04,
+      17.11,
+      17.86,
+      12.88,
+      30.05
+    ]
+  },
+  "historicEvidence": "Passport p2 mid-XIX two-floor brick, plaster and iron roof, unknown architect. P9 basement, 27 windows 15 upper/12 lower; left side abuts neighboring building, area767.5 useful not footprint (p2 752.6). P6/11 photos show two floors, rusticated ground level, pronounced cornice and lintels. Relative positions of 12 lower apertures approximate; shutters and memorial plaque 1940 not reproduced. 2024 L-shaped protective hatch is source proxy; no proof every inch of current L existed in mid-XIX.",
+  "estimatedHeightM": {
+    "eave": 7.65,
+    "ridge": 9.15
+  },
+  "excluded": "Adjacent four-storey building OSM107607430; other adjacent chart masses, later signage, memorial plaque, late shutters/awning (dates uncertain), garden furniture. Rear and side openings unproven, neutral.",
+  "placement": "HOLD current OSM107607459 gross562.715m², protected proxy629.412m², difference−10.6%, proportion/inner notch mismatch. Do not scale, no world placement."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "GARELINA-SMOLNAYA-ORPHANAGE",
+  "status": "PASS LOCAL GEOMETRY; source uncertainty and world HOLD",
+  "sha256": "6de7547504401e25cfc423940cd9e53f447ac7c6ecdca3617934617057362dc4",
+  "meshNodes": 236,
+  "triangles": 2824,
+  "aabbConnected": 236,
+  "boundsMin": [
+    -12.020000457763672,
+    0.0,
+    -4.96999979019165
+  ],
+  "boundsMax": [
+    12.020000457763672,
+    8.449999809265137,
+    6.34499979019165
+  ],
+  "mainBodyM2": 217.62000091552727,
+  "roofProjectedM2": 238.95759901275596,
+  "bodyRoofUncoveredM2": 0.0,
+  "porchM2": 5.25,
+  "porchRoofUncoveredM2": 0.0,
+  "bodyPorchOverlapM2": 0.1399998664855957,
+  "worldPlacement": false
+}

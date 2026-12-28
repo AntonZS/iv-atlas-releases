@@ -1,0 +1,68 @@
+{
+  "key": "MURASHKIN-DZERZHINSKOGO-3",
+  "queue": "OKN-DEC-353",
+  "name": "Магазин Ф.А. Мурашкина",
+  "address": "Дзержинского,3 (Сретенская)",
+  "phase": "1907, кирпичная одноэтажная лавка",
+  "component": "two separate original estate buildings; not merged",
+  "legalParcel2013": "37:24:020129:22",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41",
+      "evidence": "2013 assessment 10.09.2013 inner p5 names, construction phase, material and separate cadastral plot for each estate component"
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11",
+      "evidence": "2023–2024 assessment p10–11, fig2 actual photo viewed: both original bodies remain separate; 11.176×13.929m current mapped rectangle; five large street windows, brick rusticated blades and dentil cornice, sheet hip; one visible side window only"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/474791031",
+      "evidence": "current unscaled rectangle and 1 or 2 levels respectively; not historical measured plans; front faces northeast, street way88106583"
+    }
+  ],
+  "OSM": {
+    "way": 474791031,
+    "WGS84LatLon": [
+      [
+        57.0151229,
+        40.9676847
+      ],
+      [
+        57.0151612,
+        40.9675146
+      ],
+      [
+        57.0150456,
+        40.9674268
+      ],
+      [
+        57.0150073,
+        40.9675969
+      ]
+    ],
+    "UTM37N": [
+      [
+        619474.6226336134,
+        6320790.458863956
+      ],
+      [
+        619464.1732660189,
+        6320794.423647148
+      ],
+      [
+        619459.2137505044,
+        6320781.405058924
+      ],
+      [
+        619469.6631447345,
+        6320777.440262962
+      ]
+    ],
+    "front": "A–B ordered towards northwest; NE street side"
+  },
+  "uncertainty": "Current retained shell proxy, no archival numeric dimensions or surveyed height. Exact historical rear, side openings, color and decoration not known; no invented annexes, signage, walls or fences. Present photograph supports roof form, construction year/phase in 2013 and 2023/24 texts; finish colors estimated and not asserted circa 1917; direct site only after independent actual scenery/terrain/neighbor QA.",
+  "dateClarification": {
+    "note": "Уточнение датировки источника: акт ГИКЭ, с.1–2, подписан по результатам экспертизы 19.10–15.12.2023; фото с.11 рис.2 относится к обследованию 2023, не к 2024. Приказ №42-о от 07.02.2024 — последующее уточнение, не дата фото.",
+    "order2024": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e9d/27bt8izy0fjilvq1hvjl373yb1airiwz/Приказ%20от%2007.02.2024%20№%2042-о%20cО%20внесении%20изменений%20в%20приказ%20№%20134-оl.pdf"
+  }
+}

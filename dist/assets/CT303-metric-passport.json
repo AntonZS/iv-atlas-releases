@@ -1,0 +1,292 @@
+{
+  "id": "CT-303",
+  "title": "Ямская тюрьма",
+  "scope": "Local shape proxy only; no world placement; not geodetic or historical 1915 survey. Existing registry CT303, no new duplicate.",
+  "source": "https://upload.wikimedia.org/wikivoyage/ru/9/9b/Passport_3700000519.pdf",
+  "sourcePDFSHA256": "db76c8ddff7e4bcf00a8343addab7f8b995d9f54cb9c7705d4568c2c90c00a32",
+  "sourcePages": {
+    "2": "Two-storey masonry, iron roof; useful area279.3m², plot520m²; 1953 memorial board later excluded; construction before1917.",
+    "7": "1949 inventory identifies area216m² (area type unspecified), height7.28m (datum unspecified), volume1572m³. 216×7.28=1572.48 suggests construction footprint × wall height, but not proven. Repair1940 recorded.",
+    "8": "Photograph dated 8 July 1949 in signed passport; front and left facades. After conversion to housing/institution; historical continuity of exact ornament/openings and roof not proven. Five upper front axes, four visible lower windows, obscured rightmost ground-level opening, central curved attic with round aperture, flat bands, modest hipped/pitched roof and visible chimney/stacks.",
+    "9": "Museum certificate: masonry two storeys, jail to October 1917 then housing, demolished1969; later address Kalinina25. Earlier passport address Centralnaya53. No exact geographic anchor."
+  },
+  "phase": "Exists by 1905; source photographed 1949. Retained envelope proxy based on post-conversion 1949 morphology, not proof all features existed 1915; original prison and late housing distinction preserved. No plaque, utility pole, fence, adjacent hut or later unverified additions.",
+  "method": {
+    "inputImage": "p8 300 dpi crop x95 y900 width925 height660 (source only, not published)",
+    "horizontalLineSamplesX": [
+      [
+        [
+          323.0,
+          166.0
+        ],
+        [
+          761.0,
+          204.0
+        ]
+      ],
+      [
+        [
+          338.0,
+          379.0
+        ],
+        [
+          740.0,
+          376.0
+        ]
+      ],
+      [
+        [
+          390.0,
+          344.0
+        ],
+        [
+          728.0,
+          348.0
+        ]
+      ],
+      [
+        [
+          350.0,
+          564.0
+        ],
+        [
+          744.0,
+          529.0
+        ]
+      ],
+      [
+        [
+          397.0,
+          262.0
+        ],
+        [
+          720.0,
+          278.0
+        ]
+      ]
+    ],
+    "horizontalLineSamplesY": [
+      [
+        [
+          319.0,
+          166.0
+        ],
+        [
+          141.0,
+          349.0
+        ]
+      ],
+      [
+        [
+          338.0,
+          380.0
+        ],
+        [
+          157.0,
+          455.0
+        ]
+      ],
+      [
+        [
+          318.0,
+          198.0
+        ],
+        [
+          155.0,
+          359.0
+        ]
+      ]
+    ],
+    "verticalLineSamplesDiagnostic": [
+      [
+        [
+          322.0,
+          184.0
+        ],
+        [
+          351.0,
+          561.0
+        ]
+      ],
+      [
+        [
+          155.0,
+          352.0
+        ],
+        [
+          160.0,
+          454.0
+        ]
+      ],
+      [
+        [
+          390.0,
+          259.0
+        ],
+        [
+          395.0,
+          341.0
+        ]
+      ],
+      [
+        [
+          719.0,
+          279.0
+        ],
+        [
+          722.0,
+          345.0
+        ]
+      ],
+      [
+        [
+          399.0,
+          435.0
+        ],
+        [
+          399.0,
+          516.0
+        ]
+      ]
+    ],
+    "verticalVPDiagnostic": [
+      2284.145278060623,
+      40872.17678040832
+    ],
+    "principalPointAssumption": [
+      462,
+      330
+    ],
+    "eaveCornerAlternatives": [
+      [
+        [
+          322.0,
+          166.0
+        ],
+        [
+          762.0,
+          204.0
+        ],
+        [
+          145.0,
+          349.0
+        ]
+      ],
+      [
+        [
+          326.0,
+          194.0
+        ],
+        [
+          751.0,
+          231.0
+        ],
+        [
+          155.0,
+          360.0
+        ]
+      ],
+      [
+        [
+          318.0,
+          160.0
+        ],
+        [
+          773.0,
+          200.0
+        ],
+        [
+          140.0,
+          346.0
+        ]
+      ]
+    ],
+    "nearGroundApprox": [
+      350.0,
+      559.0
+    ],
+    "calculation": "Homogeneous line least-squares vanishing points for two orthogonal horizontal axes, approximate central principal point, f²=−(vX−c)·(vY−c). Recover rays, intersect a common horizontal plane, estimate W/D from adjacent eave corners. Scale using assumed 216m² footprint, independent near-ground height check against 7.28 inventory datum. No calibration or hidden side reconstruction claimed. Lens distortion and paper perspective neglected.",
+    "pointEstimates": [
+      {
+        "vpX": [
+          2585.6414705038924,
+          366.0713249499469
+        ],
+        "vpY": [
+          -30.099353484374458,
+          533.142880873773
+        ],
+        "fPixels": 1018.6829545056231,
+        "W": 10.34056842742313,
+        "D": 20.888600226963266,
+        "orthogonalDot": -0.008122352558966785,
+        "heightCheck": 7.048585533361212,
+        "heightLineResidualM": 0.19647619519777457
+      },
+      {
+        "vpX": [
+          2585.6414705038924,
+          366.0713249499469
+        ],
+        "vpY": [
+          -30.099353484374458,
+          533.142880873773
+        ],
+        "fPixels": 1018.6829545056231,
+        "W": 10.495077496727587,
+        "D": 20.58107718283641,
+        "orthogonalDot": 0.03814430678730187,
+        "heightCheck": 6.684578970371468,
+        "heightLineResidualM": 0.14925077752261423
+      },
+      {
+        "vpX": [
+          2585.6414705038924,
+          366.0713249499469
+        ],
+        "vpY": [
+          -30.099353484374458,
+          533.142880873773
+        ],
+        "fPixels": 1018.6829545056231,
+        "W": 10.53274277769891,
+        "D": 20.507478874100972,
+        "orthogonalDot": -0.015596764822222532,
+        "heightCheck": 7.027159684225516,
+        "heightLineResidualM": 0.25934748075703495
+      }
+    ],
+    "sensitivity": {
+      "samples": 600,
+      "accepted": 600,
+      "perturbations": "Gaussian pick jitter2px and principal point uniform ±40×±35px, ground4px, 3 corner traces; heuristic only, not statistical confidence. Exclude nonpositive focal², extreme lengths and |cosθ|≥.15.",
+      "p05_p50_p95_W_D_height": [
+        [
+          9.972289953424037,
+          19.693345786532703,
+          6.498311060040399
+        ],
+        [
+          10.451697556252983,
+          20.66649927998905,
+          6.9524086430468826
+        ],
+        [
+          10.96817212289794,
+          21.660020036183365,
+          7.312736799535889
+        ]
+      ]
+    }
+  },
+  "model": {
+    "bodyW_m": 10.45,
+    "bodyD_m": 20.669856459330145,
+    "bodyArea_m2": 216.0,
+    "wallHeight_m": 7.28,
+    "heightWarning": "7.28 assumed wall/eave datum; neither roof nor exact height datum proven. Roof pitch, attic height, individual window sizes and unseen rear/side features are inferred or omitted. W/D approximate model, no exact measured length claimed.",
+    "roofRidge_m": 9.05,
+    "atticTop_m": 9.15,
+    "sourcePhase": "1949 late photo proxy, projected historic shell; exterior color illustrative."
+  }
+}

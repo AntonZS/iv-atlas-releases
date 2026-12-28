@@ -1,0 +1,408 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9745,56.9878,40.9810,56.9925",
+  "sourceSHA256": "2654599951a11006220605aa25b915c5e29cfab1f88fecd34be233f2b51d0150",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M114",
+      "historicalRef": "S008",
+      "historicalSemantics": {
+        "names": [
+          "Панская"
+        ],
+        "source": "https://culture37.ru/object/panskaya-ulicza/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "Bounded current Stanko between Mayakovskogo (historical Balagannaya) and Varentsova (southern former Novikovsky lane). Actual historical 1915 map crop x3350..4300 y4050..5000 confirms Panskaya within these named junctions through 1st Ilyinskaya. Later 1927 merged Kuren not inferred here. Current 18 exact OSM nodes only; individual current junction positions, historic alignment, width, grade and length unknown."
+      },
+      "currentName": "улица Станко",
+      "startHistoricalNode": "1023777070",
+      "endHistoricalNode": "976960343",
+      "sourceWayIds": [
+        "88106435"
+      ],
+      "nodes": [
+        {
+          "id": "1023777070",
+          "wgsLonLat": [
+            40.9764695,
+            56.9886877
+          ],
+          "utmEN": [
+            620093.0833415376,
+            6317863.930156165
+          ],
+          "viewerPhysicalXN": [
+            -471.3677260650891,
+            -1724.897170638835
+          ],
+          "legacyXN": [
+            -451.8341467259606,
+            -1653.4170631317304
+          ]
+        },
+        {
+          "id": "11184199176",
+          "wgsLonLat": [
+            40.9765564,
+            56.988875
+          ],
+          "utmEN": [
+            620097.7594285108,
+            6317884.927221185
+          ],
+          "viewerPhysicalXN": [
+            -459.5693785746518,
+            -1706.9099105550713
+          ],
+          "legacyXN": [
+            -440.52472527782777,
+            -1636.1751989512306
+          ]
+        },
+        {
+          "id": "11359723402",
+          "wgsLonLat": [
+            40.976609,
+            56.988992
+          ],
+          "utmEN": [
+            620100.5781201998,
+            6317898.040423673
+          ],
+          "viewerPhysicalXN": [
+            -452.29608748543006,
+            -1695.640467842053
+          ],
+          "legacyXN": [
+            -433.5528409262584,
+            -1625.3727643534692
+          ]
+        },
+        {
+          "id": "11359723400",
+          "wgsLonLat": [
+            40.976707,
+            56.9892173
+          ],
+          "utmEN": [
+            620105.8060583881,
+            6317923.285968544
+          ],
+          "viewerPhysicalXN": [
+            -438.47932205999456,
+            -1673.874304497813
+          ],
+          "legacyXN": [
+            -420.3086452138596,
+            -1604.508595471477
+          ]
+        },
+        {
+          "id": "4793808532",
+          "wgsLonLat": [
+            40.9767577,
+            56.9893516
+          ],
+          "utmEN": [
+            620108.4535409107,
+            6317938.321123481
+          ],
+          "viewerPhysicalXN": [
+            -430.6865988946826,
+            -1660.7465280923752
+          ],
+          "legacyXN": [
+            -412.8388541624796,
+            -1591.9248369267923
+          ]
+        },
+        {
+          "id": "1350183304",
+          "wgsLonLat": [
+            40.9769123,
+            56.989655
+          ],
+          "utmEN": [
+            620116.8682423738,
+            6317972.357817781
+          ],
+          "viewerPhysicalXN": [
+            -410.78047839616414,
+            -1631.8839203393095
+          ],
+          "legacyXN": [
+            -393.7576475530346,
+            -1564.2583018093844
+          ]
+        },
+        {
+          "id": "4285675034",
+          "wgsLonLat": [
+            40.9770193,
+            56.9899033
+          ],
+          "utmEN": [
+            620122.5686109427,
+            6318000.178843939
+          ],
+          "viewerPhysicalXN": [
+            -395.61113927561144,
+            -1607.8756957292314
+          ],
+          "legacyXN": [
+            -379.21692908860325,
+            -1541.244983159728
+          ]
+        },
+        {
+          "id": "11359723391",
+          "wgsLonLat": [
+            40.9770957,
+            56.990068
+          ],
+          "utmEN": [
+            620126.6792886173,
+            6318018.642370032
+          ],
+          "viewerPhysicalXN": [
+            -385.237507683977,
+            -1592.0583876666192
+          ],
+          "legacyXN": [
+            -369.2731830078451,
+            -1526.0831477247216
+          ]
+        },
+        {
+          "id": "4285675030",
+          "wgsLonLat": [
+            40.9771529,
+            56.9901835
+          ],
+          "utmEN": [
+            620129.7820483238,
+            6318031.5967538515
+          ],
+          "viewerPhysicalXN": [
+            -377.75465565867825,
+            -1581.0379474075924
+          ],
+          "legacyXN": [
+            -362.10042197019055,
+            -1515.5193968660253
+          ]
+        },
+        {
+          "id": "11184199187",
+          "wgsLonLat": [
+            40.9773641,
+            56.9906415
+          ],
+          "utmEN": [
+            620141.136582314,
+            6318082.938208719
+          ],
+          "viewerPhysicalXN": [
+            -348.97983991515395,
+            -1537.0279438975886
+          ],
+          "legacyXN": [
+            -334.51804074268,
+            -1473.3331773101213
+          ]
+        },
+        {
+          "id": "976960163",
+          "wgsLonLat": [
+            40.97744,
+            56.9907632
+          ],
+          "utmEN": [
+            620145.3552499466,
+            6318096.6154832635
+          ],
+          "viewerPhysicalXN": [
+            -340.1975604117383,
+            -1525.7258838070761
+          ],
+          "legacyXN": [
+            -326.09970077939886,
+            -1462.499477005962
+          ]
+        },
+        {
+          "id": "4834724435",
+          "wgsLonLat": [
+            40.9777193,
+            56.9910695
+          ],
+          "utmEN": [
+            620161.3351372607,
+            6318131.194356249
+          ],
+          "viewerPhysicalXN": [
+            -313.02324998417254,
+            -1499.0310882789965
+          ],
+          "legacyXN": [
+            -300.05149958539073,
+            -1436.9109195114925
+          ]
+        },
+        {
+          "id": "4834724426",
+          "wgsLonLat": [
+            40.9780569,
+            56.9914457
+          ],
+          "utmEN": [
+            620180.6310022995,
+            6318173.654914528
+          ],
+          "viewerPhysicalXN": [
+            -279.96029370479357,
+            -1466.1362507043605
+          ],
+          "legacyXN": [
+            -268.35867928256823,
+            -1405.3792510383473
+          ]
+        },
+        {
+          "id": "4836748672",
+          "wgsLonLat": [
+            40.978178,
+            56.9915979
+          ],
+          "utmEN": [
+            620187.4968749611,
+            6318190.806053152
+          ],
+          "viewerPhysicalXN": [
+            -267.47349609659784,
+            -1452.520757727507
+          ],
+          "legacyXN": [
+            -256.38933723673665,
+            -1392.3279870012325
+          ]
+        },
+        {
+          "id": "11359663665",
+          "wgsLonLat": [
+            40.978208,
+            56.9916399
+          ],
+          "utmEN": [
+            620189.1838955509,
+            6318195.532944403
+          ],
+          "viewerPhysicalXN": [
+            -264.22407871271446,
+            -1448.6957314493673
+          ],
+          "legacyXN": [
+            -253.27457640391563,
+            -1388.6614706297892
+          ]
+        },
+        {
+          "id": "11359671794",
+          "wgsLonLat": [
+            40.9783979,
+            56.9918618
+          ],
+          "utmEN": [
+            620200.0043558923,
+            6318220.561952928
+          ],
+          "viewerPhysicalXN": [
+            -245.25262801991508,
+            -1429.1095708154826
+          ],
+          "legacyXN": [
+            -235.08930668362305,
+            -1369.886964679785
+          ]
+        },
+        {
+          "id": "11359671796",
+          "wgsLonLat": [
+            40.9784371,
+            56.9919074
+          ],
+          "utmEN": [
+            620202.2386086571,
+            6318225.705676808
+          ],
+          "viewerPhysicalXN": [
+            -241.3439417375672,
+            -1425.0881342168936
+          ],
+          "legacyXN": [
+            -231.3425971964312,
+            -1366.0321772735615
+          ]
+        },
+        {
+          "id": "976960343",
+          "wgsLonLat": [
+            40.9786153,
+            56.9921282
+          ],
+          "utmEN": [
+            620212.3517190237,
+            6318250.59171455
+          ],
+          "viewerPhysicalXN": [
+            -223.08469973263223,
+            -1405.385597396065
+          ],
+          "legacyXN": [
+            -213.8400220837189,
+            -1347.1461177906797
+          ]
+        }
+      ],
+      "lengthUTMM": 406.5273544805651,
+      "lengthViewerPhysicalM": 406.5273544805652,
+      "tagsByWay": {
+        "88106435": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "60",
+          "name": "улица Станко",
+          "surface": "asphalt"
+        }
+      }
+    }
+  ],
+  "note": "Current exact geometry only, historical identity from 1915 actual graphic and official heritage."
+}

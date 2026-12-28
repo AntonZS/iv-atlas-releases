@@ -1,0 +1,17 @@
+{
+  "segments": [
+    {
+      "id": "M122",
+      "lengthUTMM": 117.5178303147028,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 5.813020525524642,
+        "actualScene": 10.290971100569848,
+        "labels": 88.05450530961238,
+        "Kokuy": 726.6072661076182
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m technical current ribbon, historical lane existence attested, name unknown; current20m coverage full, no historic measurement."
+}

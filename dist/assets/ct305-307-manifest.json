@@ -1,0 +1,187 @@
+{
+  "title": "Усадьба Д.Г. Бурылина — южный въезд и ограда",
+  "scope": "local-only partial and alternate reconstruction; absolute placement HOLD",
+  "records": {
+    "title": "Ограда с въездом усадьбы Д.Г. Бурылина (ныне Музей ивановского ситца)",
+    "source": "ГИКЭ 26.03.2022, опубликовано 06.04.2022, 37 страниц. Открытый комплект проекта ремонта 2022; не исторический чертеж 1910.",
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0f1/Акт%20ГИКЭ_Раздел_Ограда_ворота_Иваново_25-03-2022.pdf",
+    "queue": "OKN-DEC-324 (ансамбль; отдельная очередь не удаляется)",
+    "CT305": {
+      "phase": "1910, А.Ф. Снурилов (подпорная стенка, п19–20); весь узел ворот не утверждать как точно такой в 1910.",
+      "location": "Батурина 11/42, p29 view A on south boundary. Local x follows drawing east extremity → west house; no absolute position/orientation asserted.",
+      "dimensions_m": {
+        "p33_chain": [
+          2.1,
+          0.64,
+          3.67,
+          0.76,
+          0.56,
+          1.18,
+          0.61
+        ],
+        "total": 9.52,
+        "gateClear": 3.67,
+        "wicketClear": 1.18,
+        "shaftWidth": 0.44,
+        "shaftDepth": 0.7,
+        "baseDepth": 0.59,
+        "ground": 0,
+        "plinth": 0.43,
+        "wallTop": 1.54,
+        "pierShoulder": 4.09,
+        "pierCap": 4.88,
+        "p32GrilleWidth": 1.95,
+        "p32GrilleHeight": 1.42,
+        "p32WicketLeaf": 1.13,
+        "p32WicketUpperPanelWidth": 2.01,
+        "p31ProposedGateLeafWidth": 1.775,
+        "p31ProposedGatePairWidth": 3.55,
+        "p31ProposedGateHeightApprox": 4.1
+      },
+      "variants": {
+        "local": "Partial retained masonry piers and simplified surviving grille/wicket pattern, main leaf void specifically omitted, not claim gate historically open. Stylized buttress, cast-iron pattern, depth and fittings (no original fabrication drawing).",
+        "proposal": "Alternative with simplified 2022 restoration concept leaves, explicitly nonhistorical direct proof. p31 notes design based on old photos and analogy to retained wicket and grilles. Model width 3.55 left and right 1.775, top profile interpretive, not measured height. Do not add as second object."
+      },
+      "exclusions": [
+        "Lost lanterns pp19–20 and proposed crowning finials p30 excluded from both variants.",
+        "No contemporary house facade, retaining wall east/north/west outlines, rear compound, modern annex, modern paint; local colors neutral interpretive, p21 modern Tikkurila not 1910 palette.",
+        "Openings not filled with municipal modern plate gates. No external site placement."
+      ]
+    },
+    "CT306": {
+      "name": "Главный дом усадьбы Д.Г. Бурылина",
+      "phase": "1848 first storey; 1902–03 second, pp19–20",
+      "state": "HOLD",
+      "note": "2013 order 145 p2 graphic ~592.37m² is not measured floorplan; no exterior 1915 plan. Existing architectural museum source strong phase, not dimensions."
+    },
+    "CT307": {
+      "name": "Каретный сарай с помещениями для прислуги",
+      "phase": "1912, p19",
+      "state": "HOLD",
+      "note": "2013 official plan III garage graphic proxy269.37m²; current resource center/other attachments phase and contour uncertain. 1905 Tolstoy reading room and lost 1912 residential fligel also distinct components; not assigned model. Need measured pre-rebuild footprint; no gross composite."
+    }
+  },
+  "generation": [
+    {
+      "key": "local",
+      "meshCount": 92,
+      "sha256": "66b4ec83017c76005ade23f73652ad299354f9e6c458749ea054ce3b23ab7ca0"
+    },
+    {
+      "key": "proposal",
+      "meshCount": 134,
+      "sha256": "0343683ac391b4cd7a00a735d24387a14821bb6630e6ac219ce116289d2d2ab0"
+    }
+  ],
+  "selfQA": [
+    {
+      "key": "local",
+      "sha256": "66b4ec83017c76005ade23f73652ad299354f9e6c458749ea054ce3b23ab7ca0",
+      "meshCount": 92,
+      "groups": [
+        {
+          "nodes": 29,
+          "ground": 0.0,
+          "names": []
+        },
+        {
+          "nodes": 63,
+          "ground": 0.0,
+          "names": []
+        }
+      ],
+      "triangles": 14704,
+      "degenerate": 0,
+      "bounds": [
+        [
+          -4.760000228881836,
+          -0.38999998569488525,
+          0.0
+        ],
+        [
+          4.760000228881836,
+          0.7400000095367432,
+          4.880000114440918
+        ]
+      ],
+      "groundMin_m": 0.0,
+      "finite": true
+    },
+    {
+      "key": "proposal",
+      "sha256": "0343683ac391b4cd7a00a735d24387a14821bb6630e6ac219ce116289d2d2ab0",
+      "meshCount": 134,
+      "groups": [
+        {
+          "nodes": 134,
+          "ground": 0.0,
+          "names": []
+        }
+      ],
+      "triangles": 24552,
+      "degenerate": 0,
+      "bounds": [
+        [
+          -4.760000228881836,
+          -0.38999998569488525,
+          0.0
+        ],
+        [
+          4.760000228881836,
+          0.7400000095367432,
+          4.880000114440918
+        ]
+      ],
+      "groundMin_m": 0.0,
+      "finite": true
+    }
+  ],
+  "independentQA": "requested; pending",
+  "placement": "none; no site edits, no historic terrain profile, no parcel registration",
+  "registry": "OKN-DEC-324 remains ensemble; unique CT305 model and CT306/307 hold-only. Check other contemporaneous records before adding.",
+  "technical": {
+    "localVariant": "two deliberately disconnected ground-contact mesh groups, left and right of omitted main leaves",
+    "proposalVariant": "same base geometry plus distinct schematic proposed gate leaves; only alternative for CT305, not concurrent model",
+    "material": "neutral interpretive plaster and iron, no historical paint claims",
+    "gateLeafHeight": "p31 approximate graphic height ~4.1m, model schematic arc ~3.9m; no exact historic height",
+    "excluded": "north/east/west unmeasured fences, attached buildings, original lanterns and 2022 decorative finial proposal"
+  },
+  "files": {
+    "build.py": {
+      "sha256": "f47d8d573a556b051a095c1c9db76f3a0d224fb48a554bad37e8b34e230605f8",
+      "bytes": 11396
+    },
+    "sources.json": {
+      "sha256": "abb31530cf6480c36dbeec283d9bbaf9b406a984b7a9c41f87d76633d8c943d6",
+      "bytes": 3115
+    },
+    "generated.json": {
+      "sha256": "40b6fc156ce6746442750afac7e8ff012f64d45dd7818530c6bb47459cb30862",
+      "bytes": 268
+    },
+    "qa.py": {
+      "sha256": "f0461cf481d8de9c3b2edd6d7b1a2d43c8d750e40e9223f027710f231c584214",
+      "bytes": 1563
+    },
+    "qa.json": {
+      "sha256": "e8565f96931c785e1379a43e3034cf8c2e12086a815250d76b68d6a8e10542c5",
+      "bytes": 1148
+    },
+    "models/CT305-proposal-preview.png": {
+      "sha256": "da2f259a583ffa38572ca4191f73504cc54256dd9e0661f480cb5ea1332e919f",
+      "bytes": 649836
+    },
+    "models/CT305-local.glb": {
+      "sha256": "66b4ec83017c76005ade23f73652ad299354f9e6c458749ea054ce3b23ab7ca0",
+      "bytes": 827092
+    },
+    "models/CT305-proposal.glb": {
+      "sha256": "0343683ac391b4cd7a00a735d24387a14821bb6630e6ac219ce116289d2d2ab0",
+      "bytes": 1356480
+    },
+    "models/CT305-local-preview.png": {
+      "sha256": "cf0653111b889dc012f8d7021b19f959a621d2aeda88734f1cfe6295466041d1",
+      "bytes": 571766
+    }
+  }
+}

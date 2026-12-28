@@ -1,0 +1,16 @@
+// Exact GLB 2.0 dual-chunk reconstruction, not geometry modification.
+const JSON_CHUNK=0x4e4f534a,BIN_CHUNK=0x004e4942,MAGIC=0x46546c67;
+function bytes(x){if(x instanceof Uint8Array)return x;if(x instanceof ArrayBuffer)return new Uint8Array(x);throw new TypeError('Expected bytes')}
+function check(c,m){if(!c)throw new Error(m)}
+export async function sha256(x,cryptoImpl=globalThis.crypto){check(cryptoImpl?.subtle,'WebCrypto unavailable; exact verification required');return [...new Uint8Array(await cryptoImpl.subtle.digest('SHA-256',bytes(x)))].map(x=>x.toString(16).padStart(2,'0')).join('')}
+export function parseTwoChunks(data){const b=bytes(data);check(b.length>=28,'Truncated GLB');const v=new DataView(b.buffer,b.byteOffset,b.byteLength);check(v.getUint32(0,true)===MAGIC&&v.getUint32(4,true)===2&&v.getUint32(8,true)===b.length,'Invalid GLB header');const j=v.getUint32(12,true);check(j%4===0&&j<=b.length-28&&v.getUint32(16,true)===JSON_CHUNK,'Invalid GLB JSON chunk');const n=v.getUint32(20+j,true);check(n%4===0&&28+j+n===b.length&&v.getUint32(24+j,true)===BIN_CHUNK,'Invalid GLB BIN chunk');return {json:b.subarray(20,20+j),bin:b.subarray(28+j)}}
+export async function reconstructExact(recipe,data,cryptoImpl=globalThis.crypto){
+ const source=bytes(data);check(source.length===recipe.sourceBytes,'Source length mismatch');check(await sha256(source,cryptoImpl)===recipe.sourceSHA256,'Source SHA mismatch');const {bin}=parseTwoChunks(source);check(bin.length===recipe.binBytes&&await sha256(bin,cryptoImpl)===recipe.binSHA256,'Shared BIN mismatch');
+ const j=new TextEncoder().encode(recipe.jsonChunkUTF8);check(j.length===recipe.jsonChunkBytes&&j.length%4===0,'Recipe JSON length/padding mismatch');JSON.parse(recipe.jsonChunkUTF8);
+ const total=28+j.length+bin.length;check(total===recipe.wrapperBytes&&total<=0xffffffff,'Wrapper size mismatch');const b=new Uint8Array(total),v=new DataView(b.buffer);v.setUint32(0,MAGIC,true);v.setUint32(4,2,true);v.setUint32(8,total,true);v.setUint32(12,j.length,true);v.setUint32(16,JSON_CHUNK,true);b.set(j,20);v.setUint32(20+j.length,bin.length,true);v.setUint32(24+j.length,BIN_CHUNK,true);b.set(bin,28+j.length);check(await sha256(b,cryptoImpl)===recipe.wrapperSHA256,'Reconstructed wrapper SHA mismatch');return b.buffer;
+}
+export function createSharedBinLoader({recipes,fetchBytes,cryptoImpl=globalThis.crypto}){
+ const byName=new Map();for(const r of recipes){check(!byName.has(r.wrapperAsset),'Duplicate wrapper recipe');check(/^[a-zA-Z0-9_-]+\.glb$/.test(r.sourceAsset),'Unsafe source filename');byName.set(r.wrapperAsset,r)}
+ const sourceCache=new Map();
+ return {has:name=>byName.has(name),clear:()=>sourceCache.clear(),async bytes(name){const r=byName.get(name);check(r,'Unknown wrapper recipe');const key=r.sourceAsset+'@'+r.sourceSHA256;let p=sourceCache.get(key);if(!p){p=Promise.resolve().then(()=>fetchBytes(r.sourceAsset)).then(async b=>{b=bytes(b);check(await sha256(b,cryptoImpl)===r.sourceSHA256,'Cached source SHA mismatch');return b}).catch(e=>{sourceCache.delete(key);throw e});sourceCache.set(key,p)}return reconstructExact(r,await p,cryptoImpl)},async parse(name,gltfLoader,basePath=''){const b=await this.bytes(name);return gltfLoader.parseAsync(b,basePath)}};
+}

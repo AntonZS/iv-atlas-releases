@@ -1,0 +1,32 @@
+{
+  "scope": "Actual decoded indexed GLB, two rectangular body subdivisions and two hip closure rectangles checked; exact L union and projected triangle clipping to roof union; AABB component contact necessary not sufficient, no historic measurement or GIS certification.",
+  "sha256": "c99f4eff23a4ae653342ceaa6858087cdd07fcad63e9d93c71031fdb7e7dcf30",
+  "bytes": 120428,
+  "activeMeshNodes": 12,
+  "triangles": 2112,
+  "zeroAreaTriangles": 0,
+  "finite": true,
+  "bodyAreaM2": 263.46999349474885,
+  "upperAreaM2": 263.46999349474885,
+  "bodyAreaProxyM2": 263.47,
+  "bodyVsRoofGapM2": 0,
+  "roofAreaM2": 278.7996067563532,
+  "fullProjectionM2": 278.7996067563532,
+  "maxTriangleOutsideRoofM2": 7.105427357601002e-15,
+  "sumNumericOutsideM2": 1.4210854715202004e-14,
+  "groundMinM": 0.0,
+  "boundsMinM": [
+    -8.520000457763672,
+    0.0,
+    -9.119999885559082
+  ],
+  "boundsMaxM": [
+    8.520000457763672,
+    9.399999618530273,
+    9.119999885559082
+  ],
+  "weldedComponents": 184,
+  "connectedToMainAABB": 184,
+  "unreached": [],
+  "decision": "PASS local conditional two-floor proxy; HOLD world and early roof/attic/rear phase"
+}

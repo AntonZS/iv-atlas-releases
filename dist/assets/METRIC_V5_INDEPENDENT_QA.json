@@ -1,0 +1,85 @@
+{
+  "status": "PASS V5 current metric graph with historically identified corridors, not historical metrology",
+  "baseVersion": "0.7.94",
+  "sourceQueries": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=40.9630,56.9975,40.9940,57.0160",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=40.9800,56.9880,41.0015,57.0000"
+  ],
+  "old23SourceRecordsExact": true,
+  "oldComponents1_2_4Exact": true,
+  "centralOldMeshMissingM2": 3.81447480731573e-09,
+  "centralAdditionalMeshM2": 1254.5983072459624,
+  "centralTriangleSumMinusUnionM2": -1.1797055776696652e-07,
+  "priorNewCentralUnintendedIntersections": [],
+  "fullLengthM": 6287.041027252686,
+  "sourceSections": 33,
+  "components": 7,
+  "cycles": 7,
+  "mainGraph": {
+    "edges": 14,
+    "nodes": 12,
+    "cycles": 3,
+    "lengthM": 2573.4162610551803
+  },
+  "centralGraph": {
+    "edges": 11,
+    "nodes": 9,
+    "cycles": 3,
+    "lengthM": 1980.790210645049
+  },
+  "museumGraph": {
+    "edges": 4,
+    "nodes": 4,
+    "cycles": 1,
+    "lengthM": 761.6666077418791
+  },
+  "museumToOldMidpointRibbonClearanceM": 2.7766231622292943,
+  "bankReferences": {
+    "S021": {
+      "id": "M30",
+      "lengthM": 182.6108658473712,
+      "endpointsModernOnly": true,
+      "sourceName": "Krutitskaya to Naumova current source, within older Sokovskaya Sadovaya→Uvod corridor, no claim Naumova existed as named historical intersection",
+      "waterCenterClearanceM": 75.889,
+      "illustrativeCT41CenterClearanceM": 238.97154756241508
+    },
+    "S022": {
+      "id": "M31",
+      "lengthM": 485.5123892192938,
+      "endpointsModernOnly": true,
+      "sourceName": "Naberezhnaya→Gromoboya current source, within historic left-bank Uvod→Genkina Bolshaya Sheremetevskaya, no bridge",
+      "waterCenterClearanceM": 147.206,
+      "illustrativeCT41CenterClearanceM": 682.2720185444653
+    },
+    "betweenRibbonsM": 275.43082884055445
+  },
+  "newActualTriangles": 1863,
+  "TINProbes": 16767,
+  "terrainGapM": [
+    0.07999607067521097,
+    0.08000386421451466
+  ],
+  "actualPlacedGLBMinNewRouteCenterClearanceM": {
+    "CT291": 70.15948833630547,
+    "CT214": 442.987035007652,
+    "CT206": 248.92470342750653
+  },
+  "illustrativeSourceTempleDiagnosticOnly": {
+    "voznesensk.glb": 604.2606684082558,
+    "nevsky07.glb": 152.45380716512437,
+    "spas07.glb": 1825.12338010513,
+    "scope": "These actual old illustration GLBs are default OFF. Source site historical obstruction remains independent from illustrative metric projection. No new accepted edge crosses CT41 Sadovaya junction."
+  },
+  "hold": {
+    "M29": {
+      "currentLengthM": 107.91252376271314,
+      "lowerKokuyMaskRibbonOverlapM2": 13.284201044088512,
+      "reason": "Current source path exact but historic altered-relief mask crossed; not accepted. No fictitious connection to CT206."
+    }
+  },
+  "semanticEvidence": {
+    "museum": "Direct 1915 crop [5200,4250,7600,6200] independent archival agent confirmed named Пограничный переулок between Ивановская and Куваевский. Demidova western Kokushkinsky different old name. 1909 boulevards petition https://ivgazeta.ru/article/2026/09/06/po_burylinskoy_volne_nashey_pamyati corroborates separate side names; current east carriageway of Lenina only.",
+    "bank": "https://www.ivanovonews.ru/news/1287981/ confirms Petrovskaya, Sokovskaya, Bolshaya Sheremetevskaya distinct intervals. Endpoints of separate bank references are modern clipping limits. https://old.iv-obdu.ru/content/view/201/42/ corroborates historic Krutitskaya. CT41 historic obstruction: https://ivgoradm.ru/files/putevoditel.pdf#page=60, https://rk37.ru/articles/2019/05/06/chasovnya_v_pamyat_o_hrame."
+  },
+  "limitation": "2m current reference visual band, no historic width, historic pavement or DSM level reconstruction. OSM UTM37N exact current nodes, no old map metric transfer. Headless Three not WebGL."
+}

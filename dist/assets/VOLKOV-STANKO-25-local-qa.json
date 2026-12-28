@@ -1,0 +1,32 @@
+{
+  "scope": "Actual decoded active indexed GLB, rectangular L subdivision union, triangle clipping to roof union, micron-welded component AABB connectivity necessary not sufficient; no historic scale or GIS certification",
+  "sha256": "7ed4b446f4c1f375d20704dcb81a2c4401858238b5a3f46cc137b15c0e8fd474",
+  "bytes": 75784,
+  "activeMeshNodes": 13,
+  "triangles": 1240,
+  "finite": true,
+  "zeroAreaTriangles": 0,
+  "bodyAreaM2": 316.57999915599794,
+  "upperAreaM2": 316.57999915599794,
+  "bodyAreaProxyM2": 316.58,
+  "roofAreaM2": 338.3976046060561,
+  "fullProjectionM2": 338.3976046060561,
+  "bodyVsRoofGapM2": 0,
+  "maxTriangleOutsideRoofM2": 7.105427357601002e-15,
+  "sumNumericOutsideM2": 2.4868995751603507e-14,
+  "groundMinM": 0.0,
+  "boundsMinM": [
+    -7.579999923706055,
+    0.0,
+    -12.180000305175781
+  ],
+  "boundsMaxM": [
+    7.579999923706055,
+    9.5,
+    12.180000305175781
+  ],
+  "weldedComponents": 112,
+  "connectedToMainAABB": 112,
+  "unreached": [],
+  "decision": "PASS local conditional 2F proxy, HOLD world and original roof/attic/arch/rear phase"
+}

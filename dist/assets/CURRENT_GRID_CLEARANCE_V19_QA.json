@@ -1,0 +1,18 @@
+{
+  "baseVersion": "0.9.29",
+  "segments": [
+    {
+      "id": "M115",
+      "lengthUTMM": 194.5547620114137,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 3.7952120913333403,
+        "actualScene": 28.465977478263703,
+        "labels": 20.068040255347082,
+        "Kokuy": 43.91485335669635
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m modern technical ribbon; exact source shared M33 interior + M114 endpoint, no direct M34/Pyatnitskaya junction; no historic width/length/grade."
+}

@@ -1,0 +1,28 @@
+{
+  "sha": "ff602493a617c3a2042d8b13b46214524b3f72e1904270f83a19a98f2097174d",
+  "nodes": 92,
+  "triangles": 1100,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 133.49903987737548,
+  "sourceArea": 133.49903912986557,
+  "IoU": 0.9999999646991072,
+  "roofGap": 0.0,
+  "full": 139.549238750935,
+  "bounds": [
+    [
+      -5.42924690246582,
+      0.0,
+      -6.708761692047119
+    ],
+    [
+      5.609792709350586,
+      8.399999618530273,
+      6.602785587310791
+    ]
+  ],
+  "groundConnectedAABB": 92,
+  "detached": [],
+  "world": "HOLD shared wall mapped vs actual photographic gaps, 2019 ground-floor arrangement uncertain",
+  "preview": "Own render inspected, simple front four axes upstairs, current lower two windows and central door, all estimated details, modern canopy omitted. Side/rear blank not assertion of original openings. World HOLD."
+}

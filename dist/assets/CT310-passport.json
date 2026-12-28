@@ -1,0 +1,45 @@
+{
+  "id": "CT310",
+  "queueId": "OKN-DEC-368",
+  "name": "Бывший дом Нечаева",
+  "address": "Звёздная 33",
+  "oldStreet": "Крестовая (official description identifies 1906 typographic function at Крестовая in Хуторово; no graphic geometry)",
+  "registryId": "371610553360005",
+  "legacyPassportId": "3700017000",
+  "date": "1900 documented in passport p2; 1906 memorial event not construction date",
+  "originalUse": "Private residential house",
+  "status": "source-only HOLD, no GLB or placement",
+  "sourceDetails": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/8/8b/Passport_3700017000.pdf",
+      "actualPagesViewed": "2,4,11; all 13 pages indexed",
+      "claims": "p2 built 1900 by Nechaev; unplastered brick one storey, iron roof, patterned relief brick above windows, stepped cornices, corner square elevations, central attic window. 7 rooms, living area72.8m² NOT building footprint. p4 1959 repairs enlarged insulated former cold addition, rear-right new brick addition4.2×4m; divide rooms and modern heating. p11 historical Soviet photo confirms four-window patterned facade and central attic, not exact 1917 state."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/53e/yzt3rltbajqfofayodandxq359b0tz8m/Распоряжение%20от%2022.12.2025%20№%20170-о.pdf#page=12",
+      "actualPagesViewed": "12 and 13 ordered record; p12 official photo dated 20.03.2025",
+      "claims": "Current survival brick one storey same four-window front, outer bow-shaped brick arches and central triangular/splayed ornaments; central brick attic light; current roof corrugated, annex left lower with later roof; do not copy modern material, fencing, signage or 1957 memorial plaque. No new dimensions."
+    },
+    {
+      "url": "https://culture37.ru/object/byvshij-dom-nechaeva-v-kotorom-v-gody-per/",
+      "claims": "Official object card matches construction1900, event1906, current residential use and satisfactory condition; description historical old street Крестовая."
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/09/Приказ-от-30.12.2014-№-115-Об-утверждении-границ-территории.pdf",
+      "actualPagesViewed": "2–4, 1:500 boundary graph, description, five coordinate pairs",
+      "claims": "Graphic hatch rectangle with erroneous label 3 Интернационала; header unmistakably Nechaev Звёздная33. No metric as-built plan, legal territory lines not house perimeter. Local diagnostic source only, no transform to current map."
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/09/Постановление-от-23.09.2009-№-268-п-Об-утверждении-границ-охранной-зоны.pdf#page=3",
+      "actualPagesViewed": "p3 diagram inspected high resolution",
+      "claims": "A old brick building separated from A1/A3 narrow extensions, street Звёздная front and Смольная opposite. No graphic scale/dimensions; apparent ratio distorted, no independent area estimate."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/681750645",
+      "claims": "Fresh direct current footprint address matched, independent measured vector dimensions7.940×11.644m area92.461m². Not property boundary, not historic survey or proof of phase by itself."
+    }
+  ],
+  "decision": "Source date, phase, surviving characteristic front independently confirmed. Historic body dimension unresolved: 2014 graphic134.554m², OSM92.461m² (~45.5% area difference). 1959 annex phase confirmed but chart hatch vs current brick perimeter not independently isolated, no reliable surveyed plan. Retain source notes only, do not resize either source or build an arbitrary envelope. Vlasov1915 semantic only; no placement.",
+  "noDuplicate": "0.8.2 registry CT122 Varentsovoy5/27 is distinct demolished Nechaev-linked house; current OKN-DEC-368 only queue record.",
+  "imageRights": "No source photo, map or scan redistribution; primary citations and digitized factual measurements only."
+}

@@ -1,0 +1,574 @@
+{
+  "baseVersion": "0.7.95",
+  "segments": [
+    {
+      "id": "M32A",
+      "historicalRef": "S051",
+      "lengthUTMM": 94.09628392294954,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "322219621",
+          "centerClearanceM": 15.45170776590928,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 14.456366245012266
+        },
+        "actualGLB": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 18.040810583910186,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 17.040810583910222
+        },
+        "foundation": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 18.132913313802455,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 17.132913313802494
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 901.7323609471177,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 900.7325514174464
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 2133.910094831951,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2132.9120759850643
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 313.9636137617472,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 312.97598020366564
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q086",
+          "centerClearanceM": 13.189964123950322,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 12.189964123950334
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M32B",
+      "historicalRef": "S051",
+      "lengthUTMM": 36.588014362017425,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "465206380",
+          "centerClearanceM": 17.588092820094147,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 16.58811788797682
+        },
+        "actualGLB": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 93.74396750798645,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 92.76157180664399
+        },
+        "foundation": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 93.8294285417957,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 92.84695059713464
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 970.1101198378182,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 969.1129336503525
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 2112.052616198228,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2111.069350667455
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 277.99679982438784,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 276.9970815241362
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q086",
+          "centerClearanceM": 32.29122322817443,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 31.291258737049876
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M33",
+      "historicalRef": "S009",
+      "lengthUTMM": 162.17490665253735,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "88699307",
+          "centerClearanceM": 13.507353604324276,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 12.507353604324365
+        },
+        "actualGLB": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 109.22468934178502,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 108.23628304930439
+        },
+        "foundation": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 122.89733540269052,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 121.89733540269047
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 886.8680792036519,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 885.8750999535964
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1980.2260025203684,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1979.2298836548955
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 224.72464680240248,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 223.73711301744737
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q111",
+          "centerClearanceM": 9.909343379011263,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 8.918002778959709
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M34",
+      "historicalRef": "S007",
+      "lengthUTMM": 74.2759038283899,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "119061156",
+          "centerClearanceM": 9.670015118121713,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 8.670015118121755
+        },
+        "actualGLB": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 58.98285545199167,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 57.98449425450548
+        },
+        "foundation": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 105.5987286448957,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 104.61230221459712
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 827.0504251492971,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 826.0590856186062
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1997.033968515231,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1996.0449726771494
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 252.07395735473645,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 251.07401236034949
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q109",
+          "centerClearanceM": 9.612348646854688,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 8.612348646854748
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M35",
+      "historicalRef": "S056",
+      "lengthUTMM": 176.71780870105943,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "107467351",
+          "centerClearanceM": 24.186891365472853,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 23.18689136547272
+        },
+        "actualGLB": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 93.74396750798645,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 92.74761664349217
+        },
+        "foundation": {
+          "id": "ryabchikov07",
+          "centerClearanceM": 93.8294285417957,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 92.83304019404466
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 970.1101198378182,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 969.1257443043398
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 2133.7994586178556,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2132.7996469635473
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 294.71733263478,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 293.7199640477113
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q064",
+          "centerClearanceM": 3.4446141965197583,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 2.4446141965195785
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M36",
+      "historicalRef": "S017",
+      "lengthUTMM": 93.07261060703811,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "564377008",
+          "centerClearanceM": 11.765256684396146,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 10.765256684396185
+        },
+        "actualGLB": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 464.78421283196684,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 463.78870915127777
+        },
+        "foundation": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 465.0284212354199,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 464.03287815595024
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 1108.5992435294402,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1107.59924352944
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1535.080651163206,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1534.0833856557817
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 560.1593260053415,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 559.1599944567128
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q235",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 65.45949210656602,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M37",
+      "historicalRef": "C-BUB",
+      "lengthUTMM": 81.96357797324214,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "244813325",
+          "centerClearanceM": 9.032925731223918,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 8.032925731223875
+        },
+        "actualGLB": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 464.78421283196684,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 463.78449639896917
+        },
+        "foundation": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 465.0284212354199,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 464.0287148141125
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 1110.2851635311374,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1109.2998969411115
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1535.080651163206,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1534.0816465506325
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 551.9599076162947,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 550.9671447281796
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q221",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 37.55436736122159,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M39",
+      "historicalRef": "C-ZAP",
+      "lengthUTMM": 80.1555498123502,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "574075525",
+          "centerClearanceM": 2.90232586201428,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1.9023258620143193
+        },
+        "actualGLB": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 557.5256373600557,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 556.525701597172
+        },
+        "foundation": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 557.7727920208221,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 556.7728601768785
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 1109.015704845131,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1108.0175075707812
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1544.5183248308974,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1543.5192605301195
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 643.7016641594739,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 642.7028022674573
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q244",
+          "centerClearanceM": 6.578372254437809,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 5.59088864224895
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M40",
+      "historicalRef": "S016",
+      "lengthUTMM": 90.69961417092378,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "120777702",
+          "centerClearanceM": 8.952589763798747,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 7.95258976379866
+        },
+        "actualGLB": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 13.192610545937182,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 12.1926105459371
+        },
+        "foundation": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 13.352458926318826,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 12.352458926318743
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 973.6979537811237,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 972.6980798847073
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1593.7490447649,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1592.7496862097044
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 80.16829811043372,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 79.18685033811687
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q165",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 184.46069580078324,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    },
+    {
+      "id": "M41",
+      "historicalRef": "S017",
+      "lengthUTMM": 253.82636255160514,
+      "nearest": {
+        "currentOSMBuilding": {
+          "id": "491601550",
+          "centerClearanceM": 11.474912521607326,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 10.474912521607276
+        },
+        "actualGLB": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 557.5256373600557,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 556.5295673671191
+        },
+        "foundation": {
+          "id": "chasovennaya-frontage",
+          "centerClearanceM": 557.7727920208221,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 556.7766919122814
+        },
+        "water": {
+          "id": "0",
+          "centerClearanceM": 1011.1927824140492,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1010.2035936800432
+        },
+        "rail": {
+          "id": "1",
+          "centerClearanceM": 1544.5183248308974,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 1543.5285641672176
+        },
+        "kokuy": {
+          "id": "researchMask",
+          "centerClearanceM": 653.1773260149339,
+          "ribbonOverlapM2": 0.0,
+          "ribbonClearanceM": 652.1783754601286
+        },
+        "old1915GraphicDiagnostic": {
+          "id": "Q244",
+          "centerClearanceM": 0.0,
+          "ribbonOverlapM2": 495.5750847956489,
+          "ribbonClearanceM": 0.0
+        }
+      },
+      "conflicts": [],
+      "old1915GraphicOverlapType": "diagnostic only, not constraint of modern metric frame"
+    }
+  ],
+  "actualObstacleCounts": {
+    "currentOSMBuilding": 112,
+    "actualGLB": 2,
+    "foundation": 48,
+    "water": 2,
+    "rail": 4,
+    "kokuy": 4,
+    "old1915GraphicDiagnostic": 17
+  },
+  "graphExactEndpointNodeDegree": {
+    "3146743255": [
+      "M32A"
+    ],
+    "1375499319": [
+      "M32A",
+      "M32B",
+      "M35"
+    ],
+    "4799543980": [
+      "M32B",
+      "M33"
+    ],
+    "3146743264": [
+      "M33",
+      "M34"
+    ],
+    "577287617": [
+      "M34"
+    ],
+    "4856186204": [
+      "M35"
+    ],
+    "823310765": [
+      "M36",
+      "M37"
+    ],
+    "834237091": [
+      "M36",
+      "M39",
+      "M41"
+    ],
+    "1023777642": [
+      "M37"
+    ],
+    "4836810520": [
+      "M39"
+    ],
+    "822921253": [
+      "M40"
+    ],
+    "11359708590": [
+      "M40"
+    ],
+    "14145065271": [
+      "M41"
+    ]
+  },
+  "unsharedIntersections": [],
+  "policy": "Current metric source; no historical raw pixel distances, no automatic deformation or 1915 block rejection. Actual surviving buildings, current OSM buildings, factories, water/rail, Kokuy clearance 2m center/1m ribbon. Hysteresis: any failed edge excluded pending exact evidence, no reroute."
+}

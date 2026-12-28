@@ -1,0 +1,101 @@
+{
+  "scope": "Source-only verification; no private photographs, identifiers or correspondence; no new geometry",
+  "findings": [
+    {
+      "subject": "Станко29, два исторических фасада",
+      "decision": "HOLD — отдельные фасады, точная атрибуция, шов и силуэт неизвестны. Паспорт1988 с.2,5,7,38–41: объединённый дом, слева Киселёва (инициалы неясны), справа А.М. Собинов; две фотографии 1988. ГИКЭ2026 с.33: нынешние 7 и9 осей, декор2019 стилизованные копии; общий современный контур не историческая граница. Ни точная дореволюционная планировка, ни 1951 шов не подтверждены."
+    },
+    {
+      "subject": "Государственный банк",
+      "decision": "Независимый текст: открытие 3.04.1886 в арендованном особняке М.Т. Скорынина на Панской, нынешний29; официальный акт подтверждает перенос 26.05.1922 в бывший Московский банк на Никольской. Какая половина №29 неизвестно, владельцы и сроки изменений не установлены."
+    },
+    {
+      "subject": "Левая сторона Панской",
+      "decision": "Паспорт1988 с.2–3: №36 Н.А. Бабенковой, конец XIX, деревянный; №34 М.М. Шифнера с1904, первая половина XIX, третий этаж прибавлен в1930-х; №32 жилой дом1930-х на месте утраченных деревянных зданий. №30 Д.С. Павлова первой половины XIX, с1890-х Павлов, третий этаж1930-х. Паспорт с.3 подтверждает рисовальную школу на Панской без точного адреса; статья2017 с.44 сообщает об арендованном доме и необходимости освободить его в1913, конкретное здание не установлено. Современные OSM109920227 и109920309 не обмеры исторических домов. Не реконструируем без пропорций/изображений."
+    },
+    {
+      "subject": "Кокурина, №9",
+      "decision": "Уточнение источника: паспорт ансамбля 1988 с.6 прямо описывает трапециевидный аттик центрального ризалита с тремя щелевидными окнами; музейный негатив №283 указан, но сам снимок не просмотрен. Точные габариты и форма кровли не подтверждены; локальная геометрия без аттика сохранена."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+      "pages": [
+        2,
+        5,
+        7,
+        38,
+        39,
+        40,
+        41
+      ],
+      "type": "actual 1988 passport, visually inspected",
+      "observations": [
+        "p2: #29 formed by combining two differently detailed facades",
+        "p5 left house Kiseleva F.T. (reading letter T uncertain, secondary F.G.), from 1910s; 19th century, facade alteration early 20th; right Sobinov A.M. from 1890s, second half 19th century",
+        "p7 plan is of combined body only; no historical split",
+        "p38 image and p39 reverse #29 right, p40 image and p41 reverse #29 left; May1988 photographer Alexandrov; different post-joining facade decorations"
+      ]
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33",
+      "pages": [
+        33
+      ],
+      "type": "actual official scanned GIKЭ May2026",
+      "observations": [
+        "within p33 nested pp56–57 photos46 and47, left seven and right nine window axes, current two-floor merged building",
+        "left has modern ring-chain drops and thin cornices/sandrics; right simpler rectangular frames and horizontal caps, stucco ornament, broad frieze",
+        "2019 stucco decoration replaced by stylized copies; current common roof is not historical proof"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/120776113",
+      "type": "current gross mapped outline",
+      "observations": [
+        "one geometric shell, not dated historical split"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/120776141",
+      "type": "adjacent #27 Ilyinsky mapped footprint, contextual anchor only"
+    },
+    {
+      "url": "https://culture37.ru/object/panskaya-ulicza/",
+      "type": "regional heritage source",
+      "observations": [
+        "separate #27 six-axis square hipped house"
+      ]
+    },
+    {
+      "url": "https://ivarh.ru/k-150-letiyu-goroda-ivanovo/dumskie-zaboty-aprel-1877-g-uchrejdenie-ivanovo-voznesenskoy-jenskoy-gimnazii-1155",
+      "type": "GAIO public historical article",
+      "observations": [
+        "1877 proposal gymnasium in N.A. Korunov house on Pan; not proof same house or later V.F.Korunov identity"
+      ]
+    },
+    {
+      "url": "https://ivanovocat.ru/upload/magazines/buss/bussines912.pdf#page=57",
+      "bibliography": "Александр Семененко, «Деньги счет любят», подзаголовок «Из истории создания банковской системы в Ивановском крае», Ивановский Бизнес журнал №9, сентябрь 2012, printed p54 / PDF57",
+      "method": "actual PDF screenshot and text inspected",
+      "finding": "1886-04-03 (22 March OS) bank opened in rented mansion of M.T. Skorynin, building contractor, Pan street, present Stanko29. Date-specific early rental does not prove 1912 ownership or half identity. Period sepia Pan street postcard printed here shows bell tower ahead and 2F left foreground with gate, distinct from supplied view, not individually labeled #29; no metric control."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e11/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%91%D0%B0%D0%BD%D0%BA%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9.pdf#page=8",
+      "finding": "Official GIKЭ prior state bank was in old Pan mansion; branch moved to former Moscow bank on Nikolskaya 1922-05-26. No exact #29 half attribution."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/10e/3.%20%D0%9E%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0%D1%85%20%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0.pdf#page=4",
+      "finding": "Essay «Душа и лицо, мечты и сердце города Иваново», published on official heritage site, calls Stanko29A House L.P. Kiselev and notes original mansion decoration is retained in rear rather than repaired street facade. Independent textual corroboration for name, not measured seam or 1912 facade."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=2",
+      "type": "Паспорт1988 с.2–3: №36,34,32,30 и школа на Панской"
+    },
+    {
+      "url": "https://director-iv.ru/media/pdf/2017/dir_03-2017.pdf#page=44",
+      "type": "История рисовальной школы, арендованный дом; точный адрес неизвестен"
+    }
+  ]
+}

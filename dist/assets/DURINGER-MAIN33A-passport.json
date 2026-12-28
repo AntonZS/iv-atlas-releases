@@ -1,0 +1,389 @@
+{
+  "key": "DURINGER-MAIN33A",
+  "sourceQueueId": "OKN-DEC-ensemble-168",
+  "name": "Главный дом усадьбы А.Я. Дюрингера",
+  "address": "Марии Рябининой 33/28, лит. А",
+  "date": "1910–1914",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf",
+    "SHA256": "e42669ea14f3ba9d72a5fe3db712e5fccf2aaffae0576f3ee261564f46bda8d0",
+    "pages": [
+      6,
+      7,
+      8,
+      12,
+      13,
+      14,
+      48,
+      49,
+      50,
+      51,
+      183,
+      185,
+      193,
+      194
+    ],
+    "facts": "1910–1914 главный дом, двухэтажный с антресолями, стены оштукатурены под квадровый руст. Г-образная композиция, круглая башня под куполом с фризом, высокий трехчастный лестничный проем на уличном торце, щипцовые кровли, балкон с арочными тройными окнами и выступ входа с балконом у другого крыла. Купол утрачен после исторического фото, поздний деревянный тамбур исключен. Сохранившиеся фрагменты и утраты описаны p8/p12–14."
+  },
+  "plans1988": {
+    "p49": {
+      "scale_px": 288,
+      "scale_m": 10,
+      "raster": "1190×1684 at 2×",
+      "trace_px": [
+        [
+          298,
+          628
+        ],
+        [
+          410,
+          628
+        ],
+        [
+          410,
+          552
+        ],
+        [
+          513,
+          552
+        ],
+        [
+          513,
+          699
+        ],
+        [
+          606,
+          699
+        ],
+        [
+          606,
+          716
+        ],
+        [
+          637,
+          745
+        ],
+        [
+          637,
+          791
+        ],
+        [
+          606,
+          821
+        ],
+        [
+          606,
+          839
+        ],
+        [
+          513,
+          839
+        ],
+        [
+          513,
+          967
+        ],
+        [
+          824,
+          967
+        ],
+        [
+          824,
+          887
+        ],
+        [
+          938,
+          887
+        ],
+        [
+          938,
+          1242
+        ],
+        [
+          936.8279021045971,
+          1253.900509642984
+        ],
+        [
+          933.3566514831884,
+          1265.3436893742705
+        ],
+        [
+          927.7196463504553,
+          1275.8897842141957
+        ],
+        [
+          920.1335136523794,
+          1285.1335136523794
+        ],
+        [
+          910.8897842141957,
+          1292.7196463504552
+        ],
+        [
+          900.3436893742705,
+          1298.3566514831884
+        ],
+        [
+          888.9005096429838,
+          1301.8279021045971
+        ],
+        [
+          877.0,
+          1303.0
+        ],
+        [
+          865.0994903570162,
+          1301.8279021045971
+        ],
+        [
+          853.6563106257295,
+          1298.3566514831884
+        ],
+        [
+          843.1102157858043,
+          1292.7196463504554
+        ],
+        [
+          833.8664863476206,
+          1285.1335136523794
+        ],
+        [
+          826.2803536495447,
+          1275.8897842141957
+        ],
+        [
+          820.6433485168116,
+          1265.3436893742705
+        ],
+        [
+          817.1720978954029,
+          1253.900509642984
+        ],
+        [
+          816.0,
+          1242.0
+        ],
+        [
+          298,
+          1242
+        ]
+      ],
+      "area_m2": 346.01773329689445,
+      "bbox_m": [
+        22.22222222222222,
+        26.07638888888889
+      ],
+      "round_projection_radius_m": 2.118055555555556,
+      "excluded": "Hatchet/later NW corner x298..410 y552..628; confirmed separate later #6 p48 and blue on p194. Exclude later wooden entrance and all modern additions, not other ensemble volumes."
+    },
+    "p50": {
+      "scale_px": 286,
+      "main_body_bbox_pixels": [
+        278,
+        596,
+        920,
+        1286
+      ],
+      "tower_approx_center": [
+        858,
+        1286
+      ],
+      "tower_radius_px": 62,
+      "bbox_with_tower_m": [
+        22.447552447552447,
+        26.293706293706293
+      ],
+      "note": "p50 upper room body closely matches p49; polygon entrance at p49 corresponds to balcony p50; open railing estimated, not full second-floor walls."
+    },
+    "p51": "Antresol actual plan only across main long wing, south balcony documented; avoid complete third floor."
+  },
+  "graphic2026": {
+    "page": 194,
+    "trace_pixels_approx": [
+      [
+        607,
+        500
+      ],
+      [
+        709,
+        396
+      ],
+      [
+        736,
+        413
+      ],
+      [
+        740,
+        401
+      ],
+      [
+        752,
+        418
+      ],
+      [
+        738,
+        437
+      ],
+      [
+        751,
+        450
+      ],
+      [
+        742,
+        462
+      ],
+      [
+        745,
+        469
+      ],
+      [
+        736,
+        475
+      ],
+      [
+        729,
+        472
+      ],
+      [
+        723,
+        481
+      ],
+      [
+        709,
+        468
+      ],
+      [
+        693,
+        487
+      ],
+      [
+        736,
+        528
+      ],
+      [
+        744,
+        521
+      ],
+      [
+        759,
+        537
+      ],
+      [
+        705,
+        597
+      ],
+      [
+        698,
+        597
+      ],
+      [
+        690,
+        590
+      ],
+      [
+        689,
+        578
+      ]
+    ],
+    "trace_MSK_NE": [
+      [
+        305352.3233851579,
+        2216277.8706209855
+      ],
+      [
+        305368.3623487923,
+        2216293.64832439
+      ],
+      [
+        305365.76262437494,
+        2216297.836434427
+      ],
+      [
+        305367.60935512657,
+        2216298.45309379
+      ],
+      [
+        305365.00206451904,
+        2216300.316948868
+      ],
+      [
+        305362.0742069984,
+        2216298.152619009
+      ],
+      [
+        305360.0823251705,
+        2216300.1703770976
+      ],
+      [
+        305358.2330723555,
+        2216298.778966082
+      ],
+      [
+        305357.1585029513,
+        2216299.2456498835
+      ],
+      [
+        305356.2316066867,
+        2216297.852667888
+      ],
+      [
+        305356.68925407325,
+        2216296.7672300832
+      ],
+      [
+        305355.3026927715,
+        2216295.83988457
+      ],
+      [
+        305357.2940701867,
+        2216293.6671761507
+      ],
+      [
+        305354.3652038407,
+        2216291.1929456308
+      ],
+      [
+        305348.08412382426,
+        2216297.8665448786
+      ],
+      [
+        305349.1642417679,
+        2216299.1043147137
+      ],
+      [
+        305346.7121904901,
+        2216301.4327589534
+      ],
+      [
+        305337.4613867009,
+        2216293.081150899
+      ],
+      [
+        305337.45785581216,
+        2216291.9964985847
+      ],
+      [
+        305338.52990315296,
+        2216290.7550631296
+      ],
+      [
+        305340.37411184126,
+        2216290.596970839
+      ]
+    ],
+    "area_m2_rough": 353.62041591148403,
+    "registration_source": "same p193 11-point affine model as service, RMS.147 LOO max.382m. Graphic purple notch and curved protrusion corroborate measured shape, not historical integral survey.",
+    "comparison": "P194 map approximate only, not used to scale p49."
+  },
+  "OSM": {
+    "way": 471115312,
+    "version": 5,
+    "current_gross_area_m2": 325.2892760086811,
+    "decision": "Simplified current L outline lacks exact curved tower and historical corner; mismatch with traced p49. Do not fit, scale or position."
+  },
+  "historic_visual": {
+    "p183": "1928 photograph and drawing directly show historic lost bulbous tower cap/finial, steep asymmetric gables, tripartite upper/large stair glazing, fenestration and railings. Neither is a calibrated measured elevation or precise 1917 source, date after revolution; omit unmeasured statues/cresting.",
+    "p185": "2026 June30 photos confirm surviving body but tower dome lost, modified facade."
+  },
+  "local_status": "Local approximate geometry based on later measured historic body and 1928 evidence, roof/height and profiles are hypotheses, no historical exact survey or world."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS direct current-site retained historical exterior, no archival measured geometry or colors",
+  "sourceBodyIoU": 0.9999999585175359,
+  "all83SceneOverlapM2": 0,
+  "currentBuilding24OverlapM2": 0,
+  "currentPaths30CrossM": 0,
+  "V17Roads14OverlapM2": 0,
+  "labels52OverlapM2": 0,
+  "actualGLTFLoader": {
+    "meshes": 541,
+    "triangles": 6488,
+    "capAreaM2": 226.5477215958757,
+    "capMinM": 0.09999962464097578,
+    "bottomMaxM": -0.15000043227039228,
+    "probes": 90,
+    "modelY": 25.517542258870765
+  },
+  "sourceHeritage": "OKN-DEC-485 official Panskaya district parent includes Stanko23, component3730547000, not curated queue",
+  "sourceVisual": "Actually viewed 1988 p5 and facade photo, 2026 GIKЭ outer33 embedded52–54 confirming preserved prerevolution appearance; separate gate #23–25 excluded, own preview inspected."
+}

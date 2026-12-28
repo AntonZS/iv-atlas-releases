@@ -1,0 +1,71 @@
+{
+  "status": "PASS current source bounded historical Voskresenskaya semantic correspondence; exact shared endpoint",
+  "currentWays": [
+    "1291351116",
+    "82443501",
+    "1217299418"
+  ],
+  "sourceSHA256": "87d21e873b3aca7dacf470a4c4a12b1bd2f51ba45b3076609c34a52fdd054676",
+  "currentNodeCount": 9,
+  "currentSourcePairs": 8,
+  "waySeams": [
+    "4728381614",
+    "11279219829"
+  ],
+  "sharedNodes": {
+    "M28": "4805476482"
+  },
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M117",
+  "historicalRef": "S045",
+  "toponymID": "TOP0004",
+  "aliases": [
+    "Куваевская",
+    "Новая Задняя",
+    "Малая Круглиха"
+  ],
+  "combinedSourceRecords": 116,
+  "combinedComponents": 14,
+  "combinedCycleRank": 22,
+  "centralGraphEdges": 12,
+  "centralGraphNodes": 10,
+  "centralGraphCycleRank": 3,
+  "newLengthM": 393.5764615633382,
+  "combinedLengthM": 24667.02978482751,
+  "prior115Exact": true,
+  "prior13UnrelatedMeshesExact": true,
+  "oldSurfaceLostM2": 7.321882144378043e-10,
+  "addedSurfaceM2": 786.9314329223973,
+  "nearestOtherCompM": 2.7766231622292943,
+  "currentCoverage20mMissingM2": 0,
+  "current57BuildingOverlapM2": 0,
+  "currentRailWaterWaysInBoundedExtract": 0,
+  "closestCurrentBuildingM": 10.167392810790412,
+  "all93ActualSceneOverlapM2": 0,
+  "closestSceneM": 17.234623509987333,
+  "closestScene": "KUVAEV-ARSENIA-37",
+  "old55LabelsOverlapM2": 0,
+  "old55LabelMinClearanceM": 30.805509374428304,
+  "KokuyMaskMinClearanceM": 388.4361395640638,
+  "oldGraphicRailMinM": 1065.215859695748,
+  "oldGraphicWaterMinM": 465.0953280793006,
+  "actualRoadMesh": {
+    "triangles": 6993,
+    "samples": 62937,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "mergedComponentAreaM2": 4739.385493889794
+  },
+  "actualLabelMesh": {
+    "labels": 56,
+    "triangles": 1120,
+    "samples": 10080,
+    "minGapM": 0.04499317034053263,
+    "maxGapM": 0.045006300036074975,
+    "SVG": 56,
+    "textureRequests": 56,
+    "old55Exact": true
+  },
+  "limits": "No historic measured length, axis, width or grade. Current endpoint exact, no extrapolation beyond bounded current clip, no WebGL. Original source rows and unrelated meshes immutable."
+}

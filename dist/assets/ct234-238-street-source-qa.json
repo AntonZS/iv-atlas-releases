@@ -1,0 +1,68 @@
+{
+  "scope": "CT234–238; independent modern OSM 2019 footprint measurements, retained .44 and Q165 direct graphical traces (no fresh historical raster: etomesto 403). No new absolute registration or real historical street width.",
+  "ids": [
+    "CT234",
+    "CT235",
+    "CT236",
+    "CT237",
+    "CT238"
+  ],
+  "modernGrossM2": [
+    318.389633,
+    210.017143,
+    156.866176,
+    306.701089,
+    245.760483
+  ],
+  "historic1915S016Relation": [
+    "cross 11.921 m",
+    "cross 7.780 m",
+    "clear 2.430 m",
+    "clear 7.322 m",
+    "cross 11.563 m"
+  ],
+  "historic1920S016ClearM": [
+    2.384,
+    1.824,
+    1.468,
+    24.878,
+    8.393
+  ],
+  "modernAxisClearM": [
+    11.254,
+    10.326,
+    11.47,
+    34.528,
+    12.805
+  ],
+  "graphic1915CrossSectionsRaw": [
+    [
+      4050,
+      5230
+    ],
+    [
+      4025,
+      5255
+    ],
+    [
+      4000,
+      5278
+    ],
+    [
+      3975,
+      5307
+    ],
+    [
+      3950,
+      5335
+    ]
+  ],
+  "graphicWidthsM": [
+    27.29,
+    28.43,
+    29.722,
+    31.774,
+    32.358
+  ],
+  "decision": "These are drawn redline intervals only. The variation and crossing buildings prohibit asserting real historical road width, changing city scale, or placing CT234–238. HOLD."
+}

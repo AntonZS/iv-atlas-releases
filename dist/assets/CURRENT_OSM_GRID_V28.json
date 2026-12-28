@@ -1,0 +1,161 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=40.9554,57.0235,40.9585,57.0254",
+  "sourceSHA256": "075913126c2861562b68c2e4ab5479eaf27abc5789c96e31a28e4a49363d0a93",
+  "attribution": "© OpenStreetMap contributors, ODbL",
+  "coordinateFrame": {
+    "sourceCRS": "EPSG:4326 longitude latitude (WGS84)",
+    "metricCRS": "EPSG:32637 UTM zone 37N metres",
+    "originUTM_EN": [
+      619924.096428673,
+      6319644.070938725
+    ],
+    "viewerPhysicalXNRowMatrix": [
+      [
+        0.9354008796419665,
+        -0.3535890190108217
+      ],
+      [
+        0.3535890190108217,
+        0.9354008796419666
+      ]
+    ],
+    "legacyScaleF": 1.043231746605853,
+    "forward": "viewerPhysicalXN=(UTM_EN-originUTM_EN)@M; legacyXN=viewerPhysicalXN/F; Three renderer X=legacyX*F, Z=-legacyN*F, Y=metres; parent F horizontal once",
+    "inverse": "UTM_EN=viewerPhysicalXN@M.T+originUTM_EN; WGS84 transform EPSG32637->4326",
+    "orthonormalityMaxResidual": 1.1102230246251565e-16,
+    "determinant": 1.0,
+    "maxSegmentLengthDifferenceM": 1.9895196601282805e-13,
+    "maxUTMRoundTripM": 0,
+    "maxWGSRoundTripDegrees": 2.1316282072803006e-14,
+    "scope": "Fixed existing view basis orientation/origin; no old map used as metric control. UTM metric grid scale not ellipsoid ground survey; modern DSM relative heights separate, not historical."
+  },
+  "segments": [
+    {
+      "id": "M124",
+      "historicalRef": null,
+      "historicalSemantics": {
+        "names": [
+          "Граничный переулок"
+        ],
+        "aliases": [],
+        "source": "https://www.ivanovonews.ru/news/1287980/",
+        "planSource": "https://etomesto.com/map/base/37/ivanovo-voznesensk-1915.jpg",
+        "scope": "TOP0223 Hutor Grenichny (not homonymous TOP0033); 1915 direct crop [8850,2870,10350,5050] historical intersections first, second and third Grachevskaya, corroborated HN05/06/07 and HN-A1 in prior Hutor source packet. Bounded exact current 1st Severny from exact node688357638 to Veretennaya1022724558, via Zubchataya1023777695; no continuation beyond third Grachevskaya or towards Frolova/Gagarina. Present unpaved street only, no historical measured width, length, grade or junction geometry."
+      },
+      "currentName": "1-й Северный переулок",
+      "startHistoricalNode": "688357638",
+      "endHistoricalNode": "1022724558",
+      "sourceWayIds": [
+        "487100518"
+      ],
+      "nodes": [
+        {
+          "id": "688357638",
+          "wgsLonLat": [
+            40.9560169,
+            57.0240652
+          ],
+          "utmEN": [
+            618737.7742953245,
+            6321765.288395587
+          ],
+          "viewerPhysicalXN": [
+            -359.64756739239255,
+            2403.6591544224602
+          ],
+          "legacyXN": [
+            -344.74369531266956,
+            2304.051005198747
+          ]
+        },
+        {
+          "id": "9738532329",
+          "wgsLonLat": [
+            40.9561873,
+            57.0241286
+          ],
+          "utmEN": [
+            618747.914429324,
+            6321772.640462762
+          ],
+          "viewerPhysicalXN": [
+            -347.562866909659,
+            2406.9508444910425
+          ],
+          "legacyXN": [
+            -333.1597874014593,
+            2307.206286927176
+          ]
+        },
+        {
+          "id": "1023777695",
+          "wgsLonLat": [
+            40.9573983,
+            57.0245794
+          ],
+          "utmEN": [
+            618819.9766495506,
+            6321824.916336723
+          ],
+          "viewerPhysicalXN": [
+            -261.67162772894415,
+            2430.369333220473
+          ],
+          "legacyXN": [
+            -250.82789953458655,
+            2329.654308477155
+          ]
+        },
+        {
+          "id": "1023775621",
+          "wgsLonLat": [
+            40.9576049,
+            57.0246599
+          ],
+          "utmEN": [
+            618832.2590227898,
+            6321834.234654711
+          ],
+          "viewerPhysicalXN": [
+            -246.88783008074157,
+            2434.742783758428
+          ],
+          "legacyXN": [
+            -236.65674562146845,
+            2333.846522289842
+          ]
+        },
+        {
+          "id": "1022724558",
+          "wgsLonLat": [
+            40.9578883,
+            57.0248022
+          ],
+          "utmEN": [
+            618849.0053353601,
+            6321850.564361054
+          ],
+          "viewerPhysicalXN": [
+            -225.44930972488376,
+            2444.0962932029556
+          ],
+          "legacyXN": [
+            -216.10664213237519,
+            2342.812420303356
+          ]
+        }
+      ],
+      "lengthUTMM": 140.35881312411075,
+      "lengthViewerPhysicalM": 140.35881312411047,
+      "tagsByWay": {
+        "487100518": {
+          "highway": "residential",
+          "name": "1-й Северный переулок",
+          "oneway": "no",
+          "surface": "dirt"
+        }
+      }
+    }
+  ],
+  "note": "Historical Hutor Grenichny TOP0223 and prior 1915 direct topology; exact current vertices only."
+}

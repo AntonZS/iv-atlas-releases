@@ -1,0 +1,96 @@
+{
+  "schema": "walk-prototypes-v1",
+  "status": "illustrative_not_placed",
+  "scope": "Технические прототипы, не историческая идентификация объектов или поверхности улиц",
+  "props": [
+    {
+      "name": "whitewashed-pillar",
+      "file": "whitewashed-pillar.glb",
+      "preview": "whitewashed-pillar.png",
+      "triangles": 84,
+      "boundsMetersBlenderXYZ": [
+        0.5,
+        0.5,
+        0.800000011920929
+      ],
+      "sha256": "9549dc543d1c749703f0d7de99ba2eb82f6a216193f347119bf0d249d20c852d",
+      "position": null,
+      "historicalAttribution": "not_established"
+    },
+    {
+      "name": "telegraph-pole",
+      "file": "telegraph-pole.glb",
+      "preview": "telegraph-pole.png",
+      "triangles": 2016,
+      "boundsMetersBlenderXYZ": [
+        1.659999966621399,
+        0.28999999165534973,
+        6.934999942779541
+      ],
+      "sha256": "408e2fb0b6b756f222ebb06821b2c37deace853b1004b1fd0b4184715c1eb887",
+      "position": null,
+      "historicalAttribution": "not_established"
+    },
+    {
+      "name": "conventional-lamp",
+      "file": "conventional-lamp.glb",
+      "preview": "conventional-lamp.png",
+      "triangles": 1656,
+      "boundsMetersBlenderXYZ": [
+        1.1680000275373459,
+        0.46000000834465027,
+        4.165926933288574
+      ],
+      "sha256": "035f1744ea15a0a7d4c0058ddcf73714363ab709f41c92e12efdba2e90a24d5b",
+      "position": null,
+      "historicalAttribution": "not_established"
+    }
+  ],
+  "held": [
+    {
+      "name": "fence-section",
+      "status": "HOLD",
+      "reason": "12 pickets detached from rails, measured 6 mm gap; not included in published meshes"
+    }
+  ],
+  "materials": [
+    {
+      "name": "cobblestone",
+      "maps": {
+        "basecolor": "cobblestone_basecolor.png",
+        "height": "cobblestone_height.png",
+        "normal": "cobblestone_normal.png",
+        "roughness": "cobblestone_roughness.png"
+      },
+      "preview": "cobblestone_preview_2x2.png",
+      "resolutionPx": [
+        1024,
+        1024
+      ],
+      "historicalAttribution": "not_established",
+      "limitation": "слишком регулярный рисунок булыжника"
+    },
+    {
+      "name": "dirt",
+      "maps": {
+        "basecolor": "dirt_basecolor.png",
+        "height": "dirt_height.png",
+        "normal": "dirt_normal.png",
+        "roughness": "dirt_roughness.png"
+      },
+      "preview": "dirt_preview_2x2.png",
+      "resolutionPx": [
+        1024,
+        1024
+      ],
+      "historicalAttribution": "not_established",
+      "limitation": "заметная повторяемость на больших площадях"
+    }
+  ],
+  "coordinateTransfer": {
+    "module": "scene-coordinate-transfer.mjs",
+    "testsPassed": 31,
+    "realAtlasPointRoundtrips": 660,
+    "scope": "canonical physical point transforms only; engine scene import not tested"
+  }
+}

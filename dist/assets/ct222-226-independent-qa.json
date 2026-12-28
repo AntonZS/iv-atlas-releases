@@ -1,0 +1,100 @@
+{
+  "CT226": {
+    "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+    "sha256": "d4c165fa6c5998b52b6099f485ef6db37013861f166062ab3fab4b22ebf749a1",
+    "nodes": 250,
+    "planM2": 120.888889,
+    "bodyM2": 120.888887,
+    "floorM2": 120.888887,
+    "baseM2": 120.888887,
+    "bodyIoUPlan": 1.0,
+    "bodySymdiffPlanM2": 1e-05,
+    "roofM2": 127.840169,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 6.951282,
+    "roofBottomY": 6.090000152587891,
+    "wallTopY": 3.0999999046325684,
+    "fullM2": 130.666382,
+    "boundsM": [
+      [
+        -4.0376811027526855,
+        0.0,
+        -8.85293197631836
+      ],
+      [
+        4.196094989776611,
+        7.744999885559082,
+        8.686362266540527
+      ]
+    ],
+    "AABBConnectedCount": 250,
+    "detached": [],
+    "upperM2": 120.888887,
+    "upperWallTopY": 6.150000095367432,
+    "decision": "Local QA PASS, historical scale and absolute placement HOLD; modern OSM approximate 224.7m² conflicts with 1988 graphic 120.889m²; 1988 trade arches not verified 1915; altered rather than proved demolished."
+  },
+  "CT222-local-attic-hypothesis": {
+    "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+    "sha256": "fbd119a559a224c65b72ccbbd0f959b62b972938260d76da3384915ea0a44a10",
+    "nodes": 140,
+    "planM2": 86.7132,
+    "bodyM2": 86.713199,
+    "floorM2": 88.627401,
+    "baseM2": 88.616201,
+    "bodyIoUPlan": 1.0,
+    "bodySymdiffPlanM2": 1e-06,
+    "roofM2": 96.827202,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 10.114003,
+    "roofBottomY": 4.124999821186066,
+    "wallTopY": 4.170000076293945,
+    "fullM2": 97.102202,
+    "boundsM": [
+      [
+        -4.144999980926514,
+        0.0,
+        -5.840000152587891
+      ],
+      [
+        4.144999980926514,
+        6.199999809265137,
+        5.940000057220459
+      ]
+    ],
+    "AABBConnectedCount": 140,
+    "detached": [],
+    "decision": "Local QA PASS; optional 1988 attic not confirmed 1915; independent variants; no world placement."
+  },
+  "CT222-local-base": {
+    "scope": "Recomputed actual GLB local physical metres, no F/geo, source plan approximate. Broad-phase AABB connected set; positive gap proves no contact, overlap not full collision certification.",
+    "sha256": "bb7d60afa48b0f30c1a4a03c2ce2abf8f2dddffa327e913d09c37fbbc613235b",
+    "nodes": 114,
+    "planM2": 86.7132,
+    "bodyM2": 86.713199,
+    "floorM2": 88.627401,
+    "baseM2": 88.616201,
+    "bodyIoUPlan": 1.0,
+    "bodySymdiffPlanM2": 1e-06,
+    "roofM2": 96.827202,
+    "roofGapM2": 0.0,
+    "roofOverhangM2": 10.114003,
+    "roofBottomY": 4.135000228881836,
+    "wallTopY": 4.170000076293945,
+    "fullM2": 96.827202,
+    "boundsM": [
+      [
+        -4.144999980926514,
+        0.0,
+        -5.840000152587891
+      ],
+      [
+        4.144999980926514,
+        6.199999809265137,
+        5.840000152587891
+      ]
+    ],
+    "AABBConnectedCount": 114,
+    "detached": [],
+    "decision": "Local QA PASS; optional 1988 attic not confirmed 1915; independent variants; no world placement."
+  }
+}

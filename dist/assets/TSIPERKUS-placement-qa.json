@@ -1,0 +1,20 @@
+{
+  "status": "PASS actual placement candidate; no canonical changes",
+  "sourceBodyIoU": 0.9999999496341575,
+  "all81SceneOverlapM2": 0,
+  "currentBuilding17OverlapM2": 0,
+  "currentPaths29CrossM": 0,
+  "roads14OverlapM2": 0,
+  "labels52OverlapM2": 0,
+  "actualGLTFLoader": {
+    "meshes": 521,
+    "triangles": 6248,
+    "capAreaM2": 263.5396249374914,
+    "capMinM": 0.09999909187868283,
+    "bottomMaxM": -0.1499997045017949,
+    "probes": 72,
+    "modelY": 27.15066619025995
+  },
+  "sourceQueue": "OKN-DEC-494 district partial retained, stable named component no CT number",
+  "limits": "Exact current contour proxy, no historical scale or color survey; source phase from 2022 GIKЭ documented, actual source PDF independently not present. Source evidence prior agent directly viewed."
+}

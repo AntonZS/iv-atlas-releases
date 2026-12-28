@@ -1,0 +1,28 @@
+{
+  "sha": "1591427be5bdb05d46c2874dd886fabbece08becb15214f52d37aefc54f99b61",
+  "nodes": 246,
+  "triangles": 2948,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 681.2492461383845,
+  "sourceArea": 681.2492560389217,
+  "IoU": 0.999999932576198,
+  "roofGap": 0.0,
+  "full": 694.9970043855699,
+  "bounds": [
+    [
+      -20.363300323486328,
+      0.0,
+      -8.511334419250488
+    ],
+    [
+      20.4963321685791,
+      8.050000190734863,
+      8.535346984863281
+    ]
+  ],
+  "groundConnectedAABB": 246,
+  "detached": [],
+  "world": "HOLD; shared adjacent wall and earlier chart dimensional difference, local partial retained envelope only",
+  "preview": "Own final rendered and visually inspected, 15 upper street axes plus schematic lower later-state openings; end lisenes and hip. Plain neutral retained envelope, no invented 1895 ornament or contemporary sign/canopy. Shared side wall blank. Technical PASS only, no historical exact appearance or placement."
+}

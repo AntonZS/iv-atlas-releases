@@ -1,0 +1,31 @@
+{
+  "asset": "public/GARELIN-NEW-VOLODINA4-local.glb",
+  "sha256": "2c961c61f87960afbc4987d345dc06d6f3b784ec640f1a44eab614a851994255",
+  "status": "PASS local finite geometry, independent review pending. World HOLD.",
+  "meshNodes": 522,
+  "aabbConnectedToGround": 522,
+  "detachedNodes": [],
+  "triangleCount": 6244,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 875.1856829675074,
+  "sourceArea": 875.1857073015601,
+  "bodyIoU": 0.9999999668126587,
+  "roofArea": 893.0347671367302,
+  "roofGap": 0.0,
+  "fullProjectionArea": 904.1827642378745,
+  "bounds": [
+    [
+      -8.449169158935547,
+      0.0,
+      -59.178016662597656
+    ],
+    [
+      9.428629875183105,
+      10.899999618530273,
+      0.268447607755661
+    ]
+  ],
+  "groundDatum": "local support-relative only",
+  "limitations": "AABB connectivity only, no watertight claim. 2024 scaled graphic outline not historical survey; 2026 map approximate corroboration; current OSM conflicting SE front. Raised half-storey masonry block approximate, lost roof glazed tower absent, courtyard cadence illustrative."
+}

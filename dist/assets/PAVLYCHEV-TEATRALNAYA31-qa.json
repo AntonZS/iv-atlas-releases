@@ -1,0 +1,31 @@
+{
+  "asset": "public/PAVLYCHEV-TEATRALNAYA31-local.glb",
+  "sha256": "8239c38401d5e66eb7fab3c1c5ff689495cec8b5af59a2becad6e4db33dae155",
+  "status": "PASS local finite geometry, external independent review pending. World HOLD.",
+  "meshNodes": 201,
+  "aabbConnectedToGround": 201,
+  "detachedNodes": [],
+  "triangleCount": 2544,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 246.67946471058866,
+  "sourceArea": 246.67947213721567,
+  "bodyIoU": 0.9999999698936156,
+  "roofArea": 255.6398626433008,
+  "roofGap": 0.0,
+  "fullProjectionArea": 258.1207376571366,
+  "bounds": [
+    [
+      -9.571480751037598,
+      0.0,
+      -13.30534839630127
+    ],
+    [
+      9.653963088989258,
+      9.84000015258789,
+      0.3100000023841858
+    ]
+  ],
+  "groundDatum": "local support-relative only",
+  "limitations": "AABB graph is contact diagnostic, not manifold/watertight claim. Shared rear mapped edge/current modern neighbor not world QA. Historical heights/profile and recess inferred, body is modern unscaled proxy."
+}

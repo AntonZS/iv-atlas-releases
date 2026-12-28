@@ -1,0 +1,191 @@
+{
+  "baseVersion": "0.9.17",
+  "records": [
+    {
+      "id": "DARINSKAYA-10AVG-5",
+      "sourceQueueId": "OKN-DEC-275",
+      "name": "Дом Х. Д. Дарьинской",
+      "address": "10 Августа, 5",
+      "phase": "начало XX века (1901 — вторичная публикация)",
+      "phaseCaveat": "Сохранившийся одноэтажный корпус, современный контур OSM, не исторический обмер; высота, кровля, цвет и невидимые фасады оценочные. Современная надстройка крыши исключена. Техническое основание по нынешнему DSM, не историческая отметка.",
+      "asset": "DARINSKAYA-local.glb",
+      "sourceAsset": "DARINSKAYA-local.glb",
+      "sourceSHA256": "34349c9fa3bb3a64493cfc20861f89bd20837b737cad36c1d1a49cd492e7f4b1",
+      "wrapper": "DARINSKAYA-legacy-rigid.glb",
+      "wrapperSHA256": "eeec7bc881a66a08cca0e2e5a90b02d3745346473ebdb8488393cb0e2b368e69",
+      "sourceBINSHA256": "a0e6ae1b451388123d07961eea95e9983312f6113697a802faf329c7ce7af624",
+      "originalBINByteExact": true,
+      "activeMeshes": 186,
+      "activeTriangles": 2228,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        2.702472692790272,
+        -658.8743344525325
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.32336715480344874,
+          -0.9023694071411803
+        ],
+        [
+          0.9023694071411804,
+          0.3233671548034488
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.32336715480344874,
+        0.0,
+        0.9023694071411803,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.9023694071411804,
+        0.0,
+        0.3233671548034488,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 106.29454573041482,
+      "groundM2": 108.63993838754452,
+      "fullM2": 110.1762380974734,
+      "groundTIN": {
+        "minM": 19.567411465372665,
+        "maxM": 21.042975384823183,
+        "samples": 27
+      },
+      "terrainGround": {
+        "minM": 19.567411465372665,
+        "maxM": 21.042975384823183
+      },
+      "technicalFoundation": {
+        "level": 21.142975384823185,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -5.760858542505354,
+                    5.589631061913223
+                  ],
+                  [
+                    -5.833048026231326,
+                    5.615500409626542
+                  ],
+                  [
+                    -8.086233564787621,
+                    -0.6721069382562733
+                  ],
+                  [
+                    -8.014044081061648,
+                    -0.6979762859695933
+                  ],
+                  [
+                    -8.039717572793224,
+                    -0.7702357125851281
+                  ],
+                  [
+                    -0.4857431333160638,
+                    -3.454121974340599
+                  ],
+                  [
+                    -0.48895237041765127,
+                    -3.463154584476776
+                  ],
+                  [
+                    0.38719390118465424,
+                    -3.774444413820763
+                  ],
+                  [
+                    0.39040307444906047,
+                    -3.765411983216076
+                  ],
+                  [
+                    5.739674501546073,
+                    -5.665979189077636
+                  ],
+                  [
+                    5.765347993277649,
+                    -5.593719762462102
+                  ],
+                  [
+                    5.8375808824668765,
+                    -5.619467985436676
+                  ],
+                  [
+                    8.081787596575317,
+                    0.6763169786855302
+                  ],
+                  [
+                    8.00955470738609,
+                    0.7020652016601046
+                  ],
+                  [
+                    7.937321818196862,
+                    0.7278134246346788
+                  ],
+                  [
+                    7.937286875095073,
+                    0.727715397009388
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Современный контур OSM",
+          "url": "https://www.openstreetmap.org/way/678845935"
+        },
+        {
+          "title": "2021 registration of protected Kokuy and Pokrovskaya street ensemble includes individual house5",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/7e8/Акт%20экспертизы%20от%2014.03.2023.pdf#page=39"
+        },
+        {
+          "title": "actual viewed 2023 image, one storey brick, 3 street axes, patterned brick cornice, pilasters, low roof, flank terminal parapet piers, adjacent Gogolev",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_5_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "actual viewed closer photo, brick segment arches, eyebrow course, window aprons, recessed panels, upper broad modern vent-bearing box not modeled",
+          "url": "https://commons.wikimedia.org/wiki/File:Иваново,_дом_Дарьинской,_10_Августа,_5.jpg"
+        },
+        {
+          "title": "actual side photo; single storey and segmental openings",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_5_-_2023-01-04_-_f3.jpg"
+        },
+        {
+          "title": "secondary 1901 date and hip roof; no exact historic roof survey",
+          "url": "https://www.tripadvisor.ru/Attraction_Review-g790136-d23012782-Reviews-House_of_Kh_D_Darinskaya-Ivanovo_Ivanovsky_District_Ivanovo_Oblast_Central_Russi.html"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all78ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 1.0703138744383291,
+        "nearestScene": "CT206",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 8.043422833860141,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 11.24203854693344,
+        "currentBuilding59NoOverlap": true,
+        "minCurrentBuildingClearanceM": 0.4733755088943588,
+        "nearestCurrentBuilding": "107709595",
+        "currentPaths82NoCross": true,
+        "minCurrentPathClearanceM": 2.5493761673318387,
+        "bodyIoUCurrentOSM": 0.9999999792041344,
+        "noSupportClip": true
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. No guessed CT number."
+    }
+  ]
+}

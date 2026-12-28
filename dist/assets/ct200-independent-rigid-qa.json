@@ -1,0 +1,113 @@
+{
+  "status": "PASS strong bounded surviving-core placement candidate after R2 corrected TIN; integrate only with exact R01 source isolation, explicit Sinyova boundary caution and no CT201 placement",
+  "sourceGLB": "c97b5551bf2ea3c2078de9a0224debb7b4481491edd9370e8b6e60c1c6a41b92",
+  "candidateGLB": "635eb1b951af8013e42bd774a411b479da27dde8f454e0a2131fef70310d93b1",
+  "BINExact": true,
+  "activeNodes": 265,
+  "triangles": 4250,
+  "decodedVertexMaxDeviation": 0,
+  "physicalHorizontalRotationOrthResidual": 1.9984014443252818e-15,
+  "legacyScaleAppliedOnce": true,
+  "anchorLegacyXN": [
+    -103.71259917283095,
+    -1143.959813793919
+  ],
+  "sourceMeasuredBodyPhysicalM": [
+    47.95,
+    8.88
+  ],
+  "sourceMeasurementScope": "1988 measured plan proxy with paper/projective rectification by archival builder, not modern geodetic survey; historical core identity documented 1911–13",
+  "cornerResidualM": [
+    0.1359219585250072,
+    0.2106548224023297,
+    0.1784299154608895,
+    0.13592195906054882
+  ],
+  "trainingIndices": [
+    0,
+    3
+  ],
+  "heldoutIndices": [
+    1,
+    2
+  ],
+  "sourceBodyAreaM2": 425.7959999996833,
+  "fourCornerControlPolygonAreaM2": 421.1163371933849,
+  "bodyIoUToFourCornerControlPolygon": 0.9888919700642158,
+  "actualFullProjectionM2": 451.5892178168463,
+  "actualY0HorizontalFaceProjectionM2": 428.86486114145606,
+  "foundationUnionM2": 433.27565748379334,
+  "targetOSM": {
+    "url": "https://api.openstreetmap.org/api/0.6/way/266274482/full",
+    "version": 4,
+    "actualGrossAreaM2": 416.28924422508544,
+    "bodyIntersectionM2": 416.285428473907,
+    "bodyIoU": 0.9776552574120432
+  },
+  "sinyovaOSM": {
+    "url": "https://api.openstreetmap.org/api/0.6/way/266274488/full",
+    "version": 3,
+    "actualGrossAreaM2": 192.8326873629821,
+    "bodyOverlapM2": 1.9261321622222123,
+    "actualFullSupportOverlapM2": 2.396913146096628,
+    "scope": "Retain historical Sinyova record; modern outline not definitive wall seam, documented old building collapse/deconstruction and exposed CT200 firewall in 2025 GIKЭ p58. Tiny unresolved historical boundary sliver, no force relocation or deletion."
+  },
+  "terrainR2": {
+    "formulaBugFoundAndCorrected": "Original upper triangle term erroneously repeated z01; corrected final term z10 matching actual JS terrainHeight.",
+    "actualFoundationMinM": 21.09440086580302,
+    "actualFoundationMaxM": 21.7129423577168,
+    "actualFoundationSamples": 136,
+    "fullEnvelopeMinM": 21.09093019518187,
+    "fullEnvelopeMaxM": 21.724436515405753,
+    "fullEnvelopeSamples": 181,
+    "correctedTechnicalLevelM": 21.8129423577168,
+    "actualJSTerrainPoints": [
+      [
+        -80.38813333223258,
+        -1142.3939618460067,
+        21.09440086580302
+      ],
+      [
+        -94.97508196721276,
+        -1137.2173717735727,
+        21.71294235771678
+      ],
+      [
+        -94.9750819672131,
+        -1136.9669965103783,
+        21.724436515405753
+      ]
+    ],
+    "sourceR2VerifiedSameExtrema": true,
+    "noHistoricalElevationClaim": true
+  },
+  "georgGuard": {
+    "originalSHA": "e42917d6e024e0aa15f94923ecb5bcd0b4a8b99906270668567bba7bd0a1529f",
+    "primarySHA": "fe958ee49dd3da97b9e72b21e9d239707db1e566ccfe50aa14d782ba3858aa96",
+    "optionalSHA": "f675401406e0969f035c1d8efe0a20ba52e9d7c4ebab87088b6e3bb79ac7c6c7",
+    "originalBINBothExact": true,
+    "partitionActiveNodes": [
+      48,
+      43,
+      5
+    ],
+    "optionalR01IDs": [
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "partitionDisjointAndComplete": true,
+    "decodedVertexMaxDeviation": 0,
+    "originalR01OverlapM2": 21.323020590532643,
+    "remainingPrimaryOverlapM2": 0,
+    "remainingPrimaryGapM": 6.694468845103192,
+    "R01FoundationOnlyOverlapM2": 14.6570780322003,
+    "nextFoundationGapM": 7.247342998506779,
+    "scope": "Isolate R01 only as explicit source-comparison optional default off, preserve original GLB/geometry and other group; do not display duplicate obsolete graphic R01 as metric scene."
+  },
+  "V6AndV7ActualRoadMeshMinClearanceM": 194.32448768767244,
+  "roadMeshOverlapM2": 0,
+  "CT201Absolute": "HOLD, source partner not forced to same transformation"
+}

@@ -1,0 +1,95 @@
+{
+  "status": "PASS V6 modern metric west extension and bounded southern reference, no historical metrology",
+  "baseVersion": "0.7.95",
+  "sourceQueries": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=40.9585,56.9878,40.9785,56.9965",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=40.9800,56.9880,41.0015,57.0000"
+  ],
+  "sourceSnapshotScope": "Reused exactly retained public OSM west V3 and central V4 snapshots in same project session; identical prior coordinates retained; no new source claims past those extents.",
+  "old33SourceRecordsExact": true,
+  "oldComponents2Through7Exact": true,
+  "oldMainMeshMissingM2": 1.67589899269734e-09,
+  "newMainMeshSurfaceM2": 1065.5563703003993,
+  "triangleSumMinusUnionM2": 7.820926839485765e-08,
+  "priorNewUnintendedMainIntersections": [],
+  "fullLengthM": 7430.611659834799,
+  "sourceSections": 43,
+  "components": 9,
+  "cycles": 9,
+  "mainGraph": {
+    "edges": 19,
+    "nodes": 15,
+    "cycles": 5,
+    "lengthM": 3117.269178522134
+  },
+  "centralGraph": {
+    "edges": 11,
+    "nodes": 9,
+    "cycles": 3,
+    "lengthM": 1980.790210645049
+  },
+  "museumGraph": {
+    "edges": 4,
+    "nodes": 4,
+    "cycles": 1,
+    "lengthM": 761.6666077418791
+  },
+  "southGraph": {
+    "edges": 4,
+    "nodes": 5,
+    "cycles": 0,
+    "lengthM": 509.0181009442356
+  },
+  "chasovennayaSeparateLengthM": 90.69961417092378,
+  "actualTriangles": 2278,
+  "TINProbes": 20502,
+  "terrainGapM": [
+    0.07999607067521097,
+    0.08000386421451466
+  ],
+  "actualPlacedGLBMinNewRouteCenterClearanceM": {
+    "CT291": 1436.8291236157272,
+    "CT214": 356.9699097000638,
+    "CT206": 585.1633219541674,
+    "CT159_optional": 120.34360176358884
+  },
+  "illustrativeSourceTempleDiagnosticOnly": {
+    "voznesensk.glb": 1957.2776272490769,
+    "nevsky07.glb": 782.1146296081475,
+    "spas07.glb": 3057.2351105704392
+  },
+  "currentObstacleCounts": {
+    "currentOSMBuilding": 112,
+    "actualGLB": 2,
+    "foundation": 48,
+    "water": 2,
+    "rail": 4,
+    "kokuy": 4,
+    "old1915GraphicDiagnostic": 17
+  },
+  "tightestNewOSMBuildingCenterClearanceM": 2.902,
+  "hold": {
+    "M29": "Previous V5 exact source candidate intersects altered Kokuy, retained HOLD.",
+    "M38": {
+      "historicTopology": "Direct 1915 closed four-sided historical block confirmed",
+      "currentProrokovaEndpointIDs": [
+        "1023777642",
+        "4836810520"
+      ],
+      "currentDiscontinuityM": 93.60720362991185,
+      "straightLineIsOnlyDiagnostic": true,
+      "modernOverlapLengthsM": {
+        "574075519": 8.068574553073589,
+        "574075523": 37.29044636004352,
+        "600777650": 37.29044636004352
+      },
+      "scope": "574075523/600777650 same gross overlap reported separately; not added twice. No exact named current path connecting, no invented line."
+    }
+  },
+  "nameAndTopologySources": {
+    "west": "1899/1915/1920 Ilyinskaya graph previous independently verified. Newly selected exact modern source node1375499319 on Bagaeva and Bogdana Khmelnitskogo; divided modern intersection is not precise old red line. Former Sheremetevskaya now Palekhskaya not Bolshaya Sheremetevskaya.",
+    "south": "Archival independent Vlasov 1915 crop [2850,4750,4350,6300] confirms historical four-sided block: longways 1st Kladbishchenskaya and Cherkasskaya; crossways Krasnoprudnaya and Zaprudnaya. Modern Bubnova merged old names; source label Krasnoprudnaya vs retrospective Predtechenskaya conflict remains. https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/ and https://www.ivanovonews.ru/news/1287979/ confirm names/scope; https://www.ivanovonews.ru/news/1287760/ later Zaprudnaya numbering.",
+    "chapel": "M40 deliberate early current clip stops node11359708590, not proposed chapel position. Prior unsurveyed diagnostic point distances 1915 118.7178m, 1899 112.5052m, catalogue134.2097m (not historical ground truth). M41 terminates current Uspensky Cathedral stop_position14145065271, not proven old gates."
+  },
+  "limits": "Contemporary exact nodes WGS84→UTM37N; historical naming/topology only. Illustrative 2m visual road strip, current DSM only. No old raster metric/engineering width/grade/paving. Actual headless Three no WebGL."
+}

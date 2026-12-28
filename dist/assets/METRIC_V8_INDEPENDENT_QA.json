@@ -1,0 +1,92 @@
+{
+  "status": "PASS V8 current metric approach samples, not historic bridge reconstruction",
+  "baseVersion": "0.7.97",
+  "sourceQueries": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=40.9650,56.9960,40.9880,57.0120",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=40.9660,56.9945,40.9775,57.0000"
+  ],
+  "old49SourceRecordsExact": true,
+  "unrelatedComponents2_3_4_6_7_8_9Exact": true,
+  "fullLengthM": 10188.214310317275,
+  "sourceSections": 55,
+  "components": 10,
+  "cycles": 10,
+  "mainGraph": {
+    "edges": 20,
+    "nodes": 16,
+    "cycles": 5,
+    "lengthM": 3444.5745793095707
+  },
+  "museumGraph": {
+    "edges": 12,
+    "nodes": 11,
+    "cycles": 2,
+    "lengthM": 2385.7183854743625
+  },
+  "southGeorgCurrentGraph": {
+    "edges": 2,
+    "nodes": 3,
+    "cycles": 0,
+    "lengthM": 154.01158524814508
+  },
+  "otherNetworksUnchanged": true,
+  "mainOldMeshMissingM2": 3.9132304342103164e-09,
+  "mainNewSurfaceM2": 654.5844601428547,
+  "mainTriangleSumMinusUnionM2": 8.174083632184193e-08,
+  "museumOldMeshMissingM2": 4.76123919288059e-09,
+  "museumNewSurfaceM2": 986.3509494985326,
+  "museumTriangleSumMinusUnionM2": -2.4811924959067255e-08,
+  "priorNewUnintendedIntersections": [],
+  "actualTriangles": 3106,
+  "actualTerrainProbes": 27954,
+  "terrainGapM": [
+    0.07999607067521097,
+    0.08000386421451466
+  ],
+  "newActualPlacedGLBMinCenterClearanceM": {
+    "CT291": 230.4243164724735,
+    "CT214": 947.5128419675196,
+    "CT206": 197.10125943261644,
+    "CT200": 383.93117553658885
+  },
+  "actualSourceLayerPolicy": "Original georg asset switched to exact actual primary georg-without-r01, GP-06-R01 foundation excluded from active collision constraints. CT200 actual wrapper included; default-off illustrative assets separately classified if nearby. No source-only historical footprint asserted.",
+  "hold": {
+    "M29": "Previous lower Kokuy conflict unchanged",
+    "M38": "Previous current Prorokova discontinuity unchanged",
+    "M52": {
+      "currentLengthM": 98.4765442315181,
+      "KokuyResearchMaskRibbonOverlapM2": 82.9233,
+      "KokuyLowerGraphicMaskRibbonOverlapM2": 170.0494,
+      "status": "HOLD entire candidate; no false crossing or route through altered place."
+    },
+    "M54_originalStart": {
+      "lengthRejectedM": 39.78611787207997,
+      "originalMinCenterClearanceM": 1.7128905276836393,
+      "status": "Removed exact source initial segment; new M54 starts actual node11279440601 and center margin12.093461m."
+    },
+    "TulyakovBridge": "Documented historical connection; present two carriageway bridge ways1221940691,1221940692 explicitly excluded. New current north clip M50 stops161.754m before modern bridge node1341979726; south clip M53 ends279.990m from modern bridge node1341979728; selected current north/south clip endpoints517.512m apart, actual separate component ribbon gap515.516m. Modern deck/current profile not historic.",
+    "DerbenevBridge": "Historic direct map bridge named, no modern exact named road continuation through water in sampled source. M49 current dead end at node1344158080, nearest current water103.806m. Opposite-bank continuation not modeled; no bridge/road inferred.",
+    "SokovBridge": "Prior bank clips remain separate; no CT41 passage."
+  },
+  "unsurveyedCT107ChapelPointDiagnosticM": {
+    "M51": [
+      63.993773247507235,
+      81.213230489053
+    ],
+    "M53": [
+      64.72424168336534,
+      62.81589723065847
+    ],
+    "M54": [
+      108.70408565954756,
+      111.26053907601509
+    ],
+    "scope": "Distances to prior conflicting catalogue and source graphic junction hypotheses only, not established historical geodetic position. Clips end before site."
+  },
+  "sourceEvidence": {
+    "Tulyakov": "GAIO published 1882 transit petition across historical Tulyakov bridge then Alexandrovskaya to railway https://ivarh.ru/k-150-letiyu-goroda-ivanovo/dumskie-zaboty-avgust-1872-g-popytka-vvedeniya-izvoznyh-i-gruzovyh-sborov-v-ivanovo-voznesenske-1233. Direct 1915 crop [5350,4200,7550,6200] confirms Ivanovskaya→Alexandrovskaya toward river; southern Georgievskaya legal historically bounded from Revolution square to Pochtovaya https://base.garant.ru/410673912/ and https://base.garant.ru/408697389/. Exact modern clip endpoints are not old bridge foundations.",
+    "Derbenev": "Direct 1915 named Derbenev bridge and uninterrupted Derbenevsky through Voznesenskaya (Jideleva) and Alexandrovskaya to Pogranichny. M48–49 exact current named Gromoboya segment west of Lenina, no transfer farther into water.",
+    "Pochtovaya": "Historic Pavlovskaya source registry and old 1915/1920 named street topology. M51 exact current bound before uncertain CT107."
+  },
+  "limits": "Contemporary OSM WGS84→UTM37N, historical names/topology only. Visual 2m strip not measured historical road width/center/grade/paving. Modern DSM proxy, no WebGL. No bridge decks, no rail crossing."
+}

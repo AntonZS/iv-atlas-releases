@@ -1,0 +1,54 @@
+{
+  "key": "SAMOKATOV-VARENTSOVA10A",
+  "name": "Набойный корпус мануфактуры И.В. Самокатова (усадьба Ф.С. Лебедева), ул. Варенцовой 10А",
+  "phase": "первая половина XIX в., приспособление под жильё в 1906",
+  "originalUse": "набойный корпус ситцепечатной мануфактуры, с 1906 жилой",
+  "status": "local current-proxy research, world HOLD",
+  "sourceGroup": "Усадьба Ф.С. Лебедева (Варенцовой10/10А), item I, distinct from lost main CT53",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf",
+      "sha256": "1ad5e35d32497d0618e40f7a553b016558771e86566a0a8abb7927278fe1e98e",
+      "pages": {
+        "7–8": "Naboyny corpus 1H XIX, 1906 reworked as housing; explicitly 2F brick plaster T-shape hip roof; lower surrounds partly lost; double central upper window and ornament, entrance canopy known but exact geometry unavailable.",
+        "57": "20.07.2022 photo Figure4, front with recent retail signage/altered openings; no historical claim on modern signage.",
+        "116–117": "Site map and legend, distinct estate I, not a survey."
+      }
+    },
+    {
+      "url": "https://culture37.ru/object/zhiloj-dom-i-proizvodstvennyj-korpus-p-2/",
+      "facts": "Individual official card: 11-axis symmetric front, central entrance and paired upper window, matching surrounds; approximates 20×10m rectangle plus rear porch. Date of refacing broadly 2H XIX, GIKЭ more specific 1906; dimensions differ materially from current OSM."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/107707812",
+      "facts": "OSM v6, 2F retail address10А, current T geometry; mapper start_date mid..late C19 differs from GIKЭ 1H XIX; source date takes precedence."
+    }
+  ],
+  "metric": {
+    "bodyArea": 358.5202614135845,
+    "frontLength": 24.869762347262043,
+    "mainDepth": [
+      12.990189,
+      13.2113
+    ],
+    "rearProjectionWidth": 7.014,
+    "rearProjectionDepth": [
+      4.737623,
+      4.516554
+    ],
+    "eaveEstimate": 6.96,
+    "ridgeEstimate": 9.42,
+    "footprintStatus": "1:1 mapped modern proxy, official approximate20×10m vs 24.87×13+rear stem. Original dimensions not proved. No rescale or world placement."
+  },
+  "inferred": [
+    "11 regular facade axes documented; exact bay widths and profiles estimated, lower windows some lost or modified; reconstruction is representative of protected composition rather than current retail holes.",
+    "Central ground entrance and twin upper window documented; no conjectural hood dimensions. Side and rear decoration omitted.",
+    "Metal hip roof known, configuration of T stem hip and heights/pitch are approximation. Color shade illustrative, current yellow not exact 1917.",
+    "T shape confirmed GIKЭ but no measured historical footprint. Modern discrepancy and adjacent clearance require independent resolution before world approval."
+  ],
+  "excluded": [
+    "modern retail sign/openings and canopies",
+    "neighbor Lebedev10, former lost CT53 mansion and other estate bodies",
+    "technical foundation/world anchor and unknown rear additions"
+  ]
+}

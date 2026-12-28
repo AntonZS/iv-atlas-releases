@@ -1,0 +1,18 @@
+{
+  "baseVersion": "0.9.32",
+  "segments": [
+    {
+      "id": "M117",
+      "lengthUTMM": 393.5764615633382,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 10.167392810790412,
+        "actualScene": 17.234623509987333,
+        "labels": 30.805509374428304,
+        "Kokuy": 388.4361395640638
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m modern technical ribbon; exact shared M28 endpoint, no extrapolation beyond current clip506589936; no historic width/length/grade."
+}

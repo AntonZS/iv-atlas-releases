@@ -1,0 +1,1014 @@
+{
+  "sourceSHA": "b4a946a55fad400516fa9cbff8a08173567c5286ed19b083fa996941f32f0618",
+  "wrapperSHA": "db58a0ad8fad55ecd4a57f59fc68a907885d5585172f2e3d45fbd2d593f8d78b",
+  "BINExact": true,
+  "nodes": 368,
+  "triangles": 4473,
+  "anchor": [
+    -717.4469144316613,
+    -337.6769570773605
+  ],
+  "actualGroundM2": 283.9741457378607,
+  "actualFullM2": 296.17976577267024,
+  "currentTarget": {
+    "grossM2": 343.5279129182012,
+    "groundCoverage": 0.8369638348229229,
+    "fullCoverage": 0.8277771071426804,
+    "groundOutsideM2": 46.29805573053688,
+    "fullOutsideM2": 51.008936067172165
+  },
+  "currentNearestBuildings": [
+    [
+      "119787017",
+      {
+        "gapM": 16.195788540442404,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "725023530",
+      {
+        "gapM": 22.460453853116206,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "591569903",
+      {
+        "gapM": 24.333998151730157,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "591569902",
+      {
+        "gapM": 27.198718708757596,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "591569904",
+      {
+        "gapM": 38.97521374213198,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "1548714260",
+      {
+        "gapM": 39.78342321908979,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "1584009950",
+      {
+        "gapM": 42.21842270662122,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "591575523",
+      {
+        "gapM": 43.16868502795624,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "126665418",
+      {
+        "gapM": 50.0874434754199,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "715735076",
+      {
+        "gapM": 50.27672126749714,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ]
+  ],
+  "currentNearestRoads": [
+    [
+      "556941787",
+      {
+        "gapM": 1.2737568139088986,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "394257154",
+      {
+        "gapM": 6.145273576313965,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "491566493",
+      {
+        "gapM": 10.089140502407032,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "491566483",
+      {
+        "gapM": 17.393814209028683,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "698221182",
+      {
+        "gapM": 24.095353713110903,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "715735054",
+      {
+        "gapM": 45.812718062173516,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "715735084",
+      {
+        "gapM": 45.812718062173516,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "556941806",
+      {
+        "gapM": 45.85058064135189,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "1225591261",
+      {
+        "gapM": 49.04562781063664,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "715735083",
+      {
+        "gapM": 74.61710417454859,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ]
+  ],
+  "roads": [
+    [
+      1,
+      {
+        "gapM": 445.3586445401272,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      2,
+      {
+        "gapM": 860.3508547157015,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      3,
+      {
+        "gapM": 1061.2461817484636,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      4,
+      {
+        "gapM": 762.8637903482473,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      5,
+      {
+        "gapM": 644.7086382686666,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      6,
+      {
+        "gapM": 1488.5084962813335,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      7,
+      {
+        "gapM": 1596.8014458619245,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      8,
+      {
+        "gapM": 1766.936085388549,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      9,
+      {
+        "gapM": 1285.3338506027521,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      10,
+      {
+        "gapM": 592.4561721064193,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      11,
+      {
+        "gapM": 1693.5223132934784,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ]
+  ],
+  "labels": [
+    [
+      "label-01",
+      {
+        "gapM": 1757.8549802279688,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-02",
+      {
+        "gapM": 765.3754982462729,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-03",
+      {
+        "gapM": 550.7926274616709,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-04",
+      {
+        "gapM": 1122.9324388137113,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-05",
+      {
+        "gapM": 1192.9415355652707,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-06",
+      {
+        "gapM": 825.4038594511607,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-07",
+      {
+        "gapM": 1167.5098740430767,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-08",
+      {
+        "gapM": 714.0904280944492,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-09",
+      {
+        "gapM": 801.9319289546918,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-10",
+      {
+        "gapM": 1188.9360916732169,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-11",
+      {
+        "gapM": 1940.4972599287362,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-12",
+      {
+        "gapM": 892.4230631313633,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-13",
+      {
+        "gapM": 1143.3517777580644,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-14",
+      {
+        "gapM": 913.350309069847,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-15",
+      {
+        "gapM": 798.8065964182254,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-16",
+      {
+        "gapM": 747.3203884456804,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-17",
+      {
+        "gapM": 1521.213860463282,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-18",
+      {
+        "gapM": 1027.9379452368883,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-19",
+      {
+        "gapM": 984.8994983658874,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-20",
+      {
+        "gapM": 791.8818678375519,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-21",
+      {
+        "gapM": 969.6924173279117,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-22",
+      {
+        "gapM": 1743.1209582984197,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-23",
+      {
+        "gapM": 888.8190149149927,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-24",
+      {
+        "gapM": 636.2270577838449,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-25",
+      {
+        "gapM": 1243.107113795985,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-26",
+      {
+        "gapM": 1464.6242620715445,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-27",
+      {
+        "gapM": 1298.0388386641625,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-28",
+      {
+        "gapM": 1862.3906251747003,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-29",
+      {
+        "gapM": 1757.9279729513732,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-30",
+      {
+        "gapM": 2242.2768974451055,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-31",
+      {
+        "gapM": 2136.3647816624007,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-32",
+      {
+        "gapM": 2589.085802242011,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-33",
+      {
+        "gapM": 2667.1995987158966,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-34",
+      {
+        "gapM": 2761.090001767126,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-35",
+      {
+        "gapM": 1735.2552183971682,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-36",
+      {
+        "gapM": 1917.9991810833897,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-37",
+      {
+        "gapM": 1858.7742867675809,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-38",
+      {
+        "gapM": 815.5350649100784,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-39",
+      {
+        "gapM": 2949.8016135849302,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-40",
+      {
+        "gapM": 2897.1929383436154,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-41",
+      {
+        "gapM": 2912.3407656128675,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-42",
+      {
+        "gapM": 783.0206632169097,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-43",
+      {
+        "gapM": 3077.7315943754274,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-44",
+      {
+        "gapM": 2892.761662788876,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-45",
+      {
+        "gapM": 2722.107222358351,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      "label-46",
+      {
+        "gapM": 2756.140077519104,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ]
+  ],
+  "cores": [
+    [
+      291,
+      {
+        "gapM": 928.3167058459592,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      214,
+      {
+        "gapM": 1677.0202652379671,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      206,
+      {
+        "gapM": 810.5879709089819,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      200,
+      {
+        "gapM": 1036.775083950406,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      243,
+      {
+        "gapM": 1907.4371124042339,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      194,
+      {
+        "gapM": 187.6061343019118,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ],
+    [
+      108,
+      {
+        "gapM": 1793.9191515349721,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ]
+  ],
+  "nearOtherScene": [
+    [
+      "assets/yamanovsky07.glb",
+      {
+        "gapM": 271.50623953240967,
+        "fullOverlapM2": 0.0,
+        "groundOverlapM2": 0.0
+      }
+    ]
+  ],
+  "TINground": {
+    "minM": 26.678823379763823,
+    "maxM": 27.072193485609905,
+    "spanM": 0.39337010584608123,
+    "samples": 33
+  },
+  "TINfull": {
+    "minM": 26.676276216749883,
+    "maxM": 27.07347454416506,
+    "spanM": 0.39719832741517536,
+    "samples": 136
+  },
+  "currentControls": [
+    {
+      "group": "NE-591575523",
+      "way": "591575523",
+      "nodeId": 5647571659,
+      "freshUTM": [
+        619404.9091043932,
+        6319093.05221689
+      ],
+      "priorUTM": [
+        619404.9091043932,
+        6319093.05221689
+      ],
+      "distanceM": 0.0
+    },
+    {
+      "group": "NE-591575523",
+      "way": "591575523",
+      "nodeId": 5647571658,
+      "freshUTM": [
+        619394.9843850429,
+        6319085.827517258
+      ],
+      "priorUTM": [
+        619394.9843850429,
+        6319085.827517258
+      ],
+      "distanceM": 0.0
+    },
+    {
+      "group": "SE-119787017",
+      "way": "119787017",
+      "nodeId": 1344965216,
+      "freshUTM": [
+        619375.7771370984,
+        6319045.89045381
+      ],
+      "priorUTM": [
+        619375.7771370984,
+        6319045.89045381
+      ],
+      "distanceM": 0.0
+    },
+    {
+      "group": "SE-119787017",
+      "way": "119787017",
+      "nodeId": 4722633522,
+      "freshUTM": [
+        619385.8755792439,
+        6319035.889478801
+      ],
+      "priorUTM": [
+        619385.8755792439,
+        6319035.889478801
+      ],
+      "distanceM": 0.0
+    },
+    {
+      "group": "NW-725023530",
+      "way": "725023530",
+      "nodeId": 6798955286,
+      "freshUTM": [
+        619327.8364470602,
+        6319073.993629534
+      ],
+      "priorUTM": [
+        619327.8364470602,
+        6319073.993629534
+      ],
+      "distanceM": 0.0
+    }
+  ],
+  "priorFit": {
+    "matrixMSKENtoUTMEN": [
+      [
+        0.9996871116984848,
+        0.02501357039571057
+      ],
+      [
+        -0.02501357039571079,
+        0.9996871116984849
+      ]
+    ],
+    "translation": [
+      -1586860.9696121595,
+      5958386.735219444
+    ],
+    "trainResidualsM": [
+      0.6034451558254569,
+      0.2619229208210001,
+      0.743837691479777,
+      0.2263750966577455
+    ],
+    "trainRmsM": 0.5092371422513732,
+    "holdResidualM": 0.904393868189626,
+    "scaleSingular": [
+      1.0,
+      0.9999999999999999
+    ],
+    "leaveBuildingOut": {
+      "SE": {
+        "errorsM": [
+          1.2355489725613147,
+          1.1804350710779308
+        ],
+        "rmsM": 1.208306298218312
+      },
+      "NE": {
+        "errorsM": [
+          2.030301726924956,
+          1.6742010213755791
+        ],
+        "rmsM": 1.8607893704459797
+      }
+    },
+    "target": {
+      "legalAreaM2": 283.9741,
+      "actualFloorM2": 283.9741,
+      "actualFullM2": 296.1798,
+      "OSMGrossM2": 343.5279,
+      "OSMFloorOverlapM2": 237.6761,
+      "OSMFullOverlapM2": 245.1708,
+      "centroidDiffOSMM": 1.7253747537143085,
+      "floorOutsideOSMM2": 46.2981,
+      "actualFloorOverlapAnnexM2": 0.0,
+      "actualFullOverlapAnnexM2": 1.3217,
+      "anchorCandidateLegacy": [
+        -717.4469144316613,
+        -337.6769570773605
+      ],
+      "candidateFloorLegacy": [
+        [
+          -726.9460385017343,
+          -335.9148359244512
+        ],
+        [
+          -728.4201884645523,
+          -332.4790866031987
+        ],
+        [
+          -706.5311253628821,
+          -324.0872296847843
+        ],
+        [
+          -704.1231981799149,
+          -330.35287801004586
+        ],
+        [
+          -713.1742378613546,
+          -333.7902201135233
+        ],
+        [
+          -710.7246666145932,
+          -340.65470738578256
+        ],
+        [
+          -715.4640302598086,
+          -342.5074721641297
+        ],
+        [
+          -715.3185265539344,
+          -342.8086434745934
+        ],
+        [
+          -718.6778215293042,
+          -344.057630104948
+        ],
+        [
+          -718.8233251382386,
+          -343.7564583441663
+        ],
+        [
+          -723.8120524987021,
+          -345.6057173832852
+        ],
+        [
+          -727.3477624332905,
+          -336.10860584063755
+        ],
+        [
+          -726.9460385017343,
+          -335.9148359244512
+        ]
+      ],
+      "currentRoads": {
+        "491566493 улица Кузнецова": {
+          "distanceM": 10.088,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "491566483 улица Кузнецова": {
+          "distanceM": 17.389,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "186650746 переулок Мархлевского": {
+          "distanceM": 95.466,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "491566489 улица Кузнецова": {
+          "distanceM": 95.759,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "1225594103 переулок Мархлевского": {
+          "distanceM": 95.759,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "oldAxes": {
+        "S035 2-я Ново-Дмитриевская": {
+          "distanceM": 114.122,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S032 Ярославская": {
+          "distanceM": 203.556,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S028 Уводьская": {
+          "distanceM": 292.594,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S033 Небурчиловская": {
+          "distanceM": 422.864,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        },
+        "S007 Пятницкая": {
+          "distanceM": 441.776,
+          "crossM": 0.0,
+          "ribbonM2": 0.0
+        }
+      },
+      "historicalDirectAxes": {
+        "15": {
+          "Dmitrievskaya": {
+            "distanceM": 21.575,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "Bezzobnovskaya": {
+            "distanceM": 29.492,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        },
+        "20": {
+          "A": {
+            "distanceM": 3.514,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          },
+          "B": {
+            "distanceM": 9.707,
+            "crossM": 0.0,
+            "ribbonM2": 0.0
+          }
+        }
+      },
+      "historicalDirectPlotsM2": {
+        "15": {
+          "south": 296.1798
+        },
+        "20": {
+          "north": 178.8131
+        }
+      },
+      "oldGraphicM2": {
+        "Q057": 296.1798
+      },
+      "masses": {},
+      "details": {},
+      "waterM2": 0.0,
+      "railM2": 0.0,
+      "TIN": {
+        "min": 26.67882,
+        "max": 27.07219,
+        "span": 0.39337,
+        "technicalLevel": 27.17219,
+        "support": 0.49337
+      }
+    }
+  },
+  "sourceAccess": "Official p101 source previously inspected; direct URL on current audit returned HTTP404. No bypass. Existing checked source trace/notes preserved.",
+  "decision": "HOLD default-visible promotion. Preserve existing exact optional model and no new placement: unresolved ~16.3% structural floor outside current gross, nearest footway current mapped width1.5m leaves .524m after width, below 2.03m leave-building-out uncertainty. Original legal source previously seen but currently 404, current OSM non-target controls unchanged. No physical collision in exact pose, but cannot claim phase/offset resolved."
+}

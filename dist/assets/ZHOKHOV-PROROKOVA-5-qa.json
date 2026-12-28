@@ -1,0 +1,23 @@
+{
+  "status": "PASS local technical only",
+  "meshNodes": 91,
+  "triangles": 1088,
+  "boundsMin": [
+    -10.391365051269531,
+    0.0,
+    -9.178851127624512
+  ],
+  "boundsMax": [
+    10.391611099243164,
+    9.100000381469727,
+    9.171273231506348
+  ],
+  "structuralGroundArea_m2": 361.5052490234375,
+  "structuralUpperArea_m2": 361.5052490234375,
+  "roofProjectionArea_m2": 380.80694580078125,
+  "roofProjectionCoversBody": true,
+  "roofVerticalGap_m": 0,
+  "connectedAABB": 91,
+  "sha256": "4754761f013219b33cb145eb12abbdfb0d5a9c9598155977c0df59f7955d84a9",
+  "worldPlacement": "HOLD"
+}

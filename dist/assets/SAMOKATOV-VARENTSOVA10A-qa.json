@@ -1,0 +1,31 @@
+{
+  "asset": "public/SAMOKATOV-VARENTSOVA10A-local.glb",
+  "sha256": "e25752abd0a9c29399bed6045a260fd95dea2d0b8c417e3c54bf732b52027494",
+  "status": "PASS local finite geometry, independent review pending. World HOLD.",
+  "meshNodes": 359,
+  "aabbConnectedToGround": 359,
+  "detachedNodes": [],
+  "triangleCount": 6176,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 358.5202582622998,
+  "sourceArea": 358.5202614135844,
+  "bodyIoU": 0.9999999734858163,
+  "roofArea": 372.9085091532722,
+  "roofGap": 0.0,
+  "fullProjectionArea": 376.4626842058624,
+  "bounds": [
+    [
+      -12.708700180053711,
+      0.0,
+      -17.892141342163086
+    ],
+    [
+      12.734487533569336,
+      9.420000076293945,
+      0.20999999344348907
+    ]
+  ],
+  "groundDatum": "local support-relative only",
+  "limitations": "AABB diagnostic only, not watertight. Historical original dimensions/height/roof unresolved, no absolute pose. 2022 official T shape and 11-axis facade corroborated separately; current exact proxy does not prove original dimensions."
+}

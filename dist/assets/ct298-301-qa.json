@@ -1,0 +1,16 @@
+[
+  {
+    "id": 298,
+    "sha256": "22671e22b98b2a1dd826166995980218a0d4bdf094714c863a86dd6f2fcd8f09",
+    "bodyArea_m2": 39.97500228881836,
+    "meshCount": 372,
+    "connected": 372,
+    "detached": [],
+    "roofMinz_m": [
+      4.289999961853027
+    ],
+    "bodyTop_m": 0.17000000178813934,
+    "groundMin_m": 0.0,
+    "finite": true
+  }
+]

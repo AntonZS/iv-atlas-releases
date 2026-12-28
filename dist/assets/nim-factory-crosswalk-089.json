@@ -1,0 +1,551 @@
+{
+  "title": "Фабрика Кокушкиных и Маракушевых / НИМ — карта фаз и существующих моделей",
+  "version": "0.8.9",
+  "parentEnsemble": "OKN-DEC-ensemble-100",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf",
+    "sha256": "e14d1db21c4631e912a439ef91b93d800ef3bd019d7d554ab950e417aad19499",
+    "date": "27.11.2026",
+    "scope": "Проект предмета охраны и обследование 2026, не первичный исторический обмер; список 12 ИЦГФО с.49–56."
+  },
+  "summary": {
+    "sourceComponents": 12,
+    "distinctCT": 6,
+    "individualAssets": 4,
+    "legacyDefaultOnCT": 3,
+    "localNotPlacedCT": 3,
+    "sourceOnlyWithoutCT": 5,
+    "post1917Excluded": 1,
+    "duplicateRule": "А61 и А43 состоят из разных исторических фаз, литер не уникальный корпус. CT22 относится Куваевской мануфактуре, не этому предприятию; CT298–301 усадьба И.К. Маракушева отдельный адрес."
+  },
+  "legacyGroup": {
+    "anchorLegacy": [
+      -371.07614385848296,
+      307.83186310583613
+    ],
+    "commonShiftRaw": [
+      12.0,
+      0.0
+    ],
+    "commonShiftM": 26.16425220487479,
+    "diagramRmsM": 0.6694849002974987,
+    "modernTieRmsM": 2.174913876764693,
+    "modernTieWay": 123324708,
+    "registeredControlCount": 29,
+    "confirmedSpatial": false,
+    "actualDefaultVisible": true,
+    "viewerProof": [
+      "viewer_v02.js lines187–207",
+      "illustrative-temples/source-layer.mjs isIllustrative includes only 3 temple assets",
+      "template_v02.html id=detailed checked"
+    ],
+    "recommendation": "separate review optional source pose without deleting meshes or foundation; independent current metric QA per component before any placement. No proposed transform."
+  },
+  "models": [
+    {
+      "file": "kokushkin07.glb",
+      "sha256": "4666709b82c9344b51476ef4ef36f35d5d8520f4d18cb0124c6a28f2b0e3882e",
+      "size": 1228008,
+      "nodes": 21,
+      "nodePrefixes": {
+        "CT-26": 7,
+        "CT-27": 7,
+        "CT-28": 7
+      }
+    },
+    {
+      "file": "CT315-two-wings-local.glb",
+      "sha256": "279eb10d8cf805b37a0b42891b1298a8b8f08e42dd2765bb01c02d00b2fc2b3a",
+      "size": 3568836,
+      "nodes": 3128,
+      "nodePrefixes": null
+    },
+    {
+      "file": "CT316-local.glb",
+      "sha256": "c2a9aafd9a75c1b12b224baa1b89de9e30393b67a7740147ef435e64a23c9630",
+      "size": 1222952,
+      "nodes": 1087,
+      "nodePrefixes": null
+    },
+    {
+      "file": "CT317-local-main-block.glb",
+      "sha256": "523f76c9700b2d39c87e56940e6f8a2f2d5c6b173c75eac24c4e8a70ca482d1d",
+      "size": 2803416,
+      "nodes": 2474,
+      "nodePrefixes": null
+    }
+  ],
+  "records": [
+    {
+      "sourceObjectNumber": 1,
+      "literal": "А80",
+      "originalFunction": "Северный набойный корпус",
+      "phase": "1840-е; переоформление 1950-х",
+      "existingCT": null,
+      "sourcePages": [
+        11,
+        12,
+        49,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=11",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=12",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=49",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": null,
+      "modelStatus": "source-only HOLD",
+      "limits": "Современная композиция не реконструирует дореволюционную; исходный фасад/размеры отсутствуют.",
+      "gallery": null
+    },
+    {
+      "sourceObjectNumber": 2,
+      "literal": "А71",
+      "originalFunction": "Южный набойный корпус",
+      "phase": "1840-е; переоформление позднее",
+      "existingCT": null,
+      "sourcePages": [
+        12,
+        13,
+        14,
+        49,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=12",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=13",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=14",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=49",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": null,
+      "modelStatus": "source-only HOLD",
+      "limits": "Современный трёхэтажный вид, первый этаж хранит своды; пристройка 1960-х исключается; оригинальная высота и план не установлены.",
+      "gallery": null
+    },
+    {
+      "sourceObjectNumber": 3,
+      "literal": "А61 запад",
+      "originalFunction": "Староткацкий корпус",
+      "phase": "1880-е",
+      "existingCT": "CT-26",
+      "sourcePages": [
+        14,
+        15,
+        16,
+        17,
+        49,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=14",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=15",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=16",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=17",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=49",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": {
+        "bodyWm": 49,
+        "bodyDm": 18.3,
+        "storeyHeightsM": [
+          4.77,
+          4.77,
+          4.51
+        ],
+        "basementHeightM": 3.15,
+        "sourceType": "числовое описательное обследование 2026, не исторический обмер"
+      },
+      "modelStatus": "legacy scene default ON / pose HOLD",
+      "limits": "Общее смещение 26.164м по графике 1915, не метрическая посадка. Крыша/фасадные детали оценочны; подвал не прибавлен к надземной высоте.",
+      "gallery": null,
+      "asset": "kokushkin07.glb"
+    },
+    {
+      "sourceObjectNumber": 4,
+      "literal": "А38",
+      "originalFunction": "Отделочный корпус",
+      "phase": "1890-е",
+      "existingCT": "CT-27",
+      "sourcePages": [
+        17,
+        18,
+        19,
+        20,
+        49,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=17",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=18",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=19",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=20",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=49",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": {
+        "bodyWm": 56,
+        "bodyDm": 22,
+        "storeyHeightsM": [
+          5.87,
+          4.92
+        ],
+        "sourceType": "числовое описательное обследование 2026"
+      },
+      "modelStatus": "legacy scene default ON / pose HOLD",
+      "limits": "Общее смещение 26.164м по графике 1915; 1980-е западная силикатная пристройка исключена, крыша и детали оценочные.",
+      "gallery": null,
+      "asset": "kokushkin07.glb"
+    },
+    {
+      "sourceObjectNumber": 5,
+      "literal": "А43 юг",
+      "originalFunction": "Красильно-заварочный корпус",
+      "phase": "1890-е",
+      "existingCT": "CT-28",
+      "sourcePages": [
+        20,
+        21,
+        50,
+        52,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=20",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=21",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=52",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": {
+        "modelWm": 64.3,
+        "modelDm": 23.8,
+        "modelHeightM": 11.5,
+        "sourceType": "приближение зарегистрированной схемы 2026, не прямые размеры из текста"
+      },
+      "modelStatus": "legacy scene default ON / pose HOLD",
+      "limits": "Общее смещение 26.164м; северная электростанция не входит; высота оценочная.",
+      "gallery": null,
+      "asset": "kokushkin07.glb"
+    },
+    {
+      "sourceObjectNumber": 6,
+      "literal": "А69",
+      "originalFunction": "Старое заводоуправление",
+      "phase": "1900-е",
+      "existingCT": "CT-316",
+      "sourcePages": [
+        33,
+        34,
+        50,
+        52,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=33",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=34",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=52",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": {
+        "bodyWm": 21.2,
+        "bodyDm": 17.15,
+        "northVestibuleWm": 4.22,
+        "northVestibuleDm": 3.05,
+        "inventoryH": 8.45,
+        "sourceType": "инвентарный чертёж 2010, дата высотного репера неизвестна"
+      },
+      "modelStatus": "local PASS / world HOLD",
+      "limits": "Габариты не исторический обмер; крыша/высоты оценочные; смежный современный А71 конфликт 5.356м² основания и 12.043м² полной проекции.",
+      "gallery": {
+        "id": "CT-316",
+        "name": "Старый административный корпус фабрики Кокушкиных и Маракушевых (А69)",
+        "address": "Жиделёва, 1, лит. А69",
+        "oldStreet": "Вознесенская",
+        "date": "1900-е",
+        "note": "Дореволюционный объём А69 и защищённый вестибюль. Инвентарный чертёж в составе экспертизы 21,20×17,15 м + вестибюль4,22×3,05, не обмер 1910 г. Н=8,45 без репера, кровля и высоты условны, запад неизвестен. Независимый local PASS, абсолютная посадка HOLD. Не А81/83, CT22, CT26–28 или А50. Независимая GIS HOLD: нынешний смежный составной А71 пересекает модель на5,356 м² основания/12,043 м² полной проекции; все альтернативы конфликтуют. Служебная ось0,796 м, меньше неопределённости3,107 м. Без wrapper/позиции, локальная модель неизменна.",
+        "modelState": "research_not_placed",
+        "category": "Промышленные",
+        "status": "review",
+        "glb": "CT316-local.glb",
+        "passport": "CT316-review.html",
+        "preview": "CT316-preview.png",
+        "metric": true,
+        "bounds": {
+          "min": [
+            -8.88500023,
+            0,
+            -13.85499954
+          ],
+          "max": [
+            8.88500023,
+            10.55000019,
+            10.90999985
+          ],
+          "size": [
+            17.77000046,
+            10.55000019,
+            24.76499939
+          ]
+        }
+      },
+      "asset": "CT316-local.glb"
+    },
+    {
+      "sourceObjectNumber": 7,
+      "literal": "А20",
+      "originalFunction": "Южный вспомогательный корпус",
+      "phase": "начало XX / 1910-е; надстройка середины 1920-х",
+      "existingCT": null,
+      "sourcePages": [
+        35,
+        36,
+        50,
+        52,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=35",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=36",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=52",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": null,
+      "modelStatus": "source-only HOLD",
+      "limits": "Нельзя копировать защищённый современный трёхэтажный вид; неизвестны точный исторический контур, дата надстройки отдельных частей и состояние 1917. А22 в прежнем юридическом названии перехода, точное соответствие не выяснено.",
+      "gallery": null
+    },
+    {
+      "sourceObjectNumber": 8,
+      "literal": "А81, А83",
+      "originalFunction": "Новое заводоуправление / северный вспомогательный корпус",
+      "phase": "1900–1910-е; часть надстроена середина 1920-х; западный блок послевоенная надстройка",
+      "existingCT": null,
+      "sourcePages": [
+        35,
+        37,
+        38,
+        39,
+        40,
+        50,
+        53,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=35",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=37",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=38",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=39",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=40",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=53",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": null,
+      "modelStatus": "source-only HOLD",
+      "limits": "Западный неоклассический блок датирован стилистически, прямых сведений эксперт не нашёл; поздний силикат и арку на уровне 3F нельзя автоматически переносить 1917. А82 в прежнем юридическом названии, индивидуальное соответствие не доказано.",
+      "gallery": null
+    },
+    {
+      "sourceObjectNumber": 9,
+      "literal": "А43 север",
+      "originalFunction": "Электростанция",
+      "phase": "1910-е, точный год до 1917 не установлен",
+      "existingCT": null,
+      "sourcePages": [
+        43,
+        50,
+        54,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=43",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=54",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": null,
+      "modelStatus": "source-only HOLD",
+      "limits": "Одноэтажное кирпичное здание, квадратный план; арочные окна заложены, пристройка западная поздняя. Нет независимого измеренного исторического контура; не CT28.",
+      "gallery": null
+    },
+    {
+      "sourceObjectNumber": 10,
+      "literal": "А61 центр",
+      "originalFunction": "Новоткацкий корпус",
+      "phase": "1912",
+      "existingCT": "CT-317",
+      "sourcePages": [
+        22,
+        23,
+        24,
+        32,
+        50,
+        54,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=22",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=23",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=24",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=32",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=54",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": {
+        "mainBodyWm": 49,
+        "mainBodyDm": 29,
+        "otherBlockM": [
+          33,
+          16
+        ],
+        "towerTextM": [
+          12,
+          33
+        ],
+        "storeyHeightsM": [
+          4.55,
+          4.75,
+          4.75
+        ],
+        "sourceType": "текстовые числа 2026, не исторический обмер"
+      },
+      "modelStatus": "partial local PASS / world HOLD",
+      "limits": "Только продольный основной блок; поперечный блок, башня, примыкание к северу староткацкого отсутствуют. 14.05м сумма этажей, не высота фасада на склоне; p32 графическая длина отличается 7–9%. Не CT26.",
+      "gallery": {
+        "id": "CT-317",
+        "name": "Новоткацкий корпус А61 · только основной продольный блок фабрики Кокушкиных и Маракушевых",
+        "address": "Жиделёва, 1, центральная часть лит. А61",
+        "oldStreet": "Вознесенская",
+        "date": "1912",
+        "note": "Отдельный новоткацкий продольный блок 1912, не старый CT26 и не весь А61: явные текстовые размеры49×29 м, три этажа4,55+4,75+4,75, не фасадный высотный репер. Поперечный блок, башня, соединения не показаны; торцы условные срезы. Кровля/цвет/отметки оценочны. Независимый local PASS, посадка HOLD.",
+        "modelState": "research_not_placed",
+        "category": "Промышленные",
+        "status": "partial",
+        "glb": "CT317-local-main-block.glb",
+        "passport": "CT317-review.html",
+        "preview": "CT317-preview-captioned.png",
+        "metric": true,
+        "bounds": {
+          "min": [
+            -24.73999977,
+            0,
+            -14.76000023
+          ],
+          "max": [
+            24.73999977,
+            15.69999981,
+            14.76000023
+          ],
+          "size": [
+            49.47999954,
+            15.69999981,
+            29.52000046
+          ]
+        }
+      },
+      "asset": "CT317-local-main-block.glb"
+    },
+    {
+      "sourceObjectNumber": 11,
+      "literal": "А50",
+      "originalFunction": "Отбельно-печатный / ситцепечатный корпус",
+      "phase": "1912 (ГИКЭ 2024) / 1914 (ГИКЭ 2026)",
+      "existingCT": "CT-315",
+      "sourcePages": [
+        22,
+        27,
+        28,
+        29,
+        30,
+        32,
+        50,
+        54,
+        55,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=22",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=27",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=28",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=29",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=30",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=32",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=54",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=55",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": {
+        "wingCount": 2,
+        "wingWm": 24.5,
+        "wingDm": 52.7,
+        "storeyCount": 3,
+        "storeyHeightM": 5.5,
+        "centreSeparationModelM": 50.065,
+        "sourceType": "текстовые числа 2026; межосевое расстояние оценка p32"
+      },
+      "modelStatus": "partial local PASS / world HOLD",
+      "limits": "Весь исторический П-образный корпус не восстановлен; возможная центральная вставка начала 1920-х, обе 1980–84 L-пристройки и eastern rebuild исключены. Дату 1912/1914 не согласовывать без нового источника.",
+      "additionalSource": "https://nasledie.ivanovoobl.ru/upload/medialibrary/66c/pc4gc0zu6ywx2t91mu30zqly3egcx6ii/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD.pdf#page=8",
+      "gallery": {
+        "id": "CT-315",
+        "name": "А50 · частичная условная реконструкция двух производственных крыльев фабрики Кокушкиных и Маракушевых",
+        "address": "Жиделёва, 1, литера А50",
+        "oldStreet": "Вознесенская",
+        "date": "1912/1914 (даты ГИКЭ расходятся)",
+        "note": "Реализация существующей карточки А50: только два документированных трёхэтажных крыла 24,5×52,7 м, оценочное межосевое расстояние50,065 м; оригинальная связка и поздние вставки не смоделированы. Не весь исторический П-образный корпус, кровля и остекление схематичны. Независимый local PASS, посадка HOLD.",
+        "modelState": "research_not_placed",
+        "category": "Промышленные",
+        "status": "partial",
+        "glb": "CT315-two-wings-local.glb",
+        "passport": "CT315-review.html",
+        "preview": "CT315-two-wings-captioned.png",
+        "metric": true,
+        "bounds": {
+          "min": [
+            -37.58267975,
+            0,
+            -26.64999962
+          ],
+          "max": [
+            37.58267975,
+            19,
+            26.64999962
+          ],
+          "size": [
+            75.1653595,
+            19,
+            53.29999924
+          ]
+        }
+      },
+      "asset": "CT315-two-wings-local.glb"
+    },
+    {
+      "sourceObjectNumber": 12,
+      "literal": "А, Жиделёва 3",
+      "originalFunction": "Механический корпус",
+      "phase": "1920-е",
+      "existingCT": null,
+      "sourcePages": [
+        50,
+        55,
+        56
+      ],
+      "sourceLinks": [
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=50",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=55",
+        "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%9D%D0%98%D0%9C_%D0%AD%D0%A6%D0%9F_%D0%AE%D0%A0%D0%9B%D0%98%D0%A6%D0%9E..pdf#page=56"
+      ],
+      "metrics": null,
+      "modelStatus": "post-1917 excluded",
+      "limits": "Объект в проекте предмета охраны, исключён из реконструкции целевой фазы.",
+      "gallery": null
+    }
+  ]
+}

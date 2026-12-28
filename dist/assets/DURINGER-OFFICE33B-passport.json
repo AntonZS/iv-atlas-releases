@@ -1,0 +1,94 @@
+{
+  "key": "DURINGER-OFFICE33B",
+  "sourceQueueId": "OKN-DEC-ensemble-168",
+  "name": "Контора усадьбы А.Я. Дюрингера",
+  "address": "Марии Рябининой 33/28, лит. Б",
+  "date": "1910 (ГИКЭ 2026; чертеж 1988 подписан 1913)",
+  "status": "local only, world HOLD",
+  "source": {
+    "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf",
+    "SHA256": "e42669ea14f3ba9d72a5fe3db712e5fccf2aaffae0576f3ee261564f46bda8d0",
+    "pages": [
+      7,
+      9,
+      15,
+      16,
+      48,
+      52,
+      192
+    ],
+    "facts": "К 1910 контора, сохранившийся одноэтажный кирпичный оштукатуренный объем под вальмовой крышей; пять осей уличного (южного) фасада 2+1+2, пары в общих рустованных наличниках с замками, сандриками, кронштейнами, угловыми рустованными пилястрами и развитым карнизом; центральный проем меньший, полочка и две филенки над ним. Восточная пристройка и заднее деревянное крыльцо поздние, исключены. 30.06.2026 фото (p192) подтверждает сохранность."
+  },
+  "plan1988": {
+    "page": 52,
+    "raster": "1190×1684 2x PDF rendering",
+    "scale_px": 287,
+    "scale_m": 10,
+    "approx_body_trace_px": [
+      [
+        588,
+        477
+      ],
+      [
+        819,
+        477
+      ],
+      [
+        819,
+        776
+      ],
+      [
+        588,
+        776
+      ]
+    ],
+    "approx_dimensions_m": [
+      10.42,
+      8.05
+    ],
+    "area_proxy_m2": 83.881,
+    "exclusion": "x477..588 y477..690 later east addition; rear timber porch not reconstructed. Plan title dates office 1913; GIKЭ p7,9,15 dates 1910. Both pre1917."
+  },
+  "OSM": {
+    "way": 471115315,
+    "version": 3,
+    "approx_current_dimensions": [
+      15.242,
+      9.218
+    ],
+    "gross_area_m2": 140.5,
+    "WGS84_lonlat": [
+      [
+        40.9938364,
+        56.9997365
+      ],
+      [
+        40.993742,
+        56.9996717
+      ],
+      [
+        40.9939386,
+        56.9995867
+      ],
+      [
+        40.9940331,
+        56.9996515
+      ]
+    ],
+    "decision": "OSM gross substantially larger than phase-specific measured body. No direct location proposed and no scale to gross."
+  },
+  "inference": "Approximate scale traced off later measured 1988 plan, not precise historical survey. Roof pitch/height, plaster color, decorative profiles representative. Street composition visible, side and rear unknown details not fabricated; no neighboring volumes. Protect source rights, own model/preview only.",
+  "serviceHOLD": {
+    "address": "Марии Рябининой 31А",
+    "date": "1910; second floor 1913",
+    "pages": [
+      9,
+      15,
+      48,
+      53,
+      54,
+      191
+    ],
+    "facts": "Main 2F body p53 graphic scale 283px/10m, x605..791 y605..1069 ~6.57×16.40m, corner tower x610..698 y1069..1156 ~3.1×3.1m; rear volume x519..608 y705..859 ~3.15×5.44m, indicated modern on p48 #6 but junction and date unclear. 1988 photo shows old rustication, 2026 photo facade entirely altered, p15 roof tower historical form lost. Current gross OSM471115314 approx22.21×11.90; cannot assume original gross. No world or model."
+  }
+}

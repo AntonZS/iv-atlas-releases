@@ -1,0 +1,175 @@
+{
+  "baseVersion": "0.9.32",
+  "records": [
+    {
+      "id": "KUVAEV-ARSENIA-37",
+      "sourceHeritageId": "OKN-DEC-298",
+      "name": "Жилой дом усадьбы Товарищества Куваевской мануфактуры, Арсения 37 (Воскресенская)",
+      "address": "Арсения, 37",
+      "phase": "Первая половина XIX века (паспорт 1988, оригинальный лист в ГИКЭ2021 p22)",
+      "phaseCaveat": "Сохранившийся самостоятельный жилой дом усадьбы Товарищества Куваевской мануфактуры, первая половина XIX века (ГИКЭ2021 и вложенный паспорт1988 с22). Современный контур OSM, не исторический обмер. 5 оконных осей улицы, вальмовая крыша и карниз подтверждены. Исторический козырёк известен по фото, точная геометрия и фаза не установлены, поэтому не моделируется; соседние корпуса и ворота исключены. Высота, цвет и невидимые фасады оценочные. Современный DSM, техническое основание.",
+      "asset": "KUVAEV37-local.glb",
+      "sourceAsset": "KUVAEV37-local.glb",
+      "sourceSHA256": "1887180f73e9541dab3626a4c45c51d3a263fae7505cb8b05f9e1a62da2fba64",
+      "wrapper": "KUVAEV37-legacy-rigid.glb",
+      "wrapperSHA256": "a043ca60c41c4b934842964a7d11dc98793a83c5ccd9478d7a7273dd74bd3e90",
+      "sourceBINSHA256": "8e910c155869068eadc1ef654fd517c884710233433047b890f441af69db59a6",
+      "originalBINByteExact": true,
+      "activeMeshes": 140,
+      "activeTriangles": 1676,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        554.9509579790988,
+        -999.1515631303156
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.5188633580144933,
+          -0.8059886348205704
+        ],
+        [
+          0.8059886348205704,
+          0.5188633580144933
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.5188633580144933,
+        0.0,
+        0.8059886348205704,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8059886348205704,
+        0.0,
+        0.5188633580144933,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 176.03927335084154,
+      "groundM2": 178.9749643848095,
+      "fullM2": 183.58107099560164,
+      "groundTIN": {
+        "minM": 25.763889641298302,
+        "maxM": 25.87211206715134,
+        "samples": 30
+      },
+      "terrainGround": {
+        "minM": 25.763889641298302,
+        "maxM": 25.87211206715134
+      },
+      "technicalFoundation": {
+        "level": 25.97211206715134,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -9.050649619587901,
+                    -0.983817303415008
+                  ],
+                  [
+                    -9.050649580982187,
+                    -0.9838173282678278
+                  ],
+                  [
+                    -9.079107075541224,
+                    -1.0281980019454795
+                  ],
+                  [
+                    2.8367723191333036,
+                    -8.668821908200217
+                  ],
+                  [
+                    2.865229813692341,
+                    -8.624441234522566
+                  ],
+                  [
+                    2.9095590116446393,
+                    -8.652978605291743
+                  ],
+                  [
+                    9.094977888044632,
+                    0.9552691154144552
+                  ],
+                  [
+                    9.05064865148662,
+                    0.983806511036454
+                  ],
+                  [
+                    9.050648612880906,
+                    0.9838065358892738
+                  ],
+                  [
+                    9.079106107439943,
+                    1.028187209566926
+                  ],
+                  [
+                    -2.836771351032024,
+                    8.668832700578772
+                  ],
+                  [
+                    -2.8652288455910613,
+                    8.62445202690112
+                  ],
+                  [
+                    -2.9095580435433597,
+                    8.652989397670298
+                  ],
+                  [
+                    -9.094978856145914,
+                    -0.9552799077930092
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Actual p22 1988 passport explicitly house37 first half XIX, ensemble unchanged substantially; lost third floors only industrial. p23 brick two floors. p8/p15 current historic body rectangular, plastered brick, hip, smooth frieze profiled cornice, rectangular unframed windows. Actual individual 2013 insert p37–38 confirms and street photo five windows each level. p69 fig4 15.09.2021 side photo: retained body but modern altered entrance hood. Historical hood wood/iron photograph p38, dimensions not measured, omitted.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/6ae/34.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%83%D0%BB.%29_compressed.pdf"
+        },
+        {
+          "title": "Municipal ensemble, current legal recognition 15.03.2022 №23-o and protection order30.03.2022 №38-o. Distinct from adjacent Bury lina35A and corner39/27.",
+          "url": "https://culture37.ru/object/zastrojka-uliczy-arseniya-kompleks/"
+        },
+        {
+          "title": "Four-corner current mapped building #37, no attached modern gross. Exact current proxy; not a historical survey.",
+          "url": "https://www.openstreetmap.org/way/504051193"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all92ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 136.28881591581143,
+        "nearestScene": "CT80",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 142.8272283448421,
+        "labels55NoOverlap": true,
+        "minLabelClearanceM": 151.3679084420827,
+        "currentBuilding56NoOverlap": true,
+        "minCurrentBuildingClearanceM": 12.200006629851949,
+        "nearestCurrentBuilding": "504051195",
+        "currentPaths80NoCross": true,
+        "minCurrentPathClearanceM": 6.9828555062744355,
+        "bodyIoUCurrentOSM": 0.9999999854450596,
+        "noSupportClip": true,
+        "grossOSMVersion": 2,
+        "grossAreaM2": 176.0392709731309,
+        "currentArseniaRoadClearanceM": 18.234623509987333,
+        "V21CandidateRibbonClearanceM": 17.234623509987333
+      },
+      "decision": "PASS direct current-site estimated retained building; current geometry and technical terrain only. Historic heights and roof details not measured; no guessed CT number."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "key": "ILYIN-BOGADELNYA17",
+  "name": "Богадельня комплекса храма Ильи Пророка, ул. Кольцова 17/1",
+  "historicalUse": "богадельня при Ильинском храме",
+  "phase": "конец XIX века по ГИКЭ; присутствует в церковном владении 1906",
+  "status": "local current-proxy research, direct candidate only after independent spatial QA",
+  "identity": "№13 ценная застройка Ильинской слободы, separate from CT131 сторожка, CT130 храм, OKN428 богадельня Ермака3; duplicate checked original canonical 82355e9",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/309/71z4xbiye8bap1p9vjpvifcu9vs3w7u4/ГИКЭ_Иван_УсГарел_терОКН_04.pdf",
+      "sha256": "10ef444182bf3e163d7925deb196aa6435393774986ecce30c5266fd5d9522e2",
+      "pages": {
+        "18": "Late XIX, single-storey L-shaped brick almshouse, white round tower at elbow and two exposed brick wings. Tower one true and two blind arched openings, window half surrounds, multilevel brick cornice; no measured tower dimensions.",
+        "44": "Almshouse expressly present in 1906 church holding.",
+        "128–129": "Actual contemporary photos Fig13.1/13.2, red single-storey wings, white round tower, four visible red window bays in each view. Winter roof silhouette, exact dates of roof material/height unknown. Source photos read before environment reset, not redistributed.",
+        "175–176": "Orange #13 distinct L in current district graphic, not instrument measurement."
+      }
+    },
+    {
+      "url": "https://ivgazeta.ru/document/2026/11/26/prikaz_komiteta_ivanovskoy_oblasti_po_gosudarstvennoy_ohrane_obektov_kulturnogo_naslediya_ot_25_11_2026_69_o#page=4",
+      "note": "Order69-o #13, second half XIX, current address17/1."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/481231212",
+      "note": "Current exact source L six vertices, mapped levels2 conflicts with official explicit one-storey; use primary description. Current squared corner simplified, actual tower cylinder photo confirmed. Raw OSM was personally fetched before reset; exact WGS84 and UTM preserved."
+    },
+    {
+      "url": "https://culture37.ru/object/czerkov-byvshaya-ilinskaya/",
+      "note": "Official district history and descriptive heritage information."
+    }
+  ],
+  "metric": {
+    "osmArea": 271.6803131742454,
+    "adoptedRoundedProxyArea": 270.68635751030047,
+    "roundingDifference": 0.9939556639449165,
+    "longOuterEdge": 27.1445978898,
+    "shortOuterEdge": 13.7826028475,
+    "wingsWidths": [
+      8.11044138,
+      9.08922597
+    ],
+    "towerRadiusEstimate": 2.2,
+    "heightEaveEstimate": 3.75,
+    "towerEaveEstimate": 4.95,
+    "roofRidgeEstimate": 6.45,
+    "sourceStatus": "Modern mapped proxy 1:1 no rescaling; radius/rounded correction estimated based on appearance, not survey."
+  },
+  "inferred": [
+    "Tower location at street-facing outside elbow (near OSM corner P5) deduced from mapped L and two photos, radius2.2m illustrative; no measured radius. Modern squared corner reduced by about 1m², retained wing lengths unchanged.",
+    "One true and two blind arch openings documented, exact azimuths/height profiles estimated. Red-wing photos show visible windows, exact spacing and unseen portions inferred/omitted.",
+    "Roof arrangement and exact heights, color tones estimated, canopy/source fence excluded. Single storey+roof, no extra occupied second floor.",
+    "No world placement or tech support until independent current neighbor/road and actual mesh checks."
+  ],
+  "excluded": [
+    "CT130 church domes visible behind building, not almshouse",
+    "fence/gates/canopies not dimensioned",
+    "later modern signage or interior",
+    "world support/absolute pose"
+  ]
+}

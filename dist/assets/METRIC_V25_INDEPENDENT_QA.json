@@ -1,0 +1,93 @@
+{
+  "status": "PASS bounded current Sadovaya reference, separate component, no historical metrology",
+  "sourceSHA256": "1ea2198d5822d5eea0d56c556ca2ece6a065deb41c16019f82e56137ea8344d0",
+  "sourceBBox": [
+    40.991,
+    56.9961,
+    40.9951,
+    56.9986
+  ],
+  "currentSourceWays": [
+    1214339397,
+    68424137
+  ],
+  "nodeCount": 10,
+  "startNode": "823318255",
+  "stopNode": "506589939",
+  "sharedNodes": [],
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "newId": "M121",
+  "historicalRef": "S014",
+  "toponymID": "TOP0218",
+  "newLengthM": 228.20706088579465,
+  "combinedLengthM": 25652.77032452473,
+  "sourceRecords": 120,
+  "components": 17,
+  "cycleRank": 22,
+  "newSeparateComponent": {
+    "id": 19,
+    "edges": 1,
+    "nodes": 2,
+    "cycles": 0
+  },
+  "old119RecordsExact": true,
+  "old16MeshesExact": true,
+  "minNewComponentClearanceM": 112.36747968198408,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 37.294701377879015,
+  "current37BuildingsOverlapM2": 0,
+  "closestCurrentBuildingM": 8.992953439780694,
+  "currentRailWaterWays": 0,
+  "oldGraphicRailGapM": 884.0761000435244,
+  "oldGraphicWaterGapM": 496.3142659072389,
+  "KokuyMinGapM": 618.8132864034283,
+  "all95SceneOverlapM2": 0,
+  "closestSceneM": 138.89596774921392,
+  "closestScene": "DURINGER-OLD35",
+  "old58LabelOverlapM2": 0,
+  "old58LabelMinGapM": 108.61058456604968,
+  "actualRoadMesh": {
+    "triangles": 7263,
+    "samples": 65367,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "newComponentAreaM2": 459.4749115778167
+  },
+  "actualLabelMesh": {
+    "labels": 59,
+    "triangles": 1156,
+    "samples": 10404,
+    "minGapM": 0.04499317034053263,
+    "maxGapM": 0.045006300036074975,
+    "SVG": 59,
+    "textureRequests": 59,
+    "old58Exact": true,
+    "newGlyph": {
+      "status": "PASS new one ground glyph only",
+      "old58Exact": true,
+      "label": "label-59",
+      "edge": "M121",
+      "checkedActualScene": 95,
+      "checkedCurrentBuildings": 37,
+      "closestScene": [
+        180.32128904162664,
+        "DURINGER-OLD35"
+      ],
+      "closestCurrentBuildingM": 14.000116257114199,
+      "oldLabelMinGapM": 111.69133527318226,
+      "roadGapM": 1.0000000000524223,
+      "currentMappedPathMinM": 0.6184616833499397,
+      "triangles": 10,
+      "heightM": 8.0,
+      "widthM": 32.589473684210525,
+      "sourceAlongM": 110.62913067990506,
+      "textureSize": [
+        387,
+        95
+      ],
+      "terrainOffsetM": 0.045
+    }
+  },
+  "limits": "Historical identity TOP0218/S014: Sadovaya from1877; current exact axis only, both ways reversed for source traversal not navigation direction. No historical metric, divided western extension or Marii Ryabinina link."
+}

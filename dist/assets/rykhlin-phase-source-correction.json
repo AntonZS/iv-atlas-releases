@@ -1,0 +1,55 @@
+{
+  "existingId": "OKN-DEC-282",
+  "name": "Рыхлинское земское училище, бывшая начальная школа №5",
+  "status": "source_only_HOLD",
+  "scope": "Additive phase/address correction to preserved stream's existing HOLD; no duplicate.",
+  "source": {
+    "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf",
+    "observedPages": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      14
+    ],
+    "facts": [
+      {
+        "page": 2,
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf#page=2",
+        "observation": "1904; на дату паспорта одноэтажное, справа кирпич, слева бревно с тесовой обшивкой, железная кровля, кирпичный ленточный фундамент. Указана общая площадь 376,0 м² — поздний показатель, не площадь пятна 1904."
+      },
+      {
+        "page": 4,
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf#page=4",
+        "observation": "Прямо документировано расширение школы каменной пристройкой в советские годы. Не считать весь кирпичный сектор первоначальным и не автоматически отождествлять весь деревянный сектор с точным пятном 1904."
+      },
+      {
+        "page": 6,
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf#page=6",
+        "observation": "Позднее фото школы с кирпичной фасадной частью; текст отсылает к БТИ за планом и техническим описанием; оригинальный план не приложен."
+      },
+      {
+        "page": 8,
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf#page=8",
+        "observation": "Дата составления паспорта 30.11.1971; описание 27.11.1971."
+      },
+      {
+        "page": 11,
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf#page=11",
+        "observation": "Отдельный старый паспорт также использует адрес 102/8."
+      },
+      {
+        "page": 14,
+        "url": "https://upload.wikimedia.org/wikivoyage/ru/8/85/Passport_3700003000.pdf#page=14",
+        "observation": "Схематические планы участка и здания хранились в БТИ и областном управлении культуры; не получены."
+      }
+    ]
+  },
+  "additionalSource": {
+    "url": "https://culture37.ru/object/zemskoe-uchilishhe-nyne-nachalnaya-shkola/",
+    "facts": "Официальная карточка 1904, современный адрес 102/8, назначение торгово-производственное, состояние удовлетворительное; не констатация состояния на конкретную дату 2026. В действующем перечне и охранном обязательстве 102/18; сохранить альтернативу, не считать два разных объекта автоматически."
+  },
+  "decision": "Дореволюционный исходный контур и точный фасад не установлены, раннего отдельного фото не найдено. Не моделировать современный общий объём; поздние 376 м² не переносить. Архивные и БТИ документы не запрашивались.",
+  "noCanonicalEdits": true
+}

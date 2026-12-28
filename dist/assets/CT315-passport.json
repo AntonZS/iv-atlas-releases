@@ -1,0 +1,70 @@
+{
+  "id": "CT315",
+  "sourceRecord": "A50 (existing source-only in src/north-source-082/north-source-passports.json; extend same source record with new local partial asset, not duplicate source identity)",
+  "queueId": "OKN-DEC-ensemble-100",
+  "name": "Ситцепечатный / отбельно-печатный корпус (лит.А50) фабрики Кокушкиных и Маракушевых — только два производственных крыла",
+  "address": "Жиделёва 1, лит. А50",
+  "date": "1912 in GIKЭ 24.12.2024 pp6–8; 1914 in GIKЭ 27.11.2026 pp22,27,32; no primary construction documentation reconciles dates. Pre-1917 phase supported by both.",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/af1/tsbrx82u96o592d194n7inka2ctggts2/Акт%20ГИКЭ%20Иваново_НИМ_ЭЦП_ЮРЛИЦО..pdf",
+      "sha256": "e14d1db21c4631e912a439ef91b93d800ef3bd019d7d554ab950e417aad19499",
+      "pages": "27–32,55–56 actual source read and raster p28/p32/p56 visually inspected before cloud reset",
+      "evidence": "p27 explicit two three-storey production blocks each 24.5×52.7m, height each storey 5.5m (datum no as-built section), column spacing 6×4.8m, reinforced concrete frame with large rectangular glazing. p28 author west elevation and current photos (scale bar conflicts with text width: native x~12–1409, 20m bar241px yields ~116m vs text81.4, use rhythm not metric). p29 details, p30 east rebuilt XXI, 1990s old portal image. p32 author plans based on 1980–90 surveyed documentation GPI-6 and workshop Dryazgov; not original 1912/1914 drawings. Native XREF118 1160×1641, scale153px/20m (x890–1043), left wing approx x270–463, right x653–843, actual production body y663–1061; approximate width25.23/24.84, depth52.03m; full plan gross and staircase heads ~82.9×59.5, text overall81.4×52.7 may omit protrusions, unresolved. p56 historically valuable outline through 1950s not pre1917 phase survey. Adopt direct text individual two measured dimensions, not whole U or arbitrary late cut; p32 center spacing rough x365→748 (383px×20/153=50.065m), gap25.565m. Relative arrangement estimated local only."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/66c/pc4gc0zu6ywx2t91mu30zqly3egcx6ii/Акт%20ГИКЭ.pdf#page=8",
+      "date": "24.12.2024",
+      "pages": "5–8 actual web text re-read",
+      "evidence": "Original U-shaped composition: two parallel production halls connected by original auxiliary/stair part. Additional central inserted block probably early1920s; two large silicate L additions 1980–84; many technical additions. Technical fourth above central phase not dated, historical windows lost and historic roof colour unknown. Do not assume central later insert seam from generic plan. Earlier date1912 conflicts 2026 date1914; no resolution claimed."
+    }
+  ],
+  "model": "Partial/local two original production bodies only, rectangles24.5×52.7m each, 3×5.5m storeys, relative centre separation50.065m inferred from p32. Missing original connector and unresolved 1920s insertion, uncertain staircase heads, east 21c rebuild, all 1980–84 additions excluded; NOT complete historic U or whole A50. Separate disconnected groups intentional. Four short/eleven long schematic window bays based on documented column grid and plan; opaque inset glass, simplified concrete/brick rendering, roof height/profile and exact fenestration/colors estimates, no interiors. North/south/west preserved exterior source only; eastern facades generic and uncertain. No absolute placement, no scale to current OSM or Vlasov.",
+  "geometry": {
+    "wingWidthM": 24.5,
+    "wingLengthM": 52.7,
+    "wingAreaM2": 1291.15,
+    "totalAreaM2": 2582.3,
+    "threeStoreyHeightM": 16.5,
+    "roofRiseEstimatedM": 2.5,
+    "relativeCenterSpacingM": 50.06535947712418,
+    "spacingEstimated": true
+  },
+  "noDuplicate": "CT26 A61 old weaving, CT27 A38 finishing, CT28 south A43 dyeing. A50 existing source-only record, new partial gallery CT315 not replacing or duplicating whole estate.",
+  "rights": "Own trace and original model only. No source photo/scans/drawing reproduced; source citations and factual measurements.",
+  "actualQA": {
+    "sha256": "279eb10d8cf805b37a0b42891b1298a8b8f08e42dd2765bb01c02d00b2fc2b3a",
+    "finite": true,
+    "triangles": 37528,
+    "degenerateTriangles": 0,
+    "nodes": 3128,
+    "groups": 2,
+    "groupsIntentionallySeparate": true,
+    "eachGroup": {
+      "nodes": 1564,
+      "groundedAABBConnected": 1564,
+      "triangles": 18764,
+      "bodyAreaM2": 1291.1500689506538,
+      "roofAreaM2": 1337.8300011825559,
+      "fullProjectionM2": 1337.8300011825559,
+      "bodyUncoveredByRoofM2": 0
+    },
+    "totalBodyAreaM2": 2582.3001379013076,
+    "totalFullProjectionM2": 2675.6600023651117,
+    "bodyGapM": 25.565359115600586,
+    "gltfBoundsM": [
+      [
+        -37.58267975,
+        0,
+        -26.64999962
+      ],
+      [
+        37.58267975,
+        19,
+        26.64999962
+      ]
+    ],
+    "visual": "Own screenshot inspected, two separated rectangular wings intentionally missing connector and later adjuncts. Schematic glazing/frame rhythm, roof interpreted. Caption explicitly partial, no geography. No watertight or historical fidelity claim.",
+    "independentQA": "Independent archival actual local PASS: exact archive and GLB; two grounded AABB groups, 1564 nodes and 18764 tris each, 9 directly grounded per group; body width24.5 length52.7 height16.5 per source; roof25.1×53.3 bottom16.5 top19 inferred envelope, both cover bodies; body gap25.565m estimate/roof gap24.965m. Source 2026 pp22/27 1914, p32 diagram based on 1980–90 survey documentation; p29 parapets/attics omitted or simplified. 2024 pp6–8 1912, original U connector and later insert/1980–84 additions not included. Historic roof form/color not confirmed, modern flat portion noted. Partial schematic only, no placement."
+  }
+}

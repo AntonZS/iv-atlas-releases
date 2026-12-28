@@ -1,0 +1,34 @@
+{
+  "scope": "Local independent decoded GLB geometry QA. No GIS placement. AABB connectivity necessary not sufficient; no fabricated room layout or historical size certification.",
+  "sha256": "15e41d5812f08b99396f176be0b3ab7caf230c5288d4d2b2a9cf7aef1843cac3",
+  "bytes": 83176,
+  "activeMeshNodes": 8,
+  "triangles": 1668,
+  "zeroAreaTriangles": 0,
+  "finite": true,
+  "bodyAreaM2": 75.99999904632568,
+  "bodyAreaSourceProxyM2": 76.0,
+  "bodyWidthDepthHeightM": [
+    6.079999923706055,
+    12.5,
+    3.200000047683716
+  ],
+  "bodyVsRoofAndGableGapM2": 0.0,
+  "roofAreaM2": 80.17920248107907,
+  "fullProjectionM2": 80.71065113601685,
+  "groundMinM": 0.0,
+  "boundsMinM": [
+    -3.1600000858306885,
+    0.0,
+    -6.369999885559082
+  ],
+  "boundsMaxM": [
+    3.1600000858306885,
+    5.800000190734863,
+    6.489999771118164
+  ],
+  "weldedComponents": 41,
+  "connectedToMainAABB": 41,
+  "unreached": [],
+  "decision": "PASS local metric proxy, independent absolute placement HOLD"
+}

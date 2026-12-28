@@ -1,0 +1,33 @@
+{
+  "status": "PASS two separate retained current-site buildings, no historic survey",
+  "pairOverlapM2": 0,
+  "pairMinClearanceM": 2.406390586953939,
+  "all85SceneOverlapM2": 0,
+  "V17Roads14OverlapM2": 0,
+  "labels52OverlapM2": 0,
+  "currentBuilding19OverlapM2": 0,
+  "currentPaths34CrossM": 0,
+  "actualGLTFLoader": [
+    {
+      "id": "MURASHKIN-DZERZHINSKOGO-3",
+      "meshes": 269,
+      "triangles": 3224,
+      "capAreaM2": 158.7125430425483,
+      "capMinM": 0.10000031902452378,
+      "bottomMaxM": -0.15000010886718584,
+      "probes": 90,
+      "modelY": 23.14475029050507
+    },
+    {
+      "id": "MURASHKIN-DZERZHINSKOGO-5",
+      "meshes": 192,
+      "triangles": 2300,
+      "capAreaM2": 182.92268531216192,
+      "capMinM": 0.10000060424357216,
+      "bottomMaxM": -0.14999920814821266,
+      "probes": 117,
+      "modelY": 22.746089352150058
+    }
+  ],
+  "sourceVisual": "Actually viewed 2013 inner p5 (separate cadastral plots, 1907 store and midXIX stone/wood house), 2024 p11 fig2 actual both detached retained, and own two previews. Official #353 broad district, no invented CT/curated queue."
+}

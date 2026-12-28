@@ -1,0 +1,3820 @@
+{
+  "id": "WALK-S004-CORR-206-CLIP",
+  "status": "Candidate mask-clear corrected modern named corridor only; not historical measured width/level. Old WALK-S004-01 suspended with CT206. No strict road reclassification yet.",
+  "sourceWay": "41422254",
+  "pointsLegacyXN": [
+    [
+      20.551195091233673,
+      -771.3473114285167
+    ],
+    [
+      -23.58503847592998,
+      -629.3316829446256
+    ],
+    [
+      -28.71347206753651,
+      -613.3538819126366
+    ]
+  ],
+  "lengthPhysicalM": 172.65137246514018,
+  "durationAt1p35msSeconds": 127.88990552973347,
+  "maskCriterion": "Centerline clipped to outside exact 2m physical buffer of all research masks; visual width2m, >=1m margin. Clip follows same modern source segment, no arbitrary reposition/joins.",
+  "clearances": [
+    {
+      "kind": "kokuy",
+      "id": "pokrovStudyMask",
+      "centerClearanceM": 2.0000000000000258,
+      "ribbonClearanceM": 1.0119475123606034,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "kokuy",
+      "id": "lowerHistoricGraphicMask",
+      "centerClearanceM": 2.0000000000000537,
+      "ribbonClearanceM": 1.0025067475257428,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "CT206 candidate actual GLB",
+      "id": "CT206",
+      "centerClearanceM": 9.226675239695785,
+      "ribbonClearanceM": 8.22667523969576,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "678845935",
+      "centerClearanceM": 9.273891335828376,
+      "ribbonClearanceM": 8.27389133582835,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709595",
+      "centerClearanceM": 9.523758957077886,
+      "ribbonClearanceM": 8.523758957077867,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "678845934",
+      "centerClearanceM": 9.539639953302911,
+      "ribbonClearanceM": 8.539639953302892,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709584",
+      "centerClearanceM": 9.593841130616962,
+      "ribbonClearanceM": 8.59384113061695,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709590",
+      "centerClearanceM": 9.734368472808175,
+      "ribbonClearanceM": 8.734368472808152,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709581",
+      "centerClearanceM": 9.986191554961636,
+      "ribbonClearanceM": 8.986191554961621,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "678845932",
+      "centerClearanceM": 10.167453783292999,
+      "ribbonClearanceM": 9.167453783292972,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "678845933",
+      "centerClearanceM": 10.25146182527349,
+      "ribbonClearanceM": 9.251461825273475,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709596",
+      "centerClearanceM": 11.64989398547872,
+      "ribbonClearanceM": 10.6498939854787,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "ct-103",
+      "centerClearanceM": 11.92133217988604,
+      "ribbonClearanceM": 10.921332179886019,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.023476695870174,
+      "ribbonClearanceM": 11.023476695870153,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.043938407392465,
+      "ribbonClearanceM": 11.04393840739245,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.06409050647928,
+      "ribbonClearanceM": 11.064090506479259,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.085548447200562,
+      "ribbonClearanceM": 11.08554844720054,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.106010158722855,
+      "ribbonClearanceM": 11.106010158722839,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.116726403121465,
+      "ribbonClearanceM": 11.116726403121445,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.127969112945369,
+      "ribbonClearanceM": 11.127969112945353,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.135325885077005,
+      "ribbonClearanceM": 11.135325885076988,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.13971416349108,
+      "ribbonClearanceM": 11.139714163491059,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.143076970576093,
+      "ribbonClearanceM": 11.143076970576077,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709600",
+      "centerClearanceM": 12.143363178555035,
+      "ribbonClearanceM": 11.143363178555017,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.155693989486958,
+      "ribbonClearanceM": 11.15569398948694,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.162919204114708,
+      "ribbonClearanceM": 11.162919204114692,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.175939695686116,
+      "ribbonClearanceM": 11.175939695686097,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.196091794772927,
+      "ribbonClearanceM": 11.196091794772908,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "ct-103",
+      "centerClearanceM": 12.21674971660214,
+      "ribbonClearanceM": 11.216749716602122,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709583",
+      "centerClearanceM": 12.459529092891533,
+      "ribbonClearanceM": 11.459529092891515,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "graphicBlockInset5m",
+      "id": "Q128",
+      "centerClearanceM": 12.942924839576447,
+      "ribbonClearanceM": 11.942924839576428,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709585",
+      "centerClearanceM": 13.16823033700978,
+      "ribbonClearanceM": 12.168230337009758,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709586",
+      "centerClearanceM": 13.7390562105469,
+      "ribbonClearanceM": 12.739056210546906,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "678845937",
+      "centerClearanceM": 17.944598765682983,
+      "ribbonClearanceM": 16.944598765682965,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "88564751",
+      "centerClearanceM": 26.442869722829712,
+      "ribbonClearanceM": 25.442869722829716,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "graphicBlockInset5m",
+      "id": "Q162",
+      "centerClearanceM": 26.968562955889816,
+      "ribbonClearanceM": 25.968562955889798,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "kokuy",
+      "id": "historic1899ShoulderMaskRaw",
+      "centerClearanceM": 32.0187707900621,
+      "ribbonClearanceM": 31.02133386948904,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "712211097",
+      "centerClearanceM": 35.47287080931457,
+      "ribbonClearanceM": 34.47287080931455,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "107709594",
+      "centerClearanceM": 38.80512761312079,
+      "ribbonClearanceM": 37.814126699945405,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "kokuy",
+      "id": "researchMask",
+      "centerClearanceM": 46.88249607336406,
+      "ribbonClearanceM": 45.88718174220256,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "currentOSMBuilding",
+      "id": "88587356",
+      "centerClearanceM": 50.36184852854475,
+      "ribbonClearanceM": 49.373259576753696,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "pokrov",
+      "centerClearanceM": 81.97247050303973,
+      "ribbonClearanceM": 80.97643774149198,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 84.22695773210587,
+      "ribbonClearanceM": 83.23904515925054,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 84.50462529749738,
+      "ribbonClearanceM": 83.52262728038399,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 85.19279983526737,
+      "ribbonClearanceM": 84.2019782874608,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 86.12605876638041,
+      "ribbonClearanceM": 85.12943342336237,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 88.69485854104475,
+      "ribbonClearanceM": 87.69506960584374,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 92.13181587067635,
+      "ribbonClearanceM": 91.1385958987257,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 94.08009711911568,
+      "ribbonClearanceM": 93.0985431627759,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 94.14708380650582,
+      "ribbonClearanceM": 93.16012016219614,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 94.69871235156123,
+      "ribbonClearanceM": 93.7104562041036,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 95.53915938452577,
+      "ribbonClearanceM": 94.54468197334995,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 96.34406411744752,
+      "ribbonClearanceM": 95.36205011450535,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 97.8611818285869,
+      "ribbonClearanceM": 96.86124966999432,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 98.2191025187081,
+      "ribbonClearanceM": 97.22247200270412,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 100.98665492479697,
+      "ribbonClearanceM": 99.98960004345659,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 102.78324141010872,
+      "ribbonClearanceM": 101.78661089410474,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 102.82852895252871,
+      "ribbonClearanceM": 101.83557552787738,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 104.84374882623494,
+      "ribbonClearanceM": 103.85640171455107,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 109.91832040798111,
+      "ribbonClearanceM": 108.91842368317798,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 110.81200364903076,
+      "ribbonClearanceM": 109.82351840129344,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 115.29798220725533,
+      "ribbonClearanceM": 114.30900427863655,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 122.07872838034469,
+      "ribbonClearanceM": 121.09441755487799,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 124.80636647084285,
+      "ribbonClearanceM": 123.8217268067943,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 126.47605375318088,
+      "ribbonClearanceM": 125.48950957548034,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 126.83758003336217,
+      "ribbonClearanceM": 125.85221017887471,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 127.84109604808552,
+      "ribbonClearanceM": 126.85558791049904,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 128.86403507525498,
+      "ribbonClearanceM": 127.86740455925099,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 131.3186944160244,
+      "ribbonClearanceM": 130.33049024524036,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 132.06460418462828,
+      "ribbonClearanceM": 131.07772621918855,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 132.996536295303,
+      "ribbonClearanceM": 132.00918973877629,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 134.04969707042503,
+      "ribbonClearanceM": 133.04980124758805,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 134.6881352150633,
+      "ribbonClearanceM": 133.6991967044176,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 135.03590192132432,
+      "ribbonClearanceM": 134.04797088009926,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 137.32686703802923,
+      "ribbonClearanceM": 136.32825114123668,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 140.20145695271196,
+      "ribbonClearanceM": 139.2056537667675,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 151.85749863274503,
+      "ribbonClearanceM": 150.8670435074741,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov",
+      "centerClearanceM": 168.16685323870837,
+      "ribbonClearanceM": 167.16973870419756,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "center07",
+      "centerClearanceM": 182.38156025508857,
+      "ribbonClearanceM": 181.39476511964472,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 182.8379447843514,
+      "ribbonClearanceM": 181.85105258950648,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 183.8561081045794,
+      "ribbonClearanceM": 182.86995651986012,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 187.3788669354291,
+      "ribbonClearanceM": 186.39467525173896,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "pokrov-street",
+      "centerClearanceM": 189.71489154531125,
+      "ribbonClearanceM": 188.72245925550308,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 190.06407280242493,
+      "ribbonClearanceM": 189.0716400119317,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 190.50621234505846,
+      "ribbonClearanceM": 189.50828742062328,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 190.818067194158,
+      "ribbonClearanceM": 189.8201483535124,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 190.92445942399956,
+      "ribbonClearanceM": 189.9422755564132,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 192.42941733249558,
+      "ribbonClearanceM": 191.43153030672624,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 192.82276851275705,
+      "ribbonClearanceM": 191.82488939865652,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 193.11081863145813,
+      "ribbonClearanceM": 192.11294520995418,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 194.49289239416467,
+      "ribbonClearanceM": 193.51166264042223,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 194.74605166968155,
+      "ribbonClearanceM": 193.74820994896203,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 195.1403927529021,
+      "ribbonClearanceM": 194.14255871401946,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 195.4526468134951,
+      "ribbonClearanceM": 194.45481902396713,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 197.0641259692646,
+      "ribbonClearanceM": 196.06632915084933,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 197.45713395859323,
+      "ribbonClearanceM": 196.45934451752842,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 197.7703739229529,
+      "ribbonClearanceM": 196.77259052331107,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 198.04862168411034,
+      "ribbonClearanceM": 197.0503045384395,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 198.0823251044447,
+      "ribbonClearanceM": 197.09917291837232,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 199.38094060461995,
+      "ribbonClearanceM": 198.38318788619029,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 199.77531186824442,
+      "ribbonClearanceM": 198.77756662745324,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 200.0872147062243,
+      "ribbonClearanceM": 199.0894752250109,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 201.32318389188987,
+      "ribbonClearanceM": 200.32566739703336,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 201.6916363837401,
+      "ribbonClearanceM": 200.70672807304047,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 201.69881360684337,
+      "ribbonClearanceM": 200.7011042677636,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 202.09222608944071,
+      "ribbonClearanceM": 201.09452425391498,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 202.40511288753567,
+      "ribbonClearanceM": 201.40741660594,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 204.01579570043643,
+      "ribbonClearanceM": 203.0181292791835,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 204.0182659475503,
+      "ribbonClearanceM": 203.020793667086,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 204.41019501051915,
+      "ribbonClearanceM": 203.41253586676595,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 204.62734280749638,
+      "ribbonClearanceM": 203.63074846191995,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 204.72346906611213,
+      "ribbonClearanceM": 203.72581572419386,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 205.31977790011345,
+      "ribbonClearanceM": 204.33326641518147,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 206.3338300139,
+      "ribbonClearanceM": 205.3362058024086,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 206.72727006974912,
+      "ribbonClearanceM": 205.7296531636758,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 207.01538389968997,
+      "ribbonClearanceM": 206.0177722439008,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 207.8363952657047,
+      "ribbonClearanceM": 206.8488420747085,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 207.96077020608405,
+      "ribbonClearanceM": 206.96520702136388,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 208.10065344276887,
+      "ribbonClearanceM": 207.11346367864715,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 208.65134640998562,
+      "ribbonClearanceM": 207.65376428431188,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 209.04539398858202,
+      "ribbonClearanceM": 208.0478186201046,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 209.35868887108896,
+      "ribbonClearanceM": 208.36111914913212,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 210.167305402879,
+      "ribbonClearanceM": 209.18327743799662,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 210.4406803640571,
+      "ribbonClearanceM": 209.45705332861326,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 210.9695320285498,
+      "ribbonClearanceM": 209.97199096897927,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 211.02982593852832,
+      "ribbonClearanceM": 210.03652382124238,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 211.03000126142257,
+      "ribbonClearanceM": 210.03852217857562,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 211.11106645638563,
+      "ribbonClearanceM": 210.11554370697527,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 211.32155783637378,
+      "ribbonClearanceM": 210.32712249508722,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 211.54303945868725,
+      "ribbonClearanceM": 210.54353464003867,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 212.5880287845908,
+      "ribbonClearanceM": 211.60680583621053,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 212.87097099599868,
+      "ribbonClearanceM": 211.88932855480107,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "gandurin07",
+      "centerClearanceM": 213.75888866092444,
+      "ribbonClearanceM": 212.758919777668,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "gandurin07",
+      "centerClearanceM": 213.92486917596486,
+      "ribbonClearanceM": 212.92490159993926,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 214.7084209096355,
+      "ribbonClearanceM": 213.71519912763333,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 215.09600926411028,
+      "ribbonClearanceM": 214.11110961658008,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 215.38900836558471,
+      "ribbonClearanceM": 214.40374088809028,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 217.6885715326904,
+      "ribbonClearanceM": 216.70046406580505,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 217.99110608906562,
+      "ribbonClearanceM": 217.00268071040966,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 218.12014476902317,
+      "ribbonClearanceM": 217.12821226339435,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 220.36318263979098,
+      "ribbonClearanceM": 219.37231168267843,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 221.29792511467258,
+      "ribbonClearanceM": 220.30603510173677,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 222.13901725446817,
+      "ribbonClearanceM": 221.14642017377795,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 222.98576098509045,
+      "ribbonClearanceM": 221.99249382685355,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 223.84097721797997,
+      "ribbonClearanceM": 222.8470765389884,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 224.70168730166216,
+      "ribbonClearanceM": 223.70718866580256,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 225.21553564344384,
+      "ribbonClearanceM": 224.21617670721787,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 225.57070711662223,
+      "ribbonClearanceM": 224.57564565273725,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 227.36165272594985,
+      "ribbonClearanceM": 226.36201860876332,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 228.209593426354,
+      "ribbonClearanceM": 227.21327925398782,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 229.52526746442973,
+      "ribbonClearanceM": 228.525437770664,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 229.896027416907,
+      "ribbonClearanceM": 228.89890004744794,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 231.6053230693467,
+      "ribbonClearanceM": 230.60749332630155,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 231.70545014424755,
+      "ribbonClearanceM": 230.70550035814267,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 233.33697796912801,
+      "ribbonClearanceM": 232.33855227937636,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 233.9012535788374,
+      "ribbonClearanceM": 232.9012551083052,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 235.0899702197881,
+      "ribbonClearanceM": 234.0910505333389,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 236.11318868848738,
+      "ribbonClearanceM": 235.11320899348564,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 236.86487837460564,
+      "ribbonClearanceM": 235.86556283740433,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 238.33984467261047,
+      "ribbonClearanceM": 237.33994747082286,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 238.65977939077104,
+      "ribbonClearanceM": 237.66016189952126,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "gandurin07",
+      "centerClearanceM": 241.92269734367144,
+      "ribbonClearanceM": 240.92559410515852,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "gandurin07",
+      "centerClearanceM": 243.87797495542807,
+      "ribbonClearanceM": 242.88065335220443,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 245.3065173771598,
+      "ribbonClearanceM": 244.31176173760988,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 245.31857014634798,
+      "ribbonClearanceM": 244.3232763830762,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 246.7970892069874,
+      "ribbonClearanceM": 245.80336620880144,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 250.4010039173665,
+      "ribbonClearanceM": 249.41160264000726,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 251.9158971012646,
+      "ribbonClearanceM": 250.92777861351615,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 254.52540714613227,
+      "ribbonClearanceM": 253.53739830436442,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 255.9433167219459,
+      "ribbonClearanceM": 254.9607841537012,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 256.8342736566898,
+      "ribbonClearanceM": 255.83830193953474,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "water",
+      "id": 0,
+      "centerClearanceM": 260.48858454451545,
+      "ribbonClearanceM": 259.4919540285115,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 260.4914654837367,
+      "ribbonClearanceM": 259.4956286299469,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 264.1501839267352,
+      "ribbonClearanceM": 263.154480178274,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "gandurin07",
+      "centerClearanceM": 266.0466536206836,
+      "ribbonClearanceM": 265.0466671717612,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 267.8084786402037,
+      "ribbonClearanceM": 266.812906499276,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 268.47619501826796,
+      "ribbonClearanceM": 267.4839213902406,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 268.54066031721845,
+      "ribbonClearanceM": 267.5483383328762,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 268.57747262820084,
+      "ribbonClearanceM": 267.58527066495134,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 269.2818040487948,
+      "ribbonClearanceM": 268.2889813434611,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 270.02805637426064,
+      "ribbonClearanceM": 269.0347527629836,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 270.7787841939836,
+      "ribbonClearanceM": 269.78501882237833,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 271.4682539475598,
+      "ribbonClearanceM": 270.47281161982033,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 271.53336862526163,
+      "ribbonClearanceM": 270.53916002284086,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "georg",
+      "centerClearanceM": 271.59890649422726,
+      "ribbonClearanceM": 270.5991815289279,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 271.5989066287197,
+      "ribbonClearanceM": 270.59918166345204,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 272.28628016893583,
+      "ribbonClearanceM": 271.29165136909995,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 272.9927363020793,
+      "ribbonClearanceM": 272.0046304539569,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 273.15118849669034,
+      "ribbonClearanceM": 272.1612730796564,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 273.3499183538516,
+      "ribbonClearanceM": 272.3583446435295,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 273.59026817320006,
+      "ribbonClearanceM": 272.59718656885065,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 273.86981763501103,
+      "ribbonClearanceM": 272.87537844691985,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 274.5971275184858,
+      "ribbonClearanceM": 273.6013304555909,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 274.5971275184858,
+      "ribbonClearanceM": 273.6013304555909,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 275.00098683947385,
+      "ribbonClearanceM": 274.0050065455038,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 275.42413993608824,
+      "ribbonClearanceM": 274.42806347475283,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 275.63639627169647,
+      "ribbonClearanceM": 274.6366952155646,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 275.8295234248762,
+      "ribbonClearanceM": 274.83353501579796,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 277.7028827041618,
+      "ribbonClearanceM": 276.70734024297565,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 279.55696754034625,
+      "ribbonClearanceM": 278.5626539080073,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 279.63198338297775,
+      "ribbonClearanceM": 278.6369162579636,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 281.5677194095992,
+      "ribbonClearanceM": 280.5731446048985,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 283.5099548705052,
+      "ribbonClearanceM": 282.5158885081395,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 285.45808619136795,
+      "ribbonClearanceM": 284.47135138070104,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 285.45855710095185,
+      "ribbonClearanceM": 284.4650144744236,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 287.41425630904644,
+      "ribbonClearanceM": 286.4212516724779,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "center07",
+      "centerClearanceM": 288.64001141513853,
+      "ribbonClearanceM": 287.64735796026775,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 294.0033920678952,
+      "ribbonClearanceM": 293.0088491781465,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 299.28358473215457,
+      "ribbonClearanceM": 298.29577790447723,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 299.9691969380646,
+      "ribbonClearanceM": 298.9820737132158,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 300.06046143508223,
+      "ribbonClearanceM": 299.0605889411123,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 300.97886680280936,
+      "ribbonClearanceM": 299.9790283767154,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 301.6818444502467,
+      "ribbonClearanceM": 300.6961537344182,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 303.417109159733,
+      "ribbonClearanceM": 302.43290832877614,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 305.1314183601725,
+      "ribbonClearanceM": 304.1318219141461,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 305.17460525329903,
+      "ribbonClearanceM": 304.1919491216723,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 306.1628001703476,
+      "ribbonClearanceM": 305.1628073278598,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 306.9539508670241,
+      "ribbonClearanceM": 305.97289174270526,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 308.61464409976276,
+      "ribbonClearanceM": 307.6327285132476,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 309.31574235940656,
+      "ribbonClearanceM": 308.316485934653,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 310.2455026927965,
+      "ribbonClearanceM": 309.2455256048071,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 310.576683892635,
+      "ribbonClearanceM": 309.5931699219393,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 312.4193286934204,
+      "ribbonClearanceM": 311.43437602590313,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 313.53145710619003,
+      "ribbonClearanceM": 312.53263037523817,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 314.28233804249993,
+      "ribbonClearanceM": 313.29602771130607,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "actualGLB",
+      "id": "civic07",
+      "centerClearanceM": 314.3551809671693,
+      "ribbonClearanceM": 313.35626451172203,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 314.3622162922441,
+      "ribbonClearanceM": 313.36236153062686,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 314.60981995311477,
+      "ribbonClearanceM": 313.6108719309942,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 315.0535288466386,
+      "ribbonClearanceM": 314.05357834849855,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 316.1643638645703,
+      "ribbonClearanceM": 315.17677443567715,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 316.5971862132297,
+      "ribbonClearanceM": 315.60456489736566,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 317.7754912883015,
+      "ribbonClearanceM": 316.77717651656974,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 318.0670296829557,
+      "ribbonClearanceM": 317.07823779306364,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 318.5106917744342,
+      "ribbonClearanceM": 317.51105770338665,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 319.9889942880834,
+      "ribbonClearanceM": 318.99907416941284,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 321.92991203112973,
+      "ribbonClearanceM": 320.93893571930715,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 322.049437529228,
+      "ribbonClearanceM": 321.0517097565018,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 322.6906161958955,
+      "ribbonClearanceM": 321.6912933179475,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 324.6421280819656,
+      "ribbonClearanceM": 323.64840312691103,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 324.98654563831116,
+      "ribbonClearanceM": 323.99455251656195,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 325.81556630308205,
+      "ribbonClearanceM": 324.8286117875013,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 326.3507890243663,
+      "ribbonClearanceM": 325.35371681894105,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 326.8993866605148,
+      "ribbonClearanceM": 325.9004582504281,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 327.02510218673865,
+      "ribbonClearanceM": 326.0328442669982,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 327.47559316666604,
+      "ribbonClearanceM": 326.48439509192025,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 329.4569457345274,
+      "ribbonClearanceM": 328.4662838408866,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 329.97714965961103,
+      "ribbonClearanceM": 328.986770781635,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 330.3945809151385,
+      "ribbonClearanceM": 329.39538235181453,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 330.6780712531637,
+      "ribbonClearanceM": 329.6817173520556,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 331.13731901131933,
+      "ribbonClearanceM": 330.1388618872937,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "pokrov-street",
+      "centerClearanceM": 331.1416096057012,
+      "ribbonClearanceM": 330.1561717881551,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 331.9381433089413,
+      "ribbonClearanceM": 330.94919862491815,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 332.4912120873953,
+      "ribbonClearanceM": 331.5016760510349,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 334.4670784555841,
+      "ribbonClearanceM": 333.47996645507834,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 334.76749116878045,
+      "ribbonClearanceM": 333.7787339396747,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 335.4032620718183,
+      "ribbonClearanceM": 334.40534643011085,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 337.04217440189854,
+      "ribbonClearanceM": 336.0570031131561,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 337.55195514385764,
+      "ribbonClearanceM": 336.56416823412036,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 339.66290694584796,
+      "ribbonClearanceM": 338.67977905378086,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 340.09943310662305,
+      "ribbonClearanceM": 339.11254953230525,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 340.6831269953477,
+      "ribbonClearanceM": 339.68323648045856,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 340.7006535819644,
+      "ribbonClearanceM": 339.7007687696414,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 342.32767924041974,
+      "ribbonClearanceM": 341.34669021204155,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 342.65742709976143,
+      "ribbonClearanceM": 341.67146515574626,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 343.8757482646806,
+      "ribbonClearanceM": 342.8758499448936,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 345.03604224137666,
+      "ribbonClearanceM": 344.05343687639703,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 345.22702500943564,
+      "ribbonClearanceM": 344.24200151835737,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 348.67007389421707,
+      "ribbonClearanceM": 347.6701646643305,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 349.3308888396983,
+      "ribbonClearanceM": 348.33881555616057,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 352.07620315255616,
+      "ribbonClearanceM": 351.084792383101,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 353.4631413796809,
+      "ribbonClearanceM": 352.4632221355802,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 356.47758694317366,
+      "ribbonClearanceM": 355.4837382684761,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 356.5544750587867,
+      "ribbonClearanceM": 355.56408104194713,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 358.07793101509407,
+      "ribbonClearanceM": 357.0780029088689,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 360.68802753635975,
+      "ribbonClearanceM": 359.69024296017363,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 360.81508778917083,
+      "ribbonClearanceM": 359.81727513657256,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 360.82782771362173,
+      "ribbonClearanceM": 359.83004064489904,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 360.90088193373805,
+      "ribbonClearanceM": 359.9079176101402,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 361.0522185779661,
+      "ribbonClearanceM": 360.0628708715242,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 363.9912606819184,
+      "ribbonClearanceM": 363.0004715794717,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 364.61259604021024,
+      "ribbonClearanceM": 363.6131576208576,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 365.3454725614581,
+      "ribbonClearanceM": 364.3534277668662,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 365.5694015004415,
+      "ribbonClearanceM": 364.58112564963614,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 369.80986590189343,
+      "ribbonClearanceM": 368.8187730038986,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 370.1036505470686,
+      "ribbonClearanceM": 369.1164697747656,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 373.3799174940394,
+      "ribbonClearanceM": 372.3819381488118,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 374.29406430529224,
+      "ribbonClearanceM": 373.3039517635615,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 374.65694461357197,
+      "ribbonClearanceM": 373.6708788282654,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 375.0586547833266,
+      "ribbonClearanceM": 374.0654329870094,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "civic07",
+      "centerClearanceM": 377.7678294893141,
+      "ribbonClearanceM": 376.77227282568333,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 378.79602710900855,
+      "ribbonClearanceM": 377.80692060206786,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 379.2273197973101,
+      "ribbonClearanceM": 378.2423866307883,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 383.3167228954621,
+      "ribbonClearanceM": 382.3286459971054,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 383.8138536404092,
+      "ribbonClearanceM": 382.83006883893006,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 387.8552189506658,
+      "ribbonClearanceM": 386.8681917556995,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 393.8899370501694,
+      "ribbonClearanceM": 392.8899424316551,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 396.5451257414691,
+      "ribbonClearanceM": 395.54513324091704,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 402.58954485695307,
+      "ribbonClearanceM": 401.6072273307205,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 405.00166002269987,
+      "ribbonClearanceM": 404.018718256046,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 408.8340052391622,
+      "ribbonClearanceM": 407.8519727544644,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 409.6702388330354,
+      "ribbonClearanceM": 408.68626079319694,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 413.4590223829428,
+      "ribbonClearanceM": 412.4781150886516,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 414.0043150543165,
+      "ribbonClearanceM": 413.00738182900744,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 414.35161180256347,
+      "ribbonClearanceM": 413.3666516119503,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 418.098254046475,
+      "ribbonClearanceM": 417.1165729198689,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 419.04589257377125,
+      "ribbonClearanceM": 418.06000243976325,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 422.7506539275529,
+      "ribbonClearanceM": 421.76791728362133,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 423.75111084340136,
+      "ribbonClearanceM": 422.7643396286472,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 427.4163592543203,
+      "ribbonClearanceM": 426.43262059474444,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 428.46941203098004,
+      "ribbonClearanceM": 427.48180670327497,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 432.0936508499174,
+      "ribbonClearanceM": 431.10896073631426,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 433.1991344473056,
+      "ribbonClearanceM": 432.21073933616003,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 436.7838661910481,
+      "ribbonClearanceM": 435.7982721088033,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 437.93966138474644,
+      "ribbonClearanceM": 436.95051826412373,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "foundation",
+      "id": "georg",
+      "centerClearanceM": 441.4861557138554,
+      "ribbonClearanceM": 440.4997037350999,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 6,
+      "centerClearanceM": 507.5895861161187,
+      "ribbonClearanceM": 506.5901661454247,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "chimney",
+      "id": 3,
+      "centerClearanceM": 564.9025544208597,
+      "ribbonClearanceM": 563.9055688703415,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "chimney",
+      "id": 0,
+      "centerClearanceM": 567.8996740025344,
+      "ribbonClearanceM": 566.9018913225319,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 9,
+      "centerClearanceM": 902.5272514046378,
+      "ribbonClearanceM": 901.5379556007377,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 8,
+      "centerClearanceM": 922.99174097843,
+      "ribbonClearanceM": 922.0018042223986,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 7,
+      "centerClearanceM": 943.4737591912547,
+      "ribbonClearanceM": 942.4832277402394,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "chimney",
+      "id": 4,
+      "centerClearanceM": 966.0800051914731,
+      "ribbonClearanceM": 965.0961651125205,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 5,
+      "centerClearanceM": 1079.7241727069818,
+      "ribbonClearanceM": 1078.726446257838,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 4,
+      "centerClearanceM": 1090.733634202955,
+      "ribbonClearanceM": 1089.7349397874796,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 3,
+      "centerClearanceM": 1102.0281749651851,
+      "ribbonClearanceM": 1101.0287907738286,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "chimney",
+      "id": 2,
+      "centerClearanceM": 1140.7142801841246,
+      "ribbonClearanceM": 1139.715983253986,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 1,
+      "centerClearanceM": 1579.0489205707022,
+      "ribbonClearanceM": 1578.055921482511,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 0,
+      "centerClearanceM": 1583.156710344018,
+      "ribbonClearanceM": 1582.1700381921664,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 1,
+      "centerClearanceM": 1584.3591978000215,
+      "ribbonClearanceM": 1583.3747517943548,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 2,
+      "centerClearanceM": 1585.8353104220705,
+      "ribbonClearanceM": 1584.8532567617633,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "chimney",
+      "id": 1,
+      "centerClearanceM": 1625.7006365036254,
+      "ribbonClearanceM": 1624.7155587456004,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "water",
+      "id": 1,
+      "centerClearanceM": 1964.351675179589,
+      "ribbonClearanceM": 1963.3516751795892,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 0,
+      "centerClearanceM": 2013.9346726888102,
+      "ribbonClearanceM": 2012.948866759617,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 12,
+      "centerClearanceM": 2142.78732332557,
+      "ribbonClearanceM": 2141.788718405296,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 11,
+      "centerClearanceM": 2157.531396183516,
+      "ribbonClearanceM": 2156.5324521761404,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "factory",
+      "id": 10,
+      "centerClearanceM": 2172.3757971428704,
+      "ribbonClearanceM": 2171.3765648249905,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "chimney",
+      "id": 5,
+      "centerClearanceM": 2205.467914055716,
+      "ribbonClearanceM": 2204.469488051456,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 3,
+      "centerClearanceM": 2698.1031941571036,
+      "ribbonClearanceM": 2697.103725231169,
+      "ribbonOverlapM2": 0.0
+    },
+    {
+      "kind": "rail",
+      "id": 2,
+      "centerClearanceM": 2698.104739299144,
+      "ribbonClearanceM": 2697.1052710471804,
+      "ribbonOverlapM2": 0.0
+    }
+  ],
+  "failures": [],
+  "sourceComparison": {
+    "source1915Legacy": {
+      "p90M": 4.933167214381328,
+      "maxM": 6.608974873545478
+    },
+    "source1920Legacy": {
+      "p90M": 16.014933115296,
+      "maxM": 16.05064184099359
+    }
+  },
+  "DSMRelativeM": [
+    18.15690870584048,
+    19.209605708684908
+  ],
+  "maxSampledGradePercent": 2.785197886893809,
+  "cameraTrack": [
+    {
+      "distanceM": 0.0,
+      "legacyXN": [
+        20.551195091233673,
+        -771.3473114285167
+      ],
+      "groundY": 18.15690870584048
+    },
+    {
+      "distanceM": 0.9979848119372265,
+      "legacyXN": [
+        20.267285059416476,
+        -770.4337839626978
+      ],
+      "groundY": 18.18051076134555
+    },
+    {
+      "distanceM": 1.995969623874453,
+      "legacyXN": [
+        19.98337502759928,
+        -769.520256496879
+      ],
+      "groundY": 18.204112816850714
+    },
+    {
+      "distanceM": 2.9939544358116796,
+      "legacyXN": [
+        19.69946499578208,
+        -768.6067290310601
+      ],
+      "groundY": 18.22771487235584
+    },
+    {
+      "distanceM": 3.991939247748906,
+      "legacyXN": [
+        19.415554963964883,
+        -767.6932015652412
+      ],
+      "groundY": 18.251316927860987
+    },
+    {
+      "distanceM": 4.989924059686133,
+      "legacyXN": [
+        19.131644932147687,
+        -766.7796740994223
+      ],
+      "groundY": 18.274918983366113
+    },
+    {
+      "distanceM": 5.987908871623359,
+      "legacyXN": [
+        18.84773490033049,
+        -765.8661466336035
+      ],
+      "groundY": 18.302604112521728
+    },
+    {
+      "distanceM": 6.985893683560586,
+      "legacyXN": [
+        18.56382486851329,
+        -764.9526191677846
+      ],
+      "groundY": 18.33039996441529
+    },
+    {
+      "distanceM": 7.983878495497812,
+      "legacyXN": [
+        18.279914836696094,
+        -764.0390917019657
+      ],
+      "groundY": 18.35819581630884
+    },
+    {
+      "distanceM": 8.981863307435038,
+      "legacyXN": [
+        17.996004804878897,
+        -763.1255642361468
+      ],
+      "groundY": 18.38599166820236
+    },
+    {
+      "distanceM": 9.979848119372265,
+      "legacyXN": [
+        17.7120947730617,
+        -762.212036770328
+      ],
+      "groundY": 18.413787520095912
+    },
+    {
+      "distanceM": 10.977832931309491,
+      "legacyXN": [
+        17.4281847412445,
+        -761.2985093045091
+      ],
+      "groundY": 18.441583371989434
+    },
+    {
+      "distanceM": 11.975817743246719,
+      "legacyXN": [
+        17.144274709427304,
+        -760.3849818386902
+      ],
+      "groundY": 18.46937922388303
+    },
+    {
+      "distanceM": 12.973802555183946,
+      "legacyXN": [
+        16.860364677610107,
+        -759.4714543728714
+      ],
+      "groundY": 18.491960610340797
+    },
+    {
+      "distanceM": 13.971787367121172,
+      "legacyXN": [
+        16.57645464579291,
+        -758.5579269070525
+      ],
+      "groundY": 18.51007423608428
+    },
+    {
+      "distanceM": 14.969772179058396,
+      "legacyXN": [
+        16.292544613975714,
+        -757.6443994412336
+      ],
+      "groundY": 18.52818786182773
+    },
+    {
+      "distanceM": 15.967756990995625,
+      "legacyXN": [
+        16.008634582158514,
+        -756.7308719754147
+      ],
+      "groundY": 18.54630148757124
+    },
+    {
+      "distanceM": 16.96574180293285,
+      "legacyXN": [
+        15.724724550341318,
+        -755.817344509596
+      ],
+      "groundY": 18.56441511331466
+    },
+    {
+      "distanceM": 17.963726614870076,
+      "legacyXN": [
+        15.440814518524121,
+        -754.903817043777
+      ],
+      "groundY": 18.582528739058173
+    },
+    {
+      "distanceM": 18.9617114268073,
+      "legacyXN": [
+        15.156904486706921,
+        -753.9902895779582
+      ],
+      "groundY": 18.600642364801622
+    },
+    {
+      "distanceM": 19.95969623874453,
+      "legacyXN": [
+        14.872994454889724,
+        -753.0767621121392
+      ],
+      "groundY": 18.618755990545043
+    },
+    {
+      "distanceM": 20.957681050681757,
+      "legacyXN": [
+        14.589084423072528,
+        -752.1632346463205
+      ],
+      "groundY": 18.636869616288585
+    },
+    {
+      "distanceM": 21.955665862618982,
+      "legacyXN": [
+        14.305174391255331,
+        -751.2497071805016
+      ],
+      "groundY": 18.654983242032007
+    },
+    {
+      "distanceM": 22.953650674556208,
+      "legacyXN": [
+        14.021264359438135,
+        -750.3361797146827
+      ],
+      "groundY": 18.673096867775484
+    },
+    {
+      "distanceM": 23.951635486493437,
+      "legacyXN": [
+        13.737354327620938,
+        -749.4226522488639
+      ],
+      "groundY": 18.691210493518938
+    },
+    {
+      "distanceM": 24.949620298430663,
+      "legacyXN": [
+        13.453444295803738,
+        -748.509124783045
+      ],
+      "groundY": 18.709324119262416
+    },
+    {
+      "distanceM": 25.947605110367892,
+      "legacyXN": [
+        13.169534263986542,
+        -747.5955973172261
+      ],
+      "groundY": 18.727437745005872
+    },
+    {
+      "distanceM": 26.945589922305114,
+      "legacyXN": [
+        12.885624232169343,
+        -746.6820698514072
+      ],
+      "groundY": 18.745551370749382
+    },
+    {
+      "distanceM": 27.943574734242343,
+      "legacyXN": [
+        12.601714200352147,
+        -745.7685423855884
+      ],
+      "groundY": 18.76366499649283
+    },
+    {
+      "distanceM": 28.94155954617957,
+      "legacyXN": [
+        12.317804168534948,
+        -744.8550149197695
+      ],
+      "groundY": 18.78177862223628
+    },
+    {
+      "distanceM": 29.93954435811679,
+      "legacyXN": [
+        12.033894136717752,
+        -743.9414874539506
+      ],
+      "groundY": 18.799892247979763
+    },
+    {
+      "distanceM": 30.93752917005402,
+      "legacyXN": [
+        11.749984104900554,
+        -743.0279599881317
+      ],
+      "groundY": 18.818005873723244
+    },
+    {
+      "distanceM": 31.93551398199125,
+      "legacyXN": [
+        11.466074073083359,
+        -742.1144325223129
+      ],
+      "groundY": 18.833849114194567
+    },
+    {
+      "distanceM": 32.93349879392848,
+      "legacyXN": [
+        11.18216404126616,
+        -741.200905056494
+      ],
+      "groundY": 18.84891270620105
+    },
+    {
+      "distanceM": 33.9314836058657,
+      "legacyXN": [
+        10.898254009448962,
+        -740.2873775906751
+      ],
+      "groundY": 18.863976298207447
+    },
+    {
+      "distanceM": 34.92946841780292,
+      "legacyXN": [
+        10.614343977631766,
+        -739.3738501248563
+      ],
+      "groundY": 18.87903989021393
+    },
+    {
+      "distanceM": 35.92745322974015,
+      "legacyXN": [
+        10.330433945814567,
+        -738.4603226590374
+      ],
+      "groundY": 18.894103482220327
+    },
+    {
+      "distanceM": 36.92543804167738,
+      "legacyXN": [
+        10.04652391399737,
+        -737.5467951932185
+      ],
+      "groundY": 18.90916707422678
+    },
+    {
+      "distanceM": 37.9234228536146,
+      "legacyXN": [
+        9.76261388218017,
+        -736.6332677273996
+      ],
+      "groundY": 18.924230666233207
+    },
+    {
+      "distanceM": 38.92140766555183,
+      "legacyXN": [
+        9.478703850362976,
+        -735.7197402615808
+      ],
+      "groundY": 18.939294258239663
+    },
+    {
+      "distanceM": 39.91939247748906,
+      "legacyXN": [
+        9.194793818545778,
+        -734.8062127957619
+      ],
+      "groundY": 18.954357850246087
+    },
+    {
+      "distanceM": 40.91737728942629,
+      "legacyXN": [
+        8.91088378672858,
+        -733.892685329943
+      ],
+      "groundY": 18.969421442252543
+    },
+    {
+      "distanceM": 41.91536210136351,
+      "legacyXN": [
+        8.626973754911385,
+        -732.9791578641241
+      ],
+      "groundY": 18.984485034258967
+    },
+    {
+      "distanceM": 42.913346913300735,
+      "legacyXN": [
+        8.343063723094188,
+        -732.0656303983053
+      ],
+      "groundY": 18.999548626265423
+    },
+    {
+      "distanceM": 43.911331725237964,
+      "legacyXN": [
+        8.05915369127699,
+        -731.1521029324864
+      ],
+      "groundY": 19.014612218271907
+    },
+    {
+      "distanceM": 44.909316537175194,
+      "legacyXN": [
+        7.775243659459791,
+        -730.2385754666675
+      ],
+      "groundY": 19.029675810278306
+    },
+    {
+      "distanceM": 45.907301349112416,
+      "legacyXN": [
+        7.491333627642595,
+        -729.3250480008487
+      ],
+      "groundY": 19.04473940228476
+    },
+    {
+      "distanceM": 46.905286161049645,
+      "legacyXN": [
+        7.2074235958254,
+        -728.4115205350298
+      ],
+      "groundY": 19.059802994291186
+    },
+    {
+      "distanceM": 47.903270972986874,
+      "legacyXN": [
+        6.923513564008202,
+        -727.4979930692109
+      ],
+      "groundY": 19.07486658629767
+    },
+    {
+      "distanceM": 48.901255784924096,
+      "legacyXN": [
+        6.639603532191,
+        -726.584465603392
+      ],
+      "groundY": 19.089930178304066
+    },
+    {
+      "distanceM": 49.899240596861326,
+      "legacyXN": [
+        6.355693500373803,
+        -725.6709381375732
+      ],
+      "groundY": 19.10499377031055
+    },
+    {
+      "distanceM": 50.89722540879855,
+      "legacyXN": [
+        6.0717834685566086,
+        -724.7574106717543
+      ],
+      "groundY": 19.117257660923205
+    },
+    {
+      "distanceM": 51.895210220735784,
+      "legacyXN": [
+        5.78787343673941,
+        -723.8438832059354
+      ],
+      "groundY": 19.12368575393095
+    },
+    {
+      "distanceM": 52.893195032673006,
+      "legacyXN": [
+        5.503963404922212,
+        -722.9303557401165
+      ],
+      "groundY": 19.130113846938684
+    },
+    {
+      "distanceM": 53.89117984461023,
+      "legacyXN": [
+        5.220053373105014,
+        -722.0168282742977
+      ],
+      "groundY": 19.136541939946405
+    },
+    {
+      "distanceM": 54.889164656547464,
+      "legacyXN": [
+        4.936143341287819,
+        -721.1033008084788
+      ],
+      "groundY": 19.142970032954143
+    },
+    {
+      "distanceM": 55.88714946848469,
+      "legacyXN": [
+        4.6522333094706205,
+        -720.1897733426599
+      ],
+      "groundY": 19.149398125961884
+    },
+    {
+      "distanceM": 56.88513428042191,
+      "legacyXN": [
+        4.368323277653424,
+        -719.2762458768411
+      ],
+      "groundY": 19.1558262189696
+    },
+    {
+      "distanceM": 57.88311909235914,
+      "legacyXN": [
+        4.084413245836224,
+        -718.3627184110222
+      ],
+      "groundY": 19.160093826129465
+    },
+    {
+      "distanceM": 58.88110390429636,
+      "legacyXN": [
+        3.8005032140190274,
+        -717.4491909452033
+      ],
+      "groundY": 19.1623281227488
+    },
+    {
+      "distanceM": 59.87908871623358,
+      "legacyXN": [
+        3.516593182201831,
+        -716.5356634793844
+      ],
+      "groundY": 19.1645624193681
+    },
+    {
+      "distanceM": 60.87707352817082,
+      "legacyXN": [
+        3.2326831503846343,
+        -715.6221360135656
+      ],
+      "groundY": 19.166796715987438
+    },
+    {
+      "distanceM": 61.87505834010804,
+      "legacyXN": [
+        2.948773118567434,
+        -714.7086085477467
+      ],
+      "groundY": 19.169031012606737
+    },
+    {
+      "distanceM": 62.87304315204528,
+      "legacyXN": [
+        2.664863086750241,
+        -713.7950810819278
+      ],
+      "groundY": 19.171265309226072
+    },
+    {
+      "distanceM": 63.8710279639825,
+      "legacyXN": [
+        2.3809530549330447,
+        -712.881553616109
+      ],
+      "groundY": 19.1734996058454
+    },
+    {
+      "distanceM": 64.86901277591971,
+      "legacyXN": [
+        2.0970430231158446,
+        -711.9680261502901
+      ],
+      "groundY": 19.175733902464724
+    },
+    {
+      "distanceM": 65.86699758785696,
+      "legacyXN": [
+        1.813132991298648,
+        -711.0544986844712
+      ],
+      "groundY": 19.177968199084038
+    },
+    {
+      "distanceM": 66.86498239979417,
+      "legacyXN": [
+        1.5292229594814515,
+        -710.1409712186523
+      ],
+      "groundY": 19.180202495703362
+    },
+    {
+      "distanceM": 67.8629672117314,
+      "legacyXN": [
+        1.2453129276642514,
+        -709.2274437528336
+      ],
+      "groundY": 19.182436792322672
+    },
+    {
+      "distanceM": 68.86095202366863,
+      "legacyXN": [
+        0.9614028958470549,
+        -708.3139162870146
+      ],
+      "groundY": 19.184671088942004
+    },
+    {
+      "distanceM": 69.85893683560585,
+      "legacyXN": [
+        0.6774928640298583,
+        -707.4003888211957
+      ],
+      "groundY": 19.186905385561307
+    },
+    {
+      "distanceM": 70.85692164754309,
+      "legacyXN": [
+        0.3935828322126582,
+        -706.4868613553768
+      ],
+      "groundY": 19.18913968218066
+    },
+    {
+      "distanceM": 71.8549064594803,
+      "legacyXN": [
+        0.10967280039546168,
+        -705.5733338895581
+      ],
+      "groundY": 19.191373978799945
+    },
+    {
+      "distanceM": 72.85289127141753,
+      "legacyXN": [
+        -0.17423723142173486,
+        -704.6598064237392
+      ],
+      "groundY": 19.193241363956176
+    },
+    {
+      "distanceM": 73.85087608335476,
+      "legacyXN": [
+        -0.4581472632389314,
+        -703.7462789579203
+      ],
+      "groundY": 19.19487779842902
+    },
+    {
+      "distanceM": 74.84886089529199,
+      "legacyXN": [
+        -0.7420572950561315,
+        -702.8327514921014
+      ],
+      "groundY": 19.19651423290193
+    },
+    {
+      "distanceM": 75.8468457072292,
+      "legacyXN": [
+        -1.0259673268733316,
+        -701.9192240262826
+      ],
+      "groundY": 19.19815066737477
+    },
+    {
+      "distanceM": 76.84483051916644,
+      "legacyXN": [
+        -1.3098773586905246,
+        -701.0056965604637
+      ],
+      "groundY": 19.19978710184768
+    },
+    {
+      "distanceM": 77.84281533110367,
+      "legacyXN": [
+        -1.5937873905077211,
+        -700.0921690946448
+      ],
+      "groundY": 19.201423536320522
+    },
+    {
+      "distanceM": 78.8408001430409,
+      "legacyXN": [
+        -1.8776974223249212,
+        -699.178641628826
+      ],
+      "groundY": 19.203059970793404
+    },
+    {
+      "distanceM": 79.83878495497812,
+      "legacyXN": [
+        -2.1616074541421177,
+        -698.2651141630071
+      ],
+      "groundY": 19.2046964052663
+    },
+    {
+      "distanceM": 80.83676976691534,
+      "legacyXN": [
+        -2.4455174859593107,
+        -697.3515866971882
+      ],
+      "groundY": 19.206332839739154
+    },
+    {
+      "distanceM": 81.83475457885258,
+      "legacyXN": [
+        -2.7294275177765144,
+        -696.4380592313693
+      ],
+      "groundY": 19.20796927421207
+    },
+    {
+      "distanceM": 82.8327393907898,
+      "legacyXN": [
+        -3.0133375495937074,
+        -695.5245317655505
+      ],
+      "groundY": 19.209605708684908
+    },
+    {
+      "distanceM": 83.83072420272703,
+      "legacyXN": [
+        -3.297247581410904,
+        -694.6110042997316
+      ],
+      "groundY": 19.20753554986858
+    },
+    {
+      "distanceM": 84.82870901466426,
+      "legacyXN": [
+        -3.5811576132281004,
+        -693.6974768339127
+      ],
+      "groundY": 19.196209340959076
+    },
+    {
+      "distanceM": 85.82669382660147,
+      "legacyXN": [
+        -3.865067645045297,
+        -692.7839493680939
+      ],
+      "groundY": 19.184883132049617
+    },
+    {
+      "distanceM": 86.82467863853871,
+      "legacyXN": [
+        -4.148977676862504,
+        -691.870421902275
+      ],
+      "groundY": 19.17355692314011
+    },
+    {
+      "distanceM": 87.82266345047593,
+      "legacyXN": [
+        -4.432887708679694,
+        -690.9568944364561
+      ],
+      "groundY": 19.162230714230656
+    },
+    {
+      "distanceM": 88.82064826241316,
+      "legacyXN": [
+        -4.71679774049689,
+        -690.0433669706372
+      ],
+      "groundY": 19.151306968558337
+    },
+    {
+      "distanceM": 89.81863307435039,
+      "legacyXN": [
+        -5.00070777231409,
+        -689.1298395048184
+      ],
+      "groundY": 19.143644304678645
+    },
+    {
+      "distanceM": 90.81661788628762,
+      "legacyXN": [
+        -5.284617804131287,
+        -688.2163120389995
+      ],
+      "groundY": 19.135981640798914
+    },
+    {
+      "distanceM": 91.81460269822483,
+      "legacyXN": [
+        -5.568527835948483,
+        -687.3027845731806
+      ],
+      "groundY": 19.128318976919193
+    },
+    {
+      "distanceM": 92.81258751016206,
+      "legacyXN": [
+        -5.852437867765683,
+        -686.3892571073617
+      ],
+      "groundY": 19.120656313039458
+    },
+    {
+      "distanceM": 93.81057232209929,
+      "legacyXN": [
+        -6.136347899582873,
+        -685.4757296415429
+      ],
+      "groundY": 19.11299364915974
+    },
+    {
+      "distanceM": 94.8085571340365,
+      "legacyXN": [
+        -6.42025793140008,
+        -684.562202175724
+      ],
+      "groundY": 19.105330985280006
+    },
+    {
+      "distanceM": 95.80654194597375,
+      "legacyXN": [
+        -6.7041679632172695,
+        -683.6486747099051
+      ],
+      "groundY": 19.097668321400313
+    },
+    {
+      "distanceM": 96.80452675791098,
+      "legacyXN": [
+        -6.988077995034473,
+        -682.7351472440862
+      ],
+      "groundY": 19.090005657520564
+    },
+    {
+      "distanceM": 97.80251156984819,
+      "legacyXN": [
+        -7.271988026851673,
+        -681.8216197782674
+      ],
+      "groundY": 19.08234299364079
+    },
+    {
+      "distanceM": 98.80049638178542,
+      "legacyXN": [
+        -7.555898058668863,
+        -680.9080923124485
+      ],
+      "groundY": 19.07468032976111
+    },
+    {
+      "distanceM": 99.79848119372265,
+      "legacyXN": [
+        -7.839808090486066,
+        -679.9945648466296
+      ],
+      "groundY": 19.06701766588138
+    },
+    {
+      "distanceM": 100.79646600565987,
+      "legacyXN": [
+        -8.12371812230326,
+        -679.0810373808108
+      ],
+      "groundY": 19.05935500200165
+    },
+    {
+      "distanceM": 101.7944508175971,
+      "legacyXN": [
+        -8.407628154120456,
+        -678.1675099149919
+      ],
+      "groundY": 19.051692338121928
+    },
+    {
+      "distanceM": 102.79243562953434,
+      "legacyXN": [
+        -8.691538185937656,
+        -677.253982449173
+      ],
+      "groundY": 19.044029674242193
+    },
+    {
+      "distanceM": 103.79042044147157,
+      "legacyXN": [
+        -8.975448217754852,
+        -676.3404549833541
+      ],
+      "groundY": 19.036367010362472
+    },
+    {
+      "distanceM": 104.78840525340878,
+      "legacyXN": [
+        -9.259358249572049,
+        -675.4269275175353
+      ],
+      "groundY": 19.02870434648278
+    },
+    {
+      "distanceM": 105.78639006534601,
+      "legacyXN": [
+        -9.543268281389249,
+        -674.5134000517164
+      ],
+      "groundY": 19.02104168260302
+    },
+    {
+      "distanceM": 106.78437487728324,
+      "legacyXN": [
+        -9.827178313206442,
+        -673.5998725858975
+      ],
+      "groundY": 19.013379018723317
+    },
+    {
+      "distanceM": 107.78235968922046,
+      "legacyXN": [
+        -10.111088345023646,
+        -672.6863451200786
+      ],
+      "groundY": 19.005716354843564
+    },
+    {
+      "distanceM": 108.78034450115769,
+      "legacyXN": [
+        -10.394998376840839,
+        -671.7728176542598
+      ],
+      "groundY": 18.998053690963875
+    },
+    {
+      "distanceM": 109.77832931309493,
+      "legacyXN": [
+        -10.678908408658035,
+        -670.8592901884409
+      ],
+      "groundY": 18.99008824775388
+    },
+    {
+      "distanceM": 110.77631412503213,
+      "legacyXN": [
+        -10.962818440475235,
+        -669.945762722622
+      ],
+      "groundY": 18.97708802483439
+    },
+    {
+      "distanceM": 111.77429893696937,
+      "legacyXN": [
+        -11.246728472292432,
+        -669.0322352568032
+      ],
+      "groundY": 18.96408780191484
+    },
+    {
+      "distanceM": 112.7722837489066,
+      "legacyXN": [
+        -11.530638504109625,
+        -668.1187077909843
+      ],
+      "groundY": 18.95108757899535
+    },
+    {
+      "distanceM": 113.77026856084382,
+      "legacyXN": [
+        -11.814548535926825,
+        -667.2051803251654
+      ],
+      "groundY": 18.93808735607581
+    },
+    {
+      "distanceM": 114.76825337278105,
+      "legacyXN": [
+        -12.098458567744018,
+        -666.2916528593466
+      ],
+      "groundY": 18.9250871331563
+    },
+    {
+      "distanceM": 115.76623818471828,
+      "legacyXN": [
+        -12.382368599561225,
+        -665.3781253935277
+      ],
+      "groundY": 18.91208691023678
+    },
+    {
+      "distanceM": 116.76422299665549,
+      "legacyXN": [
+        -12.666278631378418,
+        -664.4645979277088
+      ],
+      "groundY": 18.899086687317265
+    },
+    {
+      "distanceM": 117.76220780859272,
+      "legacyXN": [
+        -12.950188663195618,
+        -663.5510704618899
+      ],
+      "groundY": 18.88608646439774
+    },
+    {
+      "distanceM": 118.76019262052996,
+      "legacyXN": [
+        -13.234098695012818,
+        -662.637542996071
+      ],
+      "groundY": 18.873086241478195
+    },
+    {
+      "distanceM": 119.75817743246716,
+      "legacyXN": [
+        -13.518008726830011,
+        -661.7240155302522
+      ],
+      "groundY": 18.860086018558697
+    },
+    {
+      "distanceM": 120.75616224440441,
+      "legacyXN": [
+        -13.801918758647211,
+        -660.8104880644333
+      ],
+      "groundY": 18.847085795639153
+    },
+    {
+      "distanceM": 121.75414705634164,
+      "legacyXN": [
+        -14.085828790464404,
+        -659.8969605986144
+      ],
+      "groundY": 18.834085572719665
+    },
+    {
+      "distanceM": 122.75213186827887,
+      "legacyXN": [
+        -14.369738822281604,
+        -658.9834331327957
+      ],
+      "groundY": 18.82108534980011
+    },
+    {
+      "distanceM": 123.75011668021608,
+      "legacyXN": [
+        -14.653648854098805,
+        -658.0699056669768
+      ],
+      "groundY": 18.808085126880613
+    },
+    {
+      "distanceM": 124.74810149215331,
+      "legacyXN": [
+        -14.937558885915998,
+        -657.1563782011578
+      ],
+      "groundY": 18.79508490396107
+    },
+    {
+      "distanceM": 125.74608630409055,
+      "legacyXN": [
+        -15.22146891773319,
+        -656.2428507353391
+      ],
+      "groundY": 18.782084681041578
+    },
+    {
+      "distanceM": 126.74407111602775,
+      "legacyXN": [
+        -15.505378949550398,
+        -655.3293232695202
+      ],
+      "groundY": 18.769084458122055
+    },
+    {
+      "distanceM": 127.742055927965,
+      "legacyXN": [
+        -15.789288981367584,
+        -654.4157958037013
+      ],
+      "groundY": 18.75514688680319
+    },
+    {
+      "distanceM": 128.7400407399022,
+      "legacyXN": [
+        -16.07319901318479,
+        -653.5022683378824
+      ],
+      "groundY": 18.741099936732304
+    },
+    {
+      "distanceM": 129.73802555183943,
+      "legacyXN": [
+        -16.357109045001984,
+        -652.5887408720636
+      ],
+      "groundY": 18.72705298666142
+    },
+    {
+      "distanceM": 130.73601036377667,
+      "legacyXN": [
+        -16.641019076819184,
+        -651.6752134062447
+      ],
+      "groundY": 18.71300603659055
+    },
+    {
+      "distanceM": 131.73399517571391,
+      "legacyXN": [
+        -16.924929108636377,
+        -650.7616859404258
+      ],
+      "groundY": 18.698959086519693
+    },
+    {
+      "distanceM": 132.7319799876511,
+      "legacyXN": [
+        -17.208839140453577,
+        -649.8481584746069
+      ],
+      "groundY": 18.684912136448784
+    },
+    {
+      "distanceM": 133.72996479958834,
+      "legacyXN": [
+        -17.49274917227077,
+        -648.9346310087881
+      ],
+      "groundY": 18.670865186377934
+    },
+    {
+      "distanceM": 134.7279496115256,
+      "legacyXN": [
+        -17.77665920408797,
+        -648.0211035429692
+      ],
+      "groundY": 18.65681823630702
+    },
+    {
+      "distanceM": 135.7259344234628,
+      "legacyXN": [
+        -18.06056923590517,
+        -647.1075760771503
+      ],
+      "groundY": 18.642771286236172
+    },
+    {
+      "distanceM": 136.72391923540002,
+      "legacyXN": [
+        -18.34447926772237,
+        -646.1940486113314
+      ],
+      "groundY": 18.63787357393214
+    },
+    {
+      "distanceM": 137.72190404733726,
+      "legacyXN": [
+        -18.628389299539563,
+        -645.2805211455126
+      ],
+      "groundY": 18.634882996157973
+    },
+    {
+      "distanceM": 138.7198888592745,
+      "legacyXN": [
+        -18.912299331356763,
+        -644.3669936796937
+      ],
+      "groundY": 18.631892418383803
+    },
+    {
+      "distanceM": 139.7178736712117,
+      "legacyXN": [
+        -19.196209363173956,
+        -643.4534662138748
+      ],
+      "groundY": 18.628901840609647
+    },
+    {
+      "distanceM": 140.71585848314893,
+      "legacyXN": [
+        -19.48011939499115,
+        -642.5399387480559
+      ],
+      "groundY": 18.62591126283552
+    },
+    {
+      "distanceM": 141.71384329508618,
+      "legacyXN": [
+        -19.764029426808357,
+        -641.6264112822371
+      ],
+      "groundY": 18.62292068506132
+    },
+    {
+      "distanceM": 142.7118281070234,
+      "legacyXN": [
+        -20.047939458625542,
+        -640.7128838164182
+      ],
+      "groundY": 18.619930107287193
+    },
+    {
+      "distanceM": 143.7098129189606,
+      "legacyXN": [
+        -20.33184949044275,
+        -639.7993563505993
+      ],
+      "groundY": 18.616939529512997
+    },
+    {
+      "distanceM": 144.70779773089785,
+      "legacyXN": [
+        -20.615759522259943,
+        -638.8858288847805
+      ],
+      "groundY": 18.61394895173887
+    },
+    {
+      "distanceM": 145.70578254283507,
+      "legacyXN": [
+        -20.899669554077143,
+        -637.9723014189616
+      ],
+      "groundY": 18.61095837396467
+    },
+    {
+      "distanceM": 146.70376735477228,
+      "legacyXN": [
+        -21.183579585894336,
+        -637.0587739531427
+      ],
+      "groundY": 18.60796779619053
+    },
+    {
+      "distanceM": 147.70175216670953,
+      "legacyXN": [
+        -21.467489617711536,
+        -636.1452464873239
+      ],
+      "groundY": 18.604977218416348
+    },
+    {
+      "distanceM": 148.69973697864674,
+      "legacyXN": [
+        -21.751399649528736,
+        -635.231719021505
+      ],
+      "groundY": 18.60198664064222
+    },
+    {
+      "distanceM": 149.69772179058398,
+      "legacyXN": [
+        -22.035309681345936,
+        -634.3181915556861
+      ],
+      "groundY": 18.59899606286802
+    },
+    {
+      "distanceM": 150.6957066025212,
+      "legacyXN": [
+        -22.31921971316313,
+        -633.4046640898672
+      ],
+      "groundY": 18.596005485093894
+    },
+    {
+      "distanceM": 151.6936914144584,
+      "legacyXN": [
+        -22.603129744980336,
+        -632.4911366240483
+      ],
+      "groundY": 18.593014907319724
+    },
+    {
+      "distanceM": 152.69167622639566,
+      "legacyXN": [
+        -22.887039776797522,
+        -631.5776091582295
+      ],
+      "groundY": 18.590024329545567
+    },
+    {
+      "distanceM": 153.68966103833287,
+      "legacyXN": [
+        -23.170949808614722,
+        -630.6640816924106
+      ],
+      "groundY": 18.587033751771415
+    },
+    {
+      "distanceM": 154.68764585027012,
+      "legacyXN": [
+        -23.454859840431922,
+        -629.7505542265917
+      ],
+      "groundY": 18.584043173997244
+    },
+    {
+      "distanceM": 155.68563066220733,
+      "legacyXN": [
+        -23.743345562049672,
+        -628.8384720881735
+      ],
+      "groundY": 18.580646767103424
+    },
+    {
+      "distanceM": 156.68361547414457,
+      "legacyXN": [
+        -24.035705944725375,
+        -627.9276138425536
+      ],
+      "groundY": 18.583669091272608
+    },
+    {
+      "distanceM": 157.6816002860818,
+      "legacyXN": [
+        -24.328066327401064,
+        -627.0167555969339
+      ],
+      "groundY": 18.586701258502092
+    },
+    {
+      "distanceM": 158.679585098019,
+      "legacyXN": [
+        -24.620426710076767,
+        -626.105897351314
+      ],
+      "groundY": 18.589733425731556
+    },
+    {
+      "distanceM": 159.67756990995625,
+      "legacyXN": [
+        -24.91278709275246,
+        -625.1950391056941
+      ],
+      "groundY": 18.592765592961015
+    },
+    {
+      "distanceM": 160.67555472189346,
+      "legacyXN": [
+        -25.20514747542816,
+        -624.2841808600743
+      ],
+      "groundY": 18.595797760190496
+    },
+    {
+      "distanceM": 161.67353953383068,
+      "legacyXN": [
+        -25.49750785810385,
+        -623.3733226144545
+      ],
+      "groundY": 18.59882992741996
+    },
+    {
+      "distanceM": 162.67152434576792,
+      "legacyXN": [
+        -25.78986824077955,
+        -622.4624643688347
+      ],
+      "groundY": 18.61174857415888
+    },
+    {
+      "distanceM": 163.66950915770516,
+      "legacyXN": [
+        -26.082228623455244,
+        -621.5516061232149
+      ],
+      "groundY": 18.631887052052686
+    },
+    {
+      "distanceM": 164.66749396964235,
+      "legacyXN": [
+        -26.374589006130947,
+        -620.6407478775951
+      ],
+      "groundY": 18.652025529946467
+    },
+    {
+      "distanceM": 165.6654787815796,
+      "legacyXN": [
+        -26.666949388806636,
+        -619.7298896319753
+      ],
+      "groundY": 18.668552423142646
+    },
+    {
+      "distanceM": 166.66346359351684,
+      "legacyXN": [
+        -26.959309771482328,
+        -618.8190313863555
+      ],
+      "groundY": 18.681494653748047
+    },
+    {
+      "distanceM": 167.66144840545405,
+      "legacyXN": [
+        -27.25167015415803,
+        -617.9081731407356
+      ],
+      "groundY": 18.69443688435345
+    },
+    {
+      "distanceM": 168.65943321739127,
+      "legacyXN": [
+        -27.544030536833723,
+        -616.9973148951158
+      ],
+      "groundY": 18.707379114958854
+    },
+    {
+      "distanceM": 169.6574180293285,
+      "legacyXN": [
+        -27.836390919509412,
+        -616.0864566494961
+      ],
+      "groundY": 18.72032134556424
+    },
+    {
+      "distanceM": 170.65540284126575,
+      "legacyXN": [
+        -28.128751302185115,
+        -615.1755984038762
+      ],
+      "groundY": 18.733263576169644
+    },
+    {
+      "distanceM": 171.65338765320294,
+      "legacyXN": [
+        -28.421111684860808,
+        -614.2647401582564
+      ],
+      "groundY": 18.746205806775066
+    },
+    {
+      "distanceM": 172.65137246514018,
+      "legacyXN": [
+        -28.71347206753651,
+        -613.3538819126366
+      ],
+      "groundY": 18.75914803738047
+    }
+  ],
+  "walkSafety": "Any new walk only if all failures=[]; this is a current DSM navigation demonstration, not historic route engineering. Retain original old walk metadata as historical diagnostic and disable old executable navigation.",
+  "strictV2Suspend": {
+    "id": "WALK-S004-01",
+    "component": 4,
+    "removedLengthM": 200.674678,
+    "oldSegments": 45,
+    "currentDisplayedSegments": 44,
+    "oldComponents": 8,
+    "currentDisplayedComponents": 7,
+    "oldLengthM": 6549.772075,
+    "currentDisplayedLengthM": 6349.097397,
+    "baseSourceGeometryRetained": true
+  }
+}

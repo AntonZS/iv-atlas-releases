@@ -1,0 +1,354 @@
+{
+  "baseVersion": "0.9.24",
+  "records": [
+    {
+      "id": "MURASHKIN-DZERZHINSKOGO-3",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceLegalParcel2013": "37:24:020129:22",
+      "name": "Магазин Ф.А. Мурашкина",
+      "address": "Дзержинского,3 (Сретенская)",
+      "phase": "1907, кирпичная одноэтажная лавка",
+      "phaseCaveat": "Сохранившийся самостоятельный корпус усадьбы Мурашкиных, отделённый от другого исторического здания. Современный контур OSM, не исторический обмер. Высота, цвет, невидимые фасады и точные профили оценочные; по ГИКЭ 2013 и 2024 известны тип здания, фаза и общий вид. Техническое основание по современному DSM, не историческая отметка.",
+      "asset": "MURASHKIN3-local.glb",
+      "sourceAsset": "MURASHKIN3-local.glb",
+      "sourceSHA256": "bb111d4c0a11a6a417bec61ca3281aef787bca2b528a17f4830d965a16b3e80b",
+      "wrapper": "MURASHKIN3-legacy-rigid.glb",
+      "wrapperSHA256": "75cfdaa26c9008ba2899ad8e517e0759df7b8233b03d473941a5c9fe2a3aa907",
+      "sourceBINSHA256": "fd1b919bd2c4f397c38812cb47c316e09411e05c3b9f5ac3bd2e7b22269acb99",
+      "originalBINByteExact": true,
+      "activeMeshes": 269,
+      "activeTriangles": 3224,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -22.9051701998002,
+        1178.7898594283351
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.7180835034306964,
+          0.6349747600107426
+        ],
+        [
+          -0.6349747600107426,
+          -0.7180835034306963
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.7180835034306964,
+        0.0,
+        -0.6349747600107426,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.6349747600107426,
+        0.0,
+        -0.7180835034306963,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 155.69963628081484,
+      "groundM2": 158.7125410754192,
+      "fullM2": 162.7297537275963,
+      "groundTIN": {
+        "minM": 22.24976014835645,
+        "maxM": 23.044750290505068,
+        "samples": 36
+      },
+      "terrainGround": {
+        "minM": 22.24976014835645,
+        "maxM": 23.044750290505068
+      },
+      "technicalFoundation": {
+        "level": 23.14475029050507,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    8.442418834947915,
+                    -1.447682290858613
+                  ],
+                  [
+                    8.485453088488374,
+                    -1.4095264881012466
+                  ],
+                  [
+                    -0.373886942962522,
+                    8.582491514838676
+                  ],
+                  [
+                    -0.4169210451132015,
+                    8.54433554087686
+                  ],
+                  [
+                    -0.45501949438029854,
+                    8.587420509993635
+                  ],
+                  [
+                    -8.480527141941923,
+                    1.4907570177867813
+                  ],
+                  [
+                    -8.442428692674827,
+                    1.4476720486700065
+                  ],
+                  [
+                    -8.485462794825505,
+                    1.4095160747081925
+                  ],
+                  [
+                    0.3738966492996534,
+                    -8.582481101445621
+                  ],
+                  [
+                    0.4169307514503311,
+                    -8.544325127483805
+                  ],
+                  [
+                    0.455029200717429,
+                    -8.587410096600578
+                  ],
+                  [
+                    8.480517132825234,
+                    -1.490767088770938
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "2013 assessment 10.09.2013 inner p5 names, construction phase, material and separate cadastral plot for each estate component",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41"
+        },
+        {
+          "title": "2023–2024 assessment p10–11, fig2 actual photo viewed: both original bodies remain separate; 11.176×13.929m current mapped rectangle; five large street windows, brick rusticated blades and dentil cornice, sheet hip; one visible side window only",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11"
+        },
+        {
+          "title": "current unscaled rectangle and 1 or 2 levels respectively; not historical measured plans; front faces northeast, street way88106583",
+          "url": "https://www.openstreetmap.org/way/474791031"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all85ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 88.82589652696242,
+        "nearestScene": "CT108",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 20.30339491652149,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 67.9645448172048,
+        "currentBuilding19NoOverlap": true,
+        "minCurrentBuildingClearanceM": 2.5563906666889022,
+        "nearestCurrentBuilding": "119551391",
+        "currentPaths34NoCross": true,
+        "minCurrentPathClearanceM": 5.888916402321659,
+        "bodyIoUCurrentOSM": 0.9999999798397158,
+        "noSupportClip": true,
+        "pairOverlapM2": 0,
+        "pairMinClearanceM": 2.406390586953939
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. Separate original historical building; no guessed CT number."
+    },
+    {
+      "id": "MURASHKIN-DZERZHINSKOGO-5",
+      "sourceHeritageId": "OKN-DEC-353",
+      "sourceLegalParcel2013": "37:24:020129:29",
+      "name": "Дом И.А. Мурашкина",
+      "address": "Дзержинского,5 (Сретенская)",
+      "phase": "середина XIX века, каменно-деревянный жилой дом",
+      "phaseCaveat": "Сохранившийся самостоятельный корпус усадьбы Мурашкиных, отделённый от другого исторического здания. Современный контур OSM, не исторический обмер. Высота, цвет, невидимые фасады и точные профили оценочные; по ГИКЭ 2013 и 2024 известны тип здания, фаза и общий вид. Техническое основание по современному DSM, не историческая отметка.",
+      "asset": "MURASHKIN5-local.glb",
+      "sourceAsset": "MURASHKIN5-local.glb",
+      "sourceSHA256": "5dd5b6ee2c683afc316005fd811620e22b75c55a667d921ea6722ce60dd6b7de",
+      "wrapper": "MURASHKIN5-legacy-rigid.glb",
+      "wrapperSHA256": "10b9854d0e7bdef32ebbbbc91649ce357c2efdd097788c92b1ef8b26dad2139f",
+      "sourceBINSHA256": "96ffec64c39fcd42a5d7ea433b9032dcbb12071203f876bd235133b5ea54045f",
+      "originalBINByteExact": true,
+      "activeMeshes": 192,
+      "activeTriangles": 2300,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -33.99080897346973,
+        1185.746759613437
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.7182736196114631,
+          0.6347596955701034
+        ],
+        [
+          -0.6347596955701034,
+          -0.7182736196114631
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.7182736196114631,
+        0.0,
+        -0.6347596955701034,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.6347596955701034,
+        0.0,
+        -0.7182736196114631,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 180.1482650290675,
+      "groundM2": 182.9226831723616,
+      "fullM2": 188.47152939765502,
+      "groundTIN": {
+        "minM": 21.462300873900038,
+        "maxM": 22.646089352150057,
+        "samples": 21
+      },
+      "terrainGround": {
+        "minM": 21.462300873900038,
+        "maxM": 22.646089352150057
+      },
+      "technicalFoundation": {
+        "level": 22.746089352150058,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    9.248103566632343,
+                    -2.9420208304789033
+                  ],
+                  [
+                    9.248103566395645,
+                    -2.9420208302110633
+                  ],
+                  [
+                    9.283967403083647,
+                    -2.9102268573801435
+                  ],
+                  [
+                    -1.7660335397200133,
+                    9.554250445510661
+                  ],
+                  [
+                    -1.8018977184337537,
+                    9.522456169467425
+                  ],
+                  [
+                    -1.8018977186708685,
+                    9.522456169734891
+                  ],
+                  [
+                    -1.8336352191661587,
+                    9.558369302716184
+                  ],
+                  [
+                    -9.27985244925792,
+                    2.9779226847657623
+                  ],
+                  [
+                    -9.24811494876263,
+                    2.9420095517844724
+                  ],
+                  [
+                    -9.248114646323762,
+                    2.9420092095543926
+                  ],
+                  [
+                    -9.283978522359467,
+                    2.9102145910095993
+                  ],
+                  [
+                    1.7660446589958325,
+                    -9.554238179140118
+                  ],
+                  [
+                    1.801908495683834,
+                    -9.522444206309196
+                  ],
+                  [
+                    1.8336466012964459,
+                    -9.55835802402175
+                  ],
+                  [
+                    9.279841672481652,
+                    -2.977934648459297
+                  ]
+                ],
+                "holes": [
+                  [
+                    [
+                      3.723102923980737,
+                      3.290217669627994
+                    ],
+                    [
+                      3.7231029239807167,
+                      3.290217669628017
+                    ],
+                    [
+                      9.283967403083647,
+                      -2.9102268573801435
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "2013 assessment 10.09.2013 inner p5 names, construction phase, material and separate cadastral plot for each estate component",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=41"
+        },
+        {
+          "title": "2023–2024 assessment p10–11, fig2 actual photo viewed: both original bodies remain separate; 10.367×17.377m current mapped rectangle; five upper and five lower front axes, lower whitewashed masonry floor, upper horizontal timber boarding and timber trim, hipped roof",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/1f9/cw53w901baetbr9c92s4fd2gcfk7xyqy/10.%20%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%28%D0%B3.%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%2C%20%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BB.%29.pdf#page=11"
+        },
+        {
+          "title": "current unscaled rectangle and 1 or 2 levels respectively; not historical measured plans; front faces northeast, street way88106583",
+          "url": "https://www.openstreetmap.org/way/119551391"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all85ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 77.71820417847722,
+        "nearestScene": "CT108",
+        "roadSurfaces14NoOverlap": true,
+        "minRoadClearanceM": 20.574498262283292,
+        "labels52NoOverlap": true,
+        "minLabelClearanceM": 55.02524984848974,
+        "currentBuilding19NoOverlap": true,
+        "minCurrentBuildingClearanceM": 2.5463905781192566,
+        "nearestCurrentBuilding": "474791031",
+        "currentPaths34NoCross": true,
+        "minCurrentPathClearanceM": 6.343202904610839,
+        "bodyIoUCurrentOSM": 0.9999999557197109,
+        "noSupportClip": true,
+        "pairOverlapM2": 0,
+        "pairMinClearanceM": 2.406390586953939
+      },
+      "decision": "PASS direct current-site estimated candidate; current geometry and technical terrain only. Separate original historical building; no guessed CT number."
+    }
+  ]
+}

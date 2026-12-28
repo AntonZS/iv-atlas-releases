@@ -1,0 +1,57 @@
+{
+  "status": "PASS current physical frame graph v2, not historical metrology",
+  "newEdges": [
+    "M06",
+    "M07"
+  ],
+  "previousOriginalEdgeRecordsExact": true,
+  "previousIndividualGuideRecordsAndMeshesExact": true,
+  "previousLoopRoadAreaLostM2": 1.445761073689488e-09,
+  "newRoadAreaAddedM2": 973.2071378729112,
+  "triangleSumVsGeometricUnionM2": 4.319690560805611e-08,
+  "newMainComponentLengthM": 1405.9678743159773,
+  "newTotalLengthM": 1996.0320627341735,
+  "parts": 4,
+  "sourceEdges": 10,
+  "mainGraphEdges": 7,
+  "mainGraphNodes": 7,
+  "oldLoopRetainedEdges": 5,
+  "oldLoopRetainedNodes": 5,
+  "degreeSorted": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    4
+  ],
+  "actualThreeTriangles": 605,
+  "actualThreeTerrainProbes": 5445,
+  "minGapM": 0.07999741479713407,
+  "maxGapM": 0.08000213310006643,
+  "currentPlacedGLBActualClearanceM": {
+    "CT291": {
+      "M06": 1477.892468533394,
+      "M07": 1370.6580267999377
+    },
+    "CT214": {
+      "M06": 1169.268066203898,
+      "M07": 1209.6321256081537
+    },
+    "CT206": {
+      "M06": 801.5979082905518,
+      "M07": 654.9405757660587
+    }
+  },
+  "held": {
+    "I04": "Pochtovaya terminus 577287620 and Bagaeva 4822946324 are separate modern nodes, approx25m apart; absent exact shared path, HOLD, no snap",
+    "I12": "Modern Kuznechnaya ends before Bogdana Khmelnitskogo; lost continuation HOLD."
+  },
+  "limitations": [
+    "2m illustrative visual ribbon only, not measured historic or current width/pavement",
+    "Current DSM proxy, no historical vertical claim",
+    "No historical raster pixel metric alignment",
+    "Headless actual Three.js check, not WebGL"
+  ]
+}

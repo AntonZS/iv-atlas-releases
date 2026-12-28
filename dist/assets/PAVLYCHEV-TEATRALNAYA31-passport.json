@@ -1,0 +1,55 @@
+{
+  "key": "PAVLYCHEV-TEATRALNAYA31",
+  "title": "Дом Г. И. Павлычева, Театральная 31",
+  "historicalFunction": "жилой дом",
+  "phase": "1-я половина XIX в.; реконструкция 1914–1915",
+  "status": "local research partial, world HOLD",
+  "sourceGroup": "Застройка Театральной улицы и Врачебного переулка, item V in 2022 revised GIKЭ",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/c90/Акт%20экспертизы%20доработанный%2015.09.2022_compressed.pdf",
+      "sha256": "1ad5e35d32497d0618e40f7a553b016558771e86566a0a8abb7927278fe1e98e",
+      "pages": {
+        "10": "Две дореволюционные фазы: кирпичный 2F дом и лестничная пристройка 1914–1915, облицовка серой/зеленой плиткой, вальмовая крыша.",
+        "14": "Реставрация 1990-х с восстановлением аттиков на основе архивного проекта; не прямое свидетельство размеров 1915.",
+        "17–18": "Предмет охраны, детализация фасада и лестницы, форма аттиков.",
+        "28–29": "Схема 1988 и экспликация отдельно #31; графика не обмер.",
+        "32–34": "Учетный вкладыш от 06.06.2008 и натурные фото; пять видимых окон основной части, деревья.",
+        "61": "Фото №10 от 20.07.2022 (А.М. Тихомиров), сохранившаяся композиция лестницы, восстановленный аттик и плитка.",
+        "116–117": "Схема 1:2000 V отдельная маленькая фронтовая фигура, не инструментальный обмер."
+      }
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/691533100",
+      "note": "2F commercial; address31; current metric proxy, not historical survey"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/107707829",
+      "note": "adjacent gross 1637.874m² 3F start_date=1995; shares rear mapped wall; excluded"
+    }
+  ],
+  "facts": [
+    "Historical shell 2 floors, original body rectangular, stair added 1914–1915 recessed left, main hip roof, attic with segmental opening; stair tall segmental attic, three grille openings, green tiles, brown frames.",
+    "2022 source records scientific restoration in 1990s, restored attics are corroborated as historical motifs but details/profiles not directly measured.",
+    "Body exactly five-point current contour 246.679m²; its 18.748m front NW; depth≈13.16m; no modern rear building, fence or guessed additions."
+  ],
+  "inferred": [
+    "Original staircase seam, width and recess are not dimensioned. Model uses full mapped shell; shallow facing relief suggests recessed staircase without subtracting an unsupported footprint.",
+    "Five main axes based on five visible openings in 2008 photo; visibility obscured partly by trees; exact spacing inferred. Side/rear left blank rather than invent openings.",
+    "Height/eave/roof pitch, exact profiles and color shades estimated; broad grey/green scheme supported by 2022 description. Rounded upper corners not metrically known; no geometry rounded arbitrarily.",
+    "No absolute placement, shared rear mapped boundary and roof detail clearance unresolved."
+  ],
+  "excluded": [
+    "1995 adjoining 3F gross",
+    "measured historical stairs/recess not asserted",
+    "fence, unknown rear annexes and technical world supports"
+  ],
+  "metric": {
+    "bodyArea": 246.679472137,
+    "frontLength": 18.747927082438892,
+    "eaveEstimate": 7.15,
+    "ridgeEstimate": 9.65,
+    "stairAtticEstimate": 9.84,
+    "scale": "1:1 present mapped shell proxy, no scale factor"
+  }
+}

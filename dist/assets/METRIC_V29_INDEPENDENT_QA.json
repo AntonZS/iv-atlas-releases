@@ -1,0 +1,104 @@
+{
+  "status": "PASS two bounded current Hutor Grachevskaya branches, names supported but no safe name glyph location; no historical metrology",
+  "sourceSHA256": "1a2732efb314ab95f51d4e230aac8de1f0c99a4438a8df420c487fd3e2024f0a",
+  "sourceBBox": [
+    40.9558,
+    57.024,
+    40.9585,
+    57.0259
+  ],
+  "currentSourceWays": [
+    88106430,
+    88106573
+  ],
+  "newSegments": [
+    {
+      "id": "M125",
+      "nodeCount": 2,
+      "startNode": "1023777695",
+      "stopNode": "1280383016",
+      "toponymID": "TOP0091",
+      "name": "2-я Грачевская",
+      "lengthM": 92.75848339419487,
+      "closestCurrentBuildingM": 5.806190389576063,
+      "closestSceneM": 393.4514045638548,
+      "closestScene": "150",
+      "oldLabelMinM": 79.58248049887793,
+      "oldGraphicWaterGapM": 1103.3675076106917,
+      "oldGraphicRailGapM": 287.476458852294,
+      "KokuyMinGapM": 2763.840516401655
+    },
+    {
+      "id": "M126",
+      "nodeCount": 2,
+      "startNode": "1022724558",
+      "stopNode": "1023774672",
+      "toponymID": "TOP0016",
+      "name": "3-я Грачевская",
+      "lengthM": 66.36921537796307,
+      "closestCurrentBuildingM": 2.822293150421534,
+      "closestSceneM": 418.4627266759628,
+      "closestScene": "150",
+      "oldLabelMinM": 62.78426207134754,
+      "oldGraphicWaterGapM": 1137.6712943003329,
+      "oldGraphicRailGapM": 260.7250719467919,
+      "KokuyMinGapM": 2776.4789030590246
+    }
+  ],
+  "sharedNodes": [
+    "1023777695",
+    "1022724558"
+  ],
+  "exactIncidenceSplit": {
+    "M124": "1023777695"
+  },
+  "duplicatePairs": 0,
+  "unsharedIntersections": [],
+  "combinedLengthM": 26289.035198207806,
+  "sourceRecords": 125,
+  "components": 17,
+  "cycleRank": 23,
+  "effectiveComponent": {
+    "id": 11,
+    "edges": 53,
+    "nodes": 43,
+    "cycles": 11
+  },
+  "old123RecordsExact": true,
+  "old16UnrelatedMeshesExact": true,
+  "oldComponentSurfaceLossM2": 6.462150359899278e-10,
+  "addedAreaM2": 317.5399310992777,
+  "minNewComponentClearanceM": 1303.3046890521496,
+  "betweenNewBranchesM": 36.72855044307353,
+  "current20mCoverageMissingM2": 0,
+  "bboxBoundaryMarginM": 33.64036864612332,
+  "current55BuildingsOverlapM2": 0,
+  "currentRailWaterWays": 0,
+  "all95SceneOverlapM2": 0,
+  "old59LabelOverlapM2": 0,
+  "actualRoadMesh": {
+    "triangles": 7505,
+    "samples": 67545,
+    "minTerrainGapM": 0.07999302341869097,
+    "maxTerrainGapM": 0.08000870321995279,
+    "component11AreaM2": 19858.15037587938
+  },
+  "actualLabelMesh": {
+    "labels": 59,
+    "triangles": 1156,
+    "samples": 10404,
+    "old59Exact": true,
+    "newGlyphs": [],
+    "hold": [
+      {
+        "edge": "M125",
+        "status": "HOLD no clear historical-name glyph location; source name retained only"
+      },
+      {
+        "edge": "M126",
+        "status": "HOLD no clear historical-name glyph location; source name retained only"
+      }
+    ]
+  },
+  "limits": "Exact present one-edge branches on confirmed historic Grachevskaya rows only, names TOP0091 and TOP0016 distinct. No old contour, width, measured length, grade or claimed endpoint historical crossing. No further Degtyarny/Veretennyy connection. Both source-supported names remain in associations, glyph HOLD due lack of safe 8m/6.5m location."
+}

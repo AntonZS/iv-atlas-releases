@@ -1,0 +1,18 @@
+{
+  "baseVersion": "0.9.42",
+  "segments": [
+    {
+      "id": "M119",
+      "lengthUTMM": 236.8698711370954,
+      "conflicts": [],
+      "nearest": {
+        "currentBuildings": 13.907464845114868,
+        "actualScene": 22.018779652402827,
+        "labels": 321.7403407536508,
+        "Kokuy": 726.6069771330099
+      }
+    }
+  ],
+  "unsharedIntersections": [],
+  "policy": "2m technical current ribbon, separate component, no historical measurement."
+}

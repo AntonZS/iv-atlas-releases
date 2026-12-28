@@ -1,0 +1,339 @@
+{
+  "status": "HOLD, target-front-only hypothetical screen, no wrapper or approved anchor",
+  "sourceGLBSHA": "eb42c393bba9da676e7a193f7bd7a1e51da4f918db304eef6df4323b8a3bf9ba",
+  "diagnosticBodyAreaM2": 157.22202499564554,
+  "currentBodyIoU": 0.9924160332899759,
+  "diagnosticGroundM2": 160.31879034715058,
+  "diagnosticFullM2": 165.94879490713885,
+  "diagnosticCurrentTINGround": {
+    "minM": 26.292798831230247,
+    "maxM": 26.597960536399825,
+    "count": 116
+  },
+  "diagnosticCurrentTINFull": {
+    "minM": 26.289232331013327,
+    "maxM": 26.601459533871996,
+    "count": 20
+  },
+  "closestActualScreen": {
+    "V12RoadRibbon": [
+      {
+        "id": "11",
+        "clearanceM": 22.048141293673353,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "7",
+        "clearanceM": 884.1730484383417,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "5",
+        "clearanceM": 946.8728724856661,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "2",
+        "clearanceM": 1445.3711937698351,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "1",
+        "clearanceM": 2321.452833601213,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "currentBuilding": [
+      {
+        "id": "116803296",
+        "clearanceM": 18.57058899020857,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "116803290",
+        "clearanceM": 34.41185495388685,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "87982921",
+        "clearanceM": 46.130222848522074,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "300536182",
+        "clearanceM": 46.65432400738325,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "116798711",
+        "clearanceM": 47.4010878172071,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "currentFence": [
+      {
+        "id": "678765765",
+        "clearanceM": 0.0,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.11386740589296934
+      },
+      {
+        "id": "678765762",
+        "clearanceM": 6.457407333379899,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      },
+      {
+        "id": "678765767",
+        "clearanceM": 9.900290267459033,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      }
+    ],
+    "currentRoad": [
+      {
+        "id": "1220499170",
+        "clearanceM": 2.9758977822882255,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      },
+      {
+        "id": "1038239304",
+        "clearanceM": 7.782115270506279,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      },
+      {
+        "id": "456949124",
+        "clearanceM": 14.824953551898354,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      },
+      {
+        "id": "1038239317",
+        "clearanceM": 17.149778692980988,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      },
+      {
+        "id": "1220499151",
+        "clearanceM": 23.04814127452112,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": 0.0
+      }
+    ],
+    "factory": [
+      {
+        "id": "12",
+        "clearanceM": 156.80584589276717,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "11",
+        "clearanceM": 157.10614988075156,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "10",
+        "clearanceM": 159.53495181045588,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "0",
+        "clearanceM": 656.6115981562532,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "1",
+        "clearanceM": 658.2104407276004,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "glyph": [
+      {
+        "id": "label-37",
+        "clearanceM": 161.49058572572014,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "label-30",
+        "clearanceM": 225.45980886647624,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "label-31",
+        "clearanceM": 300.8597667449427,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "label-29",
+        "clearanceM": 476.689964850825,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "label-32",
+        "clearanceM": 578.3299534343034,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "kokuy": [
+      {
+        "id": "researchMask",
+        "clearanceM": 2022.9235341479357,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "lowerHistoricGraphicMask",
+        "clearanceM": 2109.7642706415145,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "pokrovStudyMask",
+        "clearanceM": 2112.0897105344393,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "historic1899ShoulderMaskRaw",
+        "clearanceM": 2353.701258920633,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "placedCore": [
+      {
+        "id": "243",
+        "clearanceM": 889.6641729901862,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "291",
+        "clearanceM": 1495.0840074895664,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "194",
+        "clearanceM": 2225.1783907291656,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "206",
+        "clearanceM": 2403.8719226020826,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "200",
+        "clearanceM": 2875.4660747803155,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "rail": [
+      {
+        "id": "0",
+        "clearanceM": 767.8359030054171,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "3",
+        "clearanceM": 808.5596976441566,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "2",
+        "clearanceM": 808.5616793471601,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "1",
+        "clearanceM": 1625.7383226070247,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "sceneNearbyFoundation": [
+      {
+        "id": "CT-43",
+        "clearanceM": 267.71059393822145,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "CT-43",
+        "clearanceM": 268.030778864945,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "CT-43",
+        "clearanceM": 268.0431669298675,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "CT-43",
+        "clearanceM": 268.09834668115656,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "CT-43",
+        "clearanceM": 268.2032685514307,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "sceneNearbyGLB": [
+      {
+        "id": "spas07",
+        "clearanceM": 267.4965386361401,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ],
+    "water": [
+      {
+        "id": "0",
+        "clearanceM": 489.52686763168634,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      },
+      {
+        "id": "1",
+        "clearanceM": 2672.5989454629266,
+        "areaOverlapM2": 0.0,
+        "lineOverlapM": null
+      }
+    ]
+  },
+  "overlapWarning": "These physical checks at unapproved target-only pose cannot repair independent control failure. Historic current grade not known."
+}

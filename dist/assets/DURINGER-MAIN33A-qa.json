@@ -1,0 +1,28 @@
+{
+  "sha": "7a0e1fe961301bea67cdd067fdcf4bae77a0f8028758c3bde60f721672faf1f6",
+  "nodes": 732,
+  "triangles": 10280,
+  "finite": true,
+  "degenerate": 0,
+  "bodyArea": 346.0177119591688,
+  "sourceArea": 346.0177332968944,
+  "IoU": 0.9999999249840923,
+  "roofGap": 0.0,
+  "full": 380.1886284905865,
+  "bounds": [
+    [
+      -11.239110946655273,
+      0.0,
+      -13.253000259399414
+    ],
+    [
+      11.35111141204834,
+      15.139999747276306,
+      13.47749999910593
+    ]
+  ],
+  "groundConnectedAABB": 732,
+  "detached": [],
+  "world": "HOLD; current gross simplified and historic phase/height estimates, no fit.",
+  "preview": "Own render inspected; local only. 1928 photo/drawing-backed asymmetrical gables and lost bulbous dome, visible street stair glazing and attic balcony. Roof valley intersections are interpretive, no measured elevation; no statues, ornament claims, late NW corner, porch or adjacent building."
+}

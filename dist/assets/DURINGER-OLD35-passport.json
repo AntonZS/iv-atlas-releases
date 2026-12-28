@@ -1,0 +1,103 @@
+{
+  "key": "DURINGER-OLD35",
+  "sourceQueueId": "OKN-DEC-ensemble-168",
+  "name": "«Старый» дом усадьбы А.Я. Дюрингера",
+  "address": "3 Интернационала 35/31",
+  "date": "сер. XIX в., 1910 г.",
+  "status": "local candidate current-site estimate only after independent QA",
+  "sources": [
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4f0/60kt2fj6gxs2o1enp8w5lzaacl5excep/ДЮРИНГЕР%20_подпись_compressed.pdf",
+      "SHA256": "e42669ea14f3ba9d72a5fe3db712e5fccf2aaffae0576f3ee261564f46bda8d0",
+      "pages": [
+        6,
+        7,
+        8,
+        14,
+        55,
+        56,
+        184
+      ],
+      "facts": "1910 original pre-revolutionary extension +2 axes northeast; rectangular hip, lower plaster brick upper timber, re-cladding not original measured pattern. 8 axes on 3 Интернационала and 9 on Марии Рябининой, central paired lower windows and three bays. Later east single-sloped annex excluded. Original roof metal finish lost; 2026 photos verify survival."
+    },
+    {
+      "url": "https://culture37.ru/object/usadba-dyuringera-ansambl/",
+      "facts": "ensemble and original old house distinction, lower retained decor, upper reclad"
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/09/DSC_1054-scaled.jpg",
+      "facts": "2019 both street faces actual; source images not redistributed"
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/09/DSC_1058-scaled.jpg",
+      "facts": "2019 façade actual"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/way/471115318/full",
+      "facts": "current detached outline, modern non-survey proxy at real size, original east stairs excluded"
+    }
+  ],
+  "OSM": {
+    "way": 471115318,
+    "version": 3,
+    "nodeIDs": [
+      "4652783327",
+      "4652783328",
+      "4652783329",
+      "4652783326"
+    ],
+    "WGS84_lonlat": [
+      [
+        40.9928038,
+        56.9991424
+      ],
+      [
+        40.9930025,
+        56.9990587
+      ],
+      [
+        40.9932264,
+        56.9992164
+      ],
+      [
+        40.9930277,
+        56.9993001
+      ]
+    ],
+    "UTM37N": [
+      [
+        621051.4667579096,
+        6319056.246838232
+      ],
+      [
+        621063.8065160556,
+        6319047.284212
+      ],
+      [
+        621076.8927208487,
+        6319065.231202217
+      ],
+      [
+        621064.5529834094,
+        6319074.193789424
+      ]
+    ],
+    "areaM2": 338.74769194736916,
+    "edge_lengths": [
+      15.251173727705364,
+      22.21133075117852,
+      15.251134040581634,
+      22.21131141889508
+    ]
+  },
+  "measuredPlanComparison": {
+    "p55": "1988 first floor main rough x415–824,y525–1128; 0–10m scale ~291px; ~14.05×20.72m. Eastern hatched late annex excluded.",
+    "p56": "1988 second floor main rough x359–772,y569–1160; bar~283px/10m, ~14.59×20.88m; slight wall steps scan; approximate only.",
+    "decision": "Current OSM 15.25×22.21m is 5–9% larger linearly than archive graphic; preserve current proxy dimensions, no stretching archival plan and no exact 1910 survey claim."
+  },
+  "inferred": [
+    "heights, approximate roof rise and unspecified historical color",
+    "facade geometry interpretation from preserved original relief, new timber cladding and later glazing cannot prove 1910 exact",
+    "unseen rear windows intentionally omitted; no dormers, antenna, modern canopy or detached gate"
+  ]
+}

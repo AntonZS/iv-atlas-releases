@@ -1,0 +1,127 @@
+{
+  "id": "VOLKOV-STANKO-25",
+  "name": "Дом В.И. Волкова — ранняя двухэтажная фаза",
+  "address": "Панская, ныне ул. Станко, 25",
+  "date": "1910-е, А.Ф. Снурилов; надстройка третьего и переделка фасада 1930-е",
+  "status": "partial local conditional L core, world HOLD",
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/c/c2/Passport_3700001482.pdf#page=7",
+      "sha256": "369f19281c22f2350b626d2cf17d588310380f174e7c03bd360d8eb4899b3e92",
+      "pages": "2,3,7",
+      "evidence": "Actual 1988 historical group passport, house #25 Volkov V.I. 1910s, Snurilov, third-floor addition/facade alterations 1930s. p7 separately numbered #25 L footprint, distinct from adjacent #23 and #27. Official 2026 monument group Panская улица (#485 parent listing)."
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/dfa/ds8vtg8bwrom3bsb4hftfb6l56p854qm/Akt_GIKE_ot_23_05_2026.pdf#page=33",
+      "sha256": "1a9c4da2d07c732e893d863238a4b0ac5646d39dac861a79b06ac9b787f20142",
+      "pages": "PDF33 nested54–55 photo44/45",
+      "evidence": "Original 2 floors under hip roof, seven axes, slight flank risalits, neoclassicism with Art Nouveau elements. Current plastered; pre-revolution red brick, formerly two attics at flank parts and balcony left triple second-floor window. Central axes singly between pilasters; flank groups paired or triple windows; metal umbrella canopy over entrance. Current round right vestibule window earlier served as carriage arch into yard, original arch geometry/depth unspecified. Elongated lintels and horizontal hood above left triple window, original Art Nouveau plaster lintels. Photo44 actual current house; photo45 no.25 left of no.27. No precise original attic/balcony or arch dimension."
+    }
+  ],
+  "plan": {
+    "render": "1988 p7 2380×1628 at 140dpi",
+    "scale": "approx279px/100m",
+    "traceRawOuterGraphicPx": [
+      [
+        1029.792,
+        504.8
+      ],
+      [
+        1069.167,
+        504.8
+      ],
+      [
+        1067.083,
+        570.8
+      ],
+      [
+        1037.5,
+        570.8
+      ],
+      [
+        1037.5,
+        542.6
+      ],
+      [
+        1029.167,
+        542.6
+      ]
+    ],
+    "frontAlignedGraphicM": [
+      [
+        0,
+        0
+      ],
+      [
+        14.113,
+        0
+      ],
+      [
+        13.366,
+        23.656
+      ],
+      [
+        2.763,
+        23.656
+      ],
+      [
+        2.763,
+        13.548
+      ],
+      [
+        -0.224,
+        13.548
+      ]
+    ],
+    "note": "Thick-line skewed 1988 footprint after overbuilding. Width14.1m, total depth23.66m, narrowed rear ~10.6m after13.55; notch~3.0m. Graphic reading uncertainty at least ~1m; historical phase of rear step unproven."
+  },
+  "modern": {
+    "way": "120776139",
+    "url": "https://www.openstreetmap.org/way/120776139",
+    "source": "Existing current OSM grid V6, legacy coordinate*scaleF1.043231746605853",
+    "legacyRing": [
+      [
+        -366.353306,
+        -1552.415599
+      ],
+      [
+        -331.313743,
+        -1577.328334
+      ],
+      [
+        -339.471797,
+        -1588.782584
+      ],
+      [
+        -360.698676,
+        -1573.719669
+      ],
+      [
+        -374.459417,
+        -1564.147417
+      ]
+    ],
+    "actualEdgesM": [
+      44.8519,
+      14.6704,
+      27.1535,
+      17.4873,
+      14.8764
+    ],
+    "note": "Short edge frontage ~14.7–14.9m corresponds rough 1988 graphic frontage; long modern gross depth44.85m not historical; only corroborates scale of front. No absolute placement or current footprint claim."
+  },
+  "model": {
+    "widthM": 14.6,
+    "depthM": 23.8,
+    "frontDepthM": 13.5,
+    "rearNotchWidthM": 3.0,
+    "bodyAreaM2": 316.58000000000004,
+    "eavesM": 7.5,
+    "beltM": 3.55,
+    "ridgeM": 9.5,
+    "roof": "neutral approximate hip closure over regularized L; original pitch, shape and both flank attics unknown (omitted, not implied absent)",
+    "facade": "seven compositional axes: slight flank risalits, left triple upper, central simple windows with pilasters, right grouped upper; redbrick original. Schematic arched former driveway exterior indication only, no modeled internal passage, exact original arch dimension unverified; current round window not transferred. Balcony and attics unmodeled, 1930s third excluded.",
+    "rear": "neutral, 1988 notch retained as conditional outline only, original rear phase unknown; no gross extension or invented openings"
+  },
+  "limit": "Not whole 1910s reconstruction or measured historical envelope. Height, roof pitch, flank attestations not individually measured, all façade details simplified. No GIS, no duplicate Volkov23 or user-source photos. Provisional key only."
+}

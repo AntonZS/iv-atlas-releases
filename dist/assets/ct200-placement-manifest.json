@@ -1,0 +1,889 @@
+{
+  "baseVersion": "0.7.96",
+  "status": "CT200 geographic strong candidate; activate only with exact R01 optional isolation and explicit historical-boundary caveat after independent QA. CT201 remains HOLD.",
+  "sourceGLBSHA256": "c97b5551bf2ea3c2078de9a0224debb7b4481491edd9370e8b6e60c1c6a41b92",
+  "candidateGLBSHA256": "635eb1b951af8013e42bd774a411b479da27dde8f454e0a2131fef70310d93b1",
+  "originalBINByteExact": true,
+  "originalActiveNodes": 265,
+  "activeTriangles": 4250,
+  "decodedVertexMaxDeviation": 0.0,
+  "anchorLegacyXN": [
+    -103.71259917283095,
+    -1143.959813793919
+  ],
+  "matrixRows": [
+    [
+      0.9097710104016427,
+      -0.301916499023783
+    ],
+    [
+      0.3019164990237826,
+      0.9097710104016432
+    ]
+  ],
+  "sourceFit": {
+    "status": "Recovered compact findings after cloud reset; original detailed audit lost before durable save, values transcribed from actual executed output; not claim existing wrapper produced.",
+    "baseVersion": "0.7.95",
+    "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/994/b1nqf0f10e4t3qp3xt40u27upsa6dx5o/ПАССАЖ%20СОКОЛОВА.pdf",
+    "sourcePages": "4–6 historical phase1911–13, proposed aerial arches not constructed; p22–23 1988 photographed measured plans; p63 2025 chart. Modern external east appendage late; exact Sinyova boundary requires further study.",
+    "sourceGLBSHA256": "c97b5551bf2ea3c2078de9a0224debb7b4481491edd9370e8b6e60c1c6a41b92",
+    "sourceLocalBodyOutlineXY": [
+      [
+        17.760842630639672,
+        16.705289403675124
+      ],
+      [
+        22.565206073224545,
+        9.237191124469973
+      ],
+      [
+        -17.760842630639672,
+        -16.705289403675124
+      ],
+      [
+        -22.565206073224545,
+        -9.237191124469973
+      ]
+    ],
+    "sourceMSKCenterNE": [
+      304771.908617107,
+      2215414.370382268
+    ],
+    "osmWay": 266274482,
+    "osmWayVersion": 4,
+    "osmCornersUTM_EN": [
+      [
+        620261.8183596419,
+        6318506.833064124
+      ],
+      [
+        620266.8695758868,
+        6318499.5169023555
+      ],
+      [
+        620227.8830362927,
+        6318472.234572681
+      ],
+      [
+        620222.811433399,
+        6318479.416531292
+      ]
+    ],
+    "osmCornerNodeIDs": [
+      "2718556379",
+      "2718556372",
+      "2718556342",
+      "2718556348"
+    ],
+    "trainingIndices": [
+      0,
+      3
+    ],
+    "holdoutIndices": [
+      1,
+      2
+    ],
+    "rotationDegreesUTM": 2.348058459947445,
+    "anchorUTM_EN": [
+      620244.8680448753,
+      6318489.492300842
+    ],
+    "anchorLegacyXN": [
+      -103.71259917283095,
+      -1143.959813793919
+    ],
+    "localPhysicalToLegacyMatrixRows": [
+      [
+        0.9097710104016427,
+        -0.301916499023783
+      ],
+      [
+        0.3019164990237826,
+        0.9097710104016432
+      ]
+    ],
+    "localPhysicalToViewerMatrixRows": [
+      [
+        0.9491020001926773,
+        -0.31496887660570544
+      ],
+      [
+        0.314968876605705,
+        0.9491020001926779
+      ]
+    ],
+    "outlineUTM_EN": [
+      [
+        620261.9295614638,
+        6318506.911223792
+      ],
+      [
+        620267.0358581735,
+        6318499.646230061
+      ],
+      [
+        620227.8065282869,
+        6318472.073377892
+      ],
+      [
+        620222.7002315772,
+        6318479.338371623
+      ]
+    ],
+    "outlineLegacyXN": [
+      [
+        -82.51069693511569,
+        -1134.12411720062
+      ],
+      [
+        -80.39456843850434,
+        -1142.3688931086253
+      ],
+      [
+        -124.91450141054622,
+        -1153.795510387218
+      ],
+      [
+        -127.03062990715749,
+        -1145.5507344792127
+      ]
+    ],
+    "residualM": [
+      0.1359219585250072,
+      0.2106548224023297,
+      0.1784299154608895,
+      0.13592195906054882
+    ],
+    "bodyAreaM2": 425.796,
+    "ownOSMAreaM2": 416.289244225095,
+    "bodyIoU": 0.9776552574120037,
+    "actualGLBGroundAreaM2": 433.2756574952461,
+    "actualGLBFullAreaM2": 451.58921781684603,
+    "terrainGroundSpanM": 1.1455991341969778,
+    "terrainGroundMinM": 21.09440086580302,
+    "terrainGroundMaxM": 22.24,
+    "technicalLevelM": 22.34,
+    "currentMetricRoads": "V5 actual ribbons all overlap0; min center M13/M14 239.84110917843105m; current pedestrian OSM688503391 center2.1359322340371047m; no crossing.",
+    "historicalRawAxis": "S009 center clearance45.62229506836035m",
+    "modernNeighbor": {
+      "way": 266274488,
+      "name": "Дом А.Ф. Синёвой, Аптечный 7",
+      "bodyOverlapM2": 1.9261321622242442,
+      "actualGroundOverlapM2": 2.3969131460987407,
+      "actualFullOverlapM2": 2.3969131460987407,
+      "note": "Tiny structural discrepancy at shared boundary; do not shift or remove neighbor; separate source verification pending."
+    },
+    "sceneConflict": {
+      "georg": "GP-06-R01 торговый ряд 1, original early massing 1915 source; actual projected overlap21.323020590534778m², existing foundation14.657078032200301m²; separate historic row not proved same as CT200, preserve original, propose optional graphic layer only pending review.",
+      "conditionalHouse": {
+        "index": 1520,
+        "record": {
+          "c": [
+            -118.16,
+            -1142.0
+          ],
+          "a": 1.7234,
+          "w": 19.67,
+          "d": 9.24,
+          "h": 7.32,
+          "roof": 3.27,
+          "style": "city",
+          "block": "Q135",
+          "color": 2
+        },
+        "actualFullOverlapM2": 88.69196662661938
+      }
+    },
+    "CT201_HOLD": {
+      "anchorLegacyXN": [
+        -107.26311666657278,
+        -1131.0065482679504
+      ],
+      "cornerResidualM": [
+        1.425953590394337,
+        0.23127893591586163,
+        0.23127893601247643,
+        0.32421125091071834
+      ],
+      "bodyIoU": 0.8978345720839536,
+      "modernNeighborWay266274487BodyOverlapM2": 35.83787910562584,
+      "fullOverlapM2": 36.80089328919087,
+      "GP06_R02OverlapM2": 59.07645771301974,
+      "pairIndependentBodyGapM": 4.577807707098648,
+      "pairFullGapM": 3.8578855112660513,
+      "pairOverlapM2": 0,
+      "historical1988GapGraphicApproxM": [
+        7.1,
+        7.3
+      ]
+    },
+    "decision": "CT200 strong metric registration only; scene HOLD until GP06-R01 and shared neighbor reviewed. No group transform, no rescale, no automatic removal. CT201 HOLD."
+  },
+  "actualGroundM2": 433.27565748379374,
+  "actualFullM2": 451.58921781684984,
+  "terrainGround": {
+    "minM": 21.09440086580302,
+    "maxM": 21.7129423577168,
+    "spanM": 0.6185414919137777,
+    "samples": 131
+  },
+  "terrainFullEnvelope": {
+    "minM": 21.09093019518187,
+    "maxM": 21.724436515405753,
+    "spanM": 0.6335063202238835,
+    "samples": 181
+  },
+  "terrainCorrection": "R2: upper triangle corrected to use Z[j,i+1]; supersedes erroneous 22.34m level in R1. Same bug invalidates old CT31 terrain QA; CT31 remains world HOLD.",
+  "technicalFoundation": {
+    "prefix": "CT-200",
+    "group": "CT-200",
+    "level": 21.8129423577168,
+    "gradeMin": 21.09440086580302,
+    "gradeMax": 21.7129423577168,
+    "gradeSpan": 0.6185414919137777,
+    "maxSupport": 0.7185414919137777,
+    "minClearance": 0.1,
+    "floorArea": 433.27565748379374,
+    "layers": [
+      {
+        "localTop": 0.0,
+        "polygons": [
+          {
+            "outer": [
+              [
+                21.195468287595006,
+                -9.860765464552431
+              ],
+              [
+                21.201902957562254,
+                -9.835696795529193
+              ],
+              [
+                21.226971626585488,
+                -9.842131465496442
+              ],
+              [
+                23.343099551724347,
+                -1.59735441927758
+              ],
+              [
+                23.318031170631123,
+                -1.5909206169355796
+              ],
+              [
+                23.324465840598368,
+                -1.5658519479123418
+              ],
+              [
+                -21.195468287595006,
+                9.860765464552431
+              ],
+              [
+                -21.201902957562254,
+                9.835696795529193
+              ],
+              [
+                -21.226971626585488,
+                9.842131465496442
+              ],
+              [
+                -23.343099551724347,
+                1.59735441927758
+              ],
+              [
+                -23.318031170631123,
+                1.5909206169355796
+              ],
+              [
+                -23.324465840598368,
+                1.5658519479123418
+              ]
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "localTop": 0.44,
+        "polygons": [
+          {
+            "outer": [
+              [
+                -7.920081248400906,
+                -2.4324166316843594
+              ],
+              [
+                -6.295265745460313,
+                -2.849446322275448
+              ],
+              [
+                -6.284541959270087,
+                -2.8076651010752895
+              ],
+              [
+                -7.9093572125472935,
+                -2.3906352327993123
+              ]
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "localTop": 0.56,
+        "polygons": [
+          {
+            "outer": [
+              [
+                -21.434661889794757,
+                9.592018269793805
+              ],
+              [
+                -21.584793393620885,
+                9.007084957578083
+              ],
+              [
+                -21.450165733391565,
+                8.972531085110512
+              ],
+              [
+                -21.300035032980368,
+                9.557464603532726
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -23.270035661602606,
+                1.8820231659194722
+              ],
+              [
+                -23.119904961191413,
+                2.4669566843416835
+              ],
+              [
+                -23.25453161595008,
+                2.5015102987426383
+              ],
+              [
+                -23.404663119776206,
+                1.916576986526917
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -17.039600536882062,
+                -0.04724009098539561
+              ],
+              [
+                -23.195779400404177,
+                1.5328229071676498
+              ],
+              [
+                -23.230333358625558,
+                1.3981964805871945
+              ],
+              [
+                -22.77538561251344,
+                1.281427405197979
+              ],
+              [
+                -22.75989557073658,
+                1.3417784931584382
+              ],
+              [
+                -17.058664257422,
+                -0.12151634622293095
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -16.730424064808822,
+                -0.2700906991454408
+              ],
+              [
+                -16.275476606626714,
+                -0.38685890690940994
+              ],
+              [
+                -16.24092250720898,
+                -0.2522311463301108
+              ],
+              [
+                -16.69586997821272,
+                -0.1354629885210885
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -15.891768664405621,
+                -0.42101715254344185
+              ],
+              [
+                -9.737363124624816,
+                -2.000624442382171
+              ],
+              [
+                -9.71829894983813,
+                -1.9263469188511584
+              ],
+              [
+                -15.872704475105381,
+                -0.3467390709174012
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -9.384634049935917,
+                -2.1554826810572596
+              ],
+              [
+                -8.929686483780056,
+                -2.2722512141806956
+              ],
+              [
+                -8.895132246714267,
+                -2.137623309247247
+              ],
+              [
+                -9.350079873770577,
+                -2.020855111385314
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -5.333320980655374,
+                -3.195304795403419
+              ],
+              [
+                -4.878372510883016,
+                -3.31207314905
+              ],
+              [
+                -4.843818331911704,
+                -3.177445470460368
+              ],
+              [
+                -5.298766787113316,
+                -3.0606770600442212
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                -4.477969135250038,
+                -3.3505158643168578
+              ],
+              [
+                1.976945665027969,
+                -5.007253424972097
+              ],
+              [
+                1.9960098412882823,
+                -4.932975913904123
+              ],
+              [
+                -4.458904741272235,
+                -3.276238526272865
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                2.346367824349077,
+                -5.166396130163898
+              ],
+              [
+                2.801315879023541,
+                -5.283164139975985
+              ],
+              [
+                2.8358696353679793,
+                -5.148536802189058
+              ],
+              [
+                2.3809216524044476,
+                -5.031768512978928
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                3.218414541226985,
+                -5.325893059167355
+              ],
+              [
+                9.973838494987243,
+                -7.0597598425782015
+              ],
+              [
+                9.992903203126891,
+                -6.985482116426599
+              ],
+              [
+                3.2374788562074643,
+                -5.25161500762029
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                23.25453161595008,
+                -2.5015102987426383
+              ],
+              [
+                23.404663119776206,
+                -1.916576986526917
+              ],
+              [
+                23.270035661602606,
+                -1.882023165919474
+              ],
+              [
+                23.119904961191413,
+                -2.4669566843416835
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                10.359956287350023,
+                -7.223186349167669
+              ],
+              [
+                10.814904467274763,
+                -7.3399552805918775
+              ],
+              [
+                10.84945860646004,
+                -7.205328148954063
+              ],
+              [
+                10.394510284061878,
+                -7.088559772623641
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                21.57262789920562,
+                -8.80385984797872
+              ],
+              [
+                23.145997713816644,
+                -2.6737563428579225
+              ],
+              [
+                23.071720286723764,
+                -2.654691978276878
+              ],
+              [
+                21.498350485943202,
+                -8.784795486947463
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                11.359996664851092,
+                -7.415535997670849
+              ],
+              [
+                20.419326304908125,
+                -9.740729752041219
+              ],
+              [
+                20.43839082157614,
+                -9.666451732396265
+              ],
+              [
+                11.379061295269615,
+                -7.341257534838023
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                21.434661889794757,
+                -9.592018269793805
+              ],
+              [
+                21.584793393620885,
+                -9.007084957578083
+              ],
+              [
+                21.450165733391565,
+                -8.972531085110514
+              ],
+              [
+                21.300035032980368,
+                -9.557464603532726
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                20.577280423213868,
+                -9.845594177239171
+              ],
+              [
+                21.032228169325986,
+                -9.962363252628386
+              ],
+              [
+                21.066782584613478,
+                -9.827736613022914
+              ],
+              [
+                20.611834634546813,
+                -9.710968332256188
+              ]
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "localTop": 0.58,
+        "polygons": [
+          {
+            "outer": [
+              [
+                23.145040104492857,
+                -2.69676563759511
+              ],
+              [
+                23.140397893576175,
+                -2.695574149050322
+              ],
+              [
+                23.123001909073373,
+                -2.763351720848978
+              ],
+              [
+                23.12764579016409,
+                -2.7645436380673605
+              ]
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              [
+                21.600265128623047,
+                -8.715453312846375
+              ],
+              [
+                21.595624292436334,
+                -8.714262177145315
+              ],
+              [
+                21.578228307933532,
+                -8.782039748943971
+              ],
+              [
+                21.58287081429428,
+                -8.783231313318623
+              ]
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ]
+  },
+  "latestRoadMesh": "METRIC_CURRENT_ROADS_V6_GEOMETRY.json",
+  "exactRoadRibbonChecks": [
+    {
+      "name": "Ильинская сеть: расширенная текущая метрическая геометрия",
+      "clearanceM": 194.32448768767244,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Александровская · current corridor",
+      "clearanceM": 1346.8548751394999,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Негорелая—Михайловская—Петровская: текущая метрическая геометрия",
+      "clearanceM": 346.80875885444635,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Покровская · current corridor",
+      "clearanceM": 392.1427221406014,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Александровская—Ивановская: текущий музейный квартал",
+      "clearanceM": 1159.2324684009602,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Соковская — ограниченная современная линия",
+      "clearanceM": 1046.2416285836007,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Большая Шереметевская — левобережный современный участок",
+      "clearanceM": 1479.203507036284,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "1-я Кладбищенская и два поперечных проезда: современная неполная сеть",
+      "clearanceM": 703.7520918232718,
+      "overlapM2": 0.0
+    },
+    {
+      "name": "Часовенная: отдельный современный клип до утраченной часовни",
+      "clearanceM": 222.60132435179395,
+      "overlapM2": 0.0
+    }
+  ],
+  "nearestRoadCenters": [
+    {
+      "id": "M33",
+      "name": "Палехская улица",
+      "clearanceM": 195.3200149439377,
+      "crossingM": 0.0
+    },
+    {
+      "id": "M34",
+      "name": "улица Варенцовой",
+      "clearanceM": 212.69880069133063,
+      "crossingM": 0.0
+    },
+    {
+      "id": "M40",
+      "name": "улица Смирнова",
+      "clearanceM": 223.59939130095995,
+      "crossingM": 0.0
+    },
+    {
+      "id": "M13",
+      "name": "улица Красной Армии",
+      "clearanceM": 239.84110917843094,
+      "crossingM": 0.0
+    }
+  ],
+  "waterRailChecks": {
+    "water": {
+      "clearanceM": 803.7512767814683,
+      "overlapM2": 0.0
+    },
+    "rail": {
+      "clearanceM": 1736.0545245080423,
+      "overlapM2": 0.0
+    }
+  },
+  "prospectiveSceneAfterR01Isolation": [
+    {
+      "asset": "assets/georg.glb",
+      "fullOverlapM2": 0.0,
+      "distanceM": 6.694468845103192
+    },
+    {
+      "asset": "assets/feodor110-scene.glb",
+      "fullOverlapM2": 0.0,
+      "distanceM": 103.81383755233861
+    }
+  ],
+  "originalGeorgSHA256": "e42917d6e024e0aa15f94923ecb5bcd0b4a8b99906270668567bba7bd0a1529f",
+  "exactR01NodeIDs": [
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "exactR01NodeNames": [
+    "GP-06-R01 Торговый ряд 1",
+    "GP-06-R01 Крыша ряда",
+    "GP-06-R01 Торговый ряд — Темные оконны",
+    "GP-06-R01 Торговый ряд — Карнизы / бело",
+    "GP-06-R01 Торговый ряд — Темный цоколь"
+  ],
+  "exactR01RootAnchor": [
+    -22.99,
+    -1101.4299999999998
+  ],
+  "originalR01OverlapM2": 21.323020590532643,
+  "remainingGeorgOverlapM2": 0.0,
+  "remainingGeorgDistanceM": 6.694468845103192,
+  "originalFoundationConflicts": [
+    {
+      "prefix": "GP-06-R01",
+      "localTop": 0.0,
+      "overlapM2": 14.657078032200301
+    }
+  ],
+  "primaryExcludesOnlyR01CandidateSHA256": "fe958ee49dd3da97b9e72b21e9d239707db1e566ccfe50aa14d782ba3858aa96",
+  "optionalR01CandidateSHA256": "f675401406e0969f035c1d8efe0a20ba52e9d7c4ebab87088b6e3bb79ac7c6c7",
+  "filteredActiveGeometryExact": true,
+  "conditionalHouseExactMatchIndex": 1520,
+  "conditionalHouseRecord": {
+    "c": [
+      -118.16,
+      -1142.0
+    ],
+    "a": 1.7234,
+    "w": 19.67,
+    "d": 9.24,
+    "h": 7.32,
+    "roof": 3.27,
+    "style": "city",
+    "block": "Q135",
+    "color": 2
+  },
+  "conditionalHouseOverlapM2": 88.69196662662037,
+  "historicalRowIdentity": "Separate public trading rows stood opposite houses (https://ivrest.ru/objects/aptechnyi-pereulok-d-13), now House of Soviets south wing; original scene describes old rows as illustrative 1915 plan masses. Hold R01 position; preserve row record/asset and optional exact geometry, no fake corrected row. CT200/201 separate passage.",
+  "neighborCaution": "OSM266274488 Dom Sinyova had documented collapse in 2016, planned demolition 2019, remains reported 2022. 2025 GIKЭ p58 photo3 shows exposed CT200 brick firewall and fence rather than intact #7 facade; remains possible, no measured historical wall seam. Candidate 1.926m² body /2.397 full overlaps old OSM footprint, ~0.45% body. Treat as documented boundary uncertainty, not proven collision; retain Sinyova historical record and future independent placement, no forced removal. Sources https://www.ivanovonews.ru/news/1230627/ , https://www.mkivanovo.ru/social/2019/02/11/dva-zdaniya-v-ivanovo-budut-sneseny.html , GIKЭ p58 dated04.07.2025.",
+  "independentQA": {
+    "status": "PASS rigid geometry, partition and current source controls; R2 terrain corrected to independent JS extrema",
+    "groundMinM": 21.0944008658,
+    "groundMaxM": 21.7129423577,
+    "fullMaxM": 21.7244365154,
+    "groundProbes": 136,
+    "fullProbes": 181,
+    "targetIoU": 0.977655257,
+    "nextR02FoundationClearanceM": 7.247343,
+    "neighborBodyOverlapM2": 1.926132,
+    "neighborFullOverlapM2": 2.396913,
+    "guard": "exact node IDs33–37 and foundation prefix only; no canonical edits"
+  }
+}
