@@ -1,0 +1,40 @@
+{
+  "units": "metre",
+  "up": "Y",
+  "finite": true,
+  "winding_consistent": true,
+  "mesh_count": 14,
+  "sha256": "07febe706c715ca69ea020250456aa4eecf049209cdf57013784256fc181872d",
+  "bounds_m": [
+    [
+      -28.9787,
+      0.0,
+      -16.32845
+    ],
+    [
+      28.9787,
+      13.97364,
+      18.61299
+    ]
+  ],
+  "size_m": [
+    57.9574,
+    13.97364,
+    34.94144
+  ],
+  "triangles": 41652,
+  "closed_positive_parts": 2387,
+  "min_triangle_m2": 0.00046631183126632727,
+  "degenerates": 0,
+  "identity_transforms": true,
+  "watertight_per_part": true,
+  "boolean_union": false,
+  "ground_core_m2": 1392.9531263470476,
+  "core_XN_symmetric_difference_m2": 8.280540094530783e-05,
+  "core_1959_overlap_m2": 2.754475194613883e-06,
+  "roof_peak_m": 13.926850318908691,
+  "origin_XN_m": [
+    28.618698061892168,
+    16.247994188074607
+  ]
+}

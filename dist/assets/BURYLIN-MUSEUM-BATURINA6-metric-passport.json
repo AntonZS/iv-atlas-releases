@@ -1,0 +1,54 @@
+{
+  "key": "BURYLIN-MUSEUM-BATURINA6",
+  "title": "Музей промышленности и искусства Д.Г. Бурылина",
+  "address": "Батурина, 6/40 (угол Александровской, ныне проспект Ленина), Иваново",
+  "heritageID": "3710002000",
+  "egrkn": "411410018260006",
+  "historicalPhase": "1912–1915, original foundation inscription quoted by official card states commencement25 August1912 and completion1915, architect P.A.Trubnikov, commissioned by D.G.Burylin as public industry/art museum. Soviet memorial1918 events unrelated to construction. Passport pp2–3 verifies museum original use and architect.",
+  "retention": "Soviet passport pp2–3 records minor alterations; facade statues and balcony consoles restored, painted1951, roof repaired1952; actual p6–8 and p13 photos match visible original composition and 2011/2013 facade. Official text notes two principal floors, semibasement and mezzanine (passport calls three floors with semibasement), northern main facade Baturina, western high plinth due slope. Small rear eastern hall risalit in official description not identified independently in mapped OSM rectangle, omitted as unresolved. Underground link described in official museum history, not modelled; no interior geometry. No later kiosks/canopies, no exact historical statue shape modelled.",
+  "dimensions": "Exact current OSM88707923 v7 six-point polygon (mostly rectangle), length40.2235m depth20.3978m, area820.504149m². This is present mapped principal shell proxy, not original survey; no affine correction or stretching. Eave13.50m, approximate hip ridge15.25m, height datum uncertain due descending grade. Main plinth1.2m visual proxy; western increased basement explicitly documented but unknown grade and levels, not computed from historic survey. Technical local level base, current independent terrain QA required.",
+  "appearance": "Source-supported five-bay primary north facade, three central tripartite windows framed by six Ionic engaged columns; flanking bays with pilasters and gabled/parapet attics, three-part windows with upper semicircular fanlights, and concrete balcony balustrades. Central broad arched entrance, simplified oval clock niche with no clock time asserted, statue pedestals only (statues omitted since no dimensions/sculptural study). First-floor rustication and side vertical rhythm represented with approximate relief; western side three triple windows visible in Soviet and 2011 photos; east/rear unseen exact morphology held plain. Roof slope, heights, colors and fine ornament interpretive, no measured historic grade or masonry details.",
+  "worldStatus": "Local-only, independent current-site candidate and grade support review required; no actual pose claimed. No unverified historical rear risalit or underground connection added.",
+  "sources": [
+    {
+      "url": "https://culture37.ru/object/dom-v-kotorom-v-1918g-s-uchastiem-m-v-frunze/",
+      "claim": "Official 1912–15, architect Trubnikov; north entry, west higher plinth, central Ionic composition, clock, tripartite flank attic bays, documented but unmeasured rear projection."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3710002000.pdf#page=2",
+      "claim": "Actual pp2–3 minor changes, repair1951/1952, original museum, roof and 6 Ionic engaged columns."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3710002000.pdf#page=6",
+      "claim": "Actual source 23pp reviewed; p6–8 and p13 historic Soviet exterior photos corroborate facade."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Музей_промышленности_и_искусства_в_Иваново.jpg",
+      "claim": "Actual viewed 13 Sep2011 Okorok main facade, CC BY-SA3.0. Link only."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Музей_Бурылина_г._Иваново.JPG",
+      "claim": "Actual viewed 18 Apr2013 Darya Misha-Sher central portico/clock detail CC BY-SA3.0. Link only."
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/88707923",
+      "claim": "Current principal mapped footprint 6 vertices, not historic survey."
+    },
+    {
+      "url": "https://igikm.ru/o-muzee/muzey-promyshlennosti-i-iskusstva/",
+      "claim": "Торжественное открытие 26 декабря 1914 года"
+    },
+    {
+      "url": "https://ivarh.ru/virtualnye-vystavki/-velikiy-sobiratel-drevnostey-k-170-letiyu-so-dnya-rozhdeniya-dmitriya-gennadevicha-burylina-1106",
+      "claim": "В декабре1914 строительство ещё не завершено"
+    }
+  ],
+  "openingChronology": "Торжественное открытие 26 декабря 1914 года по официальной истории музея; архивная выставка подтверждает, что строительные работы в декабре1914 ещё не завершились. Датировка строительства1912–1915 сохраняется; точная дата открытия не дата завершения строительства.",
+  "sourceSupplement0970": {
+    "note": "Фотографический источник: предоставленный пользователем вид совпадает с публикацией марта2026 о ремонте кровли и фасадов музея. Направление приблизительно на север, справа вероятно главный дом Бурылина; точная камера, ширина улицы и геометрия не установлены (HOLD), фото не переносится в атлас. Официальная история музея: закладка 25.08.1912, посетители с октября1914, торжественное открытие26.12.1914; архивное свидетельство незавершённости работ в декабре1914 сохраняется.",
+    "links": [
+      "https://i3vestno.ru/news/2026/03/19/v_vekovom_zdanii_muzeya_burylina_v_ivanove_otremontiruyut_kryshu_i_fasady/amp",
+      "https://www.igikm.ru/o-muzee/istoriya-muzeya/"
+    ]
+  }
+}

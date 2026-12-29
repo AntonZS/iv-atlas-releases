@@ -1,0 +1,220 @@
+{
+  "id": "OKN-DEC-462-main-local",
+  "name": "Дом А.Ф. Полушина, главный объём",
+  "address": "Иваново, Рабфаковская 2/1, комплекс Б и Б1",
+  "date": "1830–1840-е гг.",
+  "target": "до 1917, без претензии на точный год",
+  "status": "LOCAL_REVIEW",
+  "inventory": {
+    "version": "0.9.65",
+    "sha256": "b4086386e7550fbf06a034c28cd3d88c0b53e0aa158987861b4f538d41a7e340",
+    "id": "OKN-DEC-462",
+    "result": "review, без посадки и модели. Совпадений в галерее и резервах нет."
+  },
+  "sources": {
+    "register": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=71",
+    "card": "https://culture37.ru/object/dom-a-f-polushina/",
+    "protection": "https://culture37.ru/wp-content/uploads/2019/12/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9A%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-22.09.2017-%E2%84%96-100-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=2",
+    "protection_order": "№100-о от 22.09.2017",
+    "gike": {
+      "2": "https://nasledie.ivanovoobl.ru/upload/medialibrary/00b/ga1rm8t584vxvm3u4pi3unhfbsh91dlq/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%94%D0%BE%D0%BC%20%D0%9F%D0%BE%D0%BB%D1%83%D1%88%D0%B8%D0%BD%D0%B0%20(1).pdf#page=2",
+      "9": "https://nasledie.ivanovoobl.ru/upload/medialibrary/00b/ga1rm8t584vxvm3u4pi3unhfbsh91dlq/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%94%D0%BE%D0%BC%20%D0%9F%D0%BE%D0%BB%D1%83%D1%88%D0%B8%D0%BD%D0%B0%20(1).pdf#page=9",
+      "10": "https://nasledie.ivanovoobl.ru/upload/medialibrary/00b/ga1rm8t584vxvm3u4pi3unhfbsh91dlq/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%94%D0%BE%D0%BC%20%D0%9F%D0%BE%D0%BB%D1%83%D1%88%D0%B8%D0%BD%D0%B0%20(1).pdf#page=10",
+      "22": "https://nasledie.ivanovoobl.ru/upload/medialibrary/00b/ga1rm8t584vxvm3u4pi3unhfbsh91dlq/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%94%D0%BE%D0%BC%20%D0%9F%D0%BE%D0%BB%D1%83%D1%88%D0%B8%D0%BD%D0%B0%20(1).pdf#page=22"
+    },
+    "gike_date": "2024-10-15",
+    "gike_sha256": "15b75d1a6b7c9878e888f741e5c1d424bc3e5e217ec1a188543ec98c975ba71f",
+    "photo_links": {
+      "77": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0077-scaled.jpg",
+      "80": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0080-scaled.jpg",
+      "81": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0081-scaled.jpg",
+      "82": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0082-scaled.jpg",
+      "83": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0083-scaled.jpg",
+      "86": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0086-scaled.jpg"
+    },
+    "street_refs": [
+      "https://www.openstreetmap.org/way/112011902",
+      "https://www.openstreetmap.org/way/113146631"
+    ]
+  },
+  "osm": {
+    "id": "135728470",
+    "version": "3",
+    "changeset": "69433022",
+    "timestamp": "2019-04-21T19:34:10Z",
+    "tags": {
+      "addr:city": "Иваново",
+      "addr:housenumber": "2/1",
+      "addr:street": "Рабфаковская улица",
+      "building": "residential",
+      "building:levels": "2"
+    },
+    "ring": [
+      {
+        "id": "1490180465",
+        "version": "2",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:04Z",
+        "lat": "57.0106062",
+        "lon": "40.9523417"
+      },
+      {
+        "id": "5127204510",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0104737",
+        "lon": "40.9527366"
+      },
+      {
+        "id": "5127204508",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0104632",
+        "lon": "40.9527247"
+      },
+      {
+        "id": "5127204507",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0104250",
+        "lon": "40.9528384"
+      },
+      {
+        "id": "5127204509",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0104357",
+        "lon": "40.9528504"
+      },
+      {
+        "id": "1490180435",
+        "version": "2",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:04Z",
+        "lat": "57.0103132",
+        "lon": "40.9532156"
+      },
+      {
+        "id": "1490180421",
+        "version": "2",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:04Z",
+        "lat": "57.0102140",
+        "lon": "40.9531034"
+      },
+      {
+        "id": "5127204514",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0103364",
+        "lon": "40.9527382"
+      },
+      {
+        "id": "5127204512",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0103454",
+        "lon": "40.9527484"
+      },
+      {
+        "id": "5127204511",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0103836",
+        "lon": "40.9526347"
+      },
+      {
+        "id": "5127204513",
+        "version": "1",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:00Z",
+        "lat": "57.0103746",
+        "lon": "40.9526245"
+      },
+      {
+        "id": "1490180455",
+        "version": "2",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:04Z",
+        "lat": "57.0105070",
+        "lon": "40.9522295"
+      },
+      {
+        "id": "1490180465",
+        "version": "2",
+        "changeset": "52340163",
+        "timestamp": "2017-09-24T21:48:04Z",
+        "lat": "57.0106062",
+        "lon": "40.9523417"
+      }
+    ],
+    "url": "https://www.openstreetmap.org/way/135728470",
+    "api": "https://api.openstreetmap.org/api/0.6/way/135728470/full"
+  },
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
+  "selected_ring_indices": [
+    4,
+    5,
+    6,
+    7,
+    4
+  ],
+  "inferred_closure": [
+    7,
+    4
+  ],
+  "local_axes": {
+    "Y": "up",
+    "Z": "Рабфаковская, наружная нормаль 121.68°",
+    "X": "Поляковой, 31.68°"
+  },
+  "origin": "центр основания",
+  "units": "m",
+  "scale": 1,
+  "local_XZ": [
+    [
+      6.49,
+      -13.025
+    ],
+    [
+      6.49,
+      13.025
+    ],
+    [
+      -6.49,
+      13.025
+    ],
+    [
+      -6.49,
+      -13.025
+    ]
+  ],
+  "walls_m": [
+    12.98,
+    26.05
+  ],
+  "storeys": 2,
+  "estimated_m": {
+    "eaves": 10.1,
+    "ridge_surface": 13.05,
+    "base_band": 1.28
+  },
+  "assumptions": [
+    "Идентификация по уступам, фото и положению на углу. Граница 7–4 условна.",
+    "Этажность и вальма документированы. Высоты, свесы, цвет, фальцы, размер окон и переплёты оценочные.",
+    "5 осей торца по фото. 10 боковых осей и одинаковый ритм на двух сторонах условны. Окна накладные.",
+    "Тыльная плоскость закрыта технически. Подземный этаж, интерьер, задняя связь, фабрика, крыльцо, ограда и оборудование исключены."
+  ],
+  "qa": "QA.json",
+  "glb": "OKN-462-main.glb",
+  "delivery": "full_glb_gzip_exact",
+  "downloadFilename": "OKN-462-main.glb",
+  "downloadPage": "full-glb-downloads.html#download-OKN-462-main.glb"
+}

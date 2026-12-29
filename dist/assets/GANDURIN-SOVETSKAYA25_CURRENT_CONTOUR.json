@@ -1,0 +1,191 @@
+{
+  "baseVersion": "0.9.58",
+  "records": [
+    {
+      "id": "GANDURIN-SOVETSKAYA25",
+      "sourceHeritageId": "OKN-DEC-470",
+      "name": "Дом А.М. и С.М. Гандуриных",
+      "address": "Советская, 25 (Негорелая улица), Иваново",
+      "phase": "1880 г. handwritten correction in 1988 passport p2 over struck original 1890s; 2024 GIKЭ table5 item10 dates 1890s; both pre1917, exact date unresolved",
+      "phaseCaveat": "Сохранившийся двухэтажный дом. Паспорт1988 исправляет 1890-е на1880; ГИКЭ2024 таблица5 №10 указывает1890-е; оба до1917, точный год спорен. Точный современный пятиугольный контур без масштаба; исторический обмер отсутствует. Соседний корпус 119505339 с общей задней гранью не включён; по телу пересечение0, полное0.00001916м², опора0.000003053м² на общем шве численного порядка, не физическая коллизия. Не менять геометрию, не выдумывать ширину дороги. Высота, кровля, цвет и детали условны. Нынешний DSM, техническое основание.",
+      "asset": "GANDURIN-SOVETSKAYA25-local.glb",
+      "sourceAsset": "GANDURIN-SOVETSKAYA25-local.glb",
+      "sourceSHA256": "a7b3d4af53ce391b7f4c79ee416aefc8dbf942083bc6e74432cf2d678d96a48c",
+      "wrapper": "GANDURIN-SOVETSKAYA25-legacy-rigid.glb",
+      "wrapperSHA256": "55d7a787d3c3c7bb8974562ea8c1164dd761bb5e5f6eddaaa37607160aab9d14",
+      "sourceBINSHA256": "148aa9ba871755e036e812ee30a4d1f910a8b31fc8b28a4e50ab72d9fc7d5d4d",
+      "originalBINByteExact": true,
+      "activeMeshes": 503,
+      "meshNodeCount": 503,
+      "activeTriangles": 6038,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        250.11136639907073,
+        -1014.514711711102
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.8226308707339256,
+          0.4920521458804408
+        ],
+        [
+          -0.4920521458804408,
+          0.8226308707339255
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.8226308707339256,
+        0.0,
+        -0.4920521458804408,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.4920521458804408,
+        0.0,
+        0.8226308707339255,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 397.12991017846286,
+      "groundM2": 399.55494374836564,
+      "fullM2": 404.0008594652977,
+      "groundTIN": {
+        "minM": 23.354865198911682,
+        "maxM": 24.543440098020195,
+        "samples": 37
+      },
+      "terrainGround": {
+        "minM": 23.354865198911682,
+        "maxM": 24.543440098020195
+      },
+      "technicalFoundation": {
+        "level": 24.643440098020196,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    19.41854808449722,
+                    -11.5480811409268
+                  ],
+                  [
+                    0.0295231280929331,
+                    0.04935785114080156
+                  ],
+                  [
+                    0.0,
+                    -0.0
+                  ],
+                  [
+                    -0.04930333080918987,
+                    0.029614089364053825
+                  ],
+                  [
+                    -8.364738904134857,
+                    -13.814427026259315
+                  ],
+                  [
+                    -8.315435568073621,
+                    -13.84404111032103
+                  ],
+                  [
+                    -8.266132233544656,
+                    -13.873655193466224
+                  ],
+                  [
+                    -8.266083422801787,
+                    -13.873573930383209
+                  ],
+                  [
+                    11.06808361804881,
+                    -25.443333930167476
+                  ],
+                  [
+                    16.301898900730354,
+                    -16.73866076573733
+                  ],
+                  [
+                    19.359417543998976,
+                    -11.646746429008976
+                  ],
+                  [
+                    19.359501828311355,
+                    -11.646796843208403
+                  ],
+                  [
+                    19.38902495640429,
+                    -11.597438992067604
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "1988 street passport date correction and p3 composition",
+          "url": "https://culture37.ru/wp-content/uploads/2022/08/Паспорт-1.pdf#page=2"
+        },
+        {
+          "title": "2024 GIKЭ p16 table5 item10, p17 extant list",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/95f/7xrnt91go5rmbppmc1kwzccqqhrszm9n/AKT_GIKE_Sovetskaya.pdf#page=16"
+        },
+        {
+          "title": "official street description",
+          "url": "https://culture37.ru/object/negorelaya-ulicza/"
+        },
+        {
+          "title": "2018 contemporary facade, actually viewed",
+          "url": "https://commons.wikimedia.org/wiki/File:Дом_А.М._и_С.М._Гандуриных,_Советская_улица,_25,_Иваново.jpg"
+        },
+        {
+          "title": "2012 contemporary facade, actually viewed",
+          "url": "https://commons.wikimedia.org/wiki/File:Ул._Советская,_25.JPG"
+        },
+        {
+          "title": "current original core proxy, v3",
+          "url": "https://www.openstreetmap.org/way/119505358"
+        },
+        {
+          "title": "separately mapped neighboring rear, not included",
+          "url": "https://www.openstreetmap.org/way/119505339"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all96ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 8.763177916443503,
+        "nearestScene": "19",
+        "roadSurfaces17NoOverlap": true,
+        "minRoadClearanceM": 3.845551413965166,
+        "labels60NoOverlap": true,
+        "minLabelClearanceM": 27.147942685070454,
+        "currentOtherBuildingClearanceM": 4.620132905293338,
+        "sharedNeighborWay": 119505339,
+        "sharedBodyOverlapM2": 0,
+        "sharedFullOverlapM2": 1.9158716322879507e-05,
+        "sharedSupportOverlapM2": 3.0531265093312627e-06,
+        "currentPathsNoCross": true,
+        "currentPathClearanceM": 0.5188754839742782,
+        "bodyIoUCurrentOSM": 0.9999999729820508,
+        "noSupportClip": true,
+        "grossOSMVersion": 3,
+        "grossAreaM2": 397.1299143859386,
+        "sourceFootprintExactFresh": true,
+        "sourceBbox": "40.9837,56.9961,40.9849,56.9971",
+        "sourceXMLSHA256": "ce1cccf5f58f459bf528e8fef6178971e292e4912bf4bde730d6f6b8818b74c9"
+      },
+      "decision": "PASS conditional direct retained current-site estimate, numerical shared seam explicit. No historical exact dimensions or grade."
+    }
+  ]
+}

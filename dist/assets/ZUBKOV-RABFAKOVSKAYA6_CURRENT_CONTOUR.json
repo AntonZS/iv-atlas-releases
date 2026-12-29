@@ -1,0 +1,255 @@
+{
+  "baseVersion": "0.9.64",
+  "records": [
+    {
+      "id": "ZUBKOV-RABFAKOVSKAYA6",
+      "sourceHeritageId": "OKN-DEC-463",
+      "name": "Главный дом усадьбы Н. Ф. Зубкова",
+      "address": "Рабфаковская, 6 (Дмитровская улица), Иваново",
+      "phase": "1857–1860, built for F.P. Zubkov; son N.F. owned after 1869 partition. Official GIKЭ2024 pp9–12 explicitly 1857–60 and purchase1857, named craftsmen1858, architect unknown. Widely reported 1846 and architect K.A. Ton not supported by this assessment; preserve as competing secondary attribution, not adopted. 1918 use commemorated in protected object name, not construction.",
+      "phaseCaveat": "Главный дом усадьбы Зубковых, 1857–1860 по акту ГИКЭ2024, документированы покупка1857 и мастера1858; 1846 и К.А.Тон вторичные конкурирующие версии, не приняты. Сохранившийся трёхэтажный П-образный корпус, 9 осей по трём фасадам, исторические урны утрачены, крыльцо/балкон, ограда и службы исключены без доказанных размеров. Современный точный восьмиточечный контур без масштаба, не исторический обмер; высота, крыша и орнамент условны; современный DSM, техническая опора.",
+      "asset": "ZUBKOV-RABFAKOVSKAYA6-local.glb",
+      "sourceAsset": "ZUBKOV-RABFAKOVSKAYA6-local.glb",
+      "sourceSHA256": "0652beb7ab2989b146a12a9e34ddeccf8a6aede6ea59e620046bf537f34acd53",
+      "wrapper": "ZUBKOV-RABFAKOVSKAYA6-legacy-rigid.glb",
+      "wrapperSHA256": "1aa6f15b146871572890f7d30084a49d460ece9d9ef2515113a05d2333f8cd1f",
+      "sourceBINSHA256": "675c4057b03258c9d84f63ec379fcc8006ce55011260da62ff8f42024e2abccb",
+      "originalBINByteExact": true,
+      "activeMeshes": 1151,
+      "meshNodeCount": 1151,
+      "activeTriangles": 21340,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -1136.9613148723795,
+        853.9417581584158
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.7626570305061808,
+          0.5806815974090256
+        ],
+        [
+          -0.5806815974090255,
+          0.7626570305061807
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.7626570305061808,
+        0.0,
+        -0.5806815974090256,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5806815974090255,
+        0.0,
+        0.7626570305061807,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 841.1170246925019,
+      "groundM2": 850.1476347568099,
+      "fullM2": 868.044123231457,
+      "groundTIN": {
+        "minM": 28.790022284008003,
+        "maxM": 29.463694652671943,
+        "samples": 59
+      },
+      "terrainGround": {
+        "minM": 28.790022284008003,
+        "maxM": 29.463694652671943
+      },
+      "technicalFoundation": {
+        "level": 29.563694652671945,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -16.491286343603218,
+                    -21.484295144174936
+                  ],
+                  [
+                    -16.43795911028117,
+                    -21.525019908419573
+                  ],
+                  [
+                    -16.478576695237184,
+                    -21.578428471264687
+                  ],
+                  [
+                    -8.128713742979846,
+                    -27.928559503471853
+                  ],
+                  [
+                    -8.088095838636574,
+                    -27.875150034837745
+                  ],
+                  [
+                    -8.034736850857533,
+                    -27.915833485331667
+                  ],
+                  [
+                    -5.176025986757557,
+                    -24.166467772230476
+                  ],
+                  [
+                    1.4394866189636772,
+                    -29.20254221231289
+                  ],
+                  [
+                    -1.4245999734777186,
+                    -32.95371478219099
+                  ],
+                  [
+                    -1.3712690384181627,
+                    -32.99443432211547
+                  ],
+                  [
+                    -1.4118967616681388,
+                    -33.047836314704384
+                  ],
+                  [
+                    7.415485663729395,
+                    -39.76361999600417
+                  ],
+                  [
+                    7.4561133860066064,
+                    -39.710218004693886
+                  ],
+                  [
+                    7.509427708605166,
+                    -39.750959363132395
+                  ],
+                  [
+                    23.9508308525585,
+                    -18.236140082000052
+                  ],
+                  [
+                    23.897516963912214,
+                    -18.195398153615223
+                  ],
+                  [
+                    23.938164675903902,
+                    -18.142012161252502
+                  ],
+                  [
+                    0.04064771199168839,
+                    0.05338599236272216
+                  ],
+                  [
+                    0.0,
+                    -0.0
+                  ],
+                  [
+                    -0.05332746915331184,
+                    0.04072445745533375
+                  ]
+                ],
+                "holes": [
+                  [
+                    [
+                      -5.18873299805915,
+                      -24.07246688823646
+                    ],
+                    [
+                      -5.188733362088826,
+                      -24.072466610682778
+                    ],
+                    [
+                      -5.188732808005611,
+                      -24.072465883970388
+                    ],
+                    [
+                      -5.188732444317774,
+                      -24.072466160828604
+                    ]
+                  ],
+                  [
+                    [
+                      1.440985476820325,
+                      -29.203683221361022
+                    ],
+                    [
+                      0.0811629146698003,
+                      -31.092144453431324
+                    ],
+                    [
+                      0.08116291466975234,
+                      -31.092144453431388
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Actual published GIKЭ2024 p9 construction1857–60, U-plan, 3 levels and 9 axes across 3 facades, original ornament and lost urns",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=9"
+        },
+        {
+          "title": "p10 protection order2014 №990 U shape and facade preservation",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=10"
+        },
+        {
+          "title": "pp11–12 actual 1857 purchase/adjoining earlier timber house, construction1857–60, workers1858; architect unknown p10",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=11"
+        },
+        {
+          "title": "actual current-form facade photo, Dimin83, 02.09.2018 CC-BY-SA4, no image redistribution",
+          "url": "https://commons.wikimedia.org/wiki/File:Усадьба_Зубкова_Н.Ф._Улица_Рабфаковская,_6,_Иваново,_Ивановская_область.jpg"
+        },
+        {
+          "title": "fresh exact current mapped 8-node principal U building",
+          "url": "https://www.openstreetmap.org/way/135728501"
+        },
+        {
+          "title": "popular competing 1846/Ton attribution, not adopted over 2024 expert historical evidence",
+          "url": "https://visitivanovo.ru/ivanovo/usadbazubkova"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all100ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 216.76961148520292,
+        "nearestScene": "CT124",
+        "minRoadClearanceM": 32.83180088459734,
+        "minLabelClearanceM": 19.831800884319794,
+        "currentOtherBuildingClearanceM": 11.414610570413261,
+        "currentOtherBuildingWay": 135728492,
+        "currentPathsNoCross": true,
+        "currentPathClearanceM": 3.3944315699616974,
+        "sourceFootprintExactFresh": true,
+        "noSupportClip": true,
+        "bodyIoUCurrentOSM": 0.9999999659927107,
+        "grossOSMVersion": 5,
+        "grossAreaM2": 841.1170317506253,
+        "sourceBbox": "40.9503,57.0084,40.9521,57.0096",
+        "sourceXMLSHA256": "13e97848d5550f84dd0c4ceb72643c685cf812971ef833f986b386a75d7bc24f",
+        "localRailWaterNone": true,
+        "graphicWaterClearanceM": 396.8623531030773,
+        "graphicRailClearanceM": 1720.4877300444123,
+        "graphicKokuyClearanceM": 1590.4746616519067
+      },
+      "decision": "PASS conditional direct retained current-site estimate, separate services/fence/porch and balcony excluded. No historical exact dimensions or grade."
+    }
+  ],
+  "deliveryByOriginalFilename": {
+    "ZUBKOV-RABFAKOVSKAYA6-legacy-rigid.glb": {
+      "delivery": "shared_bin_exact",
+      "downloadFilename": "ZUBKOV-RABFAKOVSKAYA6-legacy-rigid.glb",
+      "downloadPage": "ZUBKOV-RABFAKOVSKAYA6-review.html#download-ZUBKOV-RABFAKOVSKAYA6-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json"
+    }
+  }
+}

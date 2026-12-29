@@ -1,0 +1,154 @@
+{
+  "baseVersion": "0.9.74",
+  "records": [
+    {
+      "id": "AREST-10AVG-35",
+      "sourceHeritageId": "OKN-DEC-275",
+      "name": "Арестантский дом",
+      "address": "Иваново, ул. 10 Августа, 35",
+      "phase": "1903, С.В. Напалков",
+      "phaseCaveat": "Арестантский дом, 1903, С.В. Напалков. Текущий контур как оценочная опора, глубина, тыл, цвет и высоты не исторический обмер. Историческая композиция по фото паспорта 1988. Современная DSM, техническое основание; ближайший контур V30 не покрывает улицу целиком.",
+      "asset": "AREST-10AVG-35-local.glb",
+      "sourceAsset": "AREST-10AVG-35-local.glb",
+      "sourceSHA256": "55ae05fd7c19eb861184d57b823c852d8d50295790f6765bc4b4d4864faa2aba",
+      "wrapper": "AREST-10AVG-35-legacy-rigid.glb",
+      "wrapperSHA256": "cb90d0535cc237f68a148720dea366f66ddc737b2b32e05cf4bcded190d2a5f4",
+      "sourceBINSHA256": "bf5a3ef262cabaec2276541431dd1a65fdc258eb0fd932c5212be7206459f108",
+      "originalBINByteExact": true,
+      "activeMeshes": 701,
+      "meshNodeCount": 701,
+      "activeTriangles": 12988,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        173.8937123030492,
+        -1077.5077894261706
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.9060991087934493,
+          -0.3127639186250857
+        ],
+        [
+          0.3127639186250856,
+          0.9060991087934493
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.9060991087934493,
+        0.0,
+        0.3127639186250857,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.3127639186250856,
+        0.0,
+        0.9060991087934493,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 274.03712213859774,
+      "groundM2": 276.69272002194987,
+      "fullM2": 306.8169809955175,
+      "groundTIN": {
+        "minM": 19.94589272207282,
+        "maxM": 21.03741252836381,
+        "samples": 28
+      },
+      "terrainGround": {
+        "minM": 19.94589272207282,
+        "maxM": 21.03741252836381
+      },
+      "technicalFoundation": {
+        "level": 21.13741252836381,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -11.226873250861939,
+                    -1.161556121656921
+                  ],
+                  [
+                    1.6037766448038813,
+                    -11.153583037363198
+                  ],
+                  [
+                    11.228614728960705,
+                    1.1565109369047515
+                  ],
+                  [
+                    -1.6055179737651901,
+                    11.158627790053643
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, абзац Дом №35",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт 3700001356, с. 5, 20",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=5"
+        },
+        {
+          "title": "Фото 29.09.2016",
+          "url": "https://commons.wikimedia.org/wiki/File:10_августа,_35.jpg"
+        },
+        {
+          "title": "Фото 20.01.2018, слева №35",
+          "url": "https://commons.wikimedia.org/wiki/File:10_августа_35.jpg"
+        },
+        {
+          "title": "OSM way 105191252 v4, 24.10.2024, узлы v5 06.05.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/105191252/full"
+        },
+        {
+          "title": "Ось улицы",
+          "url": "https://www.openstreetmap.org/way/487785492"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL 1.0",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "meshBoxesChecked": 128,
+        "minSceneClearanceM": 3.2587535689679594,
+        "sceneCheck": "Conservative mesh/support AABBs, CT11 and old Pokrov group contacts refined actual projected triangles and CT11 supports",
+        "nearestScene": 11,
+        "minMetricRoadClearanceM": 78.79229584822316,
+        "minMetricLabelClearanceM": 100.48722823455743,
+        "minGraphicRailClearanceM": 1451.0583973909459,
+        "minGraphicUvodClearanceM": 754.4546926539571,
+        "minGraphicStreamClearanceM": 96.40840986064434,
+        "bodyIoUCurrentOSM": 0.9995561319002867,
+        "terrainGroundRangeM": [
+          19.94589272207282,
+          21.03741252836381
+        ],
+        "terrainProbes": 28,
+        "rigidResidualM": 0.0026060032357764617
+      },
+      "decision": "PASS estimated current site; no historical exact dimensions or grade. Conservative actual parsed meshes plus existing estimated technical supports clear. No road layer edits."
+    }
+  ]
+}

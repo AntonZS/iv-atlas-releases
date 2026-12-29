@@ -1,0 +1,27 @@
+{
+  "sha256": "a878788829ede36812e2f1e1730584b6ea6e30ebf43258eff7e8e30adc246dec",
+  "bounds_m": [
+    [
+      -7.05403,
+      0.0,
+      -13.59131
+    ],
+    [
+      7.05403,
+      13.115,
+      13.59131
+    ]
+  ],
+  "size_m": [
+    14.10807,
+    13.115,
+    27.18262
+  ],
+  "triangles": 8072,
+  "closed_positive_parts": 508,
+  "min_triangle_m2": 0.0001145411928346614,
+  "degenerates": 0,
+  "identity_transforms": true,
+  "watertight_per_part": true,
+  "boolean_union": false
+}

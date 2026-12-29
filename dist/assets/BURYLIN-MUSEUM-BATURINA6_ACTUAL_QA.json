@@ -1,0 +1,53 @@
+{
+  "status": "PASS actual .65 independent wrapper and cap, no WebGL",
+  "meshes": 1208,
+  "tri": 19716,
+  "area": 828.9556459272792,
+  "min": 0.09999988193429843,
+  "max": 1.982753884121852,
+  "bottom": -0.15000044174484728,
+  "probes": 99,
+  "svg": 1,
+  "capMaterials": [
+    {
+      "color": "8a8174",
+      "opacity": 1,
+      "transparent": false
+    },
+    {
+      "color": "9c8871",
+      "opacity": 0.42,
+      "transparent": true
+    }
+  ],
+  "sceneObjects": 101,
+  "minSceneClearanceM": 30.91098565958983,
+  "nearestScene": "22",
+  "roadComponents": 17,
+  "minRoadClearanceM": 8.643817895043492,
+  "labels": 60,
+  "minLabelClearanceM": 19.012295662040017,
+  "allOverlapM2": 0,
+  "originalBINByteExact": true,
+  "wrapperSHA256": "609690827d46a772fec32411d5f723221442304f6c01de3ffcec322e140c44f4",
+  "currentSourceXMLSHA256": "3fca30fa42a2761c469a0e00be1795042756b0714fb28edf6926d2e5509933d0",
+  "currentSourceTargetWay": 88707923,
+  "currentSourceExactFootprintSymDiffM2": 0,
+  "bodyIoU": 0.9999999702855504,
+  "currentNearestBuildingWay": 696770419,
+  "currentNearestBuildingClearanceM": 3.7224805252768443,
+  "modernPathSemanticHOLD": 696770421,
+  "pathBodyCrossLengthM": 15.224270284441449,
+  "localRailWaterNone": true,
+  "visualGradeDiagnostic": {
+    "northEastExposedSupportM": 0.10391079439231277,
+    "northWestExposedSupportM": 0.9596872709477164,
+    "southWestExposedSupportM": 1.9793599025007094,
+    "southEastExposedSupportM": 1.2665722978370901,
+    "flatModelPlinthApproxM": 1.2,
+    "technicalSupportNotHistoricalPlinth": true,
+    "officialWestElevatedBasementAndSWDecline": true,
+    "sourcePhotoP13WestBaseVisible": true,
+    "visualJudgment": "Transparent support up to 1.98m is significant but direction agrees source, never claim physical plinth/authenticity; estimated only. No actual scene overlaps."
+  }
+}

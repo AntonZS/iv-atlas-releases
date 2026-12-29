@@ -1,0 +1,44 @@
+{
+  "status": "PASS actual .67 independent wrapper and cap, no WebGL",
+  "meshNodes": 6,
+  "meshes": 30,
+  "tri": 20712,
+  "area": 616.2141117773194,
+  "min": 0.09999924437971686,
+  "max": 1.7097717829043653,
+  "bottom": -0.14999994561125973,
+  "probes": 54,
+  "svg": 1,
+  "capMaterials": [
+    {
+      "color": "8a8174",
+      "opacity": 1,
+      "transparent": false
+    },
+    {
+      "color": "9c8871",
+      "opacity": 0.42,
+      "transparent": true
+    }
+  ],
+  "sceneObjects": 102,
+  "minSceneClearanceM": 32.29626075555141,
+  "nearestScene": "184",
+  "roadComponents": 17,
+  "minRoadClearanceM": 13.480123581965069,
+  "labels": 60,
+  "minLabelClearanceM": 19.343077232623617,
+  "allOverlapM2": 0,
+  "originalBINByteExact": true,
+  "wrapperSHA256": "aa2b3ade25f3568c652ec4601b8de4357eb134ff3126b539ee84d6adf7fd07d9",
+  "currentSourceXMLSHA256": "93c9fa85f914ca939bfa7df31a7d725e942af9656931263038db1846ff480239",
+  "currentSourceTargetWay": 110263417,
+  "currentSourceExactFootprintSymDiffM2": 0,
+  "bodyIoU": 0.9974929010993998,
+  "currentNearestBuildingWay": 681263011,
+  "currentNearestBuildingClearanceM": 4.059572056820018,
+  "modernPathSemanticHOLD": 696771289,
+  "pathBodyCrossLengthM": 0.01805448613829046,
+  "taggedTunnelWay": 696770420,
+  "localRailWaterNone": true
+}

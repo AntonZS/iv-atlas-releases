@@ -1,0 +1,214 @@
+{
+  "baseVersion": "0.9.62",
+  "records": [
+    {
+      "id": "GANDURIN-WING-PUSHKINA11",
+      "sourceHeritageId": "OKN-DEC-459",
+      "name": "Флигель усадьбы Л.М. Гандурина",
+      "address": "Пушкина 11/7 (Михайловская), Иваново",
+      "phase": "1890, инженер Власов according to current official card; Soviet passport p12 says second half XIX century and architect unknown. Both establish pre-1917 shell; 1921–22 is memorial use, not construction. Originally a residential building, two brick storeys with basement, iron roof.",
+      "phaseCaveat": "Сохранившийся двухэтажный флигель 1890 г. по официальной карточке (паспорт: вторая половина XIX в.); 1921–22 мемориальное использование, не постройка. Низкая соседняя пристройка на фото 1983 и современном, её дата неизвестна, исключена. Современный контур без масштаба, не исторический обмер; высоты, кровля, цвета и детали условны. Современный DSM, техническое основание.",
+      "asset": "GANDURIN-WING-PUSHKINA11-local.glb",
+      "sourceAsset": "GANDURIN-WING-PUSHKINA11-local.glb",
+      "sourceSHA256": "bede098d391b7397990686dd351767679eb4fef921b0418e1ef63a75e71e5ae5",
+      "wrapper": "GANDURIN-WING-PUSHKINA11-legacy-rigid.glb",
+      "wrapperSHA256": "92bb17dcaa2244a9c3be01c5ba4758b1db2f9b17ccb517440b6a34907df9ec48",
+      "sourceBINSHA256": "ee0dfe18ea5aa5d97ed68768a7a33a6a1f6ddfd5fc454361c1fc1bacf2436c63",
+      "originalBINByteExact": true,
+      "activeMeshes": 625,
+      "meshNodeCount": 625,
+      "activeTriangles": 7742,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        265.53004905916026,
+        -740.5671617306514
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.42922789921978666,
+          -0.8570882534963199
+        ],
+        [
+          0.8570882534963199,
+          0.4292278992197867
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.42922789921978666,
+        0.0,
+        0.8570882534963199,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8570882534963199,
+        0.0,
+        0.4292278992197867,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 340.12749974142844,
+      "groundM2": 344.6094709877567,
+      "fullM2": 352.69674721414975,
+      "groundTIN": {
+        "minM": 25.928691791192797,
+        "maxM": 27.033517614477,
+        "samples": 45
+      },
+      "terrainGround": {
+        "minM": 25.928691791192797,
+        "maxM": 27.033517614477
+      },
+      "technicalFoundation": {
+        "level": 27.133517614477,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -0.051425294060334276,
+                    0.025753673377547737
+                  ],
+                  [
+                    0.0,
+                    -0.0
+                  ],
+                  [
+                    -0.025656279507357636,
+                    -0.051473956871864956
+                  ],
+                  [
+                    14.57516507497187,
+                    -7.328994013551905
+                  ],
+                  [
+                    14.600821433424047,
+                    -7.277520100147651
+                  ],
+                  [
+                    14.600822108883637,
+                    -7.277520436818486
+                  ],
+                  [
+                    14.652236789903302,
+                    -7.3032945181478555
+                  ],
+                  [
+                    23.234505575482558,
+                    9.816795714568723
+                  ],
+                  [
+                    23.183090970914357,
+                    9.842569593802143
+                  ],
+                  [
+                    23.183091380941498,
+                    9.842570411248891
+                  ],
+                  [
+                    23.18309056297339,
+                    9.842570819420054
+                  ],
+                  [
+                    23.208769626421265,
+                    9.894032908337508
+                  ],
+                  [
+                    8.604454514069161,
+                    17.181678832582786
+                  ],
+                  [
+                    8.578773960169894,
+                    17.13021544678477
+                  ],
+                  [
+                    8.578773958997504,
+                    17.130215447369803
+                  ],
+                  [
+                    8.527348664937168,
+                    17.15596912074735
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "official 1890 Vlasov, historic wing, pre1917 building and phase/architecture, modern images",
+          "url": "https://culture37.ru/object/zdanie-v-kotorom-nahodilsya-gubkom-gor/"
+        },
+        {
+          "title": "actual p2 pre1917 residential building, brick 2F basement, iron roof and useful area630.4; not footprint",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f0/Passport_3700038000.pdf#page=2"
+        },
+        {
+          "title": "actual p12 second half XIX, architect unknown, interiors repeatedly remodeled, major repair1955",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f0/Passport_3700038000.pdf#page=12"
+        },
+        {
+          "title": "modern facade visible seven axes, slotted central attic and hip roof",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0167-scaled.jpg"
+        },
+        {
+          "title": "modern attic detail and window/cornice profiles",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0148-scaled.jpg"
+        },
+        {
+          "title": "side window/decor detail",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0159-scaled.jpg"
+        },
+        {
+          "title": "1983 opposite façade with later-state hip and adjacent low volume",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/Фото-ОКН-1.-июль-1983-г..jpg"
+        },
+        {
+          "title": "1983 rear seven upper axes and low addition; date of addition unresolved",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/Фото-ОКН-2.-июль-1983-г..jpg"
+        },
+        {
+          "title": "fresh actual separate current footprint, source five vertices preserved",
+          "url": "https://www.openstreetmap.org/way/107709593"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all98ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 197.686231,
+        "nearestScene": "CT14",
+        "minRoadClearanceM": 41.1879356,
+        "minLabelClearanceM": 28.1871099,
+        "currentOtherBuildingClearanceM": 5.705823,
+        "currentOtherBuildingWay": 88707860,
+        "currentPathsNoCross": true,
+        "currentPathClearanceM": 4.222175,
+        "sourceFootprintExactFresh": true,
+        "noSupportClip": true,
+        "grossOSMVersion": 3,
+        "grossAreaM2": 340.1275,
+        "sourceBbox": "40.9824,56.9984,40.9839,56.99955",
+        "sourceXMLSHA256": "5ee15dea8912cfbe2cb07bd2c826e142cfd941bce7205e5ff379edde8312779a",
+        "priorObservedCurrentMaskSource": "Previously independently verified before reset; source XML itself not retained"
+      },
+      "decision": "PASS conditional direct retained current-site estimate, adjacent low volume unknown phase excluded. No historical exact dimensions or grade."
+    }
+  ],
+  "deliveryByOriginalFilename": {
+    "GANDURIN-WING-PUSHKINA11-legacy-rigid.glb": {
+      "delivery": "shared_bin_exact",
+      "downloadFilename": "GANDURIN-WING-PUSHKINA11-legacy-rigid.glb",
+      "downloadPage": "GANDURIN-WING-PUSHKINA11-review.html#download-GANDURIN-WING-PUSHKINA11-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json"
+    }
+  }
+}

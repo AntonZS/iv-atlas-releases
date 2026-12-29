@@ -1,0 +1,41 @@
+{
+  "key": "GANDURIN-SOVETSKAYA25",
+  "title": "Дом А.М. и С.М. Гандуриных",
+  "address": "Советская, 25 (Негорелая улица), Иваново",
+  "heritageID": "3730535000",
+  "historicalPhase": "1880 г. handwritten correction in 1988 passport p2 over struck original 1890s; 2024 GIKЭ table5 item10 dates 1890s; both pre1917, exact date unresolved",
+  "retention": "Actual 2012 and 2018 street views show surviving coherent two-storey body; neighboring higher brick building distinct, shares mapped rear edge in OSM, excluded. No proof of an exact historic measured footprint or color.",
+  "dimensions": "Actual mapped current metric proxy five-point near rectangle 23.57×16.85m, no rescaling; historical measurements unavailable.",
+  "appearance": "Seven Sovietskaya axes and nine Nozdrina axes in 2012 contemporary photo, regular rectangular windows, light trim, rusticated corner pilasters, intermediate stringcourse, visible dentil/corbel cornice; approximate sash/decoration and neutral proxy for unseen rear. No modern AC or roller shutters. Shallow hip roof and heights schematic only, later condition colors not asserted historic. No historic exact silhouette claim.",
+  "worldStatus": "HOLD pending independent direct GIS, same site candidate only; shared rear segment with separate taller mapped building requires checking roof/decor/support.",
+  "sources": [
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2022/08/Паспорт-1.pdf#page=2",
+      "claim": "1988 street passport date correction and p3 composition"
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/95f/7xrnt91go5rmbppmc1kwzccqqhrszm9n/AKT_GIKE_Sovetskaya.pdf#page=16",
+      "claim": "2024 GIKЭ p16 table5 item10, p17 extant list"
+    },
+    {
+      "url": "https://culture37.ru/object/negorelaya-ulicza/",
+      "claim": "official street description"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Дом_А.М._и_С.М._Гандуриных,_Советская_улица,_25,_Иваново.jpg",
+      "claim": "2018 contemporary facade, actually viewed"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ул._Советская,_25.JPG",
+      "claim": "2012 contemporary facade, actually viewed"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/119505358",
+      "claim": "current original core proxy, v3"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/119505339",
+      "claim": "separately mapped neighboring rear, not included"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "scope": "Официальные предметы охраны 216-о 02.12.2026 и 236-о 17.12.2026; обновление источников и идентичности, без геометрии, без новой посадки",
+  "records": {
+    "CT-31": {
+      "address": "ул. Багаева, 22/22",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf#page=2",
+      "finding": "Предмет охраны от 02.12.2026 № 216-о: уличный фасад в 7 осей, дворовые ворота с обеих сторон, северные ворота с фигурным аттиком. Кровля в акте вальмовая, в исследовании 2021 г. названа трёхскатной; фаза и форма требуют проверки.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-32": {
+      "address": "ул. Красной Армии, 20А",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf#page=3",
+      "finding": "№ 216-о: северный корпус на 20А во дворе, восточная часть в 6 осей с двускатной крышей, западная в 8 осей с вальмовой. Существующая геометрия не изменена.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-33": {
+      "address": "ул. Красной Армии, 20",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf#page=3",
+      "finding": "№ 216-о: южный корпус на 20, фасад отступает от уличной линии; 10 оконных осей, два этажа, вальмовая крыша. Исторический размер по-прежнему спорный.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-184": {
+      "address": "ул. Батурина, 13",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=2",
+      "finding": "Предмет охраны от 17.12.2026 № 236-о подтверждает место особняка внутри участка, отступ от Батурина, цоколь и взаимное расположение хозяйственных корпусов.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-185": {
+      "address": "ул. Батурина, 13А",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=2",
+      "finding": "№ 236-о: отдельно от конюшни, по западной границе участка, под прямым углом к северной постройке. Размеры не уточнены.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-186": {
+      "address": "ул. Батурина, 13А",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=3",
+      "finding": "№ 236-о: скошен юго-восточный угол; полуналичники над ныне заложенными проёмами нижнего этажа. Не путать со служебной постройкой по тому же адресу.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-187": {
+      "address": "ул. Батурина, 13В",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=3",
+      "finding": "№ 236-о: скошен юго-западный угол; два металлических навеса над южными входами с ажурными деталями. Их габариты не установлены.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    },
+    "CT-188": {
+      "address": "ул. Батурина, 13, вдоль улицы",
+      "source": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=3",
+      "finding": "№ 236-о: ограда Батурина с кирпичными столбами, металлическими решётками, пилонами с калитками и украшенными лучковыми аттиками. Партерное и заднее ограждения — отдельные элементы, точный шаг не принят.",
+      "geometry": "unchanged",
+      "placement": "unchanged"
+    }
+  },
+  "limitations": [
+    "Акты 2026 описывают охраняемые признаки, не являются полным историческим обмером.",
+    "Никакие сканы и фотографии не переизданы.",
+    "Расхождение формы кровли CT31 не разрешено."
+  ]
+}

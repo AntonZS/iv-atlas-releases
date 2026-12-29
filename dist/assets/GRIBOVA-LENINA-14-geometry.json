@@ -1,0 +1,34 @@
+{
+  "id": "GRIBOVA-LENINA-14",
+  "localFootprintXY_m": [
+    [
+      -8.0,
+      -3.0
+    ],
+    [
+      8.0,
+      -3.0
+    ],
+    [
+      8.0,
+      3.0
+    ],
+    [
+      -8.0,
+      3.0
+    ]
+  ],
+  "footprintArea_m2": 96.0,
+  "edgeLengths_m": [
+    16.0,
+    6.0,
+    16.0,
+    6.0
+  ],
+  "sourceWGS_lon_lat": null,
+  "heightHypothesis_m": 7.75,
+  "modelMeshCount": 124,
+  "triangles": 1484,
+  "noWorldPlacement": true,
+  "glbSha256": "02c07decd084a0f16d0bfff60da2747e10ec6f1c3720b7c708ecf512aa926450"
+}

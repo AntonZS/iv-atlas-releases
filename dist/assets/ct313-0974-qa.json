@@ -1,0 +1,48 @@
+{
+  "result": "PASS_LOCAL / GIS HOLD",
+  "sha256": "164b8f296aaf4e5b884a14b89a50895fd8ecec3c71840f2ac63e0c6954dae8a6",
+  "triangles": 4196,
+  "closed_shells": 350,
+  "nonmanifold_edges": 0,
+  "winding_errors": 0,
+  "detached_zero_tolerance": 0,
+  "core_xyz_m": [
+    9.1,
+    3.72,
+    5.7
+  ],
+  "total_xyz_m": [
+    9.7,
+    4.981,
+    6.3
+  ],
+  "window_centres_local_xyz": {
+    "West_1": [
+      -2.58,
+      1.8,
+      2.854
+    ],
+    "West_2": [
+      0.0,
+      1.8,
+      2.854
+    ],
+    "West_3": [
+      2.58,
+      1.8,
+      2.854
+    ],
+    "South_1": [
+      4.554,
+      1.8,
+      0.22
+    ]
+  },
+  "graphical_edges_m": [
+    9.073,
+    5.788,
+    9.038,
+    5.703
+  ],
+  "control_max_residual_m": 0.106
+}

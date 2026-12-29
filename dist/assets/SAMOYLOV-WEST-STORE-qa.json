@@ -1,0 +1,19 @@
+{
+  "status": "LOCAL ONLY",
+  "sha256": "bd16c37ad75a33dc7fe936f58e7dd7f7c28d19a57461171f35f6a0c80bb98980",
+  "triangles": 3280,
+  "closed_convex_components": 243,
+  "nonmanifold_edges": 0,
+  "winding_errors": 0,
+  "detached_zero_tolerance": 0,
+  "core_xyz_m": [
+    25.5,
+    9.2,
+    32.7
+  ],
+  "total_xyz_m": [
+    26.34,
+    14.0795,
+    33.34
+  ]
+}

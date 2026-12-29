@@ -1,0 +1,204 @@
+{
+  "baseVersion": "0.9.63",
+  "records": [
+    {
+      "id": "GANDURIN-PUSHKINA27",
+      "sourceHeritageId": "OKN-DEC-460",
+      "name": "Особняк Н.М. Гандурина",
+      "address": "Пушкина 27/3 × Поэта Ноздрина, Иваново (Михайловская)",
+      "phase": "1898; probable P.G. Begen design, owner Nikolai Gandurin, co-owner of the N. and L. Gandurin manufactories. Official current description and Soviet passport establish late XIX, two-storey brick home with basement. 1918–19 is memorial use, not construction.",
+      "phaseCaveat": "Особняк 1898 г. по официальному источнику, вероятно проект П.Г. Бегена; двухэтажный кирпичный, подвал и шатровые башенки. Паспорт фиксирует сохранность первоначального вида на момент обследования, ремонты позднее; независимый повторный доступ к паспорту/фото недоступен, официальное описание и графика 2013 проверены. Мемориальное использование 1918–19 не дата постройки. Графика 2013 ориентировочно411.765 м², −8.15% относительно современного контура448.299, не обмер. Современный отдельный четырёхточечный контур без масштабирования; крыльца, ограда и отдельный служебный объём исключены, высота/кровля/детали условны. Современный DSM, техническое основание.",
+      "asset": "GANDURIN-PUSHKINA27-local.glb",
+      "sourceAsset": "GANDURIN-PUSHKINA27-local.glb",
+      "sourceSHA256": "79fd1741a60bf339d1313c96c1060381144bbf9d6ea3e25b6eddb7118ba811f8",
+      "wrapper": "GANDURIN-PUSHKINA27-legacy-rigid.glb",
+      "wrapperSHA256": "9c0350c25797a1ae70d0f23525aff17007b17cbc50cb7cece39e6aaca9a4192d",
+      "sourceBINSHA256": "7fe36a3b0d2d6dee3edfb6359c9553bbc97986f4ad4e91d50dec4dfeedeec882",
+      "originalBINByteExact": true,
+      "activeMeshes": 868,
+      "meshNodeCount": 868,
+      "activeTriangles": 16988,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        368.8928071817489,
+        -915.3927490461815
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.4264030352051577,
+          -0.8584971259811137
+        ],
+        [
+          0.8584971259811137,
+          0.42640303520515777
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.4264030352051577,
+        0.0,
+        0.8584971259811137,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8584971259811137,
+        0.0,
+        0.42640303520515777,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 448.2986502107319,
+      "groundM2": 455.09577135256853,
+      "fullM2": 467.3673570615602,
+      "groundTIN": {
+        "minM": 26.58733674087705,
+        "maxM": 27.131006953337963,
+        "samples": 54
+      },
+      "terrainGround": {
+        "minM": 26.58733674087705,
+        "maxM": 27.131006953337963
+      },
+      "technicalFoundation": {
+        "level": 27.231006953337964,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    0.0,
+                    -0.0
+                  ],
+                  [
+                    -0.03398344836802849,
+                    -0.06874358698311012
+                  ],
+                  [
+                    16.76325785992962,
+                    -8.372473551865124
+                  ],
+                  [
+                    16.797241502469607,
+                    -8.303730058979518
+                  ],
+                  [
+                    16.865932129397496,
+                    -8.337818223763177
+                  ],
+                  [
+                    26.641744573230415,
+                    11.361296741438629
+                  ],
+                  [
+                    26.573053892813107,
+                    11.39538480320893
+                  ],
+                  [
+                    26.607009321380453,
+                    11.464141357932027
+                  ],
+                  [
+                    9.813232970284403,
+                    19.757831630412674
+                  ],
+                  [
+                    9.779276862962787,
+                    19.689074391761277
+                  ],
+                  [
+                    9.71059709441941,
+                    19.72318663381522
+                  ],
+                  [
+                    -0.06867976854337661,
+                    0.03411224205394458
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "1898 probable Begen, owner, 2F basement, facade composition, roof turrets and attics, entrance canopies, fence; current condition",
+          "url": "https://culture37.ru/object/dom-v-kotorom-v-1918-1919-godah-nahodilsya-ivan/"
+        },
+        {
+          "title": "actual p24 original appearance conserved, repair dates and no restoration as of inventory, all 34 pages montage inspected; photos pp7/14–18/31–32",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/9/99/Passport_3710015001.pdf#page=24"
+        },
+        {
+          "title": "actual graphic isolated hatched body and separate service; p6 local table, not modern survey",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/Приказ-Департамента-от-17.07.2013-№-195-Об-утверждении-границ-территории-объекта.pdf#page=3"
+        },
+        {
+          "title": "actual modern long facade, 7 arches and turrets",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170226.jpg"
+        },
+        {
+          "title": "long frontage from street",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170227.jpg"
+        },
+        {
+          "title": "short five-axes frontage",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170229.jpg"
+        },
+        {
+          "title": "detail of brick arch, spire and fascia",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170234.jpg"
+        },
+        {
+          "title": "rear and service doorway",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170239.jpg"
+        },
+        {
+          "title": "fresh actual modern mapped body only",
+          "url": "https://www.openstreetmap.org/way/590246007"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all99ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 18.061868312639476,
+        "nearestScene": "CT79",
+        "minRoadClearanceM": 22.10990625845535,
+        "minLabelClearanceM": 28.777288359113975,
+        "currentOtherBuildingClearanceM": 18.332189510178356,
+        "currentOtherBuildingWay": 590246011,
+        "currentPathsNoCross": true,
+        "currentPathClearanceM": 6.041335013317442,
+        "sourceFootprintExactFresh": true,
+        "noSupportClip": true,
+        "bodyIoUCurrentOSM": 0.9999999432848159,
+        "grossOSMVersion": 2,
+        "grossAreaM2": 448.2986756453079,
+        "sourceBbox": "40.9851,56.9972,40.9867,56.9983",
+        "sourceXMLSHA256": "1391e411e472d76075cf8d6d97e7abedf4ae631d1cdf527a61b3a28e9486728a",
+        "localRailWaterNone": true,
+        "legalGraphicApproxAreaM2": 411.765,
+        "legalGraphicRelativeDifferencePct": -8.15,
+        "graphicWaterClearanceM": 633.2484564065443,
+        "graphicRailClearanceM": 1203.8940773285672,
+        "graphicKokuyClearanceM": 283.74923532521666
+      },
+      "decision": "PASS conditional direct retained current-site estimate, separate service volume/porches/fence excluded. No historical exact dimensions or grade."
+    }
+  ],
+  "deliveryByOriginalFilename": {
+    "GANDURIN-PUSHKINA27-legacy-rigid.glb": {
+      "delivery": "shared_bin_exact",
+      "downloadFilename": "GANDURIN-PUSHKINA27-legacy-rigid.glb",
+      "downloadPage": "GANDURIN-PUSHKINA27-review.html#download-GANDURIN-PUSHKINA27-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json"
+    }
+  }
+}

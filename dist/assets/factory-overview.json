@@ -135,8 +135,10 @@
           "date": "1912/1914 (даты ГИКЭ расходятся)",
           "modelState": "частичная локальная / HOLD",
           "review": "CT315-review.html",
-          "glb": "CT315-two-wings-local.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT315-two-wings-local.glb",
+          "downloadPage": "full-glb-downloads.html#download-CT315-two-wings-local.glb"
         },
         {
           "id": "CT-316",
@@ -144,8 +146,10 @@
           "date": "1900-е",
           "modelState": "локальная / GIS HOLD",
           "review": "CT316-review.html",
-          "glb": "CT316-local.glb",
-          "registryStatus": "review"
+          "registryStatus": "review",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT316-local.glb",
+          "downloadPage": "full-glb-downloads.html#download-CT316-local.glb"
         },
         {
           "id": "CT-317",
@@ -153,8 +157,10 @@
           "date": "1912",
           "modelState": "частичная локальная / HOLD",
           "review": "CT317-review.html",
-          "glb": "CT317-local-main-block.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT317-local-main-block.glb",
+          "downloadPage": "full-glb-downloads.html#download-CT317-local-main-block.glb"
         }
       ],
       "distinctModelAssets": [
@@ -502,8 +508,10 @@
           "date": "1843–48; 1899",
           "modelState": "локальная / без посадки",
           "review": "garelin-spinning-ct164-review.html",
-          "glb": "garelin-spinning-ct164.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "garelin-spinning-ct164.glb",
+          "downloadPage": "full-glb-downloads.html#download-garelin-spinning-ct164.glb"
         },
         {
           "id": "CT-179",
@@ -511,8 +519,10 @@
           "date": "1867; 1895–96",
           "modelState": "локальная / без посадки",
           "review": "old-weaving-ct179-review.html",
-          "glb": "old-weaving-ct179.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "old-weaving-ct179.glb",
+          "downloadPage": "full-glb-downloads.html#download-old-weaving-ct179.glb"
         },
         {
           "id": "CT-183",
@@ -520,8 +530,10 @@
           "date": "1911",
           "modelState": "локальная / без посадки",
           "review": "starch-ct183-review.html",
-          "glb": "starch-ct183.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "starch-ct183.glb",
+          "downloadPage": "full-glb-downloads.html#download-starch-ct183.glb"
         },
         {
           "id": "CT-181",
@@ -529,8 +541,10 @@
           "date": "1788",
           "modelState": "локальная / без посадки",
           "review": "grachev-naboy-ct181-review.html",
-          "glb": "grachev-naboy-ct181.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "grachev-naboy-ct181.glb",
+          "downloadPage": "full-glb-downloads.html#download-grachev-naboy-ct181.glb"
         },
         {
           "id": "CT-182",
@@ -608,8 +622,10 @@
           "date": "1893",
           "modelState": "локальная / без посадки",
           "review": "pokrov-decorating-ct169-review.html",
-          "glb": "pokrov-decorating-ct169.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-decorating-ct169.glb",
+          "downloadPage": "full-glb-downloads.html#download-pokrov-decorating-ct169.glb"
         },
         {
           "id": "CT-170",
@@ -617,8 +633,10 @@
           "date": "1910",
           "modelState": "локальная / без посадки",
           "review": "pokrov-power-ct170-review.html",
-          "glb": "pokrov-power-ct170.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-power-ct170.glb",
+          "downloadPage": "full-glb-downloads.html#download-pokrov-power-ct170.glb"
         },
         {
           "id": "CT-171",
@@ -626,8 +644,10 @@
           "date": "1907–08",
           "modelState": "локальная / без посадки",
           "review": "pokrov-control-ct171-review.html",
-          "glb": "pokrov-control-ct171.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-control-ct171.glb",
+          "downloadPage": "full-glb-downloads.html#download-pokrov-control-ct171.glb"
         },
         {
           "id": "CT-172",
@@ -635,8 +655,10 @@
           "date": "1904",
           "modelState": "локальная / без посадки",
           "review": "pokrov-palilka-ct172-review.html",
-          "glb": "pokrov-palilka-ct172.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-palilka-ct172.glb",
+          "downloadPage": "full-glb-downloads.html#download-pokrov-palilka-ct172.glb"
         },
         {
           "id": "CT-173",
@@ -644,8 +666,10 @@
           "date": "1912",
           "modelState": "локальная / без посадки",
           "review": "pokrov-warehouse-ct173-review.html",
-          "glb": "pokrov-warehouse-ct173.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-warehouse-ct173.glb",
+          "downloadPage": "full-glb-downloads.html#download-pokrov-warehouse-ct173.glb"
         },
         {
           "id": "CT-174",
@@ -653,8 +677,10 @@
           "date": "1820-е",
           "modelState": "локальная / без посадки",
           "review": "old-naboy-ct174-review.html",
-          "glb": "old-naboy-ct174.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "old-naboy-ct174.glb",
+          "downloadPage": "full-glb-downloads.html#download-old-naboy-ct174.glb"
         },
         {
           "id": "CT-180",
@@ -662,8 +688,10 @@
           "date": "конец 1900-х",
           "modelState": "локальная / без посадки",
           "review": "old-engraver-ct180-review.html",
-          "glb": "old-engraver-ct180.glb",
-          "registryStatus": "partial"
+          "registryStatus": "partial",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "old-engraver-ct180.glb",
+          "downloadPage": "full-glb-downloads.html#download-old-engraver-ct180.glb"
         }
       ],
       "distinctModelAssets": [

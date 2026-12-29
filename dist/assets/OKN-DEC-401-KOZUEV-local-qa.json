@@ -1,0 +1,32 @@
+{
+  "units": "metre",
+  "up": "Y",
+  "finite": true,
+  "winding_consistent": true,
+  "mesh_count": 14,
+  "sha256": "6d85529b2216a9f9805289b01f18ba55d22044cd044830f90141a08ed381ec4e",
+  "bounds_m": [
+    [
+      -6.67601,
+      0.0,
+      -7.54203
+    ],
+    [
+      6.67601,
+      6.542,
+      7.54203
+    ]
+  ],
+  "size_m": [
+    13.35203,
+    6.542,
+    15.08406
+  ],
+  "triangles": 9040,
+  "closed_positive_parts": 587,
+  "min_triangle_m2": 9.050494918815903e-05,
+  "degenerates": 0,
+  "identity_transforms": true,
+  "watertight_per_part": true,
+  "boolean_union": false
+}

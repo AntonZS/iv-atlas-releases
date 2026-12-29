@@ -1,0 +1,31 @@
+{
+  "asset": "public/GANDURIN-SOVETSKAYA25-local.glb",
+  "sha256": "a7b3d4af53ce391b7f4c79ee416aefc8dbf942083bc6e74432cf2d678d96a48c",
+  "status": "PASS local geometry, independent direct GIS pending",
+  "meshNodes": 503,
+  "aabbConnectedToGround": 503,
+  "detachedNodes": [],
+  "triangles": 6038,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 397.12991017846286,
+  "currentProxyArea": 397.12991438593866,
+  "bodyIoU": 0.9999999729820508,
+  "roofArea": 397.12991017846286,
+  "roofGap": 0.0,
+  "fullProjectionArea": 404.0008594652977,
+  "bounds": [
+    [
+      -0.20106492936611176,
+      0.0,
+      -16.8521728515625
+    ],
+    [
+      23.56953239440918,
+      9.199999809265137,
+      0.17000000178813934
+    ]
+  ],
+  "groundDatum": "local only",
+  "caveat": "AABB diagnostic not watertight claim; rear neighbor separate and shares mapped wall, all world terrain and overlap checks still pending. Historic heights/color/roof details are estimates. Own preview visually reviewed."
+}

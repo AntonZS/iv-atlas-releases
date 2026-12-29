@@ -1,0 +1,46 @@
+{
+  "key": "KULAKOV-PUSHKIN-SQUARE9",
+  "title": "Дом И.А. Кулакова (клуб)",
+  "address": "Площадь Пушкина, 9, Иваново",
+  "heritageID": "3700036000",
+  "EGRN": "371611335780005",
+  "historicalPhase": "Official culture37 dates1911. Soviet passport p2 pre1917, p16 second half first decade XX; both pre1917, exact date conflict. Merchant carriage business owner Kulakov built and leased club (p2 calls originally residential). 1918 new club use not construction. Historic external composition retained in 2012 protection photo and 2019 official/2024 Commons facade. Internal changed; no exact as-built survey.",
+  "retention": "Modern exact OSM relation two floor irregular L and separately excluded neighboring/canopy. 2016 hatched protection graph corroborates broad irregular L and rear notch, not exact metric. 14 graphic boundary points vs 13 table; printed scale/prose/table disagree. Diagnostic similarity IoU.746/RMS2.58m only comparison; never used for model/world.",
+  "dimensions": "Current exact ten-point footprint 625.624371m²; front19.677m; main side23.002m. Soviet useful area1054.8m² not footprint; compatibility with 2 floors is only plausibility. Passport H7.85m datum unspecified, not adopted as exact overall/eave height.",
+  "appearance": "Actual 2024 facade seven bays including central entry, paired high pointed gables over two-axis flank wings with broad curved white border and small attic openings, central curved brick attic and light pilasters. 2012 PO protects two-color brick, modern windows, complex iron roof, east and SW gables. Side morphology supported by undated Soviet photo p19; roof and height approximated, rear blank unless evidenced. Exclude modern side canopy and signs; no historical color proof. Stated visible canopy central historic openwork shown Soviet passport p20, modeled approximation. Roof technical base over the entire irregular outline and minor flat transition are explicitly modeling coverage devices, not historical flat roof. Main and cross gable and rear gable slopes are inferred.",
+  "worldStatus": "HOLD absolute placement (historic chart discrepancy/modern relation seam and unknown terrain), local 1:1 current principal only.",
+  "sources": [
+    {
+      "url": "https://culture37.ru/object/byvshij-dom-kulakova/",
+      "claim": "official 1911; protected two-storey L form, historic function and changes"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikivoyage/ru/2/26/Passport_3700036000.pdf",
+      "claim": "actual p2/16 dates and area/height; pp11–12/19–21 photos"
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/12/Распоряжение-Департамента-от-21.03.2012-№-46-Об-утверждении-ПО.pdf",
+      "claim": "2012 PO pp2–4 composition and actual photo"
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/12/Приказ-Комитета-от-07.10.2016-№-88-о-Об-утверждении-границ-территории.pdf",
+      "claim": "2016 p3 hatch, p4 prose/p5 table not mutually exact"
+    },
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0225-scaled.jpg",
+      "claim": "actual official current façade, separate side canopy"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ivanovo,_Former_Kulakov%27s_house,_Pushkin_Square,_9.jpg",
+      "claim": "actual 30.09.2024 front, author MutantRat CC BY-SA4; reference link only"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/17975978",
+      "claim": "exact 2024 current relation principal proxy"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/17975975",
+      "claim": "separate neighbor shares rear segment, excluded"
+    }
+  ]
+}

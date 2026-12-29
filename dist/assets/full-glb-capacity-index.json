@@ -488,6 +488,470 @@
       "sha256": "a39604f6e063af6211a1c5be1d1b79e01aea325d7b9912a7b1852d1c041e2aaf",
       "compressedBytes": 10816,
       "compressedSHA256": "a44aa76b68459fb7c88d0dd2c30f9773a439510162a0efe446c86ddca54ea029"
+    },
+    "garelin-dacha1-ct145.glb": {
+      "file": "full-glb-garelin-dacha1-ct145.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 518416,
+      "sha256": "8298ce06ebdcdc6578fa5985850278f57d99909d34a7c8dd55dbeda823bae40d",
+      "compressedBytes": 40580,
+      "compressedSHA256": "68be752eea6ac6a5586e41b84296c064f2ce6981f08fb56ac3de6891c370b809"
+    },
+    "garelin-dacha2-ct146.glb": {
+      "file": "full-glb-garelin-dacha2-ct146.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 959668,
+      "sha256": "4422021bf303a047d51e3c1e93d99d04e11270f1f537796de67b73c97731dce5",
+      "compressedBytes": 76959,
+      "compressedSHA256": "6558e65951206974e1ac524dfcd0f443be69bc0513abd86a3f2f051712846e12"
+    },
+    "garelin-spinning-ct164.glb": {
+      "file": "full-glb-garelin-spinning-ct164.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 818368,
+      "sha256": "39e57ffe9abc7206eb07eb39287ac231c0fa2af9dfe7637329ea2eccab4a6bb0",
+      "compressedBytes": 63302,
+      "compressedSHA256": "ed380dc3932ec20834a6d40d2368550a7f108eff0de7c789cc2de715fbd0386c"
+    },
+    "pokrov-decorating-ct169.glb": {
+      "file": "full-glb-pokrov-decorating-ct169.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 449248,
+      "sha256": "17917afa793e8416fef1aecd3c49430a5d93a1a6086ee827b0ae5ec148ea2c50",
+      "compressedBytes": 37316,
+      "compressedSHA256": "a15f00971e1c58b1cf191a0ea7755dedb911b22f20cd1ca76924f07efe755ca7"
+    },
+    "pokrov-power-ct170.glb": {
+      "file": "full-glb-pokrov-power-ct170.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 167244,
+      "sha256": "2cca00a772b9ef69429a6f506e31ef184fd860ff7ca69578b875810fd74a3b9f",
+      "compressedBytes": 14821,
+      "compressedSHA256": "35febc34a3b46d229df2dc97d106fd99f1b113e0bee6659bbe84f08750af6c22"
+    },
+    "pokrov-control-ct171.glb": {
+      "file": "full-glb-pokrov-control-ct171.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 113576,
+      "sha256": "fedd6d4307bd589de812a24bfe19f5757b29360a8f0fad4fc142a443deb961b0",
+      "compressedBytes": 10181,
+      "compressedSHA256": "23a4cd64c102926676bb868b9dc38dd604a182e882267c8e2ad491c9eb061730"
+    },
+    "pokrov-palilka-ct172.glb": {
+      "file": "full-glb-pokrov-palilka-ct172.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 81660,
+      "sha256": "339e977161684106b7a874283f1308cd819c3f56831ece277d148c86eda6c62f",
+      "compressedBytes": 8223,
+      "compressedSHA256": "4c5eb496d00055b67be482a8109f46624b0074cf6785b6a0faf0e9d3e978b5c3"
+    },
+    "pokrov-warehouse-ct173.glb": {
+      "file": "full-glb-pokrov-warehouse-ct173.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 111544,
+      "sha256": "fb29e609d4cf7fae45eaacb1209766fdcd5bcd2502d50151db8c2bc8f5a32289",
+      "compressedBytes": 9933,
+      "compressedSHA256": "a666ceea678d7ad192b3a3d65bca1a49b0ca6dcf65ce77ee3f7dad74393e682b"
+    },
+    "old-naboy-ct174.glb": {
+      "file": "full-glb-old-naboy-ct174.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 116748,
+      "sha256": "7f30d100b69eede39a8338c93c4660fd249fe6e4a3203e4d9a63a97fe534e277",
+      "compressedBytes": 11260,
+      "compressedSHA256": "a653ee5214656364d7b27c2faed56d961524a8e744ea7b1e805daa0af75ddbb3"
+    },
+    "old-weaving-ct179.glb": {
+      "file": "full-glb-old-weaving-ct179.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 283700,
+      "sha256": "d397c5c78c4d9989d5dd83a29b09f2999593522b23676623f6dedcc682a1ca61",
+      "compressedBytes": 22904,
+      "compressedSHA256": "f91fdcdea5a6f9599f1011a555edd21e1b6ce9aa9a6b1cf6790ca8aa89c009d5"
+    },
+    "old-engraver-ct180.glb": {
+      "file": "full-glb-old-engraver-ct180.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 160072,
+      "sha256": "5b78f4b692bc5700d1ee72db6205e430e33e75b6d5694b9822d3856da523c974",
+      "compressedBytes": 14578,
+      "compressedSHA256": "e37a035e83fe7552d1ba89215c7ed1474b25bdb854e2d5b08fe1dc5796408d4a"
+    },
+    "grachev-naboy-ct181.glb": {
+      "file": "full-glb-grachev-naboy-ct181.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 170488,
+      "sha256": "03e33176eabff9423d3cb40c95062364d6af7f3e808c9bc7a799248b53cc00bf",
+      "compressedBytes": 13240,
+      "compressedSHA256": "2f2985a2279d517045cab2739df4fddb29c8afc95d948231246bad11674fdb65"
+    },
+    "starch-ct183.glb": {
+      "file": "full-glb-starch-ct183.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 88588,
+      "sha256": "b5779d92440a6c837d49b55ee9ccec3ec146fa9974f22023bcdb6945b0cd55fe",
+      "compressedBytes": 8932,
+      "compressedSHA256": "a9aa8bb969f92a66af8db9be459c36360fd177c37c85daf8123eed5374483b32"
+    },
+    "SHCHAPOV43-local.glb": {
+      "file": "full-glb-SHCHAPOV43-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1310880,
+      "sha256": "f48d01b28cec526430c5c6a4481d0c8da102e47d3b88231e9d48f47040e75546",
+      "compressedBytes": 132831,
+      "compressedSHA256": "79782c698e151b1ec42835a3544cd2b6f3eca8c95f70070d4457e2dbb6ad4d6b"
+    },
+    "ILYINSKY27-local.glb": {
+      "file": "full-glb-ILYINSKY27-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 505896,
+      "sha256": "b06b4f333ced862b457304e3eb2b5608e74dbdd740ac1e080102482298189f7b",
+      "compressedBytes": 51235,
+      "compressedSHA256": "07be1254b7c7f638c0322c097d4ce17c6393e8b92cb55bae0a5773f57fa82269"
+    },
+    "SHIFNER-STANKO-34-local.glb": {
+      "file": "full-glb-SHIFNER-STANKO-34-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 28380,
+      "sha256": "1a20b49f20bc8167a466234516d31537e6b118c706e23f0cc5f578cdd9a768ec",
+      "compressedBytes": 4104,
+      "compressedSHA256": "e40359fd83a286027fa83eed8009d6faf0d7f2e0215ccd98f9d86a39410078b1"
+    },
+    "ERASSI3-local.glb": {
+      "file": "full-glb-ERASSI3-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 276588,
+      "sha256": "1591427be5bdb05d46c2874dd886fabbece08becb15214f52d37aefc54f99b61",
+      "compressedBytes": 24494,
+      "compressedSHA256": "80fc975b8fe2d96a3d195563e265a9c61409b4bde1bd989461a195d9eb954f8f"
+    },
+    "GARELINA-SMOLNAYA-SCHOOL-local.glb": {
+      "file": "full-glb-GARELINA-SMOLNAYA-SCHOOL-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 139660,
+      "sha256": "76ec8f06f761c2031b5bfd80a693cbadd1e525b7f1f7277e7f939d09d636b30a",
+      "compressedBytes": 11788,
+      "compressedSHA256": "2f22250ed989f882a0411f5d518cee50deec06407f306cd5ccc0129800f414a6"
+    },
+    "GARELINA-SMOLNAYA-ORPHANAGE-local.glb": {
+      "file": "full-glb-GARELINA-SMOLNAYA-ORPHANAGE-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 266232,
+      "sha256": "6de7547504401e25cfc423940cd9e53f447ac7c6ecdca3617934617057362dc4",
+      "compressedBytes": 20720,
+      "compressedSHA256": "d9f079118ce505e720d4b70e82f374bbd3126533e5b04f499d1922d21dfecd4c"
+    },
+    "DURINGER-OFFICE33B-local.glb": {
+      "file": "full-glb-DURINGER-OFFICE33B-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 297840,
+      "sha256": "3152a91be3fcdb9983738ad333663af47797d56ca5a976d2ee6d92bdafad6b16",
+      "compressedBytes": 24331,
+      "compressedSHA256": "758b3f619756b09b6568bd9ad5bb9ce24eb5731f41c489bde18ec60bb654f39c"
+    },
+    "GARELINA-SMOLNAYA-MATERNITY-local.glb": {
+      "file": "full-glb-GARELINA-SMOLNAYA-MATERNITY-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 164340,
+      "sha256": "ed49c18b8bdd6821c1ae07fa0ce3cf90afa39417a04a3600ac853f7e192890a3",
+      "compressedBytes": 14346,
+      "compressedSHA256": "e20cb18c4cd34bd6e51938202bcea109873533cb6c700b95b43e33aadf6a6970"
+    },
+    "DURINGER-SERVICE31A-local.glb": {
+      "file": "full-glb-DURINGER-SERVICE31A-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 349100,
+      "sha256": "d72b9e0cc5a42bffdcdceca195175005f300f75c274a47abbcc087ce8ef04afb",
+      "compressedBytes": 29177,
+      "compressedSHA256": "baf22cea58984459e56c7b73525e34033d0384cc8fb50b2f01f51b02f4018e9c"
+    },
+    "GARELIN-DACHA-PIGGERY-local.glb": {
+      "file": "full-glb-GARELIN-DACHA-PIGGERY-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 97896,
+      "sha256": "3a1a9f88af055356a2e18e8a2ba20d5a0e19bb3524031275bc7084e6f249cde9",
+      "compressedBytes": 8836,
+      "compressedSHA256": "92be7dadd35db6edf4b0eacaed431a4cf7f7108eff69d2cd41201200740b21ca"
+    },
+    "DURINGER-MAIN33A-local.glb": {
+      "file": "full-glb-DURINGER-MAIN33A-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 944756,
+      "sha256": "7a0e1fe961301bea67cdd067fdcf4bae77a0f8028758c3bde60f721672faf1f6",
+      "compressedBytes": 83690,
+      "compressedSHA256": "fde116082ae3e00d5eec7581c227d555c24bce6a45c126c154a015b2c86685f2"
+    },
+    "OKN-DEC-428-local.glb": {
+      "file": "full-glb-OKN-DEC-428-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 151548,
+      "sha256": "32e75963383a2d8620a31511872010d29d2ba5669b2c461499f2c98c95211085",
+      "compressedBytes": 15822,
+      "compressedSHA256": "bd6f74dc1d24a17673fe8be073848648f169b91ae9011cd9a1d1363bdf480c33"
+    },
+    "OKN-DEC-429-local.glb": {
+      "file": "full-glb-OKN-DEC-429-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 258720,
+      "sha256": "708518076dc453062f446771067aad955c03b13a7eb392ca6ceb26a7eed93d8c",
+      "compressedBytes": 24397,
+      "compressedSHA256": "f4eb8ef2d9b5d133bc7867bfbf13f8ca04b49b8046677acf715ad5e897b60fef"
+    },
+    "PAVLYCHEV-TEATRALNAYA31-local.glb": {
+      "file": "full-glb-PAVLYCHEV-TEATRALNAYA31-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 237716,
+      "sha256": "8239c38401d5e66eb7fab3c1c5ff689495cec8b5af59a2becad6e4db33dae155",
+      "compressedBytes": 23813,
+      "compressedSHA256": "72c3e48639a5a964a790eaa3ef25216bf3ae8a8a9d08e61388186f7558f6f55f"
+    },
+    "PROROKOV-OLD-17-6.glb": {
+      "file": "full-glb-PROROKOV-OLD-17-6.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 167472,
+      "sha256": "c550ca8bcc3fd7ecdcd457881782926caff731d143380ad7ceda13987c68f9af",
+      "compressedBytes": 18476,
+      "compressedSHA256": "eb9c4757d01e0a76b025100b3b9ae33d020c4e5eed38963f0d23dc7c0d1c7105"
+    },
+    "SAMOKATOV-VARENTSOVA10A-local.glb": {
+      "file": "full-glb-SAMOKATOV-VARENTSOVA10A-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 477760,
+      "sha256": "e25752abd0a9c29399bed6045a260fd95dea2d0b8c417e3c54bf732b52027494",
+      "compressedBytes": 39988,
+      "compressedSHA256": "8995fbe06c476869df718530476d3d092996752711e8da998294e75c00c730d8"
+    },
+    "ZHOKHOV-PROROKOVA-5.glb": {
+      "file": "full-glb-ZHOKHOV-PROROKOVA-5.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 103712,
+      "sha256": "4754761f013219b33cb145eb12abbdfb0d5a9c9598155977c0df59f7955d84a9",
+      "compressedBytes": 10820,
+      "compressedSHA256": "06a93204a57452ddf9ff104d0c4157774b32ce6452bde4bc20a29d96ad18f281"
+    },
+    "ZHOKHOV-SMIRNOVA-8.glb": {
+      "file": "full-glb-ZHOKHOV-SMIRNOVA-8.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 191016,
+      "sha256": "9de854bc4893e0f3db1c13431f6b66b5db5b7f80006dfd035831a3c3c65f3919",
+      "compressedBytes": 20966,
+      "compressedSHA256": "6d147faf74f4b4f8457070e1bdc50ecdef2edf7c523532b030f08aadeb472891"
+    },
+    "GARELIN-NEW-VOLODINA4-local.glb": {
+      "file": "full-glb-GARELIN-NEW-VOLODINA4-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 592524,
+      "sha256": "2c961c61f87960afbc4987d345dc06d6f3b784ec640f1a44eab614a851994255",
+      "compressedBytes": 62604,
+      "compressedSHA256": "00e6f7c7b094f192bfb2f44cdede58b96362d32a0ceb3a63b25bd44c54727327"
+    },
+    "KOTOMIN-VRACHEBNYI-3A.glb": {
+      "file": "full-glb-KOTOMIN-VRACHEBNYI-3A.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 69476,
+      "sha256": "1daaa1afa0fc92bb35170dcb86e1ce961508b0fa48c65e505481db9de56ddb02",
+      "compressedBytes": 7075,
+      "compressedSHA256": "69a4fc288b2a7b72d9e3e3eb753ce1ef27a49a1c0e4f583178bd59f8db367285"
+    },
+    "KERBITSKAYA-VRACHEBNYI-4A.glb": {
+      "file": "full-glb-KERBITSKAYA-VRACHEBNYI-4A.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 202996,
+      "sha256": "cc2451ea5f920cfa988ded502463236040bfe2c48a52e42643f217b42b063854",
+      "compressedBytes": 18223,
+      "compressedSHA256": "ed4955009c4f7f64346febafef55b125b841695de6f4a1dfa1e220d8ee1fb259"
+    },
+    "LENINA-30-1893.glb": {
+      "file": "full-glb-LENINA-30-1893.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 148800,
+      "sha256": "be2b77f88319f8936f306400be581bec24ecb130be84569ff2c3ff8002cd65cd",
+      "compressedBytes": 13748,
+      "compressedSHA256": "069f74e4d26225fc20438eb267d0f16332d1fc87ff6813959dac59f8ea9af8d9"
+    },
+    "SAVELOV-LENINA-26.glb": {
+      "file": "full-glb-SAVELOV-LENINA-26.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 234008,
+      "sha256": "c8b276d90be9f2aec51b04d9a18e3be3acf7d689cbe44f17205536af51b73f7e",
+      "compressedBytes": 24869,
+      "compressedSHA256": "5bec11adc0224be60ae8bd7c858e73f1c8fa88369d002599306f331e484488a1"
+    },
+    "OKN-DEC-409.glb": {
+      "file": "full-glb-OKN-DEC-409.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 118596,
+      "sha256": "bfbb1e1127c71c468fafea2555fdbadfa4ab24fc9181a747691a0762642709df",
+      "compressedBytes": 13226,
+      "compressedSHA256": "08f7d5bdb6f9c6bba4abf61bc9676b0350fc95c0fd66d70eb9be0913df6fef65"
+    },
+    "NEBURCHILOV-WARD-06-1914.glb": {
+      "file": "full-glb-NEBURCHILOV-WARD-06-1914.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 374344,
+      "sha256": "36d874c77b18ef4ca214cbd4878aef52fad16c343b454d7863b4110688c87ca5",
+      "compressedBytes": 52647,
+      "compressedSHA256": "040067611d133abe79521f86eeda9954ae619debab73339cd62c72aee77fba62"
+    },
+    "NEBURCHILOV-WARD-07-1914.glb": {
+      "file": "full-glb-NEBURCHILOV-WARD-07-1914.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 388808,
+      "sha256": "ebe2bb122c3c5f18865dda3bebf49bf5fad5e4aeabdc0712b1216fbbe207a835",
+      "compressedBytes": 51849,
+      "compressedSHA256": "fec1d084e0cbada09ebcc75e8b095902d7f633f023274cea64f76919dd9739ee"
+    },
+    "NEBURCHILOV-WARD-08-1914.glb": {
+      "file": "full-glb-NEBURCHILOV-WARD-08-1914.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 187904,
+      "sha256": "49dce5e1c6d2917032fd5c26d88c729f3a411d2f1f3fa2fac760039e9c1501aa",
+      "compressedBytes": 26193,
+      "compressedSHA256": "2f0ee024ca81434a06e74a2206980f5a4084c646ea5afa887ccd1b6bce3a9ce8"
+    },
+    "NEBURCHILOV-WARD-08-1914-R2.glb": {
+      "file": "full-glb-NEBURCHILOV-WARD-08-1914-R2.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 174456,
+      "sha256": "1debde4eec8410185a96b035066aabba222ff781a0009ebd20b4f3689c9dc948",
+      "compressedBytes": 24220,
+      "compressedSHA256": "0da925d665160d71f6ce3735218e2ef028716a597091612392b8fd2cdb8ee50a"
+    },
+    "OKN-462-main.glb": {
+      "file": "full-glb-OKN-462-main.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 163796,
+      "sha256": "a878788829ede36812e2f1e1730584b6ea6e30ebf43258eff7e8e30adc246dec",
+      "compressedBytes": 43784,
+      "compressedSHA256": "9a9c41e6715fe2160e7f75163af6892475ba69531fa2aff90302c3ea8f19a6dd"
+    },
+    "KULAKOV-PUSHKIN-SQUARE9-local.glb": {
+      "file": "full-glb-KULAKOV-PUSHKIN-SQUARE9-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 194300,
+      "sha256": "e8413036aa6093dc4ea13acef970f760355468b886d44fbb7e86de9b85f165bb",
+      "compressedBytes": 23416,
+      "compressedSHA256": "4df3615f485033429ac8800f888c426c94cd6f65cdc5f117c6c46d49b43ea454"
+    },
+    "KOPNINA-LENINA-22.glb": {
+      "file": "full-glb-KOPNINA-LENINA-22.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 80320,
+      "sha256": "65029f5ea8c3f11f096a9561e8680bffd7279d7917203d6fa0e3248da2f75fcc",
+      "compressedBytes": 9475,
+      "compressedSHA256": "71a409816931d373022f88c287fa658dde3ef394d4c626e2d21fa1c135e7fa05"
+    },
+    "GRIBOVA-LENINA-14.glb": {
+      "file": "full-glb-GRIBOVA-LENINA-14.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 141152,
+      "sha256": "02c07decd084a0f16d0bfff60da2747e10ec6f1c3720b7c708ecf512aa926450",
+      "compressedBytes": 11916,
+      "compressedSHA256": "b7a65f934e5b85020423976b7d2fe1ceb2f4d88a8c48e7b6d818dc785dbd99f8"
+    },
+    "CT305-proposal.glb": {
+      "file": "full-glb-CT305-proposal.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1356480,
+      "sha256": "0343683ac391b4cd7a00a735d24387a14821bb6630e6ac219ce116289d2d2ab0",
+      "compressedBytes": 315885,
+      "compressedSHA256": "eadde7f4715ecce9afa850668e709cdaba2707cddc9813a91d7d16e602fe8744"
+    },
+    "CT193-local-msk-metric.glb": {
+      "file": "full-glb-CT193-local-msk-metric.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 427444,
+      "sha256": "b4a946a55fad400516fa9cbff8a08173567c5286ed19b083fa996941f32f0618",
+      "compressedBytes": 56075,
+      "compressedSHA256": "4d99e771fb42dd3360e3e7db85c91124f45350b12eb3fe1f1bdd8e1d3d098905"
+    },
+    "CT312-local.glb": {
+      "file": "full-glb-CT312-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1792100,
+      "sha256": "534df83e6aeb53652578cd5dfbd52fc15a6442b74d104be4f6462513aa7a140e",
+      "compressedBytes": 70111,
+      "compressedSHA256": "efe9e09c5c0ae6418650ff4d327ad3c28e715a250a68e523aeec7c1509d9e989"
+    },
+    "CT256-local.glb": {
+      "file": "full-glb-CT256-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1596460,
+      "sha256": "1f78baccd6ceaa4e10136d6c9956ca819de96d60d6df877d0ae6a54072d271f2",
+      "compressedBytes": 63926,
+      "compressedSHA256": "3ae0a4b98bea3dfaf18e413526e4484441cea25f44b8714b2f6166b33428b480"
+    },
+    "BURYLIN-MUSEUM-BATURINA6-local.glb": {
+      "file": "full-glb-BURYLIN-MUSEUM-BATURINA6-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1581328,
+      "sha256": "480ef20a7aa20b1e25a3a1e97908968fe0416f17cf79d06d28285b9247ed1e70",
+      "compressedBytes": 150104,
+      "compressedSHA256": "e1ba5424e606f0dd8c252de2bf04bc5ce50b7fcbf4fc9d10b85b5a76eb00da81"
+    },
+    "ZUBKOV-RABFAKOVSKAYA6-local.glb": {
+      "file": "full-glb-ZUBKOV-RABFAKOVSKAYA6-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1601420,
+      "sha256": "0652beb7ab2989b146a12a9e34ddeccf8a6aede6ea59e620046bf537f34acd53",
+      "compressedBytes": 186795,
+      "compressedSHA256": "fc1b175bf992578d415c24e933002be40da969981a221a762a7fa8fb8913d3ab"
+    },
+    "GANDURIN-PUSHKINA27-local.glb": {
+      "file": "full-glb-GANDURIN-PUSHKINA27-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1237912,
+      "sha256": "79fd1741a60bf339d1313c96c1060381144bbf9d6ea3e25b6eddb7118ba811f8",
+      "compressedBytes": 145704,
+      "compressedSHA256": "78f3e7540225adfd857e775b7c2610dba0c21a3c740710489c465ebe30d5f673"
+    },
+    "fryankovo191.glb": {
+      "file": "full-glb-fryankovo191.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1023088,
+      "sha256": "7c3da0e9667042bbab804d845d0587953e65069990631307813025efcd06411e",
+      "compressedBytes": 52015,
+      "compressedSHA256": "888f0b5b639f0969175ffce288c07e458a9adaf1f7e412ee79213ab65557a665"
+    },
+    "DIOMID-local.glb": {
+      "file": "full-glb-DIOMID-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 922780,
+      "sha256": "35e7f9a6fb2fba6a6a5d3468847ba4b04fc3a8c95f46935225ac3bcc53d73bdb",
+      "compressedBytes": 92781,
+      "compressedSHA256": "0765cff975bccf521481655b44fb7a65793be6551eb7db9445794607e5244a11"
+    },
+    "CT291-local.glb": {
+      "file": "full-glb-CT291-local.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 897096,
+      "sha256": "b281dfbaac66d663af791902fe5c23e0aceeeff989166046be49c8867f96224b",
+      "compressedBytes": 72615,
+      "compressedSHA256": "06a567c67d2c9ca76ca7b5fdce0f23eb48e0dce921c9f5bdbb6fa08c3ec1fc93"
+    },
+    "voznesensk.glb": {
+      "file": "full-glb-voznesensk.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 4909240,
+      "sha256": "926eaf924f373b6fb9d98a0594c9f29f723e431ddd4050ccc6997f6ce9fae2e2",
+      "compressedBytes": 1107755,
+      "compressedSHA256": "501f13d96f15781c37b7b1f00147c0939d18c5503e72cee9e8f15927636c65d7"
+    },
+    "vvedensky07.glb": {
+      "file": "full-glb-vvedensky07.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 2124132,
+      "sha256": "3f222146d9e91cc1af066a9db85a569a87494216f704543480040b24b9ac247d",
+      "compressedBytes": 247812,
+      "compressedSHA256": "54477a23218d961163ba07d72344044fdeadeb673179e5822a7f570b966aef14"
+    },
+    "school07.glb": {
+      "file": "full-glb-school07.glb.gz.bin",
+      "encoding": "gzip",
+      "bytes": 1471012,
+      "sha256": "2b34b6e0b1572bf26a6c31d41eaa46bd6476e52f7e0e2002d8bcc8a7300c8103",
+      "compressedBytes": 284138,
+      "compressedSHA256": "af6681a65f3ba83737fa0db16461f3fc8eb650baecc02b81d8cde599b8177df4"
     }
   }
 }

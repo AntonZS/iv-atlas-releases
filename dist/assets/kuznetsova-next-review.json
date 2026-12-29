@@ -199,7 +199,10 @@
       }
     ],
     "glb": "CT193-local-msk-metric.glb",
-    "preview": "CT193-preview.jpg"
+    "preview": "CT193-preview.jpg",
+    "delivery": "full_glb_gzip_exact",
+    "downloadFilename": "CT193-local-msk-metric.glb",
+    "downloadPage": "full-glb-downloads.html#download-CT193-local-msk-metric.glb"
   },
   {
     "id": "CT194",

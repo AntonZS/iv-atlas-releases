@@ -1,0 +1,33 @@
+{
+  "meshes": [
+    "01_Podklet_visible",
+    "02_Photo_end_3_plus_3",
+    "03_Inferred_elevations",
+    "04_Belts",
+    "05_Gable_hypothesis"
+  ],
+  "vertices": 20040,
+  "triangles": 10192,
+  "degenerate": 0,
+  "openEdgesAfterWeld": 0,
+  "glTFmin": [
+    -3.740000009536743,
+    0.0,
+    -8.0600004196167
+  ],
+  "glTFmax": [
+    3.740000009536743,
+    10.25,
+    8.0600004196167
+  ],
+  "extent": [
+    7.480000019073486,
+    10.25,
+    16.1200008392334
+  ],
+  "core_m": [
+    6.8,
+    15.5
+  ],
+  "core_area_m2": 105.39999999999999
+}

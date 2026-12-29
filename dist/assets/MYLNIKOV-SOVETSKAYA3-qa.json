@@ -1,0 +1,31 @@
+{
+  "asset": "public/MYLNIKOV-SOVETSKAYA3-local.glb",
+  "sha256": "d48ba70817402ad46761a18d1051b413ab88f52760b358381e944f4e800f5e50",
+  "status": "PASS local geometry, independent direct GIS pending",
+  "meshNodes": 386,
+  "aabbConnectedToGround": 386,
+  "detachedNodes": [],
+  "triangles": 4628,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 404.68815004057234,
+  "currentProxyArea": 404.68815640808623,
+  "bodyIoU": 0.999999947647027,
+  "roofArea": 404.68815004057234,
+  "roofGap": 0.0,
+  "fullProjectionArea": 411.22658882814943,
+  "bounds": [
+    [
+      -0.1599997878074646,
+      0.0,
+      -24.0275821685791
+    ],
+    [
+      16.88910675048828,
+      9.350000381469727,
+      0.1599999964237213
+    ]
+  ],
+  "groundDatum": "local only",
+  "caveat": "AABB diagnostic not watertight claim. Lower facade partly concealed, regular inferred axes; unseen rear plain. Separate wing omitted. Historical phase exact current metric proxy, roof/color/heights estimated. Own preview visually reviewed; all world terrain and overlap checks pending."
+}

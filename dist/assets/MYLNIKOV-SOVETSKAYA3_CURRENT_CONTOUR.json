@@ -1,0 +1,181 @@
+{
+  "baseVersion": "0.9.59",
+  "records": [
+    {
+      "id": "MYLNIKOV-SOVETSKAYA3",
+      "sourceHeritageId": "OKN-DEC-470",
+      "name": "Жилой дом усадьбы В.Г. Мыльникова",
+      "address": "Советская, 3 (Негорелая улица), Иваново",
+      "phase": "Late nineteenth century per 1988 street passport p2. Handwritten с1884г. annotation relates to estate/ownership, not a verified construction year. Separate wing no.3A dated 1911; excluded.",
+      "phaseCaveat": "Сохранившийся двухэтажный главный жилой дом конца XIX в.; с1884 г. относится к усадьбе, не доказанная дата постройки. Флигель3А 1911 отдельный, не включён. Современный четырёхточечный контур без масштаба, не исторический обмер; 7 верхних окон документированы, низ и скрытые фасады схематичны, поздняя/неизвестной фазы слуховая надстройка не моделируется. Высота, кровля, цвета и детали условны. Современный DSM, техническое основание.",
+      "asset": "MYLNIKOV-SOVETSKAYA3-local.glb",
+      "sourceAsset": "MYLNIKOV-SOVETSKAYA3-local.glb",
+      "sourceSHA256": "d48ba70817402ad46761a18d1051b413ab88f52760b358381e944f4e800f5e50",
+      "wrapper": "MYLNIKOV-SOVETSKAYA3-legacy-rigid.glb",
+      "wrapperSHA256": "c9e33312944d0c63e0c37d77b067351399c0e42c08406a4d01efbc862b6bfa96",
+      "sourceBINSHA256": "de324d4f205bbaa1b94e5185dd26e6ab043e624f9db56515af4998f19593dd1b",
+      "originalBINByteExact": true,
+      "activeMeshes": 386,
+      "meshNodeCount": 386,
+      "activeTriangles": 4628,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        67.5240431171889,
+        -557.3800558012831
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.40348019275556596,
+          -0.869505950413184
+        ],
+        [
+          0.8695059504131841,
+          0.40348019275556596
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.40348019275556596,
+        0.0,
+        0.869505950413184,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.8695059504131841,
+        0.0,
+        0.40348019275556596,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 404.68815004057234,
+      "groundM2": 407.1809298414185,
+      "fullM2": 411.22658882814943,
+      "groundTIN": {
+        "minM": 22.06120467546585,
+        "maxM": 23.193799958458584,
+        "samples": 31
+      },
+      "terrainGround": {
+        "minM": 22.06120467546585,
+        "maxM": 23.193799958458584
+      },
+      "technicalFoundation": {
+        "level": 23.293799958458585,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -0.05303986357121006,
+                    0.0246122920346564
+                  ],
+                  [
+                    0.0,
+                    -0.0
+                  ],
+                  [
+                    1.6762517970264748e-12,
+                    -7.778375729915542e-13
+                  ],
+                  [
+                    -0.02452613196262466,
+                    -0.05307975815491649
+                  ],
+                  [
+                    20.883116289606726,
+                    -9.713703976333061
+                  ],
+                  [
+                    20.90764209714137,
+                    -9.660624070017445
+                  ],
+                  [
+                    20.907642308370804,
+                    -9.66062416761851
+                  ],
+                  [
+                    27.703439438081293,
+                    4.991966750343538
+                  ],
+                  [
+                    6.793754585394743,
+                    14.64064443239288
+                  ],
+                  [
+                    6.740714721823533,
+                    14.665256724427538
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "1988 street passport p2 main late XIX, separate wing1911; p3 two-floor brick and plaster decoration",
+          "url": "https://culture37.ru/wp-content/uploads/2022/08/Паспорт-1.pdf#page=2"
+        },
+        {
+          "title": "2024 p16 item1 and p17 retained list",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/95f/7xrnt91go5rmbppmc1kwzccqqhrszm9n/AKT_GIKE_Sovetskaya.pdf#page=16"
+        },
+        {
+          "title": "official street classical architectural style",
+          "url": "https://culture37.ru/object/negorelaya-ulicza/"
+        },
+        {
+          "title": "2018 facade actual viewed",
+          "url": "https://commons.wikimedia.org/wiki/File:Жилой_дом,_Советская_улица,_3,_Иваново.jpg"
+        },
+        {
+          "title": "modern metric current shell",
+          "url": "https://www.openstreetmap.org/way/573732088"
+        },
+        {
+          "title": "separate excluded wing3A",
+          "url": "https://www.openstreetmap.org/way/573732070"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all97ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 108.86714138207965,
+        "nearestScene": "DARINSKAYA-10AVG-5",
+        "roadSurfaces17NoOverlap": true,
+        "minRoadClearanceM": 114.49759667089837,
+        "labels60NoOverlap": true,
+        "minLabelClearanceM": 133.7103979074406,
+        "currentOtherBuildingClearanceM": 3.569259971058251,
+        "excludedWingWay": 573732070,
+        "excludedWingClearanceM": 10.860505892370503,
+        "currentPathsNoCross": true,
+        "currentPathClearanceM": 1.7824228095507981,
+        "bodyIoUCurrentOSM": 0.999999947647027,
+        "noSupportClip": true,
+        "grossOSMVersion": 2,
+        "grossAreaM2": 404.68815640808623,
+        "sourceFootprintExactFresh": true,
+        "sourceBbox": "40.9782,56.9994,40.9798,57.0006",
+        "sourceXMLSHA256": "b0f99e58772e6dae1f6ba7fe0779a67ca4b7c7abfd36f685faa0752be48ac403"
+      },
+      "decision": "PASS conditional direct retained current-site estimate, separate wing excluded. No historical exact dimensions or grade."
+    }
+  ],
+  "deliveryByOriginalFilename": {
+    "MYLNIKOV-SOVETSKAYA3-legacy-rigid.glb": {
+      "delivery": "shared_bin_exact",
+      "downloadFilename": "MYLNIKOV-SOVETSKAYA3-legacy-rigid.glb",
+      "downloadPage": "MYLNIKOV-SOVETSKAYA3-review.html#download-MYLNIKOV-SOVETSKAYA3-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json"
+    }
+  }
+}

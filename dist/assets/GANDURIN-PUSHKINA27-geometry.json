@@ -1,0 +1,152 @@
+{
+  "key": "GANDURIN-PUSHKINA27",
+  "unit": "m",
+  "outline": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      22.934351776858406,
+      0.0
+    ],
+    [
+      22.978764043090656,
+      19.53977256571398
+    ],
+    [
+      0.036640202897984864,
+      19.547669057299633
+    ]
+  ],
+  "osmWay": 590246007,
+  "osmVersion": 2,
+  "osmWGS84LatLon": [
+    [
+      56.9977341,
+      40.9856533
+    ],
+    [
+      56.9975896,
+      40.9859223
+    ],
+    [
+      56.9977144,
+      40.9861484
+    ],
+    [
+      56.997859,
+      40.9858794
+    ]
+  ],
+  "utm37N": [
+    [
+      620621.7425119876,
+      6318886.86961722
+    ],
+    [
+      620638.5483340964,
+      6318871.263566
+    ],
+    [
+      620651.8770332941,
+      6318885.551689113
+    ],
+    [
+      620635.0708892724,
+      6318901.1688153455
+    ]
+  ],
+  "originUTM": [
+    620621.7425119876,
+    6318886.86961722
+  ],
+  "axisXEastNorth": [
+    0.7327794686497274,
+    -0.6804662007222866
+  ],
+  "axisYEastNorth": [
+    0.6804662007222866,
+    0.7327794686497274
+  ],
+  "bodyAreaM2": 448.298675645308,
+  "frontageM": 22.934351776858406,
+  "sideM": 19.5398230383292,
+  "frontageSource": "P0-P1 Pushkina, P1-P2 Nozdrina; current roads ways1217299416 and119505372",
+  "coordinateConvention": "Blender local XY east/north rotation; ground Z=0, GLB y-up, local z=-Y; no scene placement",
+  "chart2013Diagnostic": {
+    "sourcePage": 3,
+    "legalPage": 6,
+    "pixelControl": [
+      [
+        687,
+        743
+      ],
+      [
+        967,
+        1057
+      ],
+      [
+        583,
+        1404
+      ],
+      [
+        298,
+        1139
+      ],
+      [
+        332,
+        1091
+      ]
+    ],
+    "localXYControls": [
+      [
+        412.5,
+        352.7
+      ],
+      [
+        380.25,
+        381.5
+      ],
+      [
+        344.65,
+        341.25
+      ],
+      [
+        371.85,
+        312.2
+      ],
+      [
+        377.4,
+        315.45
+      ]
+    ],
+    "hatchTrace": [
+      [
+        608,
+        1060
+      ],
+      [
+        746,
+        1211
+      ],
+      [
+        608,
+        1339
+      ],
+      [
+        469,
+        1190
+      ]
+    ],
+    "affineRMSm": 0.239707,
+    "approxAreaM2": 411.765,
+    "approxEdgeLengthsM": [
+      19.693,
+      21.065,
+      19.477,
+      20.985
+    ],
+    "status": "Schematic diagnostic not survey, not adopted; mapped footprint 8.15% greater than source chart when measured relative to current area difference."
+  }
+}

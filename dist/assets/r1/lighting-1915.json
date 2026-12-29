@@ -1,0 +1,121 @@
+{
+  "schema": "ivanovo-atlas-lighting-evidence-v1",
+  "period": "1915–1917",
+  "source": {
+    "url": "https://humanities.ivanovo.ac.ru/wp-content/uploads/2021/01/VestnikIvSU_2011-4.pdf#page=79",
+    "author": "Ю. А. Ильин",
+    "title": "Коммунальная энергетика г. Иваново-Вознесенска",
+    "publication": "Вестник Ивановского государственного университета, 2011, вып. 4, с. 77–78",
+    "evidenceType": "научная публикация по документам, первичные ведомости отдельно не просмотрены"
+  },
+  "autumn1915": {
+    "scope": "электрические фонари по районам и улицам; не инвентарь всей уличной мебели",
+    "areas": [
+      {
+        "name": "Городская управа",
+        "count": 3,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Торговые ряды",
+        "count": 3,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Нижняя торговая площадь",
+        "count": 3,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Проезд у Приказного моста",
+        "count": 1,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Кокуй",
+        "count": 6,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Покровский собор и Пески",
+        "count": 4,
+        "sharedGroup": true,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Георгиевская",
+        "count": 5,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Напалковская",
+        "count": 4,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Угол Пьяного переулка",
+        "count": 1,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Никольская",
+        "count": 4,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Александровская и Николаевская",
+        "count": 16,
+        "sharedGroup": true,
+        "coordinate": null,
+        "placement": "HOLD"
+      },
+      {
+        "name": "Сенная",
+        "count": 1,
+        "sharedGroup": false,
+        "coordinate": null,
+        "placement": "HOLD"
+      }
+    ],
+    "sumListed": 51
+  },
+  "inventory1917": {
+    "date": "1917-08-17",
+    "networkLights": 48,
+    "scope": "сеть товарищества механических изделий"
+  },
+  "transition1915_16": "в течение осветительного сезона дуговые фонари заменяли лампами накаливания; форма светильников и опор не установлена",
+  "comparison": "Перечень осени 1915 суммируется до 51; ведомость от 17.08.1917 указывает 48. Даты и охват различаются, причины расхождения не установлены. Не корректировать значения под целевой итог.",
+  "limits": [
+    "Нет координат отдельных светильников, размеров, типа опоры, точного шага установки.",
+    "Данные не устанавливают облик или число керосиновых фонарей.",
+    "Групповые значения не распределять между улицами."
+  ],
+  "bridgeAlias": {
+    "nameBefore1918": "Приказный мост",
+    "nameAfter": "Красный мост",
+    "renamed": "1918-04-27",
+    "source": "https://ivarh.ru/aprel,-2018-66",
+    "citedArchivePublication": "Ивановский архив, 2001, № 3, с. 100",
+    "geometry": "HOLD"
+  }
+}

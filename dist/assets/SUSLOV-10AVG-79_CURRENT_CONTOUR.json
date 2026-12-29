@@ -1,0 +1,172 @@
+{
+  "baseVersion": "0.9.77",
+  "records": [
+    {
+      "id": "SUSLOV-10AVG-79",
+      "sourceHeritageId": "OKN-DEC-275",
+      "name": "Дом Суслова (Баданиной)",
+      "address": "Иваново, 10 Августа, 79/21",
+      "phase": "Первая половина XIX века, с 1908 г. Баданина",
+      "phaseCaveat": "Паспорт 1988, с.6: дом Суслова И.Г., с 1908 Баданина М.М.; в других источниках инициалы расходятся. Сохранившийся двухэтажный корпус, региональная карточка и фото паспорта с.40, дата свежей фотографии не установлена. Современный OSM как оценочный прокси; историческая глубина, высота и детали не обмерены. Ворота и киоск исключены. Современные оси 10 Августа и Бубнова отдельно проверены, неполная V30 не доказывает историческую трассу. Подставка DSM техническая.",
+      "asset": "SUSLOV-10AVG-79-local.glb",
+      "sourceAsset": "SUSLOV-10AVG-79-local.glb",
+      "sourceSHA256": "a54497af4859854e10c5f93ff2a970b17a5b87cff6cd080fb994b608b3bd3183",
+      "wrapper": "SUSLOV-10AVG-79-legacy-rigid.glb",
+      "wrapperSHA256": "13d67c9b6d5bd6d254a09c36a17ad8b88a99e42f775e31c502756da886e82d35",
+      "sourceBINSHA256": "26b612cc823d584382fbe75c6f62e72349671d5733a9585e7a165438ca384f5e",
+      "originalBINByteExact": true,
+      "activeMeshes": 157,
+      "meshNodeCount": 157,
+      "activeTriangles": 1928,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        561.2334286087206,
+        -1392.7030497630756
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.9061358508994684,
+          -0.3126574538767607
+        ],
+        [
+          0.31265745387676075,
+          0.9061358508994684
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.9061358508994684,
+        0.0,
+        0.3126574538767607,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.31265745387676075,
+        0.0,
+        0.9061358508994684,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 184.88939673762926,
+      "groundM2": 184.88939673762926,
+      "fullM2": 192.94030720480947,
+      "groundTIN": {
+        "minM": 22.805406779046933,
+        "maxM": 23.214022518002736,
+        "samples": 35
+      },
+      "terrainGround": {
+        "minM": 22.805406779046933,
+        "maxM": 23.214022518002736
+      },
+      "technicalFoundation": {
+        "level": 23.314022518002737,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -0.002565534301399719,
+                    -9.506710371944695
+                  ],
+                  [
+                    5.106341614452793,
+                    -6.061760403431398
+                  ],
+                  [
+                    9.002506353971143,
+                    -3.441692537892832
+                  ],
+                  [
+                    3.6391414779670472,
+                    4.190954225595396
+                  ],
+                  [
+                    -0.03985899374974755,
+                    9.424331708317302
+                  ],
+                  [
+                    -8.960085100383973,
+                    3.524052664933601
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, Дом № 79/21. Два этажа, штукатурка, пять равных осей, вальмовая кровля.",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт 3700001356 с. 6",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=6"
+        },
+        {
+          "title": "Фотолист по последовательности и признакам фасада и ворот, дата снимка не подтверждена",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=40"
+        },
+        {
+          "title": "OSM 364415338 v2, 06.05.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/364415338/full"
+        },
+        {
+          "title": "Адрес 79/21 v6 2022",
+          "url": "https://www.openstreetmap.org/node/6343639444/history"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL, source.osm + neighbors.json + street.json",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "meshBoxesChecked": 131,
+        "minSceneClearanceM": 66.75474205270866,
+        "sceneCheck": "Conservative actual mesh and support AABBs, no contacts needing refinement.",
+        "nearestScene": 175,
+        "minMetricRoadClearanceM": 51.327785756186195,
+        "minMetricLabelClearanceM": 68.31331858091323,
+        "minGraphicRailClearanceM": 1214.1783124438568,
+        "minGraphicUvodClearanceM": 808.8605362245735,
+        "minGraphicStreamClearanceM": 539.6565157529456,
+        "bodyIoUCurrentOSM": 0.9999999681536913,
+        "terrainGroundRangeM": [
+          22.805406779046933,
+          23.214022518002736
+        ],
+        "terrainProbes": 35,
+        "rigidResidualM": 9.313225746154785e-10,
+        "currentOSMVersion": 2,
+        "currentStreetAxes": {
+          "10Августа": {
+            "way": 487785486,
+            "version": 11,
+            "envelopeToAxisM": 15.783247522620629
+          },
+          "Бубнова": {
+            "way": 978941177,
+            "version": 6,
+            "envelopeToAxisM": 27.836318551979637
+          }
+        },
+        "currentKioskSharedSeamOverlapM2": 5.751788280847339e-07
+      },
+      "decision": "PASS estimated current-site; present OSM shape confirmed, photographic dating and precise historical extent remain uncertain; no roads modified."
+    }
+  ]
+}

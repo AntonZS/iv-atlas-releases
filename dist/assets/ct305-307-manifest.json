@@ -183,5 +183,12 @@
       "sha256": "cf0653111b889dc012f8d7021b19f959a621d2aeda88734f1cfe6295466041d1",
       "bytes": 571766
     }
+  },
+  "deliveryByOriginalFilename": {
+    "CT305-proposal.glb": {
+      "delivery": "full_glb_gzip_exact",
+      "downloadFilename": "CT305-proposal.glb",
+      "downloadPage": "full-glb-downloads.html#download-CT305-proposal.glb"
+    }
   }
 }

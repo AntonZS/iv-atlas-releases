@@ -1,0 +1,22 @@
+{
+ "key":"GANDURIN-PUSHKINA27",
+ "title":"Особняк Н.М. Гандурина",
+ "address":"Пушкина 27/3 × Поэта Ноздрина, Иваново (Михайловская)",
+ "heritageID":"3710015001","egrkn":"401410017350006",
+ "historicalPhase":"1898; probable P.G. Begen design, owner Nikolai Gandurin, co-owner of the N. and L. Gandurin manufactories. Official current description and Soviet passport establish late XIX, two-storey brick home with basement. 1918–19 is memorial use, not construction.",
+ "retention":"Actual Soviet passport p24 explicitly retains initial appearance as of survey; records repairs to heating1925, internal/electrical1949, roof1950, facade and current repair1966–67. Actual historic passport images p7,14–18,31–32 show extant brick facade and distinctive turret/attic silhouette, modern 2017 official photos match. Not proof of original exact heights or original finishing. Porch/entrance hoods, perimeter fence and separate service volume excluded: no measured dimensions or phases.",
+ "dimensions":"Exact current OSM590246007 v2 separate four-point rectangle approx22.934×19.540m (448.299m²), modern body proxy not historic original survey. Order195 p3 hatch and p6 legal local table affine RMS0.240m gave schematic body approximately19.477–19.693×20.985–21.065m,411.765m² (−8.15% versus actual OSM); not a measured building survey, no affine rectification or resizing. Model eaves8.15m, roof ridge9.65m, spire maxima11.06m estimated from photos.",
+ "appearance":"Simplified late XIX red brick facade with broad corner blades, moulded segmental lower and semicircular upper windows, horizontal belt, geometric panels, dentil cornice, actual two street facades grouped 2+3+2 and1+3+1 upper axes, lower 1+3+1 on short face and partly concealed on long. Rear/source side six upper openings visible P1170239; entrance hoods omitted and shallow pilaster indications only. Actual turrets atop pilasters, central triple-opening high attics with flanking caps, roof crest omitted because thin iron railing not dimensioned. Color, pitch, all vertical/ornament dimensions estimated, not restoration-grade. Current roof metal color not asserted historical.",
+ "worldStatus":"Local only; direct current-site eligibility pending independent geo, current building chart discrepancy and courtyard/neighbor checks. No geographical placement or old-plan scaling.",
+ "sources":[
+  {"url":"https://culture37.ru/object/dom-v-kotorom-v-1918-1919-godah-nahodilsya-ivan/","claim":"1898 probable Begen, owner, 2F basement, facade composition, roof turrets and attics, entrance canopies, fence; current condition"},
+  {"url":"https://upload.wikimedia.org/wikivoyage/ru/9/99/Passport_3710015001.pdf#page=24","claim":"actual p24 original appearance conserved, repair dates and no restoration as of inventory, all 34 pages montage inspected; photos pp7/14–18/31–32"},
+  {"url":"https://culture37.ru/wp-content/uploads/2017/08/Приказ-Департамента-от-17.07.2013-№-195-Об-утверждении-границ-территории-объекта.pdf#page=3","claim":"actual graphic isolated hatched body and separate service; p6 local table, not modern survey"},
+  {"url":"https://culture37.ru/wp-content/uploads/2017/08/P1170226.jpg","claim":"actual modern long facade, 7 arches and turrets"},
+  {"url":"https://culture37.ru/wp-content/uploads/2017/08/P1170227.jpg","claim":"long frontage from street"},
+  {"url":"https://culture37.ru/wp-content/uploads/2017/08/P1170229.jpg","claim":"short five-axes frontage"},
+  {"url":"https://culture37.ru/wp-content/uploads/2017/08/P1170234.jpg","claim":"detail of brick arch, spire and fascia"},
+  {"url":"https://culture37.ru/wp-content/uploads/2017/08/P1170239.jpg","claim":"rear and service doorway"},
+  {"url":"https://www.openstreetmap.org/way/590246007","claim":"fresh actual modern mapped body only"}
+ ]
+}

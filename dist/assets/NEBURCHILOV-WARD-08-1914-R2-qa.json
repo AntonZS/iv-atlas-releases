@@ -1,0 +1,176 @@
+{
+  "status": "PASS local technical only",
+  "meshNodes": 141,
+  "triangles": 2048,
+  "boundsMin": [
+    -31.068429946899414,
+    0.0,
+    -8.369134902954102
+  ],
+  "boundsMax": [
+    31.068429946899414,
+    6.059999942779541,
+    8.369078636169434
+  ],
+  "structuralGroundArea_m2": 869.2412109375,
+  "roofCapProjectionArea_m2": 916.7747802734375,
+  "coverageSamples": 70,
+  "roofProjectionCoversBody": true,
+  "roofVerticalGap_m": 0,
+  "connectedAABB": 141,
+  "sha256": "1debde4eec8410185a96b035066aabba222ff781a0009ebd20b4f3689c9dc948",
+  "worldPlacement": "HOLD",
+  "det": 0.9999999999999994,
+  "scale": 1,
+  "rotationXYtoEN": [
+    [
+      0.8403717573965834,
+      0.5420104328979076
+    ],
+    [
+      -0.5420104328979075,
+      0.8403717573965837
+    ]
+  ],
+  "translationLocalEN_m": [
+    -1.9918999599916496,
+    -2.9297606234579607
+  ],
+  "rms_m": 2.1383015724254665e-06,
+  "max_m": 4.152393918066303e-06,
+  "azimuthFront_deg": 32.82060287341738,
+  "correspondence": [
+    {
+      "node": 1029738347,
+      "polygonIndex": 11,
+      "localXY": [
+        30.777929306030273,
+        4.3909759521484375
+      ],
+      "error_m": 1.6391253830385304e-06
+    },
+    {
+      "node": 1029738385,
+      "polygonIndex": 10,
+      "localXY": [
+        30.756410598754883,
+        -8.079078674316406
+      ],
+      "error_m": 3.0524849527809707e-07
+    },
+    {
+      "node": 1029738601,
+      "polygonIndex": 9,
+      "localXY": [
+        -30.777929306030273,
+        -8.079076766967773
+      ],
+      "error_m": 7.918579066447196e-07
+    },
+    {
+      "node": 1029738921,
+      "polygonIndex": 8,
+      "localXY": [
+        -30.75641441345215,
+        4.390979766845703
+      ],
+      "error_m": 2.3664995246392038e-06
+    },
+    {
+      "node": 4796416108,
+      "polygonIndex": 7,
+      "localXY": [
+        -20.063369750976562,
+        4.396967887878418
+      ],
+      "error_m": 2.392838991293639e-06
+    },
+    {
+      "node": 4796416107,
+      "polygonIndex": 6,
+      "localXY": [
+        -20.049720764160156,
+        8.07636833190918
+      ],
+      "error_m": 2.532637104440147e-06
+    },
+    {
+      "node": 4796416106,
+      "polygonIndex": 5,
+      "localXY": [
+        -6.136083602905273,
+        8.079078674316406
+      ],
+      "error_m": 7.526187070724698e-07
+    },
+    {
+      "node": 4796416109,
+      "polygonIndex": 4,
+      "localXY": [
+        -6.143697738647461,
+        4.39031982421875
+      ],
+      "error_m": 2.1256902886028684e-07
+    },
+    {
+      "node": 4796416113,
+      "polygonIndex": 3,
+      "localXY": [
+        6.491636276245117,
+        4.390148162841797
+      ],
+      "error_m": 9.118822518527574e-07
+    },
+    {
+      "node": 4796416110,
+      "polygonIndex": 2,
+      "localXY": [
+        6.49925422668457,
+        8.078908920288086
+      ],
+      "error_m": 4.152393918066303e-06
+    },
+    {
+      "node": 4796416111,
+      "polygonIndex": 1,
+      "localXY": [
+        20.22065544128418,
+        8.076894760131836
+      ],
+      "error_m": 3.7049271497517883e-06
+    },
+    {
+      "node": 4796416112,
+      "polygonIndex": 0,
+      "localXY": [
+        20.213037490844727,
+        4.388136863708496
+      ],
+      "error_m": 1.1440264147773879e-06
+    }
+  ],
+  "frontGlazingAndDoors": [
+    "window glazing 0",
+    "window glazing 1",
+    "window glazing 2",
+    "window glazing 3",
+    "window glazing 4",
+    "window glazing 5",
+    "window glazing 6",
+    "window glazing 7",
+    "window glazing 8",
+    "window glazing 9",
+    "window glazing 10",
+    "window glazing 11",
+    "window glazing 12",
+    "window glazing 13",
+    "window glazing 14",
+    "window glazing 15",
+    "window glazing 16",
+    "window glazing 17",
+    "arched entrance aperture 0",
+    "arched entrance aperture 1"
+  ],
+  "history1914": "HOLD",
+  "fitReference": "WGS84 tangent EN at arithmetic mean, no independent survey"
+}

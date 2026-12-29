@@ -1,0 +1,29 @@
+{
+  "key": "GANDURIN-WING-PUSHKINA11",
+  "status": "PASS local actual, world HOLD pending independent direct-site check",
+  "sha256": "bede098d391b7397990686dd351767679eb4fef921b0418e1ef63a75e71e5ae5",
+  "nodes": 625,
+  "triangles": 7742,
+  "degenerateTriangles": 0,
+  "aabbGroundConnected": 625,
+  "finite": true,
+  "bodyM2": 340.12749974142844,
+  "sourceM2": 340.1275022563409,
+  "bodyIoU": 0.9999999590202451,
+  "roofGapM2": 0.0,
+  "fullProjectionM2": 352.69674721414975,
+  "groundProjectionM2": 344.60947098775677,
+  "boundsGLB": [
+    [
+      -0.15999971330165863,
+      0.0,
+      -17.187232971191406
+    ],
+    [
+      20.170930862426758,
+      9.100000381469727,
+      0.3569999933242798
+    ]
+  ],
+  "preview": "own render visually inspected. Restrained approximate grey facade; no historic color claim; attic height and decorative profile estimates. AABB connection is not watertight test. No later adjacent low volume or house9."
+}

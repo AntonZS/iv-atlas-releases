@@ -1,0 +1,31 @@
+{
+  "meshes": [
+    "01_Core_OSM_proxy",
+    "02_Street_bays_estimated",
+    "03_Yard_rhythm_estimated",
+    "04_SE_stair",
+    "05_SW_bay",
+    "06_Hips_and_cupolas"
+  ],
+  "vertices": 37718,
+  "triangles": 20712,
+  "degenerate": 0,
+  "openEdgesAfterWeld": 0,
+  "glTFmin": [
+    -2.151442289352417,
+    0.0,
+    -32.22999954223633
+  ],
+  "glTFmax": [
+    25.700000762939453,
+    19.670000076293945,
+    2.151442289352417
+  ],
+  "extent": [
+    27.85144305229187,
+    19.670000076293945,
+    34.381441831588745
+  ],
+  "area_m2": 616.2141,
+  "max_plan_vertex_offset_m": 0.055199999684489506
+}

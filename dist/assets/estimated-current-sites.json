@@ -1,7 +1,7 @@
 {
-  "version": "0.9.57",
+  "version": "0.9.71",
   "strictCount": 7,
-  "estimatedCount": 89,
+  "estimatedCount": 97,
   "newlyVisible": 1,
   "records": [
     {
@@ -50,7 +50,10 @@
         }
       ],
       "asset": "vvedensky07.glb",
-      "kind": "existing"
+      "kind": "existing",
+      "delivery": "full_glb_gzip_exact",
+      "downloadFilename": "vvedensky07.glb",
+      "downloadPage": "full-glb-downloads.html#download-vvedensky07.glb"
     },
     {
       "id": "CT75",
@@ -2787,11 +2790,15 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e9d/27bt8izy0fjilvq1hvjl373yb1airiwz/Приказ%20от%2007.02.2024%20№%2042-о%20cО%20внесении%20изменений%20в%20приказ%20№%20134-оl.pdf"
         }
       ],
-      "asset": "MURASHKIN3-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-353",
       "sourceHeritagePage": "okn-street-crosswalk.html",
-      "sourceLegalParcel2013": "37:24:020129:22"
+      "sourceLegalParcel2013": "37:24:020129:22",
+      "downloadFilename": "MURASHKIN3-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "MURASHKIN-DZERZHINSKOGO-3-review.html#download-MURASHKIN3-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "75cfdaa26c9008ba2899ad8e517e0759df7b8233b03d473941a5c9fe2a3aa907"
     },
     {
       "id": "MURASHKIN-DZERZHINSKOGO-5",
@@ -2822,11 +2829,15 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/e9d/27bt8izy0fjilvq1hvjl373yb1airiwz/Приказ%20от%2007.02.2024%20№%2042-о%20cО%20внесении%20изменений%20в%20приказ%20№%20134-оl.pdf"
         }
       ],
-      "asset": "MURASHKIN5-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-353",
       "sourceHeritagePage": "okn-street-crosswalk.html",
-      "sourceLegalParcel2013": "37:24:020129:29"
+      "sourceLegalParcel2013": "37:24:020129:29",
+      "downloadFilename": "MURASHKIN5-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "MURASHKIN-DZERZHINSKOGO-5-review.html#download-MURASHKIN5-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "10b9854d0e7bdef32ebbbbc91649ce357c2efdd097788c92b1ef8b26dad2139f"
     },
     {
       "id": "DURDIN-DZERZHINSKOGO-7",
@@ -2853,11 +2864,15 @@
           "url": "https://www.openstreetmap.org/way/119551392"
         }
       ],
-      "asset": "DURDIN7-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-353",
       "sourceHeritagePage": "okn-street-crosswalk.html",
-      "sourceLegalParcel2013": "37:24:020129:21"
+      "sourceLegalParcel2013": "37:24:020129:21",
+      "downloadFilename": "DURDIN7-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "DURDIN-DZERZHINSKOGO-7-review.html#download-DURDIN7-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "10737087018412b5eb52390d6c46f1af93fb5136b3e2c7c93302237b0ddf1e5c"
     },
     {
       "id": "DOMNICHEV-DZERZHINSKOGO-15-4",
@@ -2884,11 +2899,15 @@
           "url": "https://www.openstreetmap.org/way/682250915"
         }
       ],
-      "asset": "DOMNICHEV15-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-353",
       "sourceHeritagePage": "okn-street-crosswalk.html",
-      "sourceLegalParcel2013": "37:24:020129:16"
+      "sourceLegalParcel2013": "37:24:020129:16",
+      "downloadFilename": "DOMNICHEV15-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "DOMNICHEV-DZERZHINSKOGO-15-4-review.html#download-DOMNICHEV15-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "a45ed6b57d248a37a395d762e009eadbbfa227ae511a44a08f1207e6ce30d834"
     },
     {
       "id": "YUDINA-DZERZHINSKOGO-11",
@@ -2907,10 +2926,14 @@
           "url": "https://www.openstreetmap.org/way/474791035"
         }
       ],
-      "asset": "YUDINA11-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-353",
-      "sourceHeritagePage": "okn-street-crosswalk.html"
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "YUDINA11-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "YUDINA-DZERZHINSKOGO-11-review.html#download-YUDINA11-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "3ba07a02d3689dd762247afccb6f886721d446529dd512bce103b9d578877114"
     },
     {
       "id": "GUDKOV-STEPANOVA-24",
@@ -2929,10 +2952,14 @@
           "url": "https://www.openstreetmap.org/way/591569888"
         }
       ],
-      "asset": "GUDKOV24-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-486",
-      "sourceHeritagePage": "okn-street-crosswalk.html"
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "GUDKOV24-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "GUDKOV-STEPANOVA-24-review.html#download-GUDKOV24-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "cc31fca58d2f1b11e8bcff7881411ac1edf923c3989fc8de3765fa36ad8b87f3"
     },
     {
       "id": "KUMOSHENSKY-APTECHNYI-17",
@@ -2959,10 +2986,14 @@
           "url": "https://www.openstreetmap.org/way/266274463"
         }
       ],
-      "asset": "KUMOSHENSKY17-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-294",
-      "sourceHeritagePage": "okn-street-crosswalk.html"
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "KUMOSHENSKY17-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "KUMOSHENSKY-APTECHNYI-17-review.html#download-KUMOSHENSKY17-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "7fc4ea9b92da3d259e7b9cb8e29e3968779d985290f667cf06d512b03b75823f"
     },
     {
       "id": "KUVAEV-ARSENIA-37",
@@ -2985,10 +3016,14 @@
           "url": "https://www.openstreetmap.org/way/504051193"
         }
       ],
-      "asset": "KUVAEV37-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-298",
-      "sourceHeritagePage": "okn-street-crosswalk.html"
+      "sourceHeritagePage": "okn-street-crosswalk.html",
+      "downloadFilename": "KUVAEV37-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "KUVAEV-ARSENIA-37-review.html#download-KUVAEV37-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "a043ca60c41c4b934842964a7d11dc98793a83c5ccd9478d7a7273dd74bd3e90"
     },
     {
       "id": "CT4",
@@ -3011,11 +3046,15 @@
           "url": "https://upload.wikimedia.org/wikivoyage/ru/4/49/Passport_3700001410.pdf#page=2"
         }
       ],
-      "asset": "CT04-R2-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceRecordIDs": [
         "PR-C2"
-      ]
+      ],
+      "downloadFilename": "CT04-R2-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "lenina2-ct04-r2-review.html#download-CT04-R2-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "580a70ed4116d5c2e825df78b925edbdff1dadd40c8f9b44cfa95308a7f17b6c"
     },
     {
       "id": "DURINGER-OLD35",
@@ -3046,9 +3085,13 @@
           "url": "https://api.openstreetmap.org/api/0.6/way/471115318/full"
         }
       ],
-      "asset": "DURINGER-OLD35-legacy-rigid.glb",
       "kind": "wrapper",
-      "sourceQueueId": "OKN-DEC-ensemble-168"
+      "sourceQueueId": "OKN-DEC-ensemble-168",
+      "downloadFilename": "DURINGER-OLD35-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "DURINGER-OLD35-review.html#download-DURINGER-OLD35-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "038ffb625c37b4edc277910b62bdc57fca389e9ec4e5bd6abc7d0534187eef73"
     },
     {
       "id": "ILYIN-BOGADELNYA17",
@@ -3071,12 +3114,386 @@
           "url": "https://www.openstreetmap.org/way/112243132"
         }
       ],
-      "asset": "ILYIN-BOGADELNYA17-legacy-rigid.glb",
       "kind": "wrapper",
       "sourceHeritageId": "OKN-DEC-381",
-      "sourceQueueId": "OKN-DEC-381"
+      "sourceQueueId": "OKN-DEC-381",
+      "downloadFilename": "ILYIN-BOGADELNYA17-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "ILYIN-BOGADELNYA17-review.html#download-ILYIN-BOGADELNYA17-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "7f28b802fcc429ef875b30e5661eb134eb75ffa3f75c5839e1e20704a68fdf7c"
+    },
+    {
+      "id": "GANDURIN-SOVETSKAYA25",
+      "name": "Дом А.М. и С.М. Гандуриных",
+      "address": "Советская, 25 (Негорелая улица), Иваново",
+      "phase": "1880 г. handwritten correction in 1988 passport p2 over struck original 1890s; 2024 GIKЭ table5 item10 dates 1890s; both pre1917, exact date unresolved",
+      "caveat": "Сохранившийся двухэтажный дом. Паспорт1988 исправляет 1890-е на1880; ГИКЭ2024 таблица5 №10 указывает1890-е; оба до1917, точный год спорен. Точный современный пятиугольный контур без масштаба; исторический обмер отсутствует. Соседний корпус 119505339 с общей задней гранью не включён; по телу пересечение0, полное0.00001916м², опора0.000003053м² на общем шве численного порядка, не физическая коллизия. Не менять геометрию, не выдумывать ширину дороги. Высота, кровля, цвет и детали условны. Нынешний DSM, техническое основание. Оценочная посадка сохранившегося дома Гандуриных по современному контуру: исходный BIN точный, обёртка жёсткая без масштабирования, 503 меша/6038 треугольников. Все96 прежних объектов, подтверждённые оси, рельсы и вода без пересечений. Общая задняя грань соседнего корпуса: тело0, полный габарит0,00001916 м², опора0,000003053 м² (численный шов, не физическая коллизия; не обрезаем и не сдвигаем). Техническая опора по нынешнему DSM: верх24,643440 м, фактическая площадь399,554952 м², минимум0,100000119 м,99 проб; не историческая отметка. Современный неподтверждённый край дороги не восстанавливаем по ширине.",
+      "review": "GANDURIN-SOVETSKAYA25-review.html",
+      "sourceLinks": [
+        {
+          "title": "1988 street passport date correction and p3 composition",
+          "url": "https://culture37.ru/wp-content/uploads/2022/08/Паспорт-1.pdf#page=2"
+        },
+        {
+          "title": "2024 GIKЭ p16 table5 item10, p17 extant list",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/95f/7xrnt91go5rmbppmc1kwzccqqhrszm9n/AKT_GIKE_Sovetskaya.pdf#page=16"
+        },
+        {
+          "title": "official street description",
+          "url": "https://culture37.ru/object/negorelaya-ulicza/"
+        },
+        {
+          "title": "2018 contemporary facade, actually viewed",
+          "url": "https://commons.wikimedia.org/wiki/File:Дом_А.М._и_С.М._Гандуриных,_Советская_улица,_25,_Иваново.jpg"
+        },
+        {
+          "title": "2012 contemporary facade, actually viewed",
+          "url": "https://commons.wikimedia.org/wiki/File:Ул._Советская,_25.JPG"
+        },
+        {
+          "title": "current original core proxy, v3",
+          "url": "https://www.openstreetmap.org/way/119505358"
+        },
+        {
+          "title": "separately mapped neighboring rear, not included",
+          "url": "https://www.openstreetmap.org/way/119505339"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-470",
+      "downloadFilename": "GANDURIN-SOVETSKAYA25-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "GANDURIN-SOVETSKAYA25-review.html#download-GANDURIN-SOVETSKAYA25-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "55d7a787d3c3c7bb8974562ea8c1164dd761bb5e5f6eddaaa37607160aab9d14"
+    },
+    {
+      "id": "MYLNIKOV-SOVETSKAYA3",
+      "name": "Жилой дом усадьбы В.Г. Мыльникова",
+      "address": "Советская, 3 (Негорелая улица), Иваново",
+      "phase": "Late nineteenth century per 1988 street passport p2. Handwritten с1884г. annotation relates to estate/ownership, not a verified construction year. Separate wing no.3A dated 1911; excluded.",
+      "caveat": "Сохранившийся двухэтажный главный жилой дом конца XIX в.; с1884 г. относится к усадьбе, не доказанная дата постройки. Флигель3А 1911 отдельный, не включён. Современный четырёхточечный контур без масштаба, не исторический обмер; 7 верхних окон документированы, низ и скрытые фасады схематичны, поздняя/неизвестной фазы слуховая надстройка не моделируется. Высота, кровля, цвета и детали условны. Современный DSM, техническое основание. Оценочная посадка сохранившегося главного дома Мыльникова по современному контуру: исходный BIN точный, обёртка жёсткая без масштабирования, 386 мешей/4628 треугольников. Все97 прежних объектов, подтверждённые оси, рельсы, вода и текущие соседние здания без пересечений, отдельный флигель3А в10,861 м, не включён. Техническая опора по нынешнему DSM: верх23,293800 м, фактическая площадь407,180936 м², минимум0,102218603 м,54 пробы; не историческая отметка. Не отрезаем и не сдвигаем исторический корпус.",
+      "review": "MYLNIKOV-SOVETSKAYA3-review.html",
+      "sourceLinks": [
+        {
+          "title": "1988 street passport p2 main late XIX, separate wing1911; p3 two-floor brick and plaster decoration",
+          "url": "https://culture37.ru/wp-content/uploads/2022/08/Паспорт-1.pdf#page=2"
+        },
+        {
+          "title": "2024 p16 item1 and p17 retained list",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/95f/7xrnt91go5rmbppmc1kwzccqqhrszm9n/AKT_GIKE_Sovetskaya.pdf#page=16"
+        },
+        {
+          "title": "official street classical architectural style",
+          "url": "https://culture37.ru/object/negorelaya-ulicza/"
+        },
+        {
+          "title": "2018 facade actual viewed",
+          "url": "https://commons.wikimedia.org/wiki/File:Жилой_дом,_Советская_улица,_3,_Иваново.jpg"
+        },
+        {
+          "title": "modern metric current shell",
+          "url": "https://www.openstreetmap.org/way/573732088"
+        },
+        {
+          "title": "separate excluded wing3A",
+          "url": "https://www.openstreetmap.org/way/573732070"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-470",
+      "downloadFilename": "MYLNIKOV-SOVETSKAYA3-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "MYLNIKOV-SOVETSKAYA3-review.html#download-MYLNIKOV-SOVETSKAYA3-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "c9e33312944d0c63e0c37d77b067351399c0e42c08406a4d01efbc862b6bfa96"
+    },
+    {
+      "id": "GANDURIN-WING-PUSHKINA11",
+      "name": "Флигель усадьбы Л.М. Гандурина",
+      "address": "Пушкина 11/7 (Михайловская), Иваново",
+      "phase": "1890, инженер Власов according to current official card; Soviet passport p12 says second half XIX century and architect unknown. Both establish pre-1917 shell; 1921–22 is memorial use, not construction. Originally a residential building, two brick storeys with basement, iron roof.",
+      "caveat": "Сохранившийся двухэтажный флигель 1890 г. по официальной карточке (паспорт: вторая половина XIX в.); 1921–22 мемориальное использование, не постройка. Низкая соседняя пристройка на фото 1983 и современном, её дата неизвестна, исключена. Современный контур без масштаба, не исторический обмер; высоты, кровля, цвета и детали условны. Современный DSM, техническое основание. Оценочная посадка сохранившегося отдельного флигеля усадьбы Гандурина по современному контуру: исходный BIN точный, обёртка жёсткая без масштабирования, 625 мешей/7742 треугольника. Все98 прежних объектов, подтверждённые оси, подписи, рельсы, вода и текущие соседние здания без пересечений. Техническая опора по нынешнему DSM: верх27,133518 м, фактическая площадь344,609461 м², минимум0,100000610 м,108 проб; не историческая отметка. Низкая соседняя пристройка неизвестной фазы и главный дом№9 не включены, не обрезаем и не сдвигаем сохранившийся флигель.",
+      "review": "GANDURIN-WING-PUSHKINA11-review.html",
+      "sourceLinks": [
+        {
+          "title": "official 1890 Vlasov, historic wing, pre1917 building and phase/architecture, modern images",
+          "url": "https://culture37.ru/object/zdanie-v-kotorom-nahodilsya-gubkom-gor/"
+        },
+        {
+          "title": "actual p2 pre1917 residential building, brick 2F basement, iron roof and useful area630.4; not footprint",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f0/Passport_3700038000.pdf#page=2"
+        },
+        {
+          "title": "actual p12 second half XIX, architect unknown, interiors repeatedly remodeled, major repair1955",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/f0/Passport_3700038000.pdf#page=12"
+        },
+        {
+          "title": "modern facade visible seven axes, slotted central attic and hip roof",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0167-scaled.jpg"
+        },
+        {
+          "title": "modern attic detail and window/cornice profiles",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0148-scaled.jpg"
+        },
+        {
+          "title": "side window/decor detail",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/DSC_0159-scaled.jpg"
+        },
+        {
+          "title": "1983 opposite façade with later-state hip and adjacent low volume",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/Фото-ОКН-1.-июль-1983-г..jpg"
+        },
+        {
+          "title": "1983 rear seven upper axes and low addition; date of addition unresolved",
+          "url": "https://culture37.ru/wp-content/uploads/2019/12/Фото-ОКН-2.-июль-1983-г..jpg"
+        },
+        {
+          "title": "fresh actual separate current footprint, source five vertices preserved",
+          "url": "https://www.openstreetmap.org/way/107709593"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-459",
+      "downloadFilename": "GANDURIN-WING-PUSHKINA11-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "GANDURIN-WING-PUSHKINA11-review.html#download-GANDURIN-WING-PUSHKINA11-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "92bb17dcaa2244a9c3be01c5ba4758b1db2f9b17ccb517440b6a34907df9ec48"
+    },
+    {
+      "id": "GANDURIN-PUSHKINA27",
+      "name": "Особняк Н.М. Гандурина",
+      "address": "Пушкина 27/3 × Поэта Ноздрина, Иваново (Михайловская)",
+      "phase": "1898; probable P.G. Begen design, owner Nikolai Gandurin, co-owner of the N. and L. Gandurin manufactories. Official current description and Soviet passport establish late XIX, two-storey brick home with basement. 1918–19 is memorial use, not construction.",
+      "caveat": "Особняк 1898 г. по официальному источнику, вероятно проект П.Г. Бегена; двухэтажный кирпичный, подвал и шатровые башенки. Паспорт фиксирует сохранность первоначального вида на момент обследования, ремонты позднее; независимый повторный доступ к паспорту/фото недоступен, официальное описание и графика 2013 проверены. Мемориальное использование 1918–19 не дата постройки. Графика 2013 ориентировочно411.765 м², −8.15% относительно современного контура448.299, не обмер. Современный отдельный четырёхточечный контур без масштабирования; крыльца, ограда и отдельный служебный объём исключены, высота/кровля/детали условны. Современный DSM, техническое основание. Оценочная посадка сохранившегося главного особняка Н.М. Гандурина по современному контуру: исходный BIN точный, обёртка жёсткая без масштабирования, 868 мешей/16988 треугольников. Все99 прежних объектов, подтверждённые оси, подписи, рельсы, вода и текущие соседние здания без пересечений. Техническая опора по нынешнему DSM: верх27,231007 м, фактическая площадь455,095776 м², минимум0,099999665 м,90 проб; не историческая отметка. Не обрезаем и не сдвигаем сохранившийся корпус. Официальное описание и схема2013 независимо проверены; независимый повторный доступ к паспорту и фото в этот проход недоступен, исходный исследователь их просмотрел. Оценочная реконструкция, не реставрационный обмер.",
+      "review": "GANDURIN-PUSHKINA27-review.html",
+      "sourceLinks": [
+        {
+          "title": "1898 probable Begen, owner, 2F basement, facade composition, roof turrets and attics, entrance canopies, fence; current condition",
+          "url": "https://culture37.ru/object/dom-v-kotorom-v-1918-1919-godah-nahodilsya-ivan/"
+        },
+        {
+          "title": "actual p24 original appearance conserved, repair dates and no restoration as of inventory, all 34 pages montage inspected; photos pp7/14–18/31–32",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/9/99/Passport_3710015001.pdf#page=24"
+        },
+        {
+          "title": "actual graphic isolated hatched body and separate service; p6 local table, not modern survey",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/Приказ-Департамента-от-17.07.2013-№-195-Об-утверждении-границ-территории-объекта.pdf#page=3"
+        },
+        {
+          "title": "actual modern long facade, 7 arches and turrets",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170226.jpg"
+        },
+        {
+          "title": "long frontage from street",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170227.jpg"
+        },
+        {
+          "title": "short five-axes frontage",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170229.jpg"
+        },
+        {
+          "title": "detail of brick arch, spire and fascia",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170234.jpg"
+        },
+        {
+          "title": "rear and service doorway",
+          "url": "https://culture37.ru/wp-content/uploads/2017/08/P1170239.jpg"
+        },
+        {
+          "title": "fresh actual modern mapped body only",
+          "url": "https://www.openstreetmap.org/way/590246007"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-460",
+      "downloadFilename": "GANDURIN-PUSHKINA27-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "GANDURIN-PUSHKINA27-review.html#download-GANDURIN-PUSHKINA27-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "9c0350c25797a1ae70d0f23525aff17007b17cbc50cb7cece39e6aaca9a4192d"
+    },
+    {
+      "id": "ZUBKOV-RABFAKOVSKAYA6",
+      "name": "Главный дом усадьбы Н. Ф. Зубкова",
+      "address": "Рабфаковская, 6 (Дмитровская улица), Иваново",
+      "phase": "1857–1860, built for F.P. Zubkov; son N.F. owned after 1869 partition. Official GIKЭ2024 pp9–12 explicitly 1857–60 and purchase1857, named craftsmen1858, architect unknown. Widely reported 1846 and architect K.A. Ton not supported by this assessment; preserve as competing secondary attribution, not adopted. 1918 use commemorated in protected object name, not construction.",
+      "caveat": "Главный дом усадьбы Зубковых, 1857–1860 по акту ГИКЭ2024, документированы покупка1857 и мастера1858; 1846 и К.А.Тон вторичные конкурирующие версии, не приняты. Сохранившийся трёхэтажный П-образный корпус, 9 осей по трём фасадам, исторические урны утрачены, крыльцо/балкон, ограда и службы исключены без доказанных размеров. Современный точный восьмиточечный контур без масштаба, не исторический обмер; высота, крыша и орнамент условны; современный DSM, техническая опора. Оценочная посадка сохранившегося главного дома Зубкова: точный исходный BIN, жёсткая обёртка без масштабирования,1151 меш/21340 треугольников. Все100 прежних объектов, подтверждённые оси, подписи, рельсы, вода и соседние здания без пересечений. Техническая опора по современному DSM: верх29,563695 м, площадь850,147617 м², минимум0,099999315 м,243 пробы, не историческая отметка. Не обрезаем и не сдвигаем корпус.",
+      "review": "ZUBKOV-RABFAKOVSKAYA6-review.html",
+      "sourceLinks": [
+        {
+          "title": "Actual published GIKЭ2024 p9 construction1857–60, U-plan, 3 levels and 9 axes across 3 facades, original ornament and lost urns",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=9"
+        },
+        {
+          "title": "p10 protection order2014 №990 U shape and facade preservation",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=10"
+        },
+        {
+          "title": "pp11–12 actual 1857 purchase/adjoining earlier timber house, construction1857–60, workers1858; architect unknown p10",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=11"
+        },
+        {
+          "title": "actual current-form facade photo, Dimin83, 02.09.2018 CC-BY-SA4, no image redistribution",
+          "url": "https://commons.wikimedia.org/wiki/File:Усадьба_Зубкова_Н.Ф._Улица_Рабфаковская,_6,_Иваново,_Ивановская_область.jpg"
+        },
+        {
+          "title": "fresh exact current mapped 8-node principal U building",
+          "url": "https://www.openstreetmap.org/way/135728501"
+        },
+        {
+          "title": "popular competing 1846/Ton attribution, not adopted over 2024 expert historical evidence",
+          "url": "https://visitivanovo.ru/ivanovo/usadbazubkova"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-463",
+      "downloadFilename": "ZUBKOV-RABFAKOVSKAYA6-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "ZUBKOV-RABFAKOVSKAYA6-review.html#download-ZUBKOV-RABFAKOVSKAYA6-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "1aa6f15b146871572890f7d30084a49d460ece9d9ef2515113a05d2333f8cd1f"
+    },
+    {
+      "id": "BURYLIN-MUSEUM-BATURINA6",
+      "name": "Музей промышленности и искусства Д.Г. Бурылина",
+      "address": "Батурина, 6/40 (угол Александровской, ныне проспект Ленина), Иваново",
+      "phase": "1912–1915, original foundation inscription quoted by official card states commencement25 August1912 and completion1915, architect P.A.Trubnikov, commissioned by D.G.Burylin as public industry/art museum. Soviet memorial1918 events unrelated to construction. Passport pp2–3 verifies museum original use and architect.",
+      "caveat": "Музей Д.Г. Бурылина 1912–1915, архитектор П.А.Трубников; исходный музейный корпус, современный контур без масштабирования, не исторический обмер. Официальное описание подтверждает высокий западный цоколь из-за склона; местная модель имеет ровный условный цоколь1,2 м, техническая опора по современному DSM, не реконструированный исторический цоколь/отметка. Необмеренные rear ризалит, статуи, входные навесы и подземный ход исключены; высоты, детали и цвет условны. Современный пешеходный OSM696770421 пересекает тело, связан с отдельно маркированным tunnel, но семантика неизвестна; этот путь HOLD, не импортируется и не корректируется. Сохранившееся здание выше приоритета непроверенной дорожной разметки. Оценочная посадка сохранившегося музея по нынешнему контуру: точный исходный BIN, жёсткая обёртка без масштаба,1208 мешей/19716 треугольников. Все101 прежнее размещение, подтверждённые оси, подписи, рельсы и вода без пересечений. Техническая полупрозрачная опора по современному DSM: верх16,721134 м, площадь828,955646 м²,99 проб, минимум0,099999882 м, юго-западное выступание до1,98 м существенно. Официальное описание высокого западного цоколя и фото подтверждают направление склона, но опора НЕ измеренный исторический цоколь. Непроверенная современная пешеходная линия OSM696770421 пересекает тело15,224 м; назначение и связь под землёй не доказаны, HOLD, линия не импортируется, не корректируется и не смещает здание. Без обрезки или масштаба.",
+      "review": "BURYLIN-MUSEUM-BATURINA6-review.html",
+      "sourceLinks": [
+        {
+          "title": "Official 1912–15, architect Trubnikov; north entry, west higher plinth, central Ionic composition, clock, tripartite flank attic bays, documented but unmeasured rear projection.",
+          "url": "https://culture37.ru/object/dom-v-kotorom-v-1918g-s-uchastiem-m-v-frunze/"
+        },
+        {
+          "title": "Actual pp2–3 minor changes, repair1951/1952, original museum, roof and 6 Ionic engaged columns.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3710002000.pdf#page=2"
+        },
+        {
+          "title": "Actual source 23pp reviewed; p6–8 and p13 historic Soviet exterior photos corroborate facade.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3710002000.pdf#page=6"
+        },
+        {
+          "title": "Actual viewed 13 Sep2011 Okorok main facade, CC BY-SA3.0. Link only.",
+          "url": "https://commons.wikimedia.org/wiki/File:Музей_промышленности_и_искусства_в_Иваново.jpg"
+        },
+        {
+          "title": "Actual viewed 18 Apr2013 Darya Misha-Sher central portico/clock detail CC BY-SA3.0. Link only.",
+          "url": "https://commons.wikimedia.org/wiki/File:Музей_Бурылина_г._Иваново.JPG"
+        },
+        {
+          "title": "Current principal mapped footprint 6 vertices, not historic survey.",
+          "url": "https://www.openstreetmap.org/way/88707923"
+        }
+      ],
+      "kind": "wrapper",
+      "sourceHeritageId": "OKN-DEC-323",
+      "downloadFilename": "BURYLIN-MUSEUM-BATURINA6-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "BURYLIN-MUSEUM-BATURINA6-review.html#download-BURYLIN-MUSEUM-BATURINA6-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "609690827d46a772fec32411d5f723221442304f6c01de3ffcec322e140c44f4"
+    },
+    {
+      "id": "BURYLIN-HOUSE-BATURINA11",
+      "name": "Главный дом Д. Г. Бурылина",
+      "address": "Батурина 11/42, Иваново",
+      "phase": "После 1902–1903, ориентир 1912–1914. Существование композиции подтверждено. Не все стены датированы по отдельности.",
+      "caveat": "Главный дом Д.Г. Бурылина после перестройки1902–1903, ориентир1912–1914. Упрощённый современный отдельный ступенчатый Г-образный контур, не исторический обмер; точное распределение фаз стен неизвестно, высоты/купола/цвет/декор условны. Ограда CT305, флигель, гараж, соседняя усадьба, музей напротив и подземный ход исключены. Не масштабируем, не обрезаем. Современный DSM и техническое основание, не историческая отметка. Нынешний tunnel=yes путь696770420 пересекает тело под землёй по тегу; исторический подземный ход документирован, но точная трасса не подтверждена и не реконструируется. Modern footway696771289 минимальное касание тела0,018м, семантика входа HOLD, не импортируется. Главный дом усадьбы Д.Г. Бурылина, Батурина11/42, после перестройки1902–1903, ориентир1912–1914. Официальное ПО2016 подтверждает ступенчатый Г-образный план, два этажа, антресоли и полуподвал, эркер, скруглённый балкон, аттик, ризалиты и купольные акценты. Паспорт1988 прочитан автором, независимый повторный доступ недоступен; официальное описание проверено. Нынешний контур616,214110 м², точное распределение фаз стен неизвестно, высоты/купола/цвет/декор оценочные. Ограда CT305, флигель, гараж, соседняя усадьба, музей напротив и подземный ход исключены. Независимая оценочная посадка без масштабирования: исходный BIN точный,6 групп исходника/30 фактических мешей/20712 треугольников; современный контур IoU0,997492901, proper det+1, остаток4,679 мм. Все102 прежних объектов и подтверждённые дороги/подписи без пересечений. Техническая полупрозрачная опора современного DSM, верх19,558116 м, площадь616,214112 м²,54 пробы, минимум0,099999244 м, максимум1,709772 м — не исторический цоколь. Трасса современного пути696770420 с тегом tunnel не доказывает историческую трассу подземного хода, не моделируется; minor footway696771289 касается тела на0,018 м, семантика HOLD, не импортируем. Не обрезаем и не смещаем здание. Официальный №324 остаётся ансамблем в очереди, одна новая частичная модель, ограда CT305 отдельная.",
+      "review": "BURYLIN-HOUSE-BATURINA11-review.html",
+      "sourceLinks": [
+        {
+          "title": "Паспорт ансамбля и учётная карточка: Сведения охватывают и усадьбу сына. Стр. 3 и оборот карточки на стр. 10 различают дома и называют восточный дворовый вход. Стр. 5 — двор. Нет размерной цепочки главного дома.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/b/b5/Passport_3710003000.pdf#page=3"
+        },
+        {
+          "title": "Распоряжение 115-о от 15.06.2016, предмет охраны: Стр. 2 — ступенчатый Г-образный план, два этажа, антресоли и полуподвал, эркер и скруглённый балкон, аттик, ризалиты и тамбур. Стр. 2–4 — конструкция и декор. Стр. 5–6 об интерьерах не используются для размеров.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/Распоряжение-Комитета-от-15.06.2016-№-115-о-Об-утверждении-предмета-охраны.pdf#page=2"
+        },
+        {
+          "title": "ГИКЭ ограды, 2022: Стр. 19 — дом 1848 с подвалом, надстройка 1902–1903. Позднейшие отдельно стоящие постройки не включены. Стр. 29 — схема, проспект снизу, юг справа. Габариты ограды не являются обмерами дома. Стр. 30–33 — детали ограды.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0f1/Акт%20ГИКЭ_Раздел_Ограда_ворота_Иваново_25-03-2022.pdf#page=19"
+        },
+        {
+          "title": "Карточка главного дома: Два наружных купольных акцента, срез угла на втором этаже, вальмы, прямоугольные и арочные окна, цветная облицовка, антресоли со двора. Годы съёмки и имена фотографов отдельных файлов не установлены.",
+          "url": "https://culture37.ru/object/usadba-1902-1903-gg-glavnyj-dom/"
+        },
+        {
+          "title": "Юг и лестничные витражи: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/P1330323-scaled.jpg"
+        },
+        {
+          "title": "Нижний угол и балкон: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/P1330329-scaled.jpg"
+        },
+        {
+          "title": "Перекрёсток и гребень: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/P1330356-scaled.jpg"
+        },
+        {
+          "title": "Ступени дворового объёма: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/DSC_0424-scaled.jpg"
+        },
+        {
+          "title": "Архивный вид угла без установленной даты: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/imgpas_006-1.jpg"
+        },
+        {
+          "title": "Восточная оконечность и юг: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/imgpas_007-1.jpg"
+        },
+        {
+          "title": "Государственный архив Ивановской области: Для музея напротив указана закладка 26 августа 1912, при открытии работы не завершены. Вариант 25 августа не подтверждён этой публикацией.",
+          "url": "https://ivarh.ru/virtualnye-vystavki/-velikiy-sobiratel-drevnostey-k-170-letiyu-so-dnya-rojdeniya-dmitriya-gennadevicha-burylina-1106"
+        },
+        {
+          "title": "Музей промышленности и искусства: Открытие 26 декабря 1914. Хронология не атрибутирует снимок стройки, он не применён для геометрии.",
+          "url": "https://igikm.ru/o-muzee/muzey-promyshlennosti-i-iskusstva/"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "BURYLIN-HOUSE-BATURINA11-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "BURYLIN-HOUSE-BATURINA11-review.html#download-BURYLIN-HOUSE-BATURINA11-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "aa2b3ade25f3568c652ec4601b8de4357eb134ff3126b539ee84d6adf7fd07d9",
+      "sourceHeritageId": "OKN-DEC-324",
+      "sourceQueueId": "OKN-DEC-324"
+    },
+    {
+      "id": "OKN-DEC-363-KUVAEV-A",
+      "name": "Куваевская больница, главный корпус, лит. А",
+      "address": "Иваново, Ермака, 52/2",
+      "phase": "1909–1910, реестровая дата 1910",
+      "caveat": "Главный корпус лит. А 1910; не CT150 лит. Е. Историческая Ш-образная форма подтверждена ГИКЭ2024 с9–10. Пристройка1959 исключена по контакту зеленого и синего штрихов приказа38-о 09.06.2020 с3; RMSE схемы1.123м, неопределенность шва порядка метров, не исторический обмер. Сохранившийся корпус размещен оценочно на современном контуре OSM148292888 v5 без масштаба; высоты, скаты и декор оценочны. Техническая опора по современному DSM прозрачная, не исторический цоколь. Локальная оболочка 1392,953126 м²; общая современная обводка1735,075877 м², исключённая пристройка342,122714 м² (локальная касательная плоскость). Реальная оценочная посадка: все103 предыдущих объекта, V30/железная дорога/гидрография без пересечений, расстояние до CT150 71,47 м. Техническое основание 1424,197115 м², максимум толщины0,698 м; оригинальный BIN байт-в-байт. Никаких изменений других зданий.",
+      "review": "OKN-DEC-363-KUVAEV-A-review.html",
+      "sourceLinks": [
+        {
+          "title": "ГИКЭ2024 с9–10",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/173/y4t8rc482ios24v4jgnfwvtvnpmzm0qt/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C%20%D0%9A%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B.pdf#page%3D9"
+        },
+        {
+          "title": "Приказ38-о с3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-09.06.2020-%E2%84%96-38-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf#page%3D3"
+        },
+        {
+          "title": "OSM148292888 v5",
+          "url": "https://www.openstreetmap.org/way/148292888"
+        }
+      ],
+      "kind": "wrapper",
+      "downloadFilename": "OKN-363-A-legacy-rigid.glb",
+      "delivery": "shared_bin_exact",
+      "downloadPage": "OKN-DEC-363-KUVAEV-A-review.html#download-OKN-363-A-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json",
+      "wrapperSHA256": "899af269dd859f1e32baec844c3eb4deb422c22c779cecc12421a748762cb847",
+      "sourceHeritageId": "OKN-DEC-363",
+      "sourceQueueId": "OKN-DEC-363"
     }
   ],
-  "totalVisible": 96,
-  "newlyClassified": 1
+  "totalVisible": 104,
+  "newlyClassified": 0
 }

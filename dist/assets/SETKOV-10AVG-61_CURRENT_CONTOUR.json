@@ -1,0 +1,193 @@
+{
+  "baseVersion": "0.9.75",
+  "records": [
+    {
+      "id": "SETKOV-10AVG-61",
+      "sourceHeritageId": "OKN-DEC-275",
+      "name": "Жилой дом Г.И. Сеткова",
+      "address": "Иваново, ул. 10 Августа, 61",
+      "phase": "1903, жилой дом Г.И. Сеткова",
+      "phaseCaveat": "Сохранившийся двухэтажный дом, паспорт 1988 с.6 и региональная карточка. Современный OSM-контур — прокси исторического ядра. Ворота и детали оценочные; современный навес и соседние дома исключены. Декор у боковых стен не выходит за общий контур, численные пересечения соседей по оболочке до 0,000006 м²; стены имеют общие рёбра без наложения. Современный DSM и техническая опора, не исторический цоколь. Участок улицы V30 не покрыт, ось современной улицы проверена отдельно.",
+      "asset": "SETKOV-10AVG-61-local.glb",
+      "sourceAsset": "SETKOV-10AVG-61-local.glb",
+      "sourceSHA256": "618492c39e09dd2212de432aba15d6a25c3ca283a5a641892bbf2c87dbf02303",
+      "wrapper": "SETKOV-10AVG-61-legacy-rigid.glb",
+      "wrapperSHA256": "bb64ddc12a3ee4e49e26c504a915ba8d02dc0297f486dc3f245e18cf81350a5b",
+      "sourceBINSHA256": "9150c70c3ce9dc2ac9933c1a7e4524c5a68904d9f63b0685dbed875bf23f855d",
+      "originalBINByteExact": true,
+      "activeMeshes": 290,
+      "meshNodeCount": 290,
+      "activeTriangles": 3932,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        406.48523610295865,
+        -1274.0948571618592
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.9061213301732308,
+          -0.3126995343058537
+        ],
+        [
+          0.3126995343058538,
+          0.906121330173231
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.9061213301732308,
+        0.0,
+        0.3126995343058537,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.3126995343058538,
+        0.0,
+        0.906121330173231,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 236.92644845513587,
+      "groundM2": 236.92644845513587,
+      "fullM2": 240.38502783163818,
+      "groundTIN": {
+        "minM": 22.486831153132986,
+        "maxM": 23.59256245016466,
+        "samples": 28
+      },
+      "terrainGround": {
+        "minM": 22.486831153132986,
+        "maxM": 23.59256245016466
+      },
+      "technicalFoundation": {
+        "level": 23.69256245016466,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -10.189366715236638,
+                    4.251022317241005
+                  ],
+                  [
+                    0.9281615120298223,
+                    -11.037186045289184
+                  ],
+                  [
+                    10.22877563823877,
+                    -4.293889860121945
+                  ],
+                  [
+                    -0.9675794289381541,
+                    11.080029209144778
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, абзац Дом №61",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт 3700001356 с. 6",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=6"
+        },
+        {
+          "title": "Снимок 04.01.2023 №1",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_61_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "Снимок 04.01.2023 №2",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_61_-_2023-01-04_-_f2.jpg"
+        },
+        {
+          "title": "OSM 688256142 v1 от 06.05.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/688256142/full"
+        },
+        {
+          "title": "Современная ось",
+          "url": "https://www.openstreetmap.org/way/487785490"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL 1.0",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "meshBoxesChecked": 130,
+        "minSceneClearanceM": 27.81601231784616,
+        "sceneCheck": "Conservative actual mesh and support AABBs, no contacts requiring refinement.",
+        "nearestScene": 222,
+        "minMetricRoadClearanceM": 52.93384439577232,
+        "minMetricLabelClearanceM": 92.17420117875493,
+        "minGraphicRailClearanceM": 1291.4539714416971,
+        "minGraphicUvodClearanceM": 921.2046659998522,
+        "minGraphicStreamClearanceM": 339.90885187854144,
+        "bodyIoUCurrentOSM": 0.999999954825055,
+        "terrainGroundRangeM": [
+          22.486831153132986,
+          23.59256245016466
+        ],
+        "terrainProbes": 28,
+        "rigidResidualM": 9.385703304198744e-10,
+        "currentNeighborSharedSeams": {
+          "364415330": {
+            "body_m": 14.246811119595066,
+            "envelope_m": 14.246810935595034,
+            "shared_m": 0.0,
+            "overlap_m2": 0.0,
+            "hull_overlap_m2": 0.0
+          },
+          "519086479": {
+            "body_m": 0.0,
+            "envelope_m": 0.0,
+            "shared_m": 19.720356868416417,
+            "overlap_m2": 0.0,
+            "hull_overlap_m2": 5.274989604851722e-06
+          },
+          "688256143": {
+            "body_m": 0.0,
+            "envelope_m": 0.0,
+            "shared_m": 19.841043856218736,
+            "overlap_m2": 0.0,
+            "hull_overlap_m2": 1.4850281608320818e-06
+          }
+        },
+        "currentStreet": {
+          "way": "487785490",
+          "version": "11",
+          "segment": [
+            [
+              40.9884888,
+              56.9944107
+            ],
+            [
+              40.9876174,
+              56.9945763
+            ]
+          ],
+          "wallsToAxis_m": 13.067748509316615,
+          "envelopeToAxis_m": 12.80959455204421
+        }
+      },
+      "decision": "PASS estimated current site; no historical exact dimensions or grade. Conservative actual parsed meshes plus existing estimated technical supports clear. No road layer edits."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "OKN-DEC-401",
+  "name": "Дом Н. Козуева",
+  "address": "Иваново, улица Куконковых, 7",
+  "egrkn": "371610554080005",
+  "status": "LOCAL_PROXY",
+  "world_placement": "HOLD",
+  "inventory": "0.9.69, только очередь review. Дубль не найден.",
+  "file": "OKN-401-Kozuev.glb",
+  "preview": "OKN-DEC-401-KOZUEV-local-preview.png",
+  "qa": "OKN-DEC-401-KOZUEV-local-qa.json",
+  "date": "Предположительно 1890-е. Дом существовал к 1905 г. Дата 1905 относится к истории использования дома. Точный год постройки неизвестен.",
+  "scope": "Оценка сохранившейся оболочки для атласа до 1917 г. Точный облик на 1905 г. не установлен.",
+  "documented": [
+    "Одноэтажный рубленый дом, наружная обшивка тёсом, кирпичный ленточный фундамент, железная кровля.",
+    "Шесть окон на снимке 1-6.jpg. В поздних ракурсах читаются две группы по три окна."
+  ],
+  "uncertainties": [
+    "Положение и происхождение фасадно-кровельного шва в дореволюционный период неизвестны. Средняя доска и фальц обозначают наблюдаемое деление условно. Единая вальмовая оболочка обобщает профиль двух секций.",
+    "Полное совпадение глубины современного и раннего объёмов не доказано. Отдельные добавления не реконструированы.",
+    "Высоты, свесы, раскладка досок, тон дерева, металл, наличники, размеры и шаг окон и переплёты оценочные. Окна накладные.",
+    "Вход с улицы в лавку упомянут, место неизвестно. Вход, боковые и задние проёмы не показаны. Незаполненные поверхности не доказывают глухих стен. Исключены слуховые окна, трубы, ограды, оборудование, поздняя мемориальная доска."
+  ],
+  "osm": {
+    "id": "680429328",
+    "version": "1",
+    "changeset": "68678449",
+    "timestamp": "2019-03-29T20:24:55Z",
+    "tags": {
+      "addr:city": "Иваново",
+      "addr:housenumber": "7",
+      "addr:street": "улица Куконковых",
+      "building": "house",
+      "building:levels": "1"
+    },
+    "ring": [
+      {
+        "id": "6371021403",
+        "version": "1",
+        "changeset": "68678449",
+        "timestamp": "2019-03-29T20:24:55Z",
+        "lat": "56.9822132",
+        "lon": "40.9968994"
+      },
+      {
+        "id": "6371021404",
+        "version": "1",
+        "changeset": "68678449",
+        "timestamp": "2019-03-29T20:24:55Z",
+        "lat": "56.9823076",
+        "lon": "40.9970565"
+      },
+      {
+        "id": "6371021405",
+        "version": "1",
+        "changeset": "68678449",
+        "timestamp": "2019-03-29T20:24:55Z",
+        "lat": "56.9822324",
+        "lon": "40.9972087"
+      },
+      {
+        "id": "6371021406",
+        "version": "1",
+        "changeset": "68678449",
+        "timestamp": "2019-03-29T20:24:55Z",
+        "lat": "56.9821380",
+        "lon": "40.9970515"
+      },
+      {
+        "id": "6371021403",
+        "version": "1",
+        "changeset": "68678449",
+        "timestamp": "2019-03-29T20:24:55Z",
+        "lat": "56.9822132",
+        "lon": "40.9968994"
+      }
+    ],
+    "url": "https://www.openstreetmap.org/way/680429328",
+    "api": "https://api.openstreetmap.org/api/0.6/way/680429328/full"
+  },
+  "osm_attribution": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
+  "source_sides_m": [
+    14.204,
+    12.48,
+    14.208,
+    12.476
+  ],
+  "source_area_m2": 177.260945,
+  "metric": {
+    "unit": "m",
+    "scale": 1,
+    "up": "+Y",
+    "base_y": 0,
+    "origin": "центр прямоугольника на уровне земли",
+    "front": "+Z, от узла 6371021403 к 6371021406 вдоль +X",
+    "front_normal_deg": 222.16,
+    "x_azimuth_deg": 132.16,
+    "wall_width_m": 12.478,
+    "wall_depth_m": 14.206,
+    "method": "Прямоугольное приближение, среднее противоположных сторон. Без глобального преобразования.",
+    "estimated_m": {
+      "eave_y": 3.86,
+      "ridge_y": 6.48,
+      "overhang": 0.405,
+      "plinth": 0.38
+    },
+    "including_trim_xyz_m": [
+      13.35203,
+      6.542,
+      15.08406
+    ]
+  },
+  "sources": {
+    "перечень №401 стр.62": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=62",
+    "решение №1179, стр.7, поз.2": "https://culture37.ru/wp-content/uploads/2019/11/%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BB%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%BC%D0%B0-%D0%BE%D1%82-08.12.1949-%E2%84%96-1179.pdf#page%3D7",
+    "регистрация №48895-р, с.1": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%9C%D0%B8%D0%BD%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B-%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8-%D0%BE%D1%82-09.11.2016-%E2%84%96-48895-%D1%80-%D0%9E-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80%D0%B5.pdf#page=1",
+    "карточка": "https://culture37.ru/object/dom-v-kotorom-v-1905-g-nahodilas-konspira/",
+    "фотографии без надёжной датировки": [
+      "https://culture37.ru/wp-content/uploads/2019/08/1-6.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/imgpas_014-3.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0390-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0391-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0400-scaled.jpg"
+    ],
+    "адресная точка": "https://www.openstreetmap.org/node/6343639424",
+    "ориентир улицы": "https://www.openstreetmap.org/way/1154695029"
+  },
+  "review": "OKN-DEC-401-KOZUEV-local-review.html",
+  "independentLocalQA": "PASS 9040 triangles /587 closed positive parts; world HOLD"
+}

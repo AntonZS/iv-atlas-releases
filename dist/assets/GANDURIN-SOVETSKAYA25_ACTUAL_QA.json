@@ -1,0 +1,18 @@
+{
+  "status": "PASS actual GLTFLoader and existing support adapter, SVG",
+  "meshes": 503,
+  "triangles": 6038,
+  "actualCapAreaM2": 399.5549523839312,
+  "capTerrainProbes": 99,
+  "minGapM": 0.10000011868527281,
+  "maxBottomGapM": -0.1500006969770702,
+  "svgPaths": 1,
+  "exactBIN": true,
+  "currentSharedSeamM2": {
+    "body": 0,
+    "full": 1.9158716322879507e-05,
+    "support": 3.0531265093312627e-06
+  },
+  "sceneActual96Clear": true,
+  "sourceParent": "official OKN-DEC-470 Negorelaya street, no duplicate curated record"
+}

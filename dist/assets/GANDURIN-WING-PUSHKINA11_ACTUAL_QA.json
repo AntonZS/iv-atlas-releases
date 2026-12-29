@@ -1,0 +1,22 @@
+{
+  "status": "PASS actual restored .62 independent wrapper and cap, no WebGL",
+  "meshes": 625,
+  "tri": 7742,
+  "area": 344.60946069369976,
+  "min": 0.10000061024587836,
+  "bottom": -0.1499995579753559,
+  "probes": 108,
+  "svg": 1,
+  "sceneObjects": 98,
+  "minSceneClearanceM": 197.68623143188424,
+  "nearestScene": "14",
+  "roadComponents": 17,
+  "minRoadClearanceM": 41.18793560483324,
+  "labels": 60,
+  "minLabelClearanceM": 28.18710989099193,
+  "allOverlapM2": 0,
+  "originalBINByteExact": true,
+  "wrapperSHA256": "92bb17dcaa2244a9c3be01c5ba4758b1db2f9b17ccb517440b6a34907df9ec48",
+  "recoveredFromExactLocalArchive": "be4626b6feb1f72542bd9c0c5135c63b1379040449e2e4431c1141d782307e67",
+  "previousCurrentOSMVerification": "Actual independent observation before reset, not repeated; XML not retained."
+}

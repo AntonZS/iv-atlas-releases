@@ -1,0 +1,199 @@
+{
+  "baseVersion": "0.9.67",
+  "records": [
+    {
+      "id": "BURYLIN-HOUSE-BATURINA11",
+      "sourceHeritageId": "OKN-DEC-324",
+      "name": "Главный дом Д. Г. Бурылина",
+      "address": "Батурина 11/42, Иваново",
+      "phase": "После 1902–1903, ориентир 1912–1914. Существование композиции подтверждено. Не все стены датированы по отдельности.",
+      "phaseCaveat": "Главный дом Д.Г. Бурылина после перестройки1902–1903, ориентир1912–1914. Упрощённый современный отдельный ступенчатый Г-образный контур, не исторический обмер; точное распределение фаз стен неизвестно, высоты/купола/цвет/декор условны. Ограда CT305, флигель, гараж, соседняя усадьба, музей напротив и подземный ход исключены. Не масштабируем, не обрезаем. Современный DSM и техническое основание, не историческая отметка. Нынешний tunnel=yes путь696770420 пересекает тело под землёй по тегу; исторический подземный ход документирован, но точная трасса не подтверждена и не реконструируется. Modern footway696771289 минимальное касание тела0,018м, семантика входа HOLD, не импортируется.",
+      "asset": "Burylin11.glb",
+      "sourceAsset": "Burylin11.glb",
+      "sourceSHA256": "017bc277cd997e508a3368c3bc077faef1a8c8080fdb3dd6e26101a23e02dcd4",
+      "wrapper": "BURYLIN-HOUSE-BATURINA11-legacy-rigid.glb",
+      "wrapperSHA256": "aa2b3ade25f3568c652ec4601b8de4357eb134ff3126b539ee84d6adf7fd07d9",
+      "sourceBINSHA256": "f7e052fe97790787b2d29085830fe8066fcee4049a30032ac81db74246a9a2aa",
+      "originalBINByteExact": true,
+      "activeMeshes": 30,
+      "meshNodeCount": 6,
+      "activeTriangles": 20712,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -41.509048491519906,
+        16.785006355400657
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          0.9394059399363608,
+          -0.19066552851075597
+        ],
+        [
+          0.19066552851075602,
+          0.9394059399363606
+        ]
+      ],
+      "matrixColumnMajor": [
+        0.9394059399363608,
+        0.0,
+        0.19066552851075597,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.19066552851075602,
+        0.0,
+        0.9394059399363606,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 616.2141096004489,
+      "groundM2": 616.2141096004489,
+      "fullM2": 673.6859374272509,
+      "groundTIN": {
+        "minM": 17.8483432225888,
+        "maxM": 19.45811579726462,
+        "samples": 42
+      },
+      "terrainGround": {
+        "minM": 17.8483432225888,
+        "maxM": 19.45811579726462
+      },
+      "technicalFoundation": {
+        "level": 19.558115797264623,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    6.072697155800706,
+                    -29.92007954532801
+                  ],
+                  [
+                    18.106487640575907,
+                    -27.477654045098788
+                  ],
+                  [
+                    15.860447583799573,
+                    -16.41145142760959
+                  ],
+                  [
+                    21.440518472831137,
+                    -15.278898268262141
+                  ],
+                  [
+                    20.294618784674434,
+                    -9.633069250118975
+                  ],
+                  [
+                    26.241058312800615,
+                    -8.426156469192515
+                  ],
+                  [
+                    23.560300901932944,
+                    4.781891440503134
+                  ],
+                  [
+                    0.0,
+                    -0.0
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Паспорт ансамбля и учётная карточка: Сведения охватывают и усадьбу сына. Стр. 3 и оборот карточки на стр. 10 различают дома и называют восточный дворовый вход. Стр. 5 — двор. Нет размерной цепочки главного дома.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/b/b5/Passport_3710003000.pdf#page=3"
+        },
+        {
+          "title": "Распоряжение 115-о от 15.06.2016, предмет охраны: Стр. 2 — ступенчатый Г-образный план, два этажа, антресоли и полуподвал, эркер и скруглённый балкон, аттик, ризалиты и тамбур. Стр. 2–4 — конструкция и декор. Стр. 5–6 об интерьерах не используются для размеров.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/Распоряжение-Комитета-от-15.06.2016-№-115-о-Об-утверждении-предмета-охраны.pdf#page=2"
+        },
+        {
+          "title": "ГИКЭ ограды, 2022: Стр. 19 — дом 1848 с подвалом, надстройка 1902–1903. Позднейшие отдельно стоящие постройки не включены. Стр. 29 — схема, проспект снизу, юг справа. Габариты ограды не являются обмерами дома. Стр. 30–33 — детали ограды.",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/0f1/Акт%20ГИКЭ_Раздел_Ограда_ворота_Иваново_25-03-2022.pdf#page=19"
+        },
+        {
+          "title": "Карточка главного дома: Два наружных купольных акцента, срез угла на втором этаже, вальмы, прямоугольные и арочные окна, цветная облицовка, антресоли со двора. Годы съёмки и имена фотографов отдельных файлов не установлены.",
+          "url": "https://culture37.ru/object/usadba-1902-1903-gg-glavnyj-dom/"
+        },
+        {
+          "title": "Юг и лестничные витражи: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/P1330323-scaled.jpg"
+        },
+        {
+          "title": "Нижний угол и балкон: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/P1330329-scaled.jpg"
+        },
+        {
+          "title": "Перекрёсток и гребень: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/P1330356-scaled.jpg"
+        },
+        {
+          "title": "Ступени дворового объёма: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/DSC_0424-scaled.jpg"
+        },
+        {
+          "title": "Архивный вид угла без установленной даты: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/imgpas_006-1.jpg"
+        },
+        {
+          "title": "Восточная оконечность и юг: Галерея карточки, сопоставление форм, не обмер.",
+          "url": "https://culture37.ru/wp-content/uploads/2018/09/imgpas_007-1.jpg"
+        },
+        {
+          "title": "Государственный архив Ивановской области: Для музея напротив указана закладка 26 августа 1912, при открытии работы не завершены. Вариант 25 августа не подтверждён этой публикацией.",
+          "url": "https://ivarh.ru/virtualnye-vystavki/-velikiy-sobiratel-drevnostey-k-170-letiyu-so-dnya-rojdeniya-dmitriya-gennadevicha-burylina-1106"
+        },
+        {
+          "title": "Музей промышленности и искусства: Открытие 26 декабря 1914. Хронология не атрибутирует снимок стройки, он не применён для геометрии.",
+          "url": "https://igikm.ru/o-muzee/muzey-promyshlennosti-i-iskusstva/"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all102ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 32.29626075555141,
+        "nearestScene": "CT184",
+        "minRoadClearanceM": 13.480123581965069,
+        "minLabelClearanceM": 19.343077232623617,
+        "currentOtherBuildingClearanceM": 4.059572056820018,
+        "currentOtherBuildingWay": 681263011,
+        "currentPathSemanticHOLD": {
+          "way": 696771289,
+          "bodyCrossLengthM": 0.01805448613829046,
+          "fullCrossLengthM": 0.3981385931321045,
+          "taggedTunnelWay": 696770420,
+          "tunnelBodyCrossLengthM": 16.62843335739696,
+          "noPathImportOrModification": true
+        },
+        "sourceFootprintExactFresh": true,
+        "noSupportClip": true,
+        "bodyIoUCurrentOSM": 0.9974929010993998,
+        "grossOSMVersion": 7,
+        "grossAreaM2": 615.4862134443696,
+        "regularizedBodyOutsideCurrentM2": 1.1369156647806657,
+        "regularizedBodyMissingCurrentM2": 0.40901950428822687,
+        "fixedNodeRigidMaxResidualM": 0.004679270533772,
+        "sourceBbox": "40.9729,57.0043,40.975,57.0055",
+        "sourceXMLSHA256": "93c9fa85f914ca939bfa7df31a7d725e942af9656931263038db1846ff480239",
+        "localRailWaterNone": true,
+        "graphicWaterClearanceM": 253.88514594006205,
+        "graphicRailClearanceM": 1309.2514851946905,
+        "graphicKokuyClearanceM": 365.62886937926163
+      },
+      "decision": "PASS conditional direct retained current-site estimate, separate fence, fligel, garage and underground connection excluded. No historical exact dimensions or grade."
+    }
+  ]
+}

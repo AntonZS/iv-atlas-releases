@@ -1,0 +1,30 @@
+{
+  "key": "BURYLIN-MUSEUM-BATURINA6",
+  "status": "PASS local actual, direct placement HOLD pending independent GIS/terrain",
+  "sha256": "480ef20a7aa20b1e25a3a1e97908968fe0416f17cf79d06d28285b9247ed1e70",
+  "nodes": 1208,
+  "triangles": 19716,
+  "degenerateTriangles": 0,
+  "aabbGroundConnected": 1208,
+  "finite": true,
+  "bodyM2": 820.5041470396404,
+  "sourceM2": 820.5041486812823,
+  "bodyIoU": 0.9999999702821666,
+  "roofTopSlopeGapM2": 0.0,
+  "roofTopSlopeM2": 820.5041470396404,
+  "fullProjectionM2": 858.5271005418417,
+  "groundProjectionM2": 828.9556539170293,
+  "boundsGLB": [
+    [
+      -0.23479695618152618,
+      0.0,
+      -20.6278133392334
+    ],
+    [
+      40.56781005859375,
+      15.25,
+      0.7549999952316284
+    ]
+  ],
+  "preview": "Own final render inspected: principal north five bays, six engaged columns, flank attics, clock recess and balcony balustrade visual estimates; statues, rear risalit, passage, current kiosks omitted. Not a historic elevation survey. AABB connectivity not watertight claim."
+}

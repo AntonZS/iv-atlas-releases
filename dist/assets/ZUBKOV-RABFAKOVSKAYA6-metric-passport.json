@@ -1,0 +1,19 @@
+{
+ "key":"ZUBKOV-RABFAKOVSKAYA6",
+ "title":"Главный дом усадьбы Н. Ф. Зубкова",
+ "address":"Рабфаковская, 6 (Дмитровская улица), Иваново",
+ "heritageID":"3710016001","egrkn":"411410018170006",
+ "historicalPhase":"1857–1860, built for F.P. Zubkov; son N.F. owned after 1869 partition. Official GIKЭ2024 pp9–12 explicitly 1857–60 and purchase1857, named craftsmen1858, architect unknown. Widely reported 1846 and architect K.A. Ton not supported by this assessment; preserve as competing secondary attribution, not adopted. 1918 use commemorated in protected object name, not construction.",
+ "retention":"GIKЭ2024 pp9–10 and 2014 order990 subject of protection confirm brick plastered three-storey mansion on basement, U-plan with two rear risalits, three symmetric facades of 9 axes each floor, segmental lower windows, high arched second-storey piano nobile, smaller rectangular top floor, figured central attics. Actual 2018 photo Dimin83 corroborates intact three-storey silhouette and decorative treatment. Historic stucco date not precisely dated by official assessment. Central urns lost (not reconstructed), external covered porch and balcony explicitly documented but not measured or included, separate services, guardhouse and fence excluded. No modern operations, utilities, interiors, or security detail.",
+ "dimensions":"Exact current OSM way135728501 v5 mapped U body 841.117m²; frontage31.3346m, depth28.25m, rear notch8.8138×4.99m. Current shape proxy, not verified historical survey. Eaves12.50m, roof ridge15.10m, central attic crest14.00m inferred from photo and composition; no measured historic height adopted. No basement cut; visual above-ground plinth only.",
+ "appearance":"Approximate protected three-exposed-facade form: rusticated first floor, half-round/segmental window heads and profile bands; high second-storey arched windows with alternating simple straight lintel cap and cartouche approximation; top floor nine small rectangular windows with small apron relief, simplified decorative frieze. Three central figured attics retained without undocumented urns; hipped roof proxy with rear-wing continuation. Rear interiors and exact window pattern not known, held plain. Representative light plaster and gray roof, not exact 1917 palette; profiles and vertical proportions interpretive. Separate balcony/iron porch omitted explicitly because dimensions not measured.",
+ "worldStatus":"Local only, separate current-site candidate independent actual geo/support/road/neighbor checks required. No scene coordinates or terrain shift.",
+ "sources":[
+  {"url":"https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=9","claim":"Actual published GIKЭ2024 p9 construction1857–60, U-plan, 3 levels and 9 axes across 3 facades, original ornament and lost urns"},
+  {"url":"https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=10","claim":"p10 protection order2014 №990 U shape and facade preservation"},
+  {"url":"https://nasledie.ivanovoobl.ru/upload/medialibrary/222/5ksxlifh2tby7glli0embl81s6y6518y/ГИКЭ-Иваново%20(1).pdf%20с%20ЭЦП.pdf#page=11","claim":"pp11–12 actual 1857 purchase/adjoining earlier timber house, construction1857–60, workers1858; architect unknown p10"},
+  {"url":"https://commons.wikimedia.org/wiki/File:Усадьба_Зубкова_Н.Ф._Улица_Рабфаковская,_6,_Иваново,_Ивановская_область.jpg","claim":"actual current-form facade photo, Dimin83, 02.09.2018 CC-BY-SA4, no image redistribution"},
+  {"url":"https://www.openstreetmap.org/way/135728501","claim":"fresh exact current mapped 8-node principal U building"},
+  {"url":"https://visitivanovo.ru/ivanovo/usadbazubkova","claim":"popular competing 1846/Ton attribution, not adopted over 2024 expert historical evidence"}
+ ]
+}

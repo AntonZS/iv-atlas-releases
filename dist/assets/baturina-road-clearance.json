@@ -1,0 +1,83 @@
+{
+  "method": "Independent decoded actual wrapper indexed triangles, OGR/GEOS union in physical viewer X,N meters, F once. Actual V30 indexed triangles and R1 B rings. Old 1915 centerline comparison only. No browser/visual or historical-geodesy assertion.",
+  "v30Components": 17,
+  "BParts": 66,
+  "records": [
+    {
+      "id": "BURYLIN-MUSEUM-BATURINA6",
+      "officialRegister": "OKN-DEC-323",
+      "address": "Батурина, 6/40 (угол Александровской, ныне проспект Ленина), Иваново",
+      "wrapperHash": "609690827d46a772fec32411d5f723221442304f6c01de3ffcec322e140c44f4",
+      "triangles": 19716,
+      "full": {
+        "areaM2": 858.5271005418406,
+        "v30NearestComponent": 5,
+        "v30GapM": 8.643817895043492,
+        "v30OverlapM2": 0.0,
+        "BNearestFile": "R23-00.glb",
+        "BGapM": 322.89191264392167,
+        "BOverlapM2": 0.0,
+        "schematicLineIntersectionM": {
+          "S002": 21.054271034401317,
+          "S024": 0.0
+        }
+      },
+      "technicalSupport": {
+        "areaM2": 828.955653917029,
+        "v30NearestComponent": 5,
+        "v30GapM": 8.861613175503004,
+        "v30OverlapM2": 0.0,
+        "BNearestFile": "R23-00.glb",
+        "BGapM": 323.0503898336671,
+        "BOverlapM2": 0.0,
+        "schematicLineIntersectionM": {
+          "S002": 20.548994812734886,
+          "S024": 0.0
+        }
+      },
+      "sourceCaution": "Modern retained footprint/approximate historical exterior. Historical terrain and exact dimensions not established. No relocation."
+    },
+    {
+      "id": "BURYLIN-HOUSE-BATURINA11",
+      "officialRegister": "OKN-DEC-324",
+      "address": "Батурина 11/42, Иваново",
+      "wrapperHash": "aa2b3ade25f3568c652ec4601b8de4357eb134ff3126b539ee84d6adf7fd07d9",
+      "triangles": 20712,
+      "full": {
+        "areaM2": 673.6859374272515,
+        "v30NearestComponent": 5,
+        "v30GapM": 13.480123581965069,
+        "v30OverlapM2": 0.0,
+        "BNearestFile": "R52-A.glb",
+        "BGapM": 263.1439342660677,
+        "BOverlapM2": 0.0,
+        "schematicLineIntersectionM": {
+          "S002": 32.70490199750226,
+          "S024": 0.0
+        }
+      },
+      "technicalSupport": {
+        "areaM2": 616.214109600449,
+        "v30NearestComponent": 5,
+        "v30GapM": 15.576325802646473,
+        "v30OverlapM2": 0.0,
+        "BNearestFile": "R52-A.glb",
+        "BGapM": 263.52475119208344,
+        "BOverlapM2": 0.0,
+        "schematicLineIntersectionM": {
+          "S002": 31.92311233586705,
+          "S024": 0.0
+        }
+      },
+      "sourceCaution": "Modern retained footprint/approximate historical exterior. Historical terrain and exact dimensions not established. No relocation."
+    }
+  ],
+  "reviewedGeometryVersion": "0.9.94",
+  "sourceLinks": [
+    "https://www.openstreetmap.org/way/110263417",
+    "https://www.openstreetmap.org/way/88707923",
+    "https://culture37.ru/object/usadba-1902-1903-gg-glavnyj-dom/",
+    "https://culture37.ru/object/dom-v-kotorom-v-1918g-s-uchastiem-m-v-frunze/"
+  ],
+  "decision": "Modern source-based preserved footprints retained. Old schematic Aleksandrovskaya trace S002 is semantic/archival context, never a drivable 3D surface."
+}

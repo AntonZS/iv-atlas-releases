@@ -1,0 +1,34 @@
+{
+  "asset": "public/KULAKOV-PUSHKIN-SQUARE9-local.glb",
+  "sha256": "e8413036aa6093dc4ea13acef970f760355468b886d44fbb7e86de9b85f165bb",
+  "status": "PASS local technical geometry, world HOLD",
+  "meshNodes": 158,
+  "aabbConnectedToGround": 158,
+  "detachedNodes": [],
+  "triangles": 2178,
+  "degenerateTriangles": 0,
+  "finite": true,
+  "bodyArea": 625.6243729662608,
+  "currentProxyArea": 625.6243705600737,
+  "bodyIoU": 0.999999947031504,
+  "roofArea": 625.6717952232852,
+  "roofGap": 3.2585696294051836e-16,
+  "actualSlopedRoofCoveredBodyM2": 600.7291538700288,
+  "technicalRoofBaseOnlyBodyM2": 24.895219096231987,
+  "slopedRoofOutsideBodyM2": 0.04742225702446487,
+  "fullProjectionArea": 633.9049735474829,
+  "bounds": [
+    [
+      -0.17216114699840546,
+      0.0,
+      -40.9195556640625
+    ],
+    [
+      19.677417755126953,
+      10.949999809265137,
+      1.0299999713897705
+    ]
+  ],
+  "groundDatum": "local support only",
+  "caveat": "AABB diagnostic not watertight claim. Roof geometry simplified and conjectural; technical base only area not historical flat roof. Modern relation principal exact, legal chart discrepancy unresolved; no world pose. Height/color/ornament estimated. Own final preview actually reviewed."
+}

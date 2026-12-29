@@ -1,0 +1,38 @@
+{
+  "key": "MYLNIKOV-SOVETSKAYA3",
+  "title": "Жилой дом усадьбы В.Г. Мыльникова",
+  "address": "Советская, 3 (Негорелая улица), Иваново",
+  "heritageID": "3730532001",
+  "estateHeritageID": "3730532000",
+  "historicalPhase": "Late nineteenth century per 1988 street passport p2. Handwritten с1884г. annotation relates to estate/ownership, not a verified construction year. Separate wing no.3A dated 1911; excluded.",
+  "retention": "2018 dated photo shows two-storey plastered brick coherent shell, prominent classical facade decoration. Current separate two-storey rectangle. Historical survey not available, exact original roof/height and later windows unverified.",
+  "dimensions": "Current metric OSM rectangle 16.84×24.03m, exact four vertices unscaled. Not a historical measurement.",
+  "appearance": "Seven upper street axes visible in photo; lower concealed in part by shrubs, simplified inferred seven regular axes. Light plaster, moulded surrounds with narrow gable/curved stucco accents, rusticated corners, horizontal bands, shallow hipped sheet roof. Current side wall several lower plain openings and upper sparse windows; use approximate visible pattern, other facades plain. No historic color or roof datum claim.",
+  "worldStatus": "HOLD pending independent GIS; unscaled current-site candidate only, excluded distinct wing 3A and adjacent modern bodies.",
+  "sources": [
+    {
+      "url": "https://culture37.ru/wp-content/uploads/2022/08/Паспорт-1.pdf#page=2",
+      "claim": "1988 street passport p2 main late XIX, separate wing1911; p3 two-floor brick and plaster decoration"
+    },
+    {
+      "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/95f/7xrnt91go5rmbppmc1kwzccqqhrszm9n/AKT_GIKE_Sovetskaya.pdf#page=16",
+      "claim": "2024 p16 item1 and p17 retained list"
+    },
+    {
+      "url": "https://culture37.ru/object/negorelaya-ulicza/",
+      "claim": "official street classical architectural style"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Жилой_дом,_Советская_улица,_3,_Иваново.jpg",
+      "claim": "2018 facade actual viewed"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/573732088",
+      "claim": "modern metric current shell"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/573732070",
+      "claim": "separate excluded wing3A"
+    }
+  ]
+}

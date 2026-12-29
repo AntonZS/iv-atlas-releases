@@ -1,5 +1,5 @@
 {
-  "status": "Evidence and data only, no completed GLB. Preserve source after cloud reset; do not automatically add to scene.",
+  "status": "Метрическая локальная модель; оценочная посадка сохранившегося ядра в версии 0.9.83, не исторический обмер.",
   "id": "CT-97",
   "name": "Дом Ивана Поликарповича Головина",
   "address": "Садовая, 46/37 (угол Бубнова)",
@@ -188,7 +188,7 @@
     "color": 0
   },
   "modelLimitations": "L-shaped shell 22m by ~17m; h~7.38m confirmed official description, low historic roof and chamfered corner attic estimate +1.6–2m. Unplastered brick. Exclude later stairs, modern raised roof/attic windows, Soviet wing and unrealized extension 1912. Current GIKЭ pp45–46 actual facade: along Bubnova from corner broad 1-axis risalit, four narrow axes, far broad risalit, six axes; Sadovaya broad corner axis, two narrow axes, middle broad risalit with two-tier/triple upper and arch drive below, two narrow axes. Corner entrance paired tall upper window, small segmental pair, trapezoid attic 3 slit decor. 1909 plan did not match as built. No exact deletion candidate (6.1% overlap).",
-  "modelStatus": "research_not_placed",
+  "modelStatus": "estimated_current_site",
   "GLB_QA": {
     "triangles": 3492,
     "vertices": 6030,
@@ -205,5 +205,23 @@
       ]
     ],
     "note": "Finite GLTFLoader geometry; corner attic and facade openings are interpretive, no interior."
+  },
+  "placement83": {
+    "anchorLegacyXN": [
+      782.8616,
+      -1192.8484
+    ],
+    "anchorPhysicalXN": [
+      816.7060743186526,
+      -1244.4173197679972
+    ],
+    "baseRelativeM": 22.578937262493866,
+    "technicalSkirtBottomRelativeM": 22.02822400003844,
+    "osmAddress": "62/37",
+    "officialAddress": "46/37",
+    "addressNote": "Причина расхождения неизвестна. Современное здание сопоставлено по названию и контуру.",
+    "osmWay": "https://www.openstreetmap.org/way/588712959/history/2",
+    "osmPoi": "https://www.openstreetmap.org/node/6419599779/history/3",
+    "scope": "Современная опорная геометрия; высота исторического рельефа не установлена."
   }
 }

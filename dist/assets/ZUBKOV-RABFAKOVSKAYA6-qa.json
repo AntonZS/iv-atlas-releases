@@ -1,0 +1,29 @@
+{
+  "key": "ZUBKOV-RABFAKOVSKAYA6",
+  "status": "PASS local actual, world HOLD pending independent direct-site check",
+  "sha256": "0652beb7ab2989b146a12a9e34ddeccf8a6aede6ea59e620046bf537f34acd53",
+  "nodes": 1151,
+  "triangles": 21340,
+  "degenerateTriangles": 0,
+  "aabbGroundConnected": 1151,
+  "finite": true,
+  "bodyM2": 841.1170246925019,
+  "sourceM2": 841.1170317506252,
+  "bodyIoU": 0.9999999659964719,
+  "roofGapM2": 4.486500984057784e-07,
+  "fullProjectionM2": 868.044123231457,
+  "groundProjectionM2": 850.14763475681,
+  "boundsGLB": [
+    [
+      -0.32470428943634033,
+      0.0,
+      -28.444665908813477
+    ],
+    [
+      31.614395141601562,
+      15.100000381469727,
+      0.30250000953674316
+    ]
+  ],
+  "preview": "Own render inspected: approximate stucco shell, 9\u00d73 exposed facade axes, central arched attics, raised middle windows and U-plan. Technical rear roof division visible, inferred not measured. Porches/balcony, lost urns, side services and fence omitted. AABB connection not watertight claim."
+}

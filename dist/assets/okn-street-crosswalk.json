@@ -610,6 +610,15 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-281-SHCHUDROVSKAYA-1917"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Щудровская палатка — облик около 1917 — паспорт",
+          "url": "OKN-DEC-281-SHCHUDROVSKAYA-1917-review.html"
+        }
       ]
     },
     {
@@ -2260,6 +2269,15 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "BURYLIN-MUSEUM-BATURINA6"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Музей Бурылина — оценочно размещённый сохранившийся объём",
+          "url": "BURYLIN-MUSEUM-BATURINA6-review.html"
+        }
       ]
     },
     {
@@ -2301,6 +2319,15 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "BURYLIN-HOUSE-BATURINA11"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Главный дом — оценочно размещённая отдельная часть",
+          "url": "BURYLIN-HOUSE-BATURINA11-review.html"
         }
       ]
     },
@@ -2899,6 +2926,15 @@
           "modernKey": "володиной ул",
           "modernLabel": "володиной ул",
           "candidates": []
+        }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-338-GARELIN-OLD-LOCAL"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Старый дом усадьбы А. И. Гарелина — паспорт",
+          "url": "OKN-DEC-338-GARELIN-OLD-LOCAL-review.html"
         }
       ]
     },
@@ -4392,6 +4428,15 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-363-KUVAEV-A"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Куваевская больница, главный корпус, лит. А — паспорт",
+          "url": "OKN-DEC-363-KUVAEV-A-review.html"
         }
       ]
     },
@@ -6647,6 +6692,15 @@
           "modernLabel": "куконковых ул",
           "candidates": []
         }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-401-KOZUEV-local"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Н. Козуева — локальный прокси, HOLD",
+          "url": "OKN-DEC-401-KOZUEV-local-review.html"
+        }
       ]
     },
     {
@@ -7091,6 +7145,30 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "LENINA-30-1893",
+        "GRIBOVA-LENINA-14",
+        "SAVELOV-LENINA-26",
+        "KOPNINA-LENINA-22"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Ленина30, 1893 — отдельная локальная часть HOLD",
+          "url": "LENINA-30-1893-review.html"
+        },
+        {
+          "title": "Дом Грибовой, Ленина14 — отдельная локальная часть HOLD",
+          "url": "GRIBOVA-LENINA-14-review.html"
+        },
+        {
+          "title": "Дом К.Н. Савёлова — отдельная локальная часть HOLD",
+          "url": "SAVELOV-LENINA-26-review.html"
+        },
+        {
+          "title": "Дом В.С. Копниной — отдельная локальная часть HOLD",
+          "url": "KOPNINA-LENINA-22-review.html"
+        }
       ]
     },
     {
@@ -7369,6 +7447,15 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-409"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом З.Л. Чернова — главный корпус — локальная реконструкция HOLD",
+          "url": "OKN-DEC-409-review.html"
         }
       ]
     },
@@ -10150,6 +10237,25 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "NEBURCHILOV-WARD-06-1914",
+        "NEBURCHILOV-WARD-07-1914",
+        "NEBURCHILOV-WARD-08-1914"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Небурчиловская больница — больничный корпус №6 — локальная реконструкция HOLD",
+          "url": "NEBURCHILOV-WARD-06-1914-review.html"
+        },
+        {
+          "title": "Небурчиловская больница — больничный корпус №7 — HOLD",
+          "url": "NEBURCHILOV-WARD-07-1914-review.html"
+        },
+        {
+          "title": "Корпус №8 R2 — локальная реконструкция HOLD",
+          "url": "NEBURCHILOV-WARD-08-1914-R2-review.html"
+        }
       ]
     },
     {
@@ -10706,6 +10812,15 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "KULAKOV-PUSHKIN-SQUARE9"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом И.А. Кулакова (клуб) — локальная реконструкция HOLD",
+          "url": "KULAKOV-PUSHKIN-SQUARE9-review.html"
+        }
       ]
     },
     {
@@ -10934,6 +11049,15 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "GANDURIN-WING-PUSHKINA11"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Флигель Гандурина Пушкина11/7 — оценочно размещённый сохранившийся объём",
+          "url": "GANDURIN-WING-PUSHKINA11-review.html"
+        }
       ]
     },
     {
@@ -11018,6 +11142,15 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "GANDURIN-PUSHKINA27"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Особняк Н.М. Гандурина Пушкина27/3 — оценочно размещённый сохранившийся объём",
+          "url": "GANDURIN-PUSHKINA27-review.html"
+        }
       ]
     },
     {
@@ -11100,6 +11233,15 @@
             }
           ]
         }
+      ],
+      "partialModelKeys": [
+        "OKN-DEC-462-main-local"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом А.Ф. Полушина, главный объём — локальный главный объём HOLD",
+          "url": "OKN-DEC-462-main-local-review.html"
+        }
       ]
     },
     {
@@ -11139,6 +11281,15 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "ZUBKOV-RABFAKOVSKAYA6"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Главный дом Зубкова — оценочно размещённый сохранившийся объём",
+          "url": "ZUBKOV-RABFAKOVSKAYA6-review.html"
         }
       ]
     },
@@ -11545,6 +11696,20 @@
               ]
             }
           ]
+        }
+      ],
+      "partialModelKeys": [
+        "GANDURIN-SOVETSKAYA25",
+        "MYLNIKOV-SOVETSKAYA3"
+      ],
+      "partialModelLinks": [
+        {
+          "title": "Дом Гандуриных, Советская25 — оценочно размещённая часть",
+          "url": "GANDURIN-SOVETSKAYA25-review.html"
+        },
+        {
+          "title": "Главный дом Мыльникова, Советская3 — оценочно размещённая часть",
+          "url": "MYLNIKOV-SOVETSKAYA3-review.html"
         }
       ]
     },

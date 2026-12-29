@@ -1,0 +1,210 @@
+{
+  "baseVersion": "0.9.65",
+  "records": [
+    {
+      "id": "BURYLIN-MUSEUM-BATURINA6",
+      "sourceHeritageId": "OKN-DEC-323",
+      "name": "Музей промышленности и искусства Д.Г. Бурылина",
+      "address": "Батурина, 6/40 (угол Александровской, ныне проспект Ленина), Иваново",
+      "phase": "1912–1915, original foundation inscription quoted by official card states commencement25 August1912 and completion1915, architect P.A.Trubnikov, commissioned by D.G.Burylin as public industry/art museum. Soviet memorial1918 events unrelated to construction. Passport pp2–3 verifies museum original use and architect.",
+      "phaseCaveat": "Музей Д.Г. Бурылина 1912–1915, архитектор П.А.Трубников; исходный музейный корпус, современный контур без масштабирования, не исторический обмер. Официальное описание подтверждает высокий западный цоколь из-за склона; местная модель имеет ровный условный цоколь1,2 м, техническая опора по современному DSM, не реконструированный исторический цоколь/отметка. Необмеренные rear ризалит, статуи, входные навесы и подземный ход исключены; высоты, детали и цвет условны. Современный пешеходный OSM696770421 пересекает тело, связан с отдельно маркированным tunnel, но семантика неизвестна; этот путь HOLD, не импортируется и не корректируется. Сохранившееся здание выше приоритета непроверенной дорожной разметки.",
+      "asset": "BURYLIN-MUSEUM-BATURINA6-local.glb",
+      "sourceAsset": "BURYLIN-MUSEUM-BATURINA6-local.glb",
+      "sourceSHA256": "480ef20a7aa20b1e25a3a1e97908968fe0416f17cf79d06d28285b9247ed1e70",
+      "wrapper": "BURYLIN-MUSEUM-BATURINA6-legacy-rigid.glb",
+      "wrapperSHA256": "609690827d46a772fec32411d5f723221442304f6c01de3ffcec322e140c44f4",
+      "sourceBINSHA256": "60ddd9f4ff0a2f793c0c3f19281383415b2152b043d3f3621523a1bddbb8247e",
+      "originalBINByteExact": true,
+      "activeMeshes": 1208,
+      "meshNodeCount": 1208,
+      "activeTriangles": 19716,
+      "decodedVertexMaxDeviationM": 0.0,
+      "anchorLegacyXN": [
+        -20.29833883444982,
+        -27.34312573338995
+      ],
+      "localPhysicalToLegacyRows": [
+        [
+          -0.9285137594239837,
+          0.23811564902446744
+        ],
+        [
+          -0.2381156490244674,
+          -0.9285137594239837
+        ]
+      ],
+      "matrixColumnMajor": [
+        -0.9285137594239837,
+        0.0,
+        -0.23811564902446744,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.2381156490244674,
+        0.0,
+        -0.9285137594239837,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sourceAndScaleUnchanged": true,
+      "bodyM2": 820.5041470396404,
+      "groundM2": 828.9556539170293,
+      "fullM2": 858.5271005418417,
+      "groundTIN": {
+        "minM": 14.738380265820416,
+        "maxM": 16.621134303659783,
+        "samples": 54
+      },
+      "terrainGround": {
+        "minM": 14.738380265820416,
+        "maxM": 16.621134303659783
+      },
+      "technicalFoundation": {
+        "level": 16.721134303659785,
+        "layers": [
+          {
+            "localTop": 0,
+            "polygons": [
+              {
+                "outer": [
+                  [
+                    -4.8525844001408105,
+                    18.9407921185171
+                  ],
+                  [
+                    -4.852584627167897,
+                    18.940793003791637
+                  ],
+                  [
+                    -4.852584627225641,
+                    18.940793004017024
+                  ],
+                  [
+                    -4.852584627225695,
+                    18.940793004017014
+                  ],
+                  [
+                    -4.869252653881581,
+                    19.005788682818864
+                  ],
+                  [
+                    -42.21729416523412,
+                    9.427948226399641
+                  ],
+                  [
+                    -42.20062636955432,
+                    9.3629534320996
+                  ],
+                  [
+                    -42.265625909795325,
+                    9.346300462830337
+                  ],
+                  [
+                    -37.41285947001823,
+                    -9.5944435031969
+                  ],
+                  [
+                    -37.347860030528864,
+                    -9.577790141054354
+                  ],
+                  [
+                    -37.33119193502619,
+                    -9.642786104490751
+                  ],
+                  [
+                    0.016668095502676714,
+                    -0.06499596343639752
+                  ],
+                  [
+                    0.0,
+                    -0.0
+                  ],
+                  [
+                    0.06499988327793012,
+                    0.016652810380456937
+                  ],
+                  [
+                    -4.787584577127971,
+                    18.957445160302896
+                  ]
+                ],
+                "holes": []
+              }
+            ]
+          }
+        ],
+        "translucentTechnical": true
+      },
+      "sourceLinks": [
+        {
+          "title": "Official 1912–15, architect Trubnikov; north entry, west higher plinth, central Ionic composition, clock, tripartite flank attic bays, documented but unmeasured rear projection.",
+          "url": "https://culture37.ru/object/dom-v-kotorom-v-1918g-s-uchastiem-m-v-frunze/"
+        },
+        {
+          "title": "Actual pp2–3 minor changes, repair1951/1952, original museum, roof and 6 Ionic engaged columns.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3710002000.pdf#page=2"
+        },
+        {
+          "title": "Actual source 23pp reviewed; p6–8 and p13 historic Soviet exterior photos corroborate facade.",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/f/ff/Passport_3710002000.pdf#page=6"
+        },
+        {
+          "title": "Actual viewed 13 Sep2011 Okorok main facade, CC BY-SA3.0. Link only.",
+          "url": "https://commons.wikimedia.org/wiki/File:Музей_промышленности_и_искусства_в_Иваново.jpg"
+        },
+        {
+          "title": "Actual viewed 18 Apr2013 Darya Misha-Sher central portico/clock detail CC BY-SA3.0. Link only.",
+          "url": "https://commons.wikimedia.org/wiki/File:Музей_Бурылина_г._Иваново.JPG"
+        },
+        {
+          "title": "Current principal mapped footprint 6 vertices, not historic survey.",
+          "url": "https://www.openstreetmap.org/way/88707923"
+        }
+      ],
+      "worldGeometryDiagnostics": {
+        "all101ScenePairsOverlapM2": 0,
+        "minSceneClearanceM": 30.91098565958983,
+        "nearestScene": "CT22",
+        "minRoadClearanceM": 8.643817895043492,
+        "minLabelClearanceM": 19.012295662040017,
+        "currentOtherBuildingClearanceM": 3.7224805252768443,
+        "currentOtherBuildingWay": 696770419,
+        "currentPathSemanticHOLD": {
+          "way": 696770421,
+          "bodyCrossLengthM": 15.224270284441449,
+          "fullCrossLengthM": 15.639221887771722,
+          "supportCrossLengthM": 15.29184268861249,
+          "taggedTunnelAdjacentWay": 696770420,
+          "tunnelBodyCrossLengthM": 0,
+          "historicalUndergroundConnectionDocumentedButModernPathSemanticsUnknown": true,
+          "noPathImportOrModification": true
+        },
+        "sourceFootprintExactFresh": true,
+        "noSupportClip": true,
+        "bodyIoUCurrentOSM": 0.9999999702855504,
+        "grossOSMVersion": 7,
+        "grossAreaM2": 820.5041486812823,
+        "sourceBbox": "40.9732,57.0038,40.9749,57.0049",
+        "sourceXMLSHA256": "3fca30fa42a2761c469a0e00be1795042756b0714fb28edf6926d2e5509933d0",
+        "localRailWaterNone": true,
+        "graphicWaterClearanceM": 206.389701322202,
+        "graphicRailClearanceM": 1330.2822276883542,
+        "graphicKokuyClearanceM": 307.6200821917931
+      },
+      "decision": "PASS conditional direct retained current-site estimate, unmeasured rear risalit and underground connection excluded; modern path HOLD. No historical exact dimensions or grade."
+    }
+  ],
+  "deliveryByOriginalFilename": {
+    "BURYLIN-MUSEUM-BATURINA6-legacy-rigid.glb": {
+      "delivery": "shared_bin_exact",
+      "downloadFilename": "BURYLIN-MUSEUM-BATURINA6-legacy-rigid.glb",
+      "downloadPage": "BURYLIN-MUSEUM-BATURINA6-review.html#download-BURYLIN-MUSEUM-BATURINA6-legacy-rigid.glb",
+      "recipe": "shared-bin-capacity-recipes.json"
+    }
+  }
+}

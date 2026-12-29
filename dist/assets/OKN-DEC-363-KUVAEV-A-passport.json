@@ -1,0 +1,331 @@
+{
+  "id": "OKN-DEC-363",
+  "title": "Куваевская больница, главный корпус, лит. А",
+  "address": "Иваново, Ермака, 52/2",
+  "inventory": "0.9.69 review, отдельный от CT-150 (лит. Е)",
+  "model": "OKN-363-A.glb",
+  "preview": "render.png",
+  "status": "LOCAL_REVIEW",
+  "world": "HOLD до независимой GIS QA",
+  "period": "1909–1910, реестровая дата 1910",
+  "storeys": 2,
+  "source_evidence": [
+    "ГИКЭ, с. 9–10. Двухэтажный краснокирпичный Ш-образный корпус, центральный пятигранный эркер операционной, боковые крылья, вальмовая металлическая крыша. Южный фасад симметричный, три ризалита, лучковые окна, металлические зонты.",
+    "Приказ №38-о с. 3 и ГИКЭ с. 10. Синяя Г-образная пристройка 1959 г. исключена. С. 11 ГИКЭ отдельно описывает литеру Е."
+  ],
+  "assumptions": [
+    "Общая граница определена по контакту двух цветных штрихов. Точность порядка метров. Не является обмером.",
+    "Оценочные отметки — карниз 10,65 м, наклон кровли 0,385, конёк по прямому скелету плана. Точная конфигурация скатов не установлена.",
+    "Ризалиты показаны рельефом 0,32 м, их ширина, сетка и размеры окон, цвет, решётки и детали аттиков приближённые. Шаг боковых и дворовых окон условный. Тыльный торец по шву закрыт без проёмов.",
+    "Центральный вход и зонт показаны схематично. Не моделировались интерьеры, инженерия, боковые входы, окружение."
+  ],
+  "metric": {
+    "scale": 1,
+    "unit": "m",
+    "up": "Y",
+    "front": "+Z",
+    "front_azimuth_deg": 202.98916369476098,
+    "base_y": 0,
+    "footprint_span_XN_m": [
+      57.237396123784336,
+      32.495988376149214
+    ],
+    "height_including_trim_m": 13.97364,
+    "origin_XN_m": [
+      28.618698061892168,
+      16.247994188074607
+    ]
+  },
+  "seam": {
+    "lon_lat": [
+      [
+        40.9568351648839,
+        57.02038814032492
+      ],
+      [
+        40.9570213397383,
+        57.02034397136044
+      ]
+    ],
+    "local_XN": [
+      [
+        44.906381344680184,
+        32.495988376149214
+      ],
+      [
+        57.237396123784336,
+        32.3844260044743
+      ]
+    ],
+    "width_m": 12.33151943781701,
+    "rmse_m": 1.1227022920893674,
+    "details": "seam-QA.json",
+    "areas_m2": {
+      "current": 1735.0758772688955,
+      "historic_proxy": 1392.9531630081137,
+      "excluded_1959": 342.1227142607819
+    }
+  },
+  "sources": {
+    "gike": "https://nasledie.ivanovoobl.ru/upload/medialibrary/173/y4t8rc482ios24v4jgnfwvtvnpmzm0qt/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C%20%D0%9A%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B.pdf#page%3D9",
+    "order": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-09.06.2020-%E2%84%96-38-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf#page%3D3",
+    "source_sha256": {
+      "gike": "b8dcc04abfc7e1b6519ea2a5c9ad940acf82f9429c4c3a5fa425443e01befbb3",
+      "order": "9dfbd3dd634481bc805e37b0166374692400ccee2525db44fbffa6ca05792da6"
+    },
+    "card": "https://culture37.ru/object/ansambl-bolniczy-kuvaevyh-glavnyj-k/",
+    "photos": [
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0361-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0362-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0365-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0372-scaled.jpg",
+      "https://culture37.ru/wp-content/uploads/2019/08/DSC_0404-scaled.jpg"
+    ],
+    "registry": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=57",
+    "osm": {
+      "id": "148292888",
+      "version": "5",
+      "changeset": "68901597",
+      "timestamp": "2019-04-04T22:45:22Z",
+      "tags": {
+        "addr:city": "Иваново",
+        "addr:housenumber": "52/2",
+        "addr:street": "улица Ермака",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Ивановская клиническая больница №2 им. Куваевых",
+        "source": "BING"
+      },
+      "ring": [
+        {
+          "id": "1613990687",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203910",
+          "lon": "40.9564667"
+        },
+        {
+          "id": "1613990689",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204016",
+          "lon": "40.9564807"
+        },
+        {
+          "id": "1613990708",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204135",
+          "lon": "40.9565335"
+        },
+        {
+          "id": "1613990705",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204100",
+          "lon": "40.9565641"
+        },
+        {
+          "id": "1613990699",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204016",
+          "lon": "40.9565864"
+        },
+        {
+          "id": "1613990686",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203728",
+          "lon": "40.9566082"
+        },
+        {
+          "id": "1613990684",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203592",
+          "lon": "40.9566039"
+        },
+        {
+          "id": "1613990682",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203457",
+          "lon": "40.9566626"
+        },
+        {
+          "id": "1613990659",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:36Z",
+          "lat": "57.0202545",
+          "lon": "40.9565914"
+        },
+        {
+          "id": "1613990656",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:36Z",
+          "lat": "57.0202272",
+          "lon": "40.9567095"
+        },
+        {
+          "id": "1613990712",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204868",
+          "lon": "40.9569122"
+        },
+        {
+          "id": "1613990717",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0205172",
+          "lon": "40.9567806"
+        },
+        {
+          "id": "1613990730",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:38Z",
+          "lat": "57.0205936",
+          "lon": "40.9568402"
+        },
+        {
+          "id": "1613990719",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:38Z",
+          "lat": "57.0205199",
+          "lon": "40.9571587"
+        },
+        {
+          "id": "1613990710",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204436",
+          "lon": "40.9570991"
+        },
+        {
+          "id": "1613990652",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:36Z",
+          "lat": "57.0200764",
+          "lon": "40.9568125"
+        },
+        {
+          "id": "1613990673",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0202770",
+          "lon": "40.9559456"
+        },
+        {
+          "id": "1613990728",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:38Z",
+          "lat": "57.0205278",
+          "lon": "40.9561414"
+        },
+        {
+          "id": "1613990714",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204887",
+          "lon": "40.9563104"
+        },
+        {
+          "id": "1613990679",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203454",
+          "lon": "40.9561985"
+        },
+        {
+          "id": "1613990677",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203142",
+          "lon": "40.9563334"
+        },
+        {
+          "id": "1613990702",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0204054",
+          "lon": "40.9564046"
+        },
+        {
+          "id": "1613990687",
+          "version": "1",
+          "changeset": "10556545",
+          "timestamp": "2012-02-01T08:01:37Z",
+          "lat": "57.0203910",
+          "lon": "40.9564667"
+        }
+      ],
+      "url": "https://www.openstreetmap.org/way/148292888",
+      "api": "https://api.openstreetmap.org/api/0.6/way/148292888/full"
+    },
+    "license": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright"
+  },
+  "qa": {
+    "units": "metre",
+    "up": "Y",
+    "finite": true,
+    "winding_consistent": true,
+    "mesh_count": 14,
+    "sha256": "07febe706c715ca69ea020250456aa4eecf049209cdf57013784256fc181872d",
+    "bounds_m": [
+      [
+        -28.9787,
+        0.0,
+        -16.32845
+      ],
+      [
+        28.9787,
+        13.97364,
+        18.61299
+      ]
+    ],
+    "size_m": [
+      57.9574,
+      13.97364,
+      34.94144
+    ],
+    "triangles": 41652,
+    "closed_positive_parts": 2387,
+    "min_triangle_m2": 0.00046631183126632727,
+    "degenerates": 0,
+    "identity_transforms": true,
+    "watertight_per_part": true,
+    "boolean_union": false,
+    "ground_core_m2": 1392.9531263470476,
+    "core_XN_symmetric_difference_m2": 8.280540094530783e-05,
+    "core_1959_overlap_m2": 2.754475194613883e-06,
+    "roof_peak_m": 13.926850318908691,
+    "origin_XN_m": [
+      28.618698061892168,
+      16.247994188074607
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS actual Three GLTFLoader, original BIN, support/terrain, SVG and toggle; no WebGL",
+  "id": "OKN-DEC-363-KUVAEV-A",
+  "meshes": 14,
+  "tri": 41652,
+  "area": 1424.1971149194117,
+  "probes": 459,
+  "min": 0.0999992671545833,
+  "bottom": -0.15000015385178855,
+  "capMaterial": [
+    {
+      "opacity": 1,
+      "transparent": false
+    },
+    {
+      "opacity": 0.42,
+      "transparent": true
+    }
+  ],
+  "svgPaths": 4,
+  "sceneClearanceRecheckedActualWrapper": {
+    "scene103OverlapM2": 0,
+    "minSceneM": 71.47180497608116,
+    "nearest": "CT150",
+    "roadMinM": 26.503877530168403,
+    "roadOverlapM2": 0,
+    "waterMinM": 629.9989163089969,
+    "railMinM": 694.4578994294153,
+    "kokuyMinM": 2319.3200419040395,
+    "labelsMinM": 40.039189896817575
+  },
+  "baseline": "99dfb4ee218672a14b13c8a80143c4bdf5926937"
+}

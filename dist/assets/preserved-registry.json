@@ -1455,7 +1455,7 @@
       "originalUse": "Жилой дом",
       "category": "Жилые",
       "status": "confirmed",
-      "note": " Версия 0.9.12: отдельная оценочная посадка по современному сохранившемуся контуру, не геодезическая съёмка; прежние историческая модель/масштаб. Дом и ворота усадьбы Рябчиковых, ворота 1886; прямое совмещение по нынешнему фасаду Багаева, 91,745% исходного тела внутри современного контура. Въездные ворота — прежняя модель, не точный исторический обмер; CT32/33 остаются прежним источниковым остатком. Прежний целый ансамбль сохраняется при выключении оценок или неполной загрузке замены.",
+      "note": "Версия 0.9.12: отдельная оценочная посадка по современному сохранившемуся контуру, не геодезическая съёмка; прежние историческая модель/масштаб. Дом и ворота усадьбы Рябчиковых, ворота 1886; прямое совмещение по нынешнему фасаду Багаева, 91,745% исходного тела внутри современного контура. Въездные ворота — прежняя модель, не точный исторический обмер; CT32/33 остаются прежним источниковым остатком. Прежний целый ансамбль сохраняется при выключении оценок или неполной загрузке замены. Предмет охраны от 02.12.2026 № 216-о: уличный фасад в 7 осей, дворовые ворота с обеих сторон, северные ворота с фигурным аттиком. Кровля в акте вальмовая, в исследовании 2021 г. названа трёхскатной; фаза и форма требуют проверки.",
       "oldStreet": "Ильинская",
       "sources": [
         {
@@ -1469,6 +1469,10 @@
         {
           "title": "Перечень ОКН 23.12.2026, № 302, стр. 46",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=46"
+        },
+        {
+          "title": "Предмет охраны 216-о от 02.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf#page=2"
         }
       ],
       "modelLinks": [
@@ -1505,12 +1509,12 @@
       "id": "CT-32",
       "group": "ryabchikov07",
       "name": "Усадьба Рябчиковых — северный набойный корпус",
-      "address": "ул. Красной Армии, 20 и 20А (ансамбль)",
+      "address": "ул. Красной Армии, 20А",
       "date": "XIX в., пристройка 1901",
       "originalUse": "Набойный корпус",
       "category": "Промышленные",
       "status": "confirmed",
-      "note": "",
+      "note": "№ 216-о: северный корпус на 20А во дворе, восточная часть в 6 осей с двускатной крышей, западная в 8 осей с вальмовой. Существующая геометрия не изменена.",
       "oldStreet": "",
       "sources": [
         {
@@ -1524,6 +1528,10 @@
         {
           "title": "Перечень ОКН 23.12.2026, № 303, стр. 47",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
+        },
+        {
+          "title": "Предмет охраны 216-о от 02.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf#page=3"
         }
       ],
       "modelLinks": [
@@ -1555,12 +1563,12 @@
       "id": "CT-33",
       "group": "ryabchikov07",
       "name": "Усадьба Рябчиковых — южный набойный корпус",
-      "address": "ул. Красной Армии, 20 и 20А (ансамбль)",
+      "address": "ул. Красной Армии, 20",
       "date": "XIX в.",
       "originalUse": "Набойный корпус",
       "category": "Промышленные",
       "status": "confirmed",
-      "note": " Независимое исследование: текст 6,5×17,5 м (113,75 м²), собственный рисунок ~182,09 м², охранный контур 177,64 м². 1900 одноэтажная пристройка документирована, точный контур не принят. Проверить архивный план; существующую геометрию не уменьшать произвольно.",
+      "note": "Независимое исследование: текст 6,5×17,5 м (113,75 м²), собственный рисунок ~182,09 м², охранный контур 177,64 м². 1900 одноэтажная пристройка документирована, точный контур не принят. Проверить архивный план; существующую геометрию не уменьшать произвольно. № 216-о: южный корпус на 20, фасад отступает от уличной линии; 10 оконных осей, два этажа, вальмовая крыша. Исторический размер по-прежнему спорный.",
       "oldStreet": "",
       "sources": [
         {
@@ -1574,6 +1582,10 @@
         {
           "title": "Перечень ОКН 23.12.2026, № 304, стр. 47",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
+        },
+        {
+          "title": "Предмет охраны 216-о от 02.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/68c/fli2i1dxp7aqyahnxqa2ltg1hp2rdode/5.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2002.12.2026%20%E2%84%96%20216-%D0%BE%20p%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ev.pdf#page=3"
         }
       ],
       "modelLinks": [
@@ -3742,7 +3754,7 @@
       "originalUse": "Кондитерская оптовая торговля; мастерская и склады внизу, жильё на втором этаже.",
       "category": "Жилые",
       "status": "confirmed",
-      "note": "Сохранившийся исторический L-образный объём. Исследовательская модель: ось и частичная условная масса требуют проверки; в сцену не включён. Уточнение источника 1989: фактические планы Л. Шлычкова, с.2–3, приближённые обводы основного тела241,407684/247,128819 м² против существующей условной модели226,745063 м² (+6,47%/+8,99% относительно модели). Не точный обмер дореволюционной фазы; модель и масштаб не изменены. Северный фасад с.4 показывает башенное навершие как рисунок, не доказательство исторической высоты; ГИКЭ2022 фиксирует позднее повышение кровли и утрату башни, неосуществлённую пристройку1912, поздние лестничный объём и советскую лит.А1. В предварительных координатах экспертизы2022 ошибка около850 м; не применяем. Посадка HOLD.",
+      "note": "Сохранившийся исторический L-образный объём. 0.9.83: прежняя модель размещена оценочно по проверенному современному контуру, без изменения масштаба или GLB. Техническая опора не является историческим цоколем. Официальный адрес 46/37, в OSM 62/37; причина расхождения неизвестна. Условная масса Q285 сохранена в данных и скрыта. Историческая ось S014 — схематическая, а не метрическая граница. Уточнение источника 1989: фактические планы Л. Шлычкова, с.2–3, приближённые обводы основного тела241,407684/247,128819 м² против существующей условной модели226,745063 м² (+6,47%/+8,99% относительно модели). Не точный обмер дореволюционной фазы; модель и масштаб не изменены. Северный фасад с.4 показывает башенное навершие как рисунок, не доказательство исторической высоты; ГИКЭ2022 фиксирует позднее повышение кровли и утрату башни, неосуществлённую пристройку1912, поздние лестничный объём и советскую лит.А1. В предварительных координатах экспертизы2022 ошибка около850 м; не применяем. Точное положение и размеры дореволюционной фазы остаются оценочными.",
       "oldStreet": "Садовая",
       "sources": [
         {
@@ -3760,6 +3772,14 @@
         {
           "title": "ГИКЭ 2025, с.10 и15",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/4c2/6zxdysy2jt0ht23j9e3bzlu2xvkbzsue/Акт%20ГИКЭ_ПЗО_Иваново_Дом%20Головина_.pdf#page=10"
+        },
+        {
+          "title": "Современный контур OSM, версия 2",
+          "url": "https://www.openstreetmap.org/way/588712959/history/2"
+        },
+        {
+          "title": "Современный объект OSM, версия 3",
+          "url": "https://www.openstreetmap.org/node/6419599779/history/3"
         }
       ],
       "modelLinks": [
@@ -3774,9 +3794,13 @@
         {
           "title": "Уточнение планов 1989",
           "url": "CT97-1989-source-augmentation.json"
+        },
+        {
+          "title": "Метрическая локальная модель (GLB)",
+          "url": "golovin97.glb"
         }
       ],
-      "modelState": "research_not_placed"
+      "modelState": "estimated_current_site"
     },
     {
       "id": "CT-103",
@@ -4123,6 +4147,14 @@
         {
           "title": "Оценочная посадка: источники и ограничения",
           "url": "estimated-current-sites-review.html#CT79"
+        },
+        {
+          "title": "Метрическая локальная GLB (существующая модель)",
+          "url": "burkov-ct79.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "burkov-ct79-preview.jpg"
         }
       ]
     },
@@ -4172,6 +4204,14 @@
         {
           "title": "Оценочная посадка: источники и ограничения",
           "url": "estimated-current-sites-review.html#CT80"
+        },
+        {
+          "title": "Метрическая локальная GLB (существующая модель)",
+          "url": "burkov-ct80.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "burkov-ct80-preview.jpg"
         }
       ]
     },
@@ -4461,6 +4501,14 @@
         {
           "title": "Оценочная метрическая привязка и независимый контроль",
           "url": "ct108-placement-review.html"
+        },
+        {
+          "title": "Метрическая локальная GLB (существующая модель)",
+          "url": "lahanin-ct108.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "lahanin-ct108-preview.jpg"
         }
       ]
     },
@@ -4510,6 +4558,14 @@
         {
           "title": "Оценочная посадка: источники и ограничения",
           "url": "estimated-current-sites-review.html#CT109"
+        },
+        {
+          "title": "Метрическая локальная GLB (существующая модель)",
+          "url": "lahanin-ct109.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "lahanin-ct109-preview.jpg"
         }
       ]
     },
@@ -5840,8 +5896,10 @@
           "url": "garelin-dacha1-ct145-review.html"
         },
         {
-          "title": "Метрический объём",
-          "url": "garelin-dacha1-ct145.glb"
+          "title": "Метрический объём (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-garelin-dacha1-ct145.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "garelin-dacha1-ct145.glb"
         },
         {
           "title": "Локальная привязка",
@@ -5881,8 +5939,10 @@
           "url": "garelin-dacha2-ct146-review.html"
         },
         {
-          "title": "Метрический объём",
-          "url": "garelin-dacha2-ct146.glb"
+          "title": "Метрический объём (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-garelin-dacha2-ct146.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "garelin-dacha2-ct146.glb"
         },
         {
           "title": "Локальная привязка",
@@ -6496,8 +6556,10 @@
           "url": "garelin-spinning-ct164-review.html"
         },
         {
-          "title": "GLB, физические метры",
-          "url": "garelin-spinning-ct164.glb"
+          "title": "GLB, физические метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-garelin-spinning-ct164.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "garelin-spinning-ct164.glb"
         }
       ]
     },
@@ -6525,8 +6587,10 @@
           "url": "pokrov-decorating-ct169-review.html"
         },
         {
-          "title": "GLB, физические метры",
-          "url": "pokrov-decorating-ct169.glb"
+          "title": "GLB, физические метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-pokrov-decorating-ct169.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-decorating-ct169.glb"
         }
       ]
     },
@@ -6554,8 +6618,10 @@
           "url": "pokrov-power-ct170-review.html"
         },
         {
-          "title": "GLB, физические метры",
-          "url": "pokrov-power-ct170.glb"
+          "title": "GLB, физические метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-pokrov-power-ct170.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-power-ct170.glb"
         }
       ]
     },
@@ -6583,8 +6649,10 @@
           "url": "pokrov-control-ct171-review.html"
         },
         {
-          "title": "GLB, физические метры",
-          "url": "pokrov-control-ct171.glb"
+          "title": "GLB, физические метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-pokrov-control-ct171.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-control-ct171.glb"
         }
       ]
     },
@@ -6612,8 +6680,10 @@
           "url": "pokrov-palilka-ct172-review.html"
         },
         {
-          "title": "GLB, физические метры",
-          "url": "pokrov-palilka-ct172.glb"
+          "title": "GLB, физические метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-pokrov-palilka-ct172.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-palilka-ct172.glb"
         }
       ]
     },
@@ -6641,8 +6711,10 @@
           "url": "pokrov-warehouse-ct173-review.html"
         },
         {
-          "title": "GLB, физические метры",
-          "url": "pokrov-warehouse-ct173.glb"
+          "title": "GLB, физические метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-pokrov-warehouse-ct173.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "pokrov-warehouse-ct173.glb"
         }
       ]
     },
@@ -6670,8 +6742,10 @@
           "url": "old-naboy-ct174-review.html"
         },
         {
-          "title": "GLB, метры",
-          "url": "old-naboy-ct174.glb"
+          "title": "GLB, метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-old-naboy-ct174.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "old-naboy-ct174.glb"
         }
       ]
     },
@@ -6699,8 +6773,10 @@
           "url": "old-weaving-ct179-review.html"
         },
         {
-          "title": "GLB, метры",
-          "url": "old-weaving-ct179.glb"
+          "title": "GLB, метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-old-weaving-ct179.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "old-weaving-ct179.glb"
         }
       ]
     },
@@ -6728,8 +6804,10 @@
           "url": "old-engraver-ct180-review.html"
         },
         {
-          "title": "GLB, метры",
-          "url": "old-engraver-ct180.glb"
+          "title": "GLB, метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-old-engraver-ct180.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "old-engraver-ct180.glb"
         }
       ]
     },
@@ -6757,8 +6835,10 @@
           "url": "grachev-naboy-ct181-review.html"
         },
         {
-          "title": "GLB, метры",
-          "url": "grachev-naboy-ct181.glb"
+          "title": "GLB, метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-grachev-naboy-ct181.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "grachev-naboy-ct181.glb"
         }
       ]
     },
@@ -6786,8 +6866,10 @@
           "url": "starch-ct183-review.html"
         },
         {
-          "title": "GLB, метры",
-          "url": "starch-ct183.glb"
+          "title": "GLB, метры (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-starch-ct183.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "starch-ct183.glb"
         }
       ]
     },
@@ -7062,7 +7144,9 @@
         },
         {
           "title": "GLB отдельно",
-          "url": "fryankovo191.glb"
+          "url": "full-glb-downloads.html#download-fryankovo191.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "fryankovo191.glb"
         },
         {
           "title": "Оценочная посадка: источники и ограничения",
@@ -7090,7 +7174,7 @@
       "originalUse": "Особняк, высокий цоколь и один парадный этаж",
       "category": "Жилые",
       "status": "review",
-      "note": "Графический охранный контур 892,47 м², не инструментальный обмер исторических стен. Высота и сложная кровля условны. Парадные фасады и скошенный угол подтверждаются фото 1910-х. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы. Версия 0.9.6: оценочная посадка по современному контуру, прежняя историческая модель и масштаб; не геодезическая съёмка. Усадьба И.Д. Бурылина (нынешний ЗАГС), фаза 1913. Охранный графический контур около 892,47 м², не исторический обмер; нынешний OSM 1062,68 м². Сохранены размеры модели и историческое ядро, поздние объёмы исключены. Высота, кровля и выступы оценочные; техническая опора до 1,813 м. Предыдущий HOLD обновлён только как оценочное размещение.",
+      "note": "Графический охранный контур 892,47 м², не инструментальный обмер исторических стен. Высота и сложная кровля условны. Парадные фасады и скошенный угол подтверждаются фото 1910-х. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы. Версия 0.9.6: оценочная посадка по современному контуру, прежняя историческая модель и масштаб; не геодезическая съёмка. Усадьба И.Д. Бурылина (нынешний ЗАГС), фаза 1913. Охранный графический контур около 892,47 м², не исторический обмер; нынешний OSM 1062,68 м². Сохранены размеры модели и историческое ядро, поздние объёмы исключены. Высота, кровля и выступы оценочные; техническая опора до 1,813 м. Предыдущий HOLD обновлён только как оценочное размещение. Предмет охраны от 17.12.2026 № 236-о подтверждает место особняка внутри участка, отступ от Батурина, цоколь и взаимное расположение хозяйственных корпусов.",
       "oldStreet": "Ивановская",
       "sources": [
         {
@@ -7104,6 +7188,10 @@
         {
           "title": "Перечень 23.12.2026, №326",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=50"
+        },
+        {
+          "title": "Предмет охраны 236-о от 17.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=2"
         }
       ],
       "modelLinks": [
@@ -7149,7 +7237,7 @@
       "originalUse": "Баня, прачечная, дворницкая и кучерская",
       "category": "Хозяйственные",
       "status": "review",
-      "note": "Прямой технический обмер 6,6×27,3 м; карниз 3,1–3,7 м. Локальная мансарда; позднее примыкание исключено. Графический охранный контур даёт другой размер, не принят вместо обмера. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы.",
+      "note": "Прямой технический обмер 6,6×27,3 м; карниз 3,1–3,7 м. Локальная мансарда; позднее примыкание исключено. Графический охранный контур даёт другой размер, не принят вместо обмера. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы. № 236-о: отдельно от конюшни, по западной границе участка, под прямым углом к северной постройке. Размеры не уточнены.",
       "oldStreet": "Ивановская",
       "sources": [
         {
@@ -7167,6 +7255,10 @@
         {
           "title": "Отдельная ГИКЭ Б1, обмеры",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/d5c/yyfyzxqp6sudlfojiz9ae9kev9lx8wa4/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%B3.%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.pdf#page=29"
+        },
+        {
+          "title": "Предмет охраны 236-о от 17.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=2"
         }
       ],
       "modelLinks": [
@@ -7210,7 +7302,7 @@
       "originalUse": "Конюшня и каретный сарай",
       "category": "Хозяйственные",
       "status": "review",
-      "note": "Одноэтажная фаза подтверждена архивными фото; поздний второй этаж и пристройка спортивного зала 1927 исключены. Графическое пятно около 24×12,6 м; высота и кровля оценочные. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы.",
+      "note": "Одноэтажная фаза подтверждена архивными фото; поздний второй этаж и пристройка спортивного зала 1927 исключены. Графическое пятно около 24×12,6 м; высота и кровля оценочные. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы. № 236-о: скошен юго-восточный угол; полуналичники над ныне заложенными проёмами нижнего этажа. Не путать со служебной постройкой по тому же адресу.",
       "oldStreet": "Ивановская",
       "sources": [
         {
@@ -7224,6 +7316,10 @@
         {
           "title": "Перечень 23.12.2026, №328",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        },
+        {
+          "title": "Предмет охраны 236-о от 17.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=3"
         }
       ],
       "modelLinks": [
@@ -7267,7 +7363,7 @@
       "originalUse": "Кухня и ледник",
       "category": "Хозяйственные",
       "status": "review",
-      "note": "Одноэтажная фаза над подвалом; современный второй этаж исключён. Пятно по охранной графике около 16,92×6,64 м, высота оценочная. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы.",
+      "note": "Одноэтажная фаза над подвалом; современный второй этаж исключён. Пятно по охранной графике около 16,92×6,64 м, высота оценочная. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы. № 236-о: скошен юго-западный угол; два металлических навеса над южными входами с ажурными деталями. Их габариты не установлены.",
       "oldStreet": "Ивановская",
       "sources": [
         {
@@ -7281,6 +7377,10 @@
         {
           "title": "Перечень 23.12.2026, №329",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        },
+        {
+          "title": "Предмет охраны 236-о от 17.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=3"
         }
       ],
       "modelLinks": [
@@ -7324,7 +7424,7 @@
       "originalUse": "Ограждение и въезд в усадьбу",
       "category": "Ансамблевые элементы",
       "status": "review",
-      "note": "79,72 м по прямому отрезку охранной границы. Два портала и центральные ворота поддерживаются источниками; детали, шаг столбов, высота условны. Не отдельное здание и не исторически измеренный профиль. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы.",
+      "note": "79,72 м по прямому отрезку охранной границы. Два портала и центральные ворота поддерживаются источниками; детали, шаг столбов, высота условны. Не отдельное здание и не исторически измеренный профиль. Историческая посадка HOLD: независимое сопоставление 1915/1920 и современных контуров не подтвердило абсолютное положение группы. № 236-о: ограда Батурина с кирпичными столбами, металлическими решётками, пилонами с калитками и украшенными лучковыми аттиками. Партерное и заднее ограждения — отдельные элементы, точный шаг не принят.",
       "oldStreet": "Ивановская",
       "sources": [
         {
@@ -7338,6 +7438,10 @@
         {
           "title": "Перечень 23.12.2026, №330",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        },
+        {
+          "title": "Предмет охраны 236-о от 17.12.2026",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/a31/24z9pqqfv8kri6jen6scbufq43gme6w4/4.%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2017.12.2026%20%E2%84%96%20236-%D0%BE%20l%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ez.pdf#page=3"
         }
       ],
       "modelLinks": [
@@ -7650,7 +7754,9 @@
         },
         {
           "title": "Отдельная метрическая GLB",
-          "url": "CT193-local-msk-metric.glb"
+          "url": "full-glb-downloads.html#download-CT193-local-msk-metric.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT193-local-msk-metric.glb"
         },
         {
           "title": "Независимая привязка и пробная посадка",
@@ -9555,7 +9661,9 @@
         },
         {
           "title": "Локальная метрическая GLB",
-          "url": "CT256-local.glb"
+          "url": "full-glb-downloads.html#download-CT256-local.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT256-local.glb"
         },
         {
           "title": "Авторский рендер",
@@ -9752,7 +9860,9 @@
         },
         {
           "title": "Исходная метрическая локальная GLB (без геопривязки)",
-          "url": "CT291-local.glb"
+          "url": "full-glb-downloads.html#download-CT291-local.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT291-local.glb"
         },
         {
           "title": "Авторский рендер",
@@ -10247,7 +10357,9 @@
         },
         {
           "title": "Альтернатива: проект 2022, НЕ доказанная историческая фаза",
-          "url": "CT305-proposal.glb"
+          "url": "full-glb-downloads.html#download-CT305-proposal.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT305-proposal.glb"
         },
         {
           "title": "Рендер предложения 2022",
@@ -10355,7 +10467,9 @@
         },
         {
           "title": "Метрическая локальная GLB",
-          "url": "CT312-local.glb"
+          "url": "full-glb-downloads.html#download-CT312-local.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "CT312-local.glb"
         },
         {
           "title": "Авторский рендер",
@@ -11445,8 +11559,10 @@
           "url": "OKN-DEC-428-review.html"
         },
         {
-          "title": "GLB",
-          "url": "OKN-DEC-428-local.glb"
+          "title": "GLB (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-OKN-DEC-428-local.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "OKN-DEC-428-local.glb"
         },
         {
           "title": "Авторский рендер",
@@ -11524,8 +11640,10 @@
           "url": "OKN-DEC-429-review.html"
         },
         {
-          "title": "GLB",
-          "url": "OKN-DEC-429-local.glb"
+          "title": "GLB (скачать точный GLB)",
+          "url": "full-glb-downloads.html#download-OKN-DEC-429-local.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "OKN-DEC-429-local.glb"
         },
         {
           "title": "Авторский рендер",
@@ -11552,6 +11670,471 @@
         "page": 66
       },
       "modelState": "research_not_placed"
+    },
+    {
+      "id": "GANDURIN-10AVG-23",
+      "name": "Жилой дом усадьбы Гандурина",
+      "address": "Иваново, ул. 10 Августа, 23",
+      "oldStreet": "Покровская",
+      "date": "Фасад конца XIX века",
+      "originalUse": "Жилой дом",
+      "category": "Жилые и усадьбы",
+      "status": "confirmed",
+      "modelState": "estimated_current_site",
+      "note": "Паспорт 1988, с.5,24 и региональная карточка подтверждают дореволюционный шестиосный фасад. По паспорту усадьба В.А. Гандурина, подпись современного фото называет А.М.; не уточняем владельца сверх адреса. Современный контур 15,06 × 21,98 м, исторические глубина, высота и детали оценочные. Веранда неопределённой фазы и дворовые постройки исключены. Посадка оценочная без масштабирования. IoU тела с современным OSM 0.9996; проверены 128 существующих наборов мешей и опор, ближайший подтверждённый зазор не менее 1.46 м. Нынешний DSM: перепад 2.49 м под зданием; полупрозрачная техническая опора не исторический цоколь. Оси V30 здесь неполны, новых дорог нет.",
+      "sourceQueueId": "OKN-DEC-275",
+      "sources": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, абзац Дом №23",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт, с. 3, 5 и 24",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=5"
+        },
+        {
+          "title": "Предмет охраны, с. 2",
+          "url": "https://culture37.ru/wp-content/uploads/2019/05/rasporyazhenie-komiteta-ot-12.02.2019-%E2%84%96-9-o-ob-utverzhdenii-po.pdf#page=2"
+        },
+        {
+          "title": "Фото 2018, имя владельца требует уточнения",
+          "url": "https://commons.wikimedia.org/wiki/File:Усадьба_А.М._Гандурина._улица_10_Августа,_23,_Иваново.jpg"
+        },
+        {
+          "title": "04.01.2023, ракурс 1",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_23_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "04.01.2023, ракурс 2",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_23_-_2023-01-04_-_f2.jpg"
+        },
+        {
+          "title": "04.01.2023, ракурс 3",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_23_-_2023-01-04_-_f3.jpg"
+        },
+        {
+          "title": "OSM 678845931 v2, узлы v1, 23.03.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/678845931/full"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL 1.0",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт реконструкции",
+          "url": "GANDURIN-10AVG-23-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "GANDURIN-10AVG-23-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "GANDURIN-10AVG-23-preview.jpg"
+        },
+        {
+          "title": "Посадка по нынешнему контуру",
+          "url": "GANDURIN-10AVG-23_CURRENT_CONTOUR.json"
+        }
+      ]
+    },
+    {
+      "id": "AREST-10AVG-35",
+      "name": "Арестантский дом",
+      "address": "Иваново, ул. 10 Августа, 35",
+      "oldStreet": "Покровская",
+      "date": "1903",
+      "originalUse": "Арестантский дом",
+      "category": "Общественные",
+      "status": "confirmed",
+      "modelState": "estimated_current_site",
+      "note": "Арестантский дом 1903 года, архитектор С.В. Напалков. Паспорт 1988, с.5,20, и региональная карточка подтверждают двухэтажную пятиосную композицию, центральный аттик, вальмовую крышу. Современный контур 16,23 × 16,89 м; высота, цвет, глубина и скрытые детали оценочные. Дворовые пристройки исключены. Посадка оценочная без масштабирования. IoU тела с современным OSM 0.9996; проверены 128 существующих наборов мешей и опор, ближайший подтверждённый зазор не менее 3.26 м. Нынешний DSM: перепад 1.09 м под зданием; полупрозрачная техническая опора не исторический цоколь. Оси V30 здесь неполны, новых дорог нет.",
+      "sourceQueueId": "OKN-DEC-275",
+      "sources": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, абзац Дом №35",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт 3700001356, с. 5, 20",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=5"
+        },
+        {
+          "title": "Фото 29.09.2016",
+          "url": "https://commons.wikimedia.org/wiki/File:10_августа,_35.jpg"
+        },
+        {
+          "title": "Фото 20.01.2018, слева №35",
+          "url": "https://commons.wikimedia.org/wiki/File:10_августа_35.jpg"
+        },
+        {
+          "title": "OSM way 105191252 v4, 24.10.2024, узлы v5 06.05.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/105191252/full"
+        },
+        {
+          "title": "Ось улицы",
+          "url": "https://www.openstreetmap.org/way/487785492"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL 1.0",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт реконструкции",
+          "url": "AREST-10AVG-35-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "AREST-10AVG-35-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "AREST-10AVG-35-preview.jpg"
+        },
+        {
+          "title": "Посадка по нынешнему контуру",
+          "url": "AREST-10AVG-35_CURRENT_CONTOUR.json"
+        }
+      ]
+    },
+    {
+      "id": "SAMOYLOV-FORGE-14",
+      "name": "Кузница комбината им. Ф.Н. Самойлова",
+      "address": "Колотилова, 49 (позиция 14 схемы ГИКЭ)",
+      "oldStreet": "",
+      "date": "1900-е гг.",
+      "originalUse": "Кузница",
+      "category": "Промышленные",
+      "status": "review",
+      "modelState": "research_not_placed",
+      "note": "ГИКЭ А.В. Снитко от 11.12.2025, с.59–60,92–93: историческое ядро 1900-х, одноэтажное краснокирпичное здание 14 × 14 м, крупные арочные и лучковые окна, плоские лопатки и ступенчатый карниз. На схеме позиция 14; это обозначение экспертизы, не самостоятельный номер реестра. Крыша, высота и ритм проёмов оценочные; поздние пристройки исключены. Текущий OSM значительно больше, историческая граница не выделена, мировая посадка HOLD. 572 замкнутые связанные детали, 8076 треугольников.",
+      "sources": [
+        {
+          "title": "ГИКЭ 2025, фото восточного и западного фасадов",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf#page=59"
+        },
+        {
+          "title": "ГИКЭ, размер исторического ядра и план",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf#page=92"
+        },
+        {
+          "title": "Современный OSM, не исторический контур",
+          "url": "https://www.openstreetmap.org/way/481773821"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт локальной реконструкции",
+          "url": "SAMOYLOV-FORGE-14-review.html"
+        },
+        {
+          "title": "GLB 1:1",
+          "url": "SAMOYLOV-FORGE-14-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "SAMOYLOV-FORGE-14-preview.jpg"
+        },
+        {
+          "title": "QA",
+          "url": "SAMOYLOV-FORGE-14-qa.json"
+        }
+      ]
+    },
+    {
+      "id": "SETKOV-10AVG-61",
+      "name": "Жилой дом Г.И. Сеткова",
+      "address": "Иваново, ул. 10 Августа, 61",
+      "oldStreet": "Покровская",
+      "date": "1903",
+      "originalUse": "Жилой дом",
+      "category": "Жилые и усадьбы",
+      "status": "confirmed",
+      "modelState": "estimated_current_site",
+      "note": "Дом Г.И. Сеткова, 1903 год. Паспорт 1988 с.6; региональная карточка подтверждает два этажа, пять осей, ворота, аттик и двускатную крышу. Современный контур 11,97 × 19,84 м — оценочная опора. Высоты, створки ворот, декор и историческая глубина оценочные. Современный навес и соседние дома исключены. Стены и техническая опора примыкают к соседним контурам без физического пересечения (численные расхождения до 0,000006 м²). По фактическим мешам/опорам 130 прежних наборов минимальный консервативный зазор 27,82 м; текущая ось улицы отдельно проверена, V30 неполна. Нынешний DSM и полупрозрачное основание не исторический цоколь.",
+      "sourceQueueId": "OKN-DEC-275",
+      "sources": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, абзац Дом №61",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт 3700001356 с. 6",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=6"
+        },
+        {
+          "title": "Снимок 04.01.2023 №1",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_61_-_2023-01-04_-_f1.jpg"
+        },
+        {
+          "title": "Снимок 04.01.2023 №2",
+          "url": "https://commons.wikimedia.org/wiki/File:10_August_street_-_house_61_-_2023-01-04_-_f2.jpg"
+        },
+        {
+          "title": "OSM 688256142 v1 от 06.05.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/688256142/full"
+        },
+        {
+          "title": "Современная ось",
+          "url": "https://www.openstreetmap.org/way/487785490"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL 1.0",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт реконструкции",
+          "url": "SETKOV-10AVG-61-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "SETKOV-10AVG-61-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "SETKOV-10AVG-61-preview.jpg"
+        },
+        {
+          "title": "Посадка по нынешнему контуру",
+          "url": "SETKOV-10AVG-61_CURRENT_CONTOUR.json"
+        }
+      ]
+    },
+    {
+      "id": "SAMOYLOV-SCHOOL-04",
+      "name": "Фабричное училище комбината им. Ф.Н. Самойлова",
+      "address": "Колотилова, 49 (позиция 4 схемы ГИКЭ)",
+      "oldStreet": "",
+      "date": "1890-е — к 1901 г.",
+      "originalUse": "Фабричное училище",
+      "category": "Общественные",
+      "status": "review",
+      "modelState": "research_not_placed",
+      "note": "ГИКЭ А.В. Снитко 11.12.2025, с.10,27–28: на фото 1892 года училище одноэтажное, к 1901 три этажа; габариты ядра 23 × 13 м, вальмовая кровля, кирпичный фасад. Советский переход к крахмальному корпусу исключён. Фото 24 и 25 оба подписаны как южные, хотя переход виден с разных сторон: интерпретация стороны и ритм окон оценочны, как высоты, цвет и невидимые детали. Не школа рабочей молодёжи. Позиция 4 проекта предмета охраны, не самостоятельный номер ОКН. Мировая привязка HOLD. QA 629 закрытых связных деталей, 7544 треугольника.",
+      "sources": [
+        {
+          "title": "ГИКЭ 2025, история здания",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf#page=10"
+        },
+        {
+          "title": "ГИКЭ, фотографии и описание",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf#page=27"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт локальной реконструкции",
+          "url": "SAMOYLOV-SCHOOL-04-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "SAMOYLOV-SCHOOL-04-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "SAMOYLOV-SCHOOL-04-preview.jpg"
+        },
+        {
+          "title": "QA",
+          "url": "SAMOYLOV-SCHOOL-04-qa.json"
+        }
+      ]
+    },
+    {
+      "id": "SUSLOV-10AVG-79",
+      "name": "Дом Суслова (Баданиной)",
+      "address": "Иваново, 10 Августа, 79/21",
+      "oldStreet": "Покровская",
+      "date": "Первая половина XIX в.",
+      "originalUse": "Жилой дом",
+      "category": "Жилые и усадьбы",
+      "status": "confirmed",
+      "modelState": "estimated_current_site",
+      "note": "Дом Суслова, с 1908 Баданиной, первая половина XIX века. Паспорт 1988 с.6 и региональная карточка подтверждают историческую фазу, два этажа, пять осей и вальмовую кровлю. Фотолист с.40 со сходной композицией, дата свежей фотографии не подтверждена; точная глубина, детали и высота исторического объёма оценочные. Ворота и киоск исключены. Текущий OSM 364415338 v2 повторно проверен, площадь 184,89 м², оценочная посадка без масштабирования, численное пересечение с соседним киоском менее 0,000001 м². Фактические меши/опоры прежних 131 наборов дают минимальный консервативный зазор 66,75 м. До нынешних осей 10 Августа 15,78 м и Бубнова 27,84 м, это не ширина исторической улицы. V30 не охватывает данный фронт полностью. Современный DSM и прозрачная техническая опора не исторический цоколь.",
+      "sourceQueueId": "OKN-DEC-275",
+      "sources": [
+        {
+          "title": "Перечень, №275, с.42",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=42"
+        },
+        {
+          "title": "Региональная карточка, Дом № 79/21. Два этажа, штукатурка, пять равных осей, вальмовая кровля.",
+          "url": "https://culture37.ru/object/kokuj-i-pokrovskaya-uliczy/"
+        },
+        {
+          "title": "Паспорт 3700001356 с. 6",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=6"
+        },
+        {
+          "title": "Фотолист по последовательности и признакам фасада и ворот, дата снимка не подтверждена",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/5/58/Passport_3700001356.pdf#page=40"
+        },
+        {
+          "title": "OSM 364415338 v2, 06.05.2019",
+          "url": "https://api.openstreetmap.org/api/0.6/way/364415338/full"
+        },
+        {
+          "title": "Адрес 79/21 v6 2022",
+          "url": "https://www.openstreetmap.org/node/6343639444/history"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL, source.osm + neighbors.json + street.json",
+          "url": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "title": "Современная улица Бубнова, контроль оси",
+          "url": "https://www.openstreetmap.org/way/978941177"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт реконструкции",
+          "url": "SUSLOV-10AVG-79-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "SUSLOV-10AVG-79-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "SUSLOV-10AVG-79-preview.jpg"
+        },
+        {
+          "title": "Посадка по нынешнему контуру",
+          "url": "SUSLOV-10AVG-79_CURRENT_CONTOUR.json"
+        }
+      ]
+    },
+    {
+      "id": "MUZH-CHASOVENNAYA-22",
+      "name": "Дом И.К. Мужжавлёва",
+      "address": "Смирнова, 22/2 × Лежневская",
+      "oldStreet": "Часовенная",
+      "date": "Конец XIX — 1910-е гг.; точный год спорный",
+      "originalUse": "Жилой дом с торговыми помещениями",
+      "category": "Жилые и усадьбы",
+      "status": "review",
+      "modelState": "estimated_current_site",
+      "note": "Дом И.К. Мужжавлёва на углу Часовенной и Лежневской. Региональная карточка участка №468 и старое фото подтверждают двухэтажную каменно-деревянную композицию, вальмовую крышу, кирпичный декор и фигурные наличники. Старый снимок сделан в советское время, не дореволюционный. Точный год постройки спорный: конец XIX века, 1902 или 1917 в отдельных записях; реконструкция предполагаемого раннего облика. Современный контур 12,20 × 23,93 м повторно проверен, тег OSM о трёх этажах не перенесён (описание и фото противоречат). Высота, цвет и отдельные оси оценочные. Нынешнее крыльцо исключено. Оценочная посадка без перемещения; по 132 существующим наборам мешей и опор минимальный консервативный зазор 65,54 м, ближайшие текущие здания в 3,83 м; современные оси Лежневской 7,73 и Смирнова 12,76 м от оболочки, не ширина улиц 1915. V30 неполна, без изменения дорог. Техническая опора по нынешней DSM не исторический цоколь.",
+      "sourceHeritageId": "OKN-DEC-468",
+      "sources": [
+        {
+          "title": "Предмет охраны 40-о 12.03.2020, перечень п. X",
+          "url": "https://base.garant.ru/408909951/53f89421bbdaf741eb2d1ecc4ddb4c33/"
+        },
+        {
+          "title": "Региональная карточка, раздел Дом И. К. Мужжавлёва",
+          "url": "https://culture37.ru/object/ulicza-smirnova-fragment-zastrojki/"
+        },
+        {
+          "title": "Старый вид по совпадению декора и угла, дата не установлена",
+          "url": "https://culture37.ru/wp-content/uploads/2022/08/image.jpg"
+        },
+        {
+          "title": "Фото 24.09.2017",
+          "url": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE,_%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0,_22.jpg"
+        },
+        {
+          "title": "Каталог, 3730530000",
+          "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B5_%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D0%B5_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%28%D1%87%D0%B0%D1%81%D1%82%D1%8C_4%29"
+        },
+        {
+          "title": "Жилищная карточка, два этажа",
+          "url": "https://prawdom.ru/dom.php?hm=smirnova-60008646_22%2F2"
+        },
+        {
+          "title": "Контур v3, узлы v4",
+          "url": "https://api.openstreetmap.org/api/0.6/way/120596443/full"
+        },
+        {
+          "title": "Адресная точка v5",
+          "url": "https://www.openstreetmap.org/node/6422034110"
+        },
+        {
+          "title": "© OpenStreetMap contributors, ODbL. source.osm, neighbors.json, street.json",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт реконструкции",
+          "url": "MUZH-CHASOVENNAYA-22-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "MUZH-CHASOVENNAYA-22-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "MUZH-CHASOVENNAYA-22-preview.jpg"
+        },
+        {
+          "title": "Посадка по нынешнему контуру",
+          "url": "MUZH-CHASOVENNAYA-22_CURRENT_CONTOUR.json"
+        }
+      ]
+    },
+    {
+      "id": "SAMOYLOV-WEST-STORE",
+      "name": "Западный склад (бывший заварочный корпус) комбината им. Ф.Н. Самойлова",
+      "address": "Колотилова, 49",
+      "oldStreet": "",
+      "date": "Рубеж XIX–XX вв.",
+      "originalUse": "Заварочный производственный корпус",
+      "category": "Промышленные",
+      "status": "review",
+      "modelState": "research_not_placed",
+      "note": "Западный склад у школы рабочей молодёжи, бывший заварочный корпус. ГИКЭ А.В. Снитко от 11.12.2025, с.10,30–31: рубеж XIX–XX веков, историческое ядро 25,5 × 32,7 м, два этажа, красный кирпич, двускатная кровля, шесть окон и полукруглый проём фронтона. Фото 28 показывает поздние закладки; первоначальные створки, высоты и детали оценочные. Другой корпус, не склад 1912 CT173. OSM 589230310 v1 близок по габаритам, но точная идентификация и ориентация требуют проверки; локально, GIS HOLD. QA: 243 замкнутых связных компонента, 3280 треугольников.",
+      "sources": [
+        {
+          "title": "ГИКЭ 2025, история здания",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf#page=10"
+        },
+        {
+          "title": "ГИКЭ, размерный текст и фото 28",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/daf/budm8gfbx4ki4zpdwemfvft57un4bbcn/%D0%90%D0%9A%D0%A2%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%20%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%20-%20%D0%B4%D0%BE%D1%81%D1%82%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%283%29.pdf#page=30"
+        },
+        {
+          "title": "Современный вероятный контур, геопривязка HOLD",
+          "url": "https://www.openstreetmap.org/way/589230310"
+        }
+      ],
+      "modelLinks": [
+        {
+          "title": "Паспорт локальной реконструкции",
+          "url": "SAMOYLOV-WEST-STORE-review.html"
+        },
+        {
+          "title": "Локальная GLB",
+          "url": "SAMOYLOV-WEST-STORE-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "SAMOYLOV-WEST-STORE-preview.jpg"
+        },
+        {
+          "title": "QA",
+          "url": "SAMOYLOV-WEST-STORE-qa.json"
+        }
+      ]
     }
   ],
   "queue": [
@@ -11644,7 +12227,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Кокуй / Покровская — исторический район, не одиночное здание. Дом Х.Д. Дарьинской, 10 Августа, 5, индивидуальный объект 3730481000 в составе охраняемых Кокуя и Покровской (ОКН-DEC-275 — запись района, не отдельный дом). Начало XX века, 1901 только вторичная дата. Фото 2023 подтверждает одноэтажный кирпичный трёхосный фасад, лопатки, карниз и лучковые проёмы. Современный OSM678845935 использован как неизменённый контур-прокси без исторического размерного плана; высоты, низкая крыша и детали условные. Современные вентиляционная надстройка и вывески исключены, соседний дом не включён. Фактический GLB186 мешей/2228 треугольников, тело106,294546 м², крыша покрывает тело с численным зазором около0,000001 м², все186 AABB-связаны (не доказательство всех физических контактов). Дом Дарьинской теперь показан в оценочном слое по точному современному контуру OSM678845935, без изменения масштаба или исходной геометрии. Оценочная техническая опора по текущему DSM, верх21,142975 м; фактическая площадь108,639939 м², минимум над рельефом0,099999 м, 126 проб. Основание полупрозрачное, это не исторический цоколь. Проверены все 78 прежних объектов, 59 современных зданий и 82 пути — пересечений нет. Ближайшая прежняя модель CT206 на 1,070314 м, современный сосед 0,473376 м, ближайшая опорная дорога8,043423 м, подпись11,242039 м. Высота/крыша исторически не обмерены; точная дата1901 вторична. Не геодезически строгая посадка. Флигель усадьбы Ф.Е. Глебова, 10 Августа,13, индивидуальный объект 3730483002 в составе охраняемых Кокуя и Покровской. Официальный акт 2023 с.39 перечисляет отдельно 13 и 13А; фото января 2023 подтверждают отдельный одноэтажный трёхосный кирпичный флигель. Конец XIX века — интерпретация источника, торговая палатка 1899 вторично и не доказана как точная дата/функция. Современный OSM678845934 использован в неизменённом масштабе как текущий контур-прокси, не предреволюционный обмер. Низкая кровля, высота, цвет и невидимые фасады оценочные; поздние вывески/провода, дом13А и неизвестные проёмы не моделируются; подвал не восстановлен объёмно. Фактический GLB163 меша/1952 треугольника, тело86,665862 м², крыша с численным зазором0,0000033 м², AABB-связность163 — не доказательство физических контактов. Добавлен один новый видимый оценочный объект по точному современному контуру без масштабирования; исходный BIN неизменён. Технический верх21,035417 м по текущему DSM, площадь фактической опоры89,395205 м², минимум0,100000356 м над рельефом,90 проб. Не исторический цоколь. Все79 прежних объектов,59 современных зданий и82 пути — без пересечений; ближайшая старая модель30,842524 м, Дарьинская49,456789 м, опорная дорога8,391807 м, подпись11,406446 м. Точная историческая высота, кровля и цвет неизвестны. Главный дом усадьбы П. П. Крюкова, 10 Августа, 21. Официальный реестр охраняемой среды Кокуя и Покровской отмечает дом 21; фото 15.08.2018 показывает исторический двухэтажный фасад, семь осей верхнего этажа, руст и центральный фигурный аттик. Сообщение января 2025 со ссылкой на областное ведомство подтверждает реставрацию исторического особняка и отдельный новый гостиничный корпус. Современный контур OSM 107709594, около 16,82 × 15,09 м, не исторический обмер; поздний гостиничный корпус, соединительный объём и неподтверждённая боковая пристройка исключены. Кровля, высота, цвет, пропорции аттика и невидимые фасады оценочные. GLB: 541 меш, 6488 треугольников, тело 253,846323 м², численный зазор крыши 0,0000095 м²; AABB-связность не доказывает физических контактов. Один новый видимый оценочный объект по современному контуру без масштабирования, исходный BIN неизменён. Технический верх 20,287181 м по нынешнему DSM, опора 259,590566 м², минимальный зазор 0,100000748 м (90 проб), не исторический цоколь. Все 80 прежних объектов, 59 современных зданий и 82 пути проверены, пересечений нет. Ближайший прежний объект 23,905 м, опорная дорога 37,620 м, подпись 101,803 м; это оценка, не геодезическая съёмка.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Кокуй / Покровская — исторический район, не одиночное здание. Дом Х.Д. Дарьинской, 10 Августа, 5, индивидуальный объект 3730481000 в составе охраняемых Кокуя и Покровской (ОКН-DEC-275 — запись района, не отдельный дом). Начало XX века, 1901 только вторичная дата. Фото 2023 подтверждает одноэтажный кирпичный трёхосный фасад, лопатки, карниз и лучковые проёмы. Современный OSM678845935 использован как неизменённый контур-прокси без исторического размерного плана; высоты, низкая крыша и детали условные. Современные вентиляционная надстройка и вывески исключены, соседний дом не включён. Фактический GLB186 мешей/2228 треугольников, тело106,294546 м², крыша покрывает тело с численным зазором около0,000001 м², все186 AABB-связаны (не доказательство всех физических контактов). Дом Дарьинской теперь показан в оценочном слое по точному современному контуру OSM678845935, без изменения масштаба или исходной геометрии. Оценочная техническая опора по текущему DSM, верх21,142975 м; фактическая площадь108,639939 м², минимум над рельефом0,099999 м, 126 проб. Основание полупрозрачное, это не исторический цоколь. Проверены все 78 прежних объектов, 59 современных зданий и 82 пути — пересечений нет. Ближайшая прежняя модель CT206 на 1,070314 м, современный сосед 0,473376 м, ближайшая опорная дорога8,043423 м, подпись11,242039 м. Высота/крыша исторически не обмерены; точная дата1901 вторична. Не геодезически строгая посадка. Флигель усадьбы Ф.Е. Глебова, 10 Августа,13, индивидуальный объект 3730483002 в составе охраняемых Кокуя и Покровской. Официальный акт 2023 с.39 перечисляет отдельно 13 и 13А; фото января 2023 подтверждают отдельный одноэтажный трёхосный кирпичный флигель. Конец XIX века — интерпретация источника, торговая палатка 1899 вторично и не доказана как точная дата/функция. Современный OSM678845934 использован в неизменённом масштабе как текущий контур-прокси, не предреволюционный обмер. Низкая кровля, высота, цвет и невидимые фасады оценочные; поздние вывески/провода, дом13А и неизвестные проёмы не моделируются; подвал не восстановлен объёмно. Фактический GLB163 меша/1952 треугольника, тело86,665862 м², крыша с численным зазором0,0000033 м², AABB-связность163 — не доказательство физических контактов. Добавлен один новый видимый оценочный объект по точному современному контуру без масштабирования; исходный BIN неизменён. Технический верх21,035417 м по текущему DSM, площадь фактической опоры89,395205 м², минимум0,100000356 м над рельефом,90 проб. Не исторический цоколь. Все79 прежних объектов,59 современных зданий и82 пути — без пересечений; ближайшая старая модель30,842524 м, Дарьинская49,456789 м, опорная дорога8,391807 м, подпись11,406446 м. Точная историческая высота, кровля и цвет неизвестны. Главный дом усадьбы П. П. Крюкова, 10 Августа, 21. Официальный реестр охраняемой среды Кокуя и Покровской отмечает дом 21; фото 15.08.2018 показывает исторический двухэтажный фасад, семь осей верхнего этажа, руст и центральный фигурный аттик. Сообщение января 2025 со ссылкой на областное ведомство подтверждает реставрацию исторического особняка и отдельный новый гостиничный корпус. Современный контур OSM 107709594, около 16,82 × 15,09 м, не исторический обмер; поздний гостиничный корпус, соединительный объём и неподтверждённая боковая пристройка исключены. Кровля, высота, цвет, пропорции аттика и невидимые фасады оценочные. GLB: 541 меш, 6488 треугольников, тело 253,846323 м², численный зазор крыши 0,0000095 м²; AABB-связность не доказывает физических контактов. Один новый видимый оценочный объект по современному контуру без масштабирования, исходный BIN неизменён. Технический верх 20,287181 м по нынешнему DSM, опора 259,590566 м², минимальный зазор 0,100000748 м (90 проб), не исторический цоколь. Все 80 прежних объектов, 59 современных зданий и 82 пути проверены, пересечений нет. Ближайший прежний объект 23,905 м, опорная дорога 37,620 м, подпись 101,803 м; это оценка, не геодезическая съёмка. 0.9.74: отдельно проверены сохранившийся этаж дома Глебова (13А, дата утраты верхнего этажа неизвестна) и четырёхосный фасад дома Теплякова (17, глубина исторического объёма неизвестна). Только сравнительные модели, не исторические здания и не посадки. 0.9.75: две отдельные модели сохранившихся домов №23 и №35 по паспорту 1988, размещены оценочно по нынешним контурам. 0.9.76: отдельно добавлен дом Сеткова №61 (1903), оценочная посадка по нынешнему контуру; общие стены с №59 и №63 не означают, что эти дома реконструированы. 0.9.77: дом Суслова (Баданиной) №79/21 размещён оценочно по нынешнему контуру; свежая датированная фотография не подтверждена.",
       "oldStreet": "",
       "sources": [
         {
@@ -11728,6 +12311,26 @@
         {
           "title": "Оценочная посадка главного дома Крюкова",
           "url": "estimated-current-sites-review.html#KRYUKOV-MAIN-10AVG-21"
+        },
+        {
+          "title": "Два сравнительных исследования, без исторической посадки",
+          "url": "pokrovskaya-comparison-0974.html"
+        },
+        {
+          "title": "Жилой дом усадьбы Гандурина — Иваново, ул. 10 Августа, 23",
+          "url": "GANDURIN-10AVG-23-review.html"
+        },
+        {
+          "title": "Арестантский дом — Иваново, ул. 10 Августа, 35",
+          "url": "AREST-10AVG-35-review.html"
+        },
+        {
+          "title": "Жилой дом Г.И. Сеткова — Иваново, ул. 10 Августа, 61",
+          "url": "SETKOV-10AVG-61-review.html"
+        },
+        {
+          "title": "Дом Суслова (Баданиной) — Иваново, 10 Августа, 79/21",
+          "url": "SUSLOV-10AVG-79-review.html"
         }
       ],
       "official2026Dec": {
@@ -11777,7 +12380,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (PR-005). Гостиница Н.В. Дунюшкиной, 10 Августа, 29.",
       "oldStreet": "",
       "sources": [
         {
@@ -11785,13 +12388,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=43"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "PR-005 · материалы группы",
+          "url": "pokrov-street.html"
+        }
+      ],
       "official2026Dec": {
         "number": 280,
         "category": "Местная (муниципальная)",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 30.05.2016 № 33-о",
         "page": 43
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "PR-005"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -11802,21 +12417,61 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Локальная оценочная модель двух надземных кирпичных ярусов на подклете; сушила сняты в 1916, верхний этаж разобран в 1964. Нынешний восстановленный одноярусный облик не переносится на 1917. Графическое ядро 6,8×15,5 м, высоты, уровни, кровля и детали условны; фотографии дореставрационные, не доказана точная дата снимка. 10192 треугольника, без вырожденных. Визуальная модель атласа, не заявляется единым печатным телом. Мировая посадка HOLD: история положения основания не установлена. Уже учтено в каталоге (OKN-DEC-281-SHCHUDROVSKAYA-1917). Щудровская палатка, 36а. Локальная версия около 1917 г., без посадки.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 43",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=43"
+        },
+        {
+          "title": "Паспорт, PDF с.2–3,10–14",
+          "url": "https://upload.wikimedia.org/wikivoyage/ru/3/35/Passport_3710004000.pdf#page=2"
+        },
+        {
+          "title": "Официальная карточка",
+          "url": "https://culture37.ru/object/shhudrovskaya-palatka-xvii-v/"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "Паспорт модели",
+          "url": "OKN-DEC-281-SHCHUDROVSKAYA-1917-review.html"
+        },
+        {
+          "title": "GLB исходная геометрия",
+          "url": "Palatka1917.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "OKN-DEC-281-SHCHUDROVSKAYA-1917-preview.png"
+        },
+        {
+          "title": "Источниковый паспорт",
+          "url": "OKN-DEC-281-SHCHUDROVSKAYA-1917-passport.json"
+        },
+        {
+          "title": "Локальная QA",
+          "url": "OKN-DEC-281-SHCHUDROVSKAYA-1917-qa.json"
+        }
+      ],
       "official2026Dec": {
         "number": 281,
         "category": "Федеральная",
         "kind": "Памятник",
         "act": "Постановление Совета МинИвановоистров РСФСР от 30.08.1960 № 1327",
         "page": 43
+      },
+      "modelState": "research_not_placed",
+      "partialModelKeys": [
+        "OKN-DEC-281-SHCHUDROVSKAYA-1917"
+      ],
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "OKN-DEC-281-SHCHUDROVSKAYA-1917"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -11885,12 +12540,16 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Поздняя замена. Дом Балашова заменён новым бревенчатым домом на том же месте в конце 1950-х. Событие 1907 г. относится к прежнему дому.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 43",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=43"
+        },
+        {
+          "title": "Карточка ОКН · замена дома",
+          "url": "https://culture37.ru/object/dom-v-kotorom-zhil-vidnyj-bolshevik-s-i/"
         }
       ],
       "modelLinks": [],
@@ -11900,6 +12559,11 @@
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета депутатов трудящихся от 11.10.1976 № 18/27",
         "page": 43
+      },
+      "accountingReview": {
+        "decision": "REPLACEMENT",
+        "targets": [],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12046,7 +12710,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (PR-010). Водоёмное здание станции. Только источники, дата и адрес уточняются, модели нет.",
       "oldStreet": "",
       "sources": [
         {
@@ -12054,13 +12718,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=44"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "PR-010 · материалы группы",
+          "url": "station07.html"
+        }
+      ],
       "official2026Dec": {
         "number": 288,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение комитета Ивановской области по государственной охране объектов культурного наследия от 23.01.2025 № 10-о",
         "page": 44
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "PR-010"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12134,7 +12810,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-200, CT-201). Пассаж Соколова. №9 — восточный корпус, экспериментальная посадка. №11 — западный, без посадки.",
       "oldStreet": "",
       "sources": [
         {
@@ -12142,13 +12818,30 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=45"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-200 · паспорт",
+          "url": "ct200-placement-review.html"
+        },
+        {
+          "title": "CT-201 · паспорт",
+          "url": "sokolov-passage-review.html#CT201"
+        }
+      ],
       "official2026Dec": {
         "number": 295,
         "category": "Региональная",
         "kind": "Ансамбль",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 21.01.2026 № 03-о",
         "page": 45
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-200",
+          "CT-201"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12159,7 +12852,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Частичное соответствие, требуется проверка (PR-011). Дом Правдина. Отдельный охват литер А и А1 не установлен.",
       "oldStreet": "",
       "sources": [
         {
@@ -12167,13 +12860,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "PR-011 · частичное соответствие",
+          "url": "ilyin-preserved.html"
+        }
+      ],
       "official2026Dec": {
         "number": 305,
         "category": "Местная (муниципальная)",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 24.01.2018 № 1-о",
         "page": 47
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "PR-011"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12184,7 +12889,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (PR-012). Дом В.С. Голубева, Багаева, 36/7.",
       "oldStreet": "",
       "sources": [
         {
@@ -12192,13 +12897,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "PR-012 · материалы группы",
+          "url": "ilyin-preserved.html"
+        }
+      ],
       "official2026Dec": {
         "number": 306,
         "category": "Местная (муниципальная)",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 04.02.2026 № 12-о",
         "page": 47
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "PR-012"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12209,7 +12926,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-74). Введенская церковь на Базисной, 23.",
       "oldStreet": "",
       "sources": [
         {
@@ -12217,13 +12934,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=47"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-74 · материалы группы",
+          "url": "vvedensky07.html"
+        }
+      ],
       "official2026Dec": {
         "number": 308,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета депутатов трудящихся от 13.08.1966№ 528",
         "page": 47
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-74"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12259,7 +12988,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. CT305 локальный узел ворот; CT306/307 исследовательские карточки, ансамбль сохраняется в очереди.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. CT305 локальный узел ворот; CT306/307 исследовательские карточки, ансамбль сохраняется в очереди. Главный дом усадьбы Д.Г. Бурылина, Батурина11/42, после перестройки1902–1903, ориентир1912–1914. Официальное ПО2016 подтверждает ступенчатый Г-образный план, два этажа, антресоли и полуподвал, эркер, скруглённый балкон, аттик, ризалиты и купольные акценты. Паспорт1988 прочитан автором, независимый повторный доступ недоступен; официальное описание проверено. Нынешний контур616,214110 м², точное распределение фаз стен неизвестно, высоты/купола/цвет/декор оценочные. Ограда CT305, флигель, гараж, соседняя усадьба, музей напротив и подземный ход исключены. Независимая оценочная посадка без масштабирования: исходный BIN точный,6 групп исходника/30 фактических мешей/20712 треугольников; современный контур IoU0,997492901, proper det+1, остаток4,679 мм. Все102 прежних объектов и подтверждённые дороги/подписи без пересечений. Техническая полупрозрачная опора современного DSM, верх19,558116 м, площадь616,214112 м²,54 пробы, минимум0,099999244 м, максимум1,709772 м — не исторический цоколь. Трасса современного пути696770420 с тегом tunnel не доказывает историческую трассу подземного хода, не моделируется; minor footway696771289 касается тела на0,018 м, семантика HOLD, не импортируем. Не обрезаем и не смещаем здание. Официальный №324 остаётся ансамблем в очереди, одна новая частичная модель, ограда CT305 отдельная.",
       "oldStreet": "",
       "sources": [
         {
@@ -12267,14 +12996,39 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=50"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "Главный дом Бурылина",
+          "url": "BURYLIN-HOUSE-BATURINA11-review.html"
+        },
+        {
+          "title": "Точный исходный GLB",
+          "url": "Burylin11.glb"
+        },
+        {
+          "title": "Авторский рендер улица",
+          "url": "BURYLIN-HOUSE-BATURINA11-street.png"
+        },
+        {
+          "title": "Авторский рендер двор",
+          "url": "BURYLIN-HOUSE-BATURINA11-yard.png"
+        },
+        {
+          "title": "Паспорт",
+          "url": "BURYLIN-HOUSE-BATURINA11-metric-passport.json"
+        }
+      ],
       "official2026Dec": {
         "number": 324,
         "category": "Федеральная",
         "kind": "Памятник",
         "act": "Указ Президента Российской Федерации от 20.02.1995 № 176",
         "page": 50
-      }
+      },
+      "partialModelKeys": [
+        "BURYLIN-HOUSE-BATURINA11"
+      ],
+      "modelState": "estimated_current_site"
     },
     {
       "id": "OKN-DEC-333",
@@ -12284,12 +13038,16 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. После 1917 года. Типовая школа построена в 1929–1930 гг., за пределами периода атласа.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 51",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=51"
+        },
+        {
+          "title": "Карточка ОКН · дата школы",
+          "url": "https://culture37.ru/object/tipovaya-shkola-na-bolshoj-vorobevsko/"
         }
       ],
       "modelLinks": [],
@@ -12299,6 +13057,11 @@
         "kind": "Памятник",
         "act": "Распоряжение Департамента культуры и культурного наследия Ивановской области от 18.06.2009 № 70",
         "page": 51
+      },
+      "accountingReview": {
+        "decision": "POST_1917",
+        "targets": [],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12309,21 +13072,65 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. R2 локальная оценочная модель старого дома: отдельный от нового дома и CT147/148. Графическое ядро 39,75×19,00 м (инвентаризация 1950-х, план Шлычкова 1981), два этажа, 17 осей, отделка 1890, вальмовая крыша; высоты и декоративная детализация оценочные. Не переносим общий современный контур OSM, поздний выступ/пристройку, неизвестные антресоли. 10904 треугольника, 909 замкнутых положительных частей в единой группе контакта при нулевом зазоре, не булево объединение. Мировая посадка HOLD. Уже учтено в каталоге (OKN-DEC-338-GARELIN-OLD-LOCAL). Старый дом Гарелина. Локальная версия без посадки, отдельно от нового дома.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 52",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=52"
+        },
+        {
+          "title": "Шлычков, 1981, инвентаризация 1950-х. С. 1 и 2, границы прямоугольника и шкалы 10 м. По переданной проверке диапазон длины 39,6–39,9 м, глубины 18,85–19,1 м. Приняты 39,75 × 19,00 м. Центры верхних окон графически сняты на листе 2 и симметризованы, нижние совмещены с ними. Это графическая оценка.",
+          "url": "https://culture37.ru/wp-content/uploads/2019/06/План-Старый-дом.pdf"
+        },
+        {
+          "title": "Распоряжение 68-о от 18.05.2020, с. 2. Два этажа, 17 осей, вальмовая металлическая кровля, антресоли старой части, прямоугольные окна, коричневые переплёты, руст, пояса и парные кронштейны.",
+          "url": "https://culture37.ru/wp-content/uploads/2019/06/Распоряжение-комитета-от-18.05.2020-№-68-о-Об-утверждении-ПО.pdf"
+        },
+        {
+          "title": "Карточка и фото старого дома. Отделка 1890 г. Деревья закрывают часть фасада.",
+          "url": "https://culture37.ru/object/ansambl-usadby-garelina-zhiloj-novy/"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "Паспорт модели",
+          "url": "OKN-DEC-338-GARELIN-OLD-LOCAL-review.html"
+        },
+        {
+          "title": "GLB исходная геометрия",
+          "url": "Garelin338.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "OKN-DEC-338-GARELIN-OLD-LOCAL-preview.png"
+        },
+        {
+          "title": "Источниковый паспорт",
+          "url": "OKN-DEC-338-GARELIN-OLD-LOCAL-passport.json"
+        },
+        {
+          "title": "Локальная QA",
+          "url": "OKN-DEC-338-GARELIN-OLD-LOCAL-qa.json"
+        }
+      ],
       "official2026Dec": {
         "number": 338,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 29.04.2020 № 28-о",
         "page": 52
+      },
+      "modelState": "research_not_placed",
+      "partialModelKeys": [
+        "OKN-DEC-338-GARELIN-OLD-LOCAL"
+      ],
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "OKN-DEC-338-GARELIN-OLD-LOCAL"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12410,7 +13217,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-138). Дом и мастерская Сергеева. Фаза жилого этажа уточняется.",
       "oldStreet": "",
       "sources": [
         {
@@ -12418,13 +13225,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=53"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-138 · паспорт",
+          "url": "sergeev-ct138-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 347,
         "category": "Местная (муниципальная)",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 15.04.2024 № 110-о",
         "page": 53
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-138"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12435,7 +13254,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Торговый корпус 1913 и жилой дом уже учтены (CT-108, CT-109), ограда CT-111 исследуется; не создавать повторную модель, полный состав требует сверки.",
       "oldStreet": "",
       "sources": [
         {
@@ -12443,13 +13262,51 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=55"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-108 · Паспорт усадьбы",
+          "url": "lahanin-review.html"
+        },
+        {
+          "title": "CT-108 · Оценочная метрическая привязка и независимый контроль",
+          "url": "ct108-placement-review.html"
+        },
+        {
+          "title": "CT-108 · Метрическая локальная GLB (существующая модель)",
+          "url": "lahanin-ct108.glb"
+        },
+        {
+          "title": "CT-108 · Авторский рендер",
+          "url": "lahanin-ct108-preview.jpg"
+        },
+        {
+          "title": "CT-109 · Оценочная посадка: источники и ограничения",
+          "url": "estimated-current-sites-review.html#CT109"
+        },
+        {
+          "title": "CT-109 · Метрическая локальная GLB (существующая модель)",
+          "url": "lahanin-ct109.glb"
+        },
+        {
+          "title": "CT-109 · Авторский рендер",
+          "url": "lahanin-ct109-preview.jpg"
+        }
+      ],
       "official2026Dec": {
         "number": 354,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение Департамента культуры и культурного наследия Ивановской области от 18.06.2009 № 70",
         "page": 55
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-108",
+          "CT-109",
+          "CT-111"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12525,7 +13382,7 @@
       "originalUse": "Жильё прислуги",
       "category": "Хозяйственные",
       "status": "review",
-      "note": "Дом прислуги, 1899 (ГИКЭ с.5–6); северная силикатная пристройка 2004 исключается. Обмер БТИ с.59: ранняя Б и поздняя Б1 выделены, рукописные размеры нечитаемы для уверенной метрической модели; актуальные фото с.85 различают кирпич и силикат. Нынешний OSM718929648 156,277 м² — не исторический отпечаток. HOLD модель и посадка.",
+      "note": "1899, одноэтажный краснокирпичный дом; северная силикатная пристройка 2004 исключена. Локальное ядро приблизительно 9,1 × 5,7 м по масштабированной схеме ГИКЭ с.81–82 (не обмер стен); с.6,77–78,85 подтверждают вальмовую крышу, три западных и одно южное окно. Высота, детали и окраска оценочны, исторический вход неизвестен. QA: 350 замкнутых связанных деталей, 4196 треугольников. Нынешний OSM 718929648 существенно больше; точный контур и посадка HOLD.",
       "oldStreet": "",
       "sources": [
         {
@@ -12535,12 +13392,44 @@
         {
           "title": "ГИКЭ 16.12.2025",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf"
+        },
+        {
+          "title": "Предмет охраны, с.77–78",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf#page=77"
+        },
+        {
+          "title": "Графическая схема и координаты территории, с.81–82",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf#page=81"
+        },
+        {
+          "title": "Фотографии фасадов 29.11.2025, с.85",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/Акт%20ГИКЭ%20от%2016.12.2025.pdf#page=85"
+        },
+        {
+          "title": "Современный контур — только сопоставление",
+          "url": "https://www.openstreetmap.org/way/718929648"
         }
       ],
       "modelLinks": [
         {
           "title": "Паспорт исследования",
           "url": "CT312-314-review.html#CT313"
+        },
+        {
+          "title": "Паспорт локальной реконструкции 0.9.74",
+          "url": "ct313-0974.html"
+        },
+        {
+          "title": "Метрическая локальная GLB",
+          "url": "CT313-local.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "CT313-preview.jpg"
+        },
+        {
+          "title": "Локальная QA",
+          "url": "ct313-0974-qa.json"
         }
       ],
       "official2026Dec": {
@@ -12551,7 +13440,7 @@
         "page": 56
       },
       "sourceQueueId": "OKN-DEC-359",
-      "modelState": "source_only"
+      "modelState": "research_not_placed"
     },
     {
       "id": "CT-314",
@@ -12561,7 +13450,7 @@
       "originalUse": "Товарный склад",
       "category": "Хозяйственные",
       "status": "review",
-      "note": "Каменный сарай 1885 и двухэтажное расширение 1899 (с.4–7). Масштабный проект с.63: 18 аршин, около403 пикселей; одноэтажная проектная схема около17,50×8,89 м — не окончательный объём 1915. Обмер БТИ 2005 с.62 нечитаем в части границы фаз; силикатная пристройка 1994 исключается. OSM718929649 390,482 м² — современный общий контур, не исторический. HOLD модель и посадка.",
+      "note": "Каменный сарай 1885 и двухэтажное расширение 1899 (с.4–7). Масштабный проект с.63: 18 аршин, около403 пикселей; одноэтажная проектная схема около17,50×8,89 м — не окончательный объём 1915. Обмер БТИ 2005 с.62 нечитаем в части границы фаз; силикатная пристройка 1994 исключается. OSM718929649 390,482 м² — современный общий контур, не исторический. HOLD модель и посадка. 0.9.74: ГИКЭ с.81–82 схема и современный OSM расходятся; контур 1885+1899 и восточная пристройка 1994 не разделены надёжно. HOLD сохраняется.",
       "oldStreet": "",
       "sources": [
         {
@@ -12647,21 +13536,81 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Главный корпус лит. А 1910; не CT150 лит. Е. Историческая Ш-образная форма подтверждена ГИКЭ2024 с9–10. Пристройка1959 исключена по контакту зеленого и синего штрихов приказа38-о 09.06.2020 с3; RMSE схемы1.123м, неопределенность шва порядка метров, не исторический обмер. Сохранившийся корпус размещен оценочно на современном контуре OSM148292888 v5 без масштаба; высоты, скаты и декор оценочны. Техническая опора по современному DSM прозрачная, не исторический цоколь. Локальная оболочка 1392,953126 м²; общая современная обводка1735,075877 м², исключённая пристройка342,122714 м² (локальная касательная плоскость). Реальная оценочная посадка: все103 предыдущих объекта, V30/железная дорога/гидрография без пересечений, расстояние до CT150 71,47 м. Техническое основание 1424,197115 м², максимум толщины0,698 м; оригинальный BIN байт-в-байт. Никаких изменений других зданий. Уже учтено в каталоге (OKN-DEC-363-KUVAEV-A). Главный корпус Куваевской больницы, лит. А. Морг лит. Е и ограда отдельны.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 57",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=57"
+        },
+        {
+          "title": "ГИКЭ2024 с9–10",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/173/y4t8rc482ios24v4jgnfwvtvnpmzm0qt/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C%20%D0%9A%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B.pdf#page%3D9"
+        },
+        {
+          "title": "Приказ38-о с3",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-09.06.2020-%E2%84%96-38-%D0%BE-%D0%9E-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80.pdf#page%3D3"
+        },
+        {
+          "title": "OSM148292888 v5",
+          "url": "https://www.openstreetmap.org/way/148292888"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "Паспорт модели",
+          "url": "OKN-DEC-363-KUVAEV-A-review.html"
+        },
+        {
+          "title": "GLB исходная геометрия",
+          "url": "OKN-363-A.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "OKN-DEC-363-KUVAEV-A-preview.png"
+        },
+        {
+          "title": "Источниковый паспорт",
+          "url": "OKN-DEC-363-KUVAEV-A-passport.json"
+        },
+        {
+          "title": "Локальная QA",
+          "url": "OKN-DEC-363-KUVAEV-A-qa.json"
+        },
+        {
+          "title": "Точная GLB оценочной посадки (проверенное скачивание)",
+          "url": "OKN-DEC-363-KUVAEV-A-review.html#download-OKN-363-A-legacy-rigid.glb"
+        },
+        {
+          "title": "Дескриптор посадки",
+          "url": "OKN-363-A_CURRENT_CONTOUR.json"
+        },
+        {
+          "title": "Фактическая QA посадки",
+          "url": "OKN-363-A_ACTUAL_QA.json"
+        },
+        {
+          "title": "Метаданные контура",
+          "url": "OKN-363-A-world-source.json"
+        }
+      ],
       "official2026Dec": {
         "number": 363,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 09.06.2020 № 38-о",
         "page": 57
+      },
+      "modelState": "estimated_current_site",
+      "partialModelKeys": [
+        "OKN-DEC-363-KUVAEV-A"
+      ],
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "OKN-DEC-363-KUVAEV-A"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12728,12 +13677,20 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. HOLD. Ограда 1910 г. на Ермака и Фролова, трое ворот, цоколь около 0,70 м. Нет обмера пролётов и ширины ворот. Отдельно от №363 и CT-150.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 57",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=57"
+        },
+        {
+          "title": "Предмет охраны №82-о, с. 6",
+          "url": "https://culture37.ru/wp-content/uploads/2019/08/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82%D0%B0-%D0%BE%D1%82-11.06.2020-%E2%84%96-82-%D0%BE-%D0%9E%D0%B1-%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8-%D0%9F%D0%9E.pdf#page=6"
+        },
+        {
+          "title": "ГИКЭ, с. 13",
+          "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/173/y4t8rc482ios24v4jgnfwvtvnpmzm0qt/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD_%D0%9F%D0%97%D0%9E_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE_%D0%90%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C%20%D0%9A%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B.pdf#page=13"
         }
       ],
       "modelLinks": [],
@@ -12743,6 +13700,11 @@
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 09.06.2020 № 38-о",
         "page": 57
+      },
+      "accountingReview": {
+        "decision": "HOLD",
+        "targets": [],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12880,7 +13842,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-114). Дом причта, Колотилова, 42. Исследование, размещение не подтверждено.",
       "oldStreet": "",
       "sources": [
         {
@@ -12888,13 +13850,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=59"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-114 · материалы объекта",
+          "url": "preobhouse114-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 375,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение Департамента культуры и культурного наследия Ивановской области от 18.06.2009 № 70",
         "page": 59
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-114"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -12905,7 +13879,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-76). Собор, Колотилова, 44. Ворота учитываются отдельно.",
       "oldStreet": "",
       "sources": [
         {
@@ -12913,13 +13887,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=59"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-76 · материалы группы",
+          "url": "preob07.html"
+        }
+      ],
       "official2026Dec": {
         "number": 377,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета депутатов трудящихся от 02.11.1970 № 638",
         "page": 59
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-76"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13018,7 +14004,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Частичное соответствие, требуется проверка (CT-168). Дом Мякотина учтён частично. Ворота в составе №384 не подтверждены моделью.",
       "oldStreet": "",
       "sources": [
         {
@@ -13026,13 +14012,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=60"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-168 · частичное соответствие",
+          "url": "myakotin-ct168-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 384,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение комитета Ивановской области по государственной охране объектов культурного наследия от 23.01.2025 № 10-о",
         "page": 60
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-168"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13043,7 +14041,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Частичное соответствие, требуется проверка (CT-165). Набойный корпус Щудрова, 12а. В CT-165 исключены части А1/А и А3.",
       "oldStreet": "",
       "sources": [
         {
@@ -13051,13 +14049,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=60"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-165 · частичное соответствие",
+          "url": "shchudrov-print-ct165-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 385,
         "category": "Местная (муниципальная)",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 19.12.2016 № 113-о",
         "page": 60
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-165"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13118,7 +14128,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Частичное соответствие, требуется проверка (CT-63). Контора Шереметьевых, лит. А. Геометрия главного дома частичная, задняя выемка условна.",
       "oldStreet": "",
       "sources": [
         {
@@ -13126,13 +14136,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=62"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-63 · частичное соответствие",
+          "url": "krutitskaya07.html#CT-63"
+        }
+      ],
       "official2026Dec": {
         "number": 397,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета депутатов трудящихся от 02.11.1970 № 638",
         "page": 62
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-63"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13143,21 +14165,61 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Дом Н. Козуева, Куконковых7, №401 ОКН. Существовал к1905 г.; эта дата относится к использованию дома, предположительные1890-е не подтверждают точный год постройки. Официальный источник и современные фасадные виды DSC_0390/0391; современный контур OSM680429328 v1 177,26 м², стены12,478×14,206 м — локальный прокси, не исторический обмер. Исторические швы и глубина ранних частей не установлены, обобщённая вальмовая крыша, высоты, свесы, детали и тон оценочные. Независимая локальная проверка PASS:9040 треугольников,587 замкнутых положительных частей, не булево объединение. Мировая посадка HOLD, никаких координат здания до1917 не присвоено. Уже учтено в каталоге (OKN-DEC-401-KOZUEV-local). Дом Козуева, Куконковых, 7. Локальная оценка без посадки, 1905 — дата использования.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 62",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=62"
+        },
+        {
+          "title": "Официальная карточка",
+          "url": "https://culture37.ru/object/dom-v-kotorom-v-1905-g-nahodilas-konspira/"
+        },
+        {
+          "title": "OSM современный контур",
+          "url": "https://www.openstreetmap.org/way/680429328"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "Локальный прокси (HOLD)",
+          "url": "OKN-DEC-401-KOZUEV-local-review.html"
+        },
+        {
+          "title": "GLB",
+          "url": "OKN-401-Kozuev.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "OKN-DEC-401-KOZUEV-local-preview.png"
+        },
+        {
+          "title": "Паспорт",
+          "url": "OKN-DEC-401-KOZUEV-local-passport.json"
+        },
+        {
+          "title": "QA",
+          "url": "OKN-DEC-401-KOZUEV-local-qa.json"
+        }
+      ],
       "official2026Dec": {
         "number": 401,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Постановление Главы администрации Ивановской области от 25.06.1997 № 428",
         "page": 62
+      },
+      "modelState": "research_not_placed",
+      "partialModelKeys": [
+        "OKN-DEC-401-KOZUEV-local"
+      ],
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "OKN-DEC-401-KOZUEV-local"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13168,7 +14230,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (PR-004). Дом братьев Куражёвых, Ленина, 6. Магазин №5 отдельно.",
       "oldStreet": "",
       "sources": [
         {
@@ -13176,13 +14238,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=63"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "PR-004 · материалы объекта",
+          "url": "estimated-current-sites-review.html#CT3"
+        }
+      ],
       "official2026Dec": {
         "number": 408,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета народных депутатов от 31.08.1989 № 368",
         "page": 63
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "PR-004"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13343,7 +14417,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Частичное соответствие, требуется проверка (CT-46). Инфекционный корпус. Ядро и крылья не доказывают охват всех литер А–А5.",
       "oldStreet": "",
       "sources": [
         {
@@ -13351,13 +14425,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=66"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-46 · частичное соответствие",
+          "url": "estimated-current-sites-review.html#CT46"
+        }
+      ],
       "official2026Dec": {
         "number": 426,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Распоряжение Правительства Ивановской области от 15.04.2014 № 84-рп",
         "page": 66
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-46"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13368,7 +14454,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-45). Хирургический корпус, Ленина, 112. Поздняя полуротонда исключена.",
       "oldStreet": "",
       "sources": [
         {
@@ -13376,13 +14462,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=66"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-45 · материалы объекта",
+          "url": "estimated-current-sites-review.html#CT45"
+        }
+      ],
       "official2026Dec": {
         "number": 427,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Распоряжение Правительства Ивановской области от 15.04.2014 № 84-рп",
         "page": 66
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-45"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13393,21 +14491,35 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. HOLD. Владимирская церковь, Лежневская, 120. Предыдущее исследование T-20, без модели. В карточке региона указан адрес 118А, в перечне 120. Адресную связь требуется проверить. T-20 по данным проекта.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 66",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=66"
+        },
+        {
+          "title": "Владимирская церковь · вариант адреса 118А",
+          "url": "https://culture37.ru/object/czerkov-vladimirskaya/"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "T-20 · проверка паспорта, моделирование HOLD",
+          "url": "vladimir-passport-survey-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 431,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение Департамента культуры и культурного наследия Ивановской области от 18.06.2009 № 70",
         "page": 66
+      },
+      "accountingReview": {
+        "decision": "HOLD",
+        "targets": [],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13516,7 +14628,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Два корпуса механико-технического училища уже учтены CT-34 и CT-35, полнота состава не проверена.",
       "oldStreet": "",
       "sources": [
         {
@@ -13524,13 +14636,38 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=67"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-34 · Паспорт модели",
+          "url": "moscow-school07.html"
+        },
+        {
+          "title": "CT-34 · Авторская визуализация",
+          "url": "moscow-school07-preview.jpg"
+        },
+        {
+          "title": "CT-34 · Оценочная посадка: источники и ограничения",
+          "url": "estimated-current-sites-review.html#CT34"
+        },
+        {
+          "title": "CT-35 · Оценочная посадка: источники и ограничения",
+          "url": "estimated-current-sites-review.html#CT35"
+        }
+      ],
       "official2026Dec": {
         "number": 436,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение Департамента культуры и культурного наследия Ивановской области от 18.06.2009 № 70",
         "page": 67
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-34",
+          "CT-35"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13566,7 +14703,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Городская больница 1913–1914, группа; проверить отдельные корпуса. Административно-служебный корпус №1 Небурчиловской больницы (1914, П.А. Трубников), только один объём ансамбля 1913–1914. Больница для заразных больных проектировалась, в 1914 комплекс занял запасной пехотный полк, больница с 1929. Обмерные планы 1988 с.6–7: основное тело около28,55×13,82 м и западная полуротонда, лестничные выступы; это масштабная графика сохранённого здания, а не чертёж 1914. Поздние козырьки исключены; дата кирпичного заполнения верхней полуротонды на фото 1988 не установлена, интерпретация оболочки условна. Высоты, кровля и декоративные детали оценочные. Фактический GLB783 меша,9960 треугольников, тело428,440075 м², крыша без разрывов, 783 AABB-связанных элемента (не доказательство всех физических контактов). Современный OSM88579791 простой прямоугольник без ротонды/выступов, 433,9 м²; идентичность точного периметра не доказана, мировая посадка HOLD. Другие корпуса ансамбля остаются в очереди, не считаются смоделированными.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Городская больница 1913–1914, группа; проверить отдельные корпуса. Административно-служебный корпус №1 Небурчиловской больницы (1914, П.А. Трубников), только один объём ансамбля 1913–1914. Больница для заразных больных проектировалась, в 1914 комплекс занял запасной пехотный полк, больница с 1929. Обмерные планы 1988 с.6–7: основное тело около28,55×13,82 м и западная полуротонда, лестничные выступы; это масштабная графика сохранённого здания, а не чертёж 1914. Поздние козырьки исключены; дата кирпичного заполнения верхней полуротонды на фото 1988 не установлена, интерпретация оболочки условна. Высоты, кровля и декоративные детали оценочные. Фактический GLB783 меша,9960 треугольников, тело428,440075 м², крыша без разрывов, 783 AABB-связанных элемента (не доказательство всех физических контактов). Современный OSM88579791 простой прямоугольник без ротонды/выступов, 433,9 м²; идентичность точного периметра не доказана, мировая посадка HOLD. Другие корпуса ансамбля остаются в очереди, не считаются смоделированными. Корпус №6 Небурчиловской больницы,1914, П.А. Трубников, один самостоятельный объём общего ансамбля1913–1914. В1914 комплекс занял резервный полк, больница с1929. Фактически просмотренные индивидуальная обмерная схема Шлычкова1988 с.6 с линейкой10 м и фото с.12 (подпись с.13, вид с северо-запада); одноэтажный корпус с концевыми скошенными ризалитами и входным выступом. Контур758,59227 м²,61,53×17,39 м по поздней масштабной графике, не обмер1914. Текущий упрощённый OSM88699324 около872,13 м², не совпадает с прочерченными углами и входами, не масштабируем. Высоты4,75/5,70 м и условные дымники до6,31 м, кровля, детали окон и цвет оценочные; наружные ступени исключены. Независимая локальная проверка PASS285 узлов/4744 треугольника; мировая посадка HOLD. Другие корпуса (кроме отдельно исследованного №1) не считаются смоделированными; официальная запись №444 остаётся в очереди ансамбля, бывший отдельный учёт3730454005. Корпус №7 Небурчиловской больницы,1914, П.А. Трубников; самостоятельный объём ансамбля №444. План Шлычкова1988 с.7, линейка10 м, обводка стен788,158438 м²,63,85×16,59 м; фото с.16/18 и подписи с.17/19 показывают скошенные ризалиты, арочные окна и низкую железную кровлю. Поздняя масштабная графика, не обмер1914. Нынешний OSM209983680 около788,50 м², сходная площадь не доказывает совпадение формы; не масштабируем. Высоты4,75/5,70 м, дымники до6,31 м, уклон, цвет, рамы и скрытые части оценочные; ступени, терраса и веранда неизвестной фазы исключены. В1914 комплекс занимал резервный полк, больница с1929. Независимая локальная проверка PASS306 узлов/4784 треугольника, абсолютная посадка HOLD. Ансамбль остаётся в очереди, корпус7 не отдельный действующий реестровый объект. Независимая текущая проверка: свежий OSM209983680 v4 788,141370 м², но жёсткое совмещение без масштаба IoU0,897817465, симметрическая разность84,871339 м², Hausdorff3,006630 м. Равенство площади не подтверждает форму или историческую привязку, HOLD. Корпус №8, ансамбль Небурчиловской больницы,1913–1914, П.А. Трубников. В1914 комплекс заняли военные, больница с1929. Независимо просмотрены план1988 с.5 и фото с.28/29; ГИКЭ с.9/23/41 прочитан автором, независимый повторный доступ недоступен. Лит.А5 по сравнению планов, H4,50 без установленного уровня. Нынешний отдельный OSM88699327,12 вершин,869,241255 м²,61,56×16,16 м — прокси, не обмер1914. Мелкие исторические выступы и поздние навесы, ступени, террасы неизвестной фазы исключены. Высоты4,50/5,45 м и вентиляционные выступы6,06 м оценочные, цвет и скрытые детали условны. Независимый локальный PASS153 узла/2192 треугольника; абсолютная посадка HOLD до самостоятельной проверки. Запись ансамбля №444 остаётся в очереди. Независимая проверка ориентации: исходный локальный базис левосторонний v=(u.y,-u.x); лучший собственный жёсткий поворот меняет местами продольные концы, IoU0,995134 не подтверждает историческую ориентацию. Отражение для посадки запрещено, мировая посадка HOLD; требуется отдельная исправленная локальная геометрия и независимая проверка. R2 корпуса №8, Небурчиловская больница,1913–1914. Исправлена локальная ориентация без отражения при пространственной посадке: det+1, текущий UTM независимая проверка RMS5,031 мм, max7,457 мм, IoU0,999518; это современная форма, не доказательство исторической ориентации. Два неподтверждённых торцевых окна удалены. Тело869,241255 м², кровля916,774724 м² без разрыва, высота6,06 м как R1; фактические141/2048, локальный PASS. Историческая ориентация конкретных концов не установлена, мировая посадка HOLD. Прежний R1 сохранён отдельно, одна модель в галерее и та же частичная идентичность ансамбля №444.",
       "oldStreet": "",
       "sources": [
         {
@@ -13608,6 +14745,94 @@
         {
           "title": "Локальная фактическая проверка",
           "url": "NEBURCHILOV-ADMIN-1914-qa.json"
+        },
+        {
+          "title": "Локальное исследование корпуса №6 (часть ансамбля)",
+          "url": "NEBURCHILOV-WARD-06-1914-review.html"
+        },
+        {
+          "title": "Локальный GLB корпуса №6",
+          "url": "full-glb-downloads.html#download-NEBURCHILOV-WARD-06-1914.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "NEBURCHILOV-WARD-06-1914.glb"
+        },
+        {
+          "title": "Авторский рендер корпуса №6",
+          "url": "NEBURCHILOV-WARD-06-1914.jpg"
+        },
+        {
+          "title": "Метрический паспорт корпуса №6",
+          "url": "NEBURCHILOV-WARD-06-1914-metric-passport.json"
+        },
+        {
+          "title": "Фактический локальный QA корпуса №6",
+          "url": "NEBURCHILOV-WARD-06-1914-qa.json"
+        },
+        {
+          "title": "Локальный паспорт корпуса №7",
+          "url": "NEBURCHILOV-WARD-07-1914-review.html"
+        },
+        {
+          "title": "Локальный GLB корпуса №7",
+          "url": "full-glb-downloads.html#download-NEBURCHILOV-WARD-07-1914.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "NEBURCHILOV-WARD-07-1914.glb"
+        },
+        {
+          "title": "Авторский рендер корпуса №7",
+          "url": "NEBURCHILOV-WARD-07-1914.jpg"
+        },
+        {
+          "title": "Метрический паспорт корпуса №7",
+          "url": "NEBURCHILOV-WARD-07-1914-metric-passport.json"
+        },
+        {
+          "title": "Фактический QA корпуса №7",
+          "url": "NEBURCHILOV-WARD-07-1914-qa.json"
+        },
+        {
+          "title": "Паспорт корпуса №8",
+          "url": "NEBURCHILOV-WARD-08-1914-review.html"
+        },
+        {
+          "title": "Локальный GLB корпуса №8",
+          "url": "full-glb-downloads.html#download-NEBURCHILOV-WARD-08-1914.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "NEBURCHILOV-WARD-08-1914.glb"
+        },
+        {
+          "title": "Авторский рендер корпуса №8",
+          "url": "NEBURCHILOV-WARD-08-1914.jpg"
+        },
+        {
+          "title": "Метрический паспорт корпуса №8",
+          "url": "NEBURCHILOV-WARD-08-1914-metric-passport.json"
+        },
+        {
+          "title": "QA корпуса №8",
+          "url": "NEBURCHILOV-WARD-08-1914-qa.json"
+        },
+        {
+          "title": "Корпус №8 R2: локальная реконструкция HOLD",
+          "url": "NEBURCHILOV-WARD-08-1914-R2-review.html"
+        },
+        {
+          "title": "GLB R2 корпуса №8",
+          "url": "full-glb-downloads.html#download-NEBURCHILOV-WARD-08-1914-R2.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "NEBURCHILOV-WARD-08-1914-R2.glb"
+        },
+        {
+          "title": "Рендер R2",
+          "url": "NEBURCHILOV-WARD-08-1914-R2.png"
+        },
+        {
+          "title": "Паспорт R2",
+          "url": "NEBURCHILOV-WARD-08-1914-R2-metric-passport.json"
+        },
+        {
+          "title": "QA R2",
+          "url": "NEBURCHILOV-WARD-08-1914-R2-qa.json"
         }
       ],
       "official2026Dec": {
@@ -13618,7 +14843,13 @@
         "page": 68
       },
       "modelState": "research_not_placed",
-      "partialModelKey": "NEBURCHILOV-ADMIN-1914"
+      "partialModelKey": "NEBURCHILOV-ADMIN-1914",
+      "partialModelKeys": [
+        "NEBURCHILOV-ADMIN-1914",
+        "NEBURCHILOV-WARD-06-1914",
+        "NEBURCHILOV-WARD-07-1914",
+        "NEBURCHILOV-WARD-08-1914"
+      ]
     },
     {
       "id": "OKN-DEC-445",
@@ -13662,7 +14893,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Дом резчика манер В.Е. Курбатова, Постышева, 7, учтён как CT-42. Идентичность не означает подтверждение современной сохранности.",
       "oldStreet": "",
       "sources": [
         {
@@ -13670,13 +14901,33 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=68"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-42 · Паспорт модели",
+          "url": "kurbatov07.html"
+        },
+        {
+          "title": "CT-42 · Машиночитаемый паспорт",
+          "url": "kurbatov07-passport.json"
+        },
+        {
+          "title": "CT-42 · Авторская визуализация",
+          "url": "kurbatov07-preview.jpg"
+        }
+      ],
       "official2026Dec": {
         "number": 447,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета народных депутатов от 22.10.1986 № 322",
         "page": 68
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-42"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13687,12 +14938,16 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. После 1917 года. Нынешний дом построен отцом Б.И. Пророкова в 1927 г. рядом с домом деда на ул. Черкасской, 17/6. Мемориальные даты не датируют постройку.",
       "oldStreet": "",
       "sources": [
         {
           "title": "Официальный перечень, стр. 69",
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=69"
+        },
+        {
+          "title": "Карточка ОКН · постройка дома",
+          "url": "https://culture37.ru/object/dom-v-kotorom-s-1911-po-1928-god-prozhival-narod/"
         }
       ],
       "modelLinks": [],
@@ -13702,6 +14957,11 @@
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета народных депутатов от 15.01.1979 № 1/16",
         "page": 69
+      },
+      "accountingReview": {
+        "decision": "POST_1917",
+        "targets": [],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13737,7 +14997,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Главный дом и бывший набойный корпус уже представлены (CT-79/80), ворота и ограда CT-81/82 — исследование; полный состав не аттестован.",
       "oldStreet": "",
       "sources": [
         {
@@ -13745,13 +15005,52 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=71"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-79 · Исследование усадьбы",
+          "url": "burkov-review.html"
+        },
+        {
+          "title": "CT-79 · Оценочная посадка: источники и ограничения",
+          "url": "estimated-current-sites-review.html#CT79"
+        },
+        {
+          "title": "CT-79 · Метрическая локальная GLB (существующая модель)",
+          "url": "burkov-ct79.glb"
+        },
+        {
+          "title": "CT-79 · Авторский рендер",
+          "url": "burkov-ct79-preview.jpg"
+        },
+        {
+          "title": "CT-80 · Оценочная посадка: источники и ограничения",
+          "url": "estimated-current-sites-review.html#CT80"
+        },
+        {
+          "title": "CT-80 · Метрическая локальная GLB (существующая модель)",
+          "url": "burkov-ct80.glb"
+        },
+        {
+          "title": "CT-80 · Авторский рендер",
+          "url": "burkov-ct80-preview.jpg"
+        }
+      ],
       "official2026Dec": {
         "number": 461,
         "category": "Выявленный объект культурного наследия",
         "kind": "Памятник",
         "act": "Распоряжение Департамента культуры и культурного наследия Ивановской области от 18.06.2009 № 70",
         "page": 71
+      },
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "CT-79",
+          "CT-80",
+          "CT-81",
+          "CT-82"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13762,7 +15061,7 @@
       "originalUse": "Жилой дом",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Дом А.Ф. Полушина, 1830–1840-е, литеры Б/Б1. Современная охранная графика охватывает объединённый контур около 31,5×13 м; это не исторический индивидуальный обмер. Двухэтажный основной корпус и задний пониженный объём подтверждены, дата примыкания Б1 не отделена, соседний лит.А позднее надстроен. Без модели и посадки.",
+      "note": "Дом А.Ф. Полушина, 1830–1840-е, литеры Б/Б1. Современная охранная графика охватывает объединённый контур около 31,5×13 м; это не исторический индивидуальный обмер. Двухэтажный основной корпус и задний пониженный объём подтверждены, дата примыкания Б1 не отделена, соседний лит.А позднее надстроен. Подготовлена локальная частичная модель главного объёма, не всего комплекса Б/Б1. Абсолютная посадка HOLD; фаза и границы заднего объёма требуют уточнения. Дом А.Ф. Полушина, главный объём, Рабфаковская2/1,1830–1840-е, официальный объект №462 (лит.Б,Б1). Локальный частичный объём, не вся усадьба: текущий выбранный прокси338,030571 м² при общем787,72 м², задняя граница условно замкнута, не исторический обмер. Независимые источник и фактическая геометрия PASS:9 материальных мешей/8072 треугольника, тело338,128978 м², кровля380,624408 м² без разрыва, полный габарит380,654979 м², фактическая высота13,115 м при оценке конька13,05 м. Детали и высоты оценочные, абсолютная посадка HOLD; нет второй реестровой идентичности. Частичное соответствие, требуется проверка (OKN-DEC-462-main-local). Дом А.Ф. Полушина. Локально только основной объём, полный состав Б и Б1 не подтверждён, посадка HOLD.",
       "oldStreet": "",
       "sources": [
         {
@@ -13790,6 +15089,28 @@
         {
           "title": "Паспорт источников и фаз",
           "url": "ct267-270-source-passport.json"
+        },
+        {
+          "title": "Главный дом Полушина — локальная часть HOLD",
+          "url": "OKN-DEC-462-main-local-review.html"
+        },
+        {
+          "title": "Точный локальный GLB",
+          "url": "full-glb-downloads.html#download-OKN-462-main.glb",
+          "delivery": "full_glb_gzip_exact",
+          "downloadFilename": "OKN-462-main.glb"
+        },
+        {
+          "title": "Авторский рендер",
+          "url": "OKN-DEC-462-main-local.png"
+        },
+        {
+          "title": "Паспорт",
+          "url": "OKN-DEC-462-main-local-passport.json"
+        },
+        {
+          "title": "QA",
+          "url": "OKN-DEC-462-main-local-qa.json"
         }
       ],
       "official2026Dec": {
@@ -13799,7 +15120,17 @@
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 22.09.2017 № 110-о",
         "page": 71
       },
-      "modelState": "source_only"
+      "modelState": "research_not_placed",
+      "partialModelKeys": [
+        "OKN-DEC-462-main-local"
+      ],
+      "accountingReview": {
+        "decision": "PARTIAL",
+        "targets": [
+          "OKN-DEC-462-main-local"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
+      }
     },
     {
       "id": "OKN-DEC-464",
@@ -13856,7 +15187,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (PR-001). Городская управа, пл. Революции, 4. В реестре только ссылки на изображения.",
       "oldStreet": "",
       "sources": [
         {
@@ -13864,13 +15195,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=71"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "PR-001 · авторская визуализация управы",
+          "url": "cityhall-preview.jpg"
+        }
+      ],
       "official2026Dec": {
         "number": 466,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Постановление Главы администрации Ивановской области от 25.06.1997 № 428",
         "page": 71
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "PR-001"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13881,7 +15224,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-97). Дом И.П. Головина, 46/37. Исследовательская версия без посадки.",
       "oldStreet": "",
       "sources": [
         {
@@ -13889,13 +15232,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=71"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-97 · материалы объекта",
+          "url": "golovin97-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 467,
         "category": "Местная (муниципальная)",
         "kind": "Памятник",
         "act": "Приказ комитета Ивановской области по государственной охране объектов культурного наследия от 21.02.2023 № 29-о",
         "page": 71
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-97"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -13956,7 +15311,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-17). Набойный корпус Фокиных, Советская, 32, отдельно от жилого дома №30.",
       "oldStreet": "",
       "sources": [
         {
@@ -13964,13 +15319,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=73"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-17 · материалы объекта",
+          "url": "estimated-current-sites-review.html#CT17"
+        }
+      ],
       "official2026Dec": {
         "number": 475,
         "category": "Региональная",
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета депутатов трудящихся от 02.11.1970 № 638",
         "page": 73
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-17"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -14114,7 +15481,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-120). Деревянная Успенская церковь после переноса. Исследование, размещение не подтверждено.",
       "oldStreet": "",
       "sources": [
         {
@@ -14122,13 +15489,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=76"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-120 · материалы объекта",
+          "url": "wood-uspensky-review.html"
+        }
+      ],
       "official2026Dec": {
         "number": 496,
         "category": "Федеральная",
         "kind": "Памятник",
         "act": "Постановление Совета Министров РСФСР от 30.08.1960 № 1327",
         "page": 76
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-120"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -14189,7 +15568,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Может пересекаться с карточкой модели; проверить перед назначением CT-ID. Уже учтено в каталоге (CT-75). Казанская церковь, Шереметевский, 41. Ворота отдельно.",
       "oldStreet": "",
       "sources": [
         {
@@ -14197,13 +15576,25 @@
           "url": "https://nasledie.ivanovoobl.ru/upload/medialibrary/32c/t5ibxqycg0rozzhz1nivibxtijq1oggx/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%BE%D1%82%2023.12.2026%20%28%D1%81%20%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B5%D0%B9%29.pdf#page=78"
         }
       ],
-      "modelLinks": [],
+      "modelLinks": [
+        {
+          "title": "CT-75 · материалы группы",
+          "url": "kazan07.html"
+        }
+      ],
       "official2026Dec": {
         "number": 511,
         "category": "Федеральная",
         "kind": "Памятник",
         "act": "Указ Президента Российской Федерации от 20.02.1995 № 176",
         "page": 78
+      },
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "CT-75"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -14278,7 +15669,7 @@
       "originalUse": "Не проверено",
       "category": "Очередь ОКН",
       "status": "review",
-      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Мемориальное событие 1917 — дата постройки неизвестна.",
+      "note": "Запись перечня от 23.12.2026, не аттестация сохранности или дореволюционной фазы. Мемориальное событие 1917 — дата постройки неизвестна. HOLD. В перечне 1917 г. относится к собраниям молодёжи. Дата строительства и сохранность раннего объёма не установлены.",
       "oldStreet": "",
       "sources": [
         {
@@ -14293,6 +15684,11 @@
         "kind": "Памятник",
         "act": "Решение исполкома Ивановского облсовета депутатов трудящихся от 31.05.1965 № 465",
         "page": 78
+      },
+      "accountingReview": {
+        "decision": "HOLD",
+        "targets": [],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
       }
     },
     {
@@ -15016,7 +16412,7 @@
       "category": "Усадьбы",
       "status": "review",
       "modelState": "source_only",
-      "note": "ГИКЭ 2022 с.19–20 разделяет фазы 1848 и 1902–03. Охранная схема 2013 даёт ориентировочную графику около592,37 м², не измеренный исторический контур 1915. Уточнить изменения и оригинальный план. HOLD.",
+      "note": "ГИКЭ 2022 с.19–20 разделяет фазы 1848 и 1902–03. Охранная схема 2013 даёт ориентировочную графику около592,37 м², не измеренный исторический контур 1915. Уточнить изменения и оригинальный план. HOLD. Уже учтено в каталоге (BURYLIN-HOUSE-BATURINA11). Главный дом Д.Г. Бурылина, Батурина, 11/42. Ограда и сарай отдельно. Исходный HOLD по уточнению плана сохраняется.",
       "sources": [
         {
           "title": "Официальный перечень, стр. 50",
@@ -15035,9 +16431,20 @@
         {
           "title": "Паспорт исходных данных",
           "url": "ct305-307-sources.json"
+        },
+        {
+          "title": "BURYLIN-HOUSE-BATURINA11 · паспорт",
+          "url": "BURYLIN-HOUSE-BATURINA11-review.html"
         }
       ],
-      "sourceQueueId": "OKN-DEC-324"
+      "sourceQueueId": "OKN-DEC-324",
+      "accountingReview": {
+        "decision": "EXACT",
+        "targets": [
+          "BURYLIN-HOUSE-BATURINA11"
+        ],
+        "meaning": "Сверка идентичности и полноты учёта, не статус геометрии или размещения."
+      }
     },
     {
       "id": "CT-307",
@@ -15072,5 +16479,18 @@
       ],
       "sourceQueueId": "OKN-DEC-324"
     }
-  ]
+  ],
+  "accountingReview": {
+    "version": "0.9.74",
+    "checkedQueue": 111,
+    "updatedRows": 36,
+    "decisions": {
+      "EXACT": 21,
+      "REPLACEMENT": 1,
+      "PARTIAL": 9,
+      "POST_1917": 2,
+      "HOLD": 3
+    },
+    "note": "Исходные строки и статусы сохранены; подтверждение совпадения записи не означает готовую модель или размещение."
+  }
 }
